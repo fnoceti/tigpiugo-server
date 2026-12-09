@@ -2,3 +2,5 @@ fastapi
 uvicorn
 google-genai
 pydantic
+python-docx
+pypdf

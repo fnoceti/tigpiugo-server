@@ -1,9 +1,12 @@
-from datetime import datetime
+import base64
+import io
 import json
 import os
 import re
 import time
 import unicodedata
+import urllib.error
+import urllib.request
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -36,27 +39,17 @@ if os.path.exists("miei_esempi.json"):
         for item in MIEI_ESEMPI:
             item["peso"] = 1 if item.get("titolo") == "Nuovo Dizionario (.docx)" else 4
         ESEMPI_WIKI.extend(MIEI_ESEMPI)
-        print(f">>> Caricati {len(MIEI_ESEMPI)} esempi extra da miei_esempi.json.", flush=True)
+        print(f">>> Caricati {len(MIEI_ESEMPI)} esempi extra.", flush=True)
     except Exception as e:
         print(f">>> Avviso miei_esempi.json: {e}", flush=True)
 
 if os.path.exists("correzioni.json"):
     try:
         with open("correzioni.json", "r", encoding="utf-8") as f:
-            CORREZIONI_SALVATE = json.load(f)
-        for c in CORREZIONI_SALVATE:
-            if c.get("direzione") == "it_to_lij":
-                it_c, lij_c = c.get("originale", ""), c.get("correzione_utente", "")
-            else:
-                it_c, lij_c = c.get("correzione_utente", ""), c.get("originale", "")
-            if it_c and lij_c:
-                ESEMPI_WIKI.append({
-                    "titolo": "Correzione utente",
-                    "it": it_c,
-                    "lij": lij_c,
-                    "peso": 6,
-                })
-        print(f">>> Caricate {len(CORREZIONI_SALVATE)} correzioni reali da correzioni.json.", flush=True)
+            for c in json.load(f):
+                it_c, lij_c = (c.get("originale", ""), c.get("correzione_utente", "")) if c.get("direzione") == "it_to_lij" else (c.get("correzione_utente", ""), c.get("originale", ""))
+                if it_c and lij_c:
+                    ESEMPI_WIKI.append({"titolo": "Correzione", "it": it_c, "lij": lij_c, "peso": 6})
     except Exception as e:
         print(f">>> Avviso correzioni.json: {e}", flush=True)
 
@@ -65,7 +58,7 @@ if os.path.exists("verbi_coniugati.json"):
     try:
         with open("verbi_coniugati.json", "r", encoding="utf-8") as f:
             VERBI_CONIUGATI = json.load(f)
-        print(f">>> Caricati {len(VERBI_CONIUGATI)} verbi coniugati da verbi_coniugati.json.", flush=True)
+        print(f">>> Caricati {len(VERBI_CONIUGATI)} verbi coniugati.", flush=True)
     except Exception as e:
         print(f">>> Avviso verbi_coniugati.json: {e}", flush=True)
 
@@ -77,20 +70,17 @@ if os.path.exists("mio_glossario.json"):
     try:
         with open("mio_glossario.json", "r", encoding="utf-8") as f:
             GLOSSARIO_EXTRA = json.load(f)
-        print(f">>> Caricati {len(GLOSSARIO_EXTRA)} lemmi extra da mio_glossario.json.", flush=True)
+        print(f">>> Caricati {len(GLOSSARIO_EXTRA)} lemmi extra.", flush=True)
     except Exception as e:
         print(f">>> Avviso mio_glossario.json: {e}", flush=True)
 
-print(f"\n>>> Pronti {len(GLOSSARIO_TIG)} lemmi TIG + {len(GLOSSARIO_EXTRA)} lemmi extra + {len(ESEMPI_WIKI)} esempi.", flush=True)
+REGOLE_EXTRA = []
 
 STOPWORDS_IT = {
-    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una",
-    "di", "a", "da", "in", "con", "su", "per", "tra", "fra",
-    "e", "o", "ma", "che", "è", "sono", "ha", "hanno", "si",
-    "del", "della", "dei", "delle", "al", "alla", "nel", "nella",
-    "dal", "dalla", "col", "sul", "sulla", "non", "più", "come", "dove"
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "a", "da", "in", "con", "su",
+    "per", "tra", "fra", "e", "o", "ma", "che", "è", "sono", "ha", "hanno", "si", "del", "della",
+    "dei", "delle", "al", "alla", "nel", "nella", "dal", "dalla", "col", "sul", "sulla", "non", "più", "come", "dove"
 }
-
 STOPWORDS_LIJ = {
     "o", "a", "i", "e", "un", "n", "na", "de", "da", "in", "con",
     "pe", "into", "inta", "inte", "do", "di", "che", "l", "gh", "no", "ma"
@@ -99,11 +89,9 @@ STOPWORDS_LIJ = {
 IRREGOLARI_IT = {
     "sono": ["essere"], "sei": ["essere"], "e": ["essere"], "siamo": ["essere"], "siete": ["essere"],
     "ero": ["essere"], "eri": ["essere"], "era": ["essere"], "eravamo": ["essere"], "erano": ["essere"],
-    "saro": ["essere"], "sarai": ["essere"], "sara": ["essere"], "saremo": ["essere"], "saranno": ["essere"],
-    "sarei": ["essere"], "sarebbe": ["essere"],
+    "saro": ["essere"], "sarai": ["essere"], "sara": ["essere"], "saremo": ["essere"], "saranno": ["essere"], "sarei": ["essere"], "sarebbe": ["essere"],
     "stato": ["essere", "stare"], "stata": ["essere", "stare"], "stati": ["essere", "stare"], "state": ["essere", "stare"],
-    "sto": ["stare"], "stai": ["stare"], "sta": ["stare"], "stiamo": ["stare"], "stanno": ["stare"],
-    "sia": ["essere"], "siano": ["essere"], "fosse": ["essere"],
+    "sto": ["stare"], "stai": ["stare"], "sta": ["stare"], "stiamo": ["stare"], "stanno": ["stare"], "sia": ["essere"], "siano": ["essere"], "fosse": ["essere"],
     "ho": ["avere"], "hai": ["avere"], "ha": ["avere"], "abbiamo": ["avere"], "avete": ["avere"], "hanno": ["avere"],
     "avevo": ["avere"], "avevi": ["avere"], "aveva": ["avere"], "avevamo": ["avere"], "avevano": ["avere"], "avuto": ["avere"],
     "avro": ["avere"], "avrai": ["avere"], "avra": ["avere"], "avremo": ["avere"], "avranno": ["avere"],
@@ -124,20 +112,19 @@ IRREGOLARI_IT = {
     "preso": ["prendere"], "prendo": ["prendere"], "prendi": ["prendere"], "prende": ["prendere"], "prendiamo": ["prendere"],
     "scritto": ["scrivere"], "scritta": ["scrivere"], "scrivo": ["scrivere"], "scrivi": ["scrivere"], "scrive": ["scrivere"],
     "letto": ["leggere"], "letta": ["leggere"], "leggo": ["leggere"], "leggi": ["leggere"], "legge": ["leggere"],
-    "sembrano": ["sembrare"], "sembra": ["sembrare"],
-    "tradotto": ["tradurre", "tradotto"], "tradotta": ["tradurre"], "tradotti": ["tradurre"], "tradotte": ["tradurre"],
+    "sembrano": ["sembrare"], "sembra": ["sembrare"], "tradotto": ["tradurre", "tradotto"], "tradotta": ["tradurre"], "tradotti": ["tradurre"], "tradotte": ["tradurre"],
     "usato": ["usare", "adoperare"], "usata": ["usare", "adoperare"], "usati": ["usare", "adoperare"], "usate": ["usare", "adoperare"],
     "ottengo": ["ottenere"], "ottieni": ["ottenere"], "ottiene": ["ottenere"], "ottenuto": ["ottenere"],
     "rimetto": ["rimettere"], "rimetti": ["rimettere"], "rimette": ["rimettere"], "rimesso": ["rimettere"],
     "incontrato": ["incontrare"], "incontrata": ["incontrare"], "mangiato": ["mangiare"], "mangiata": ["mangiare"],
     "messo": ["mettere"], "messa": ["mettere"], "messi": ["mettere"], "messe": ["mettere"],
-    "cambiare": ["cangiâ", "cambiare"], "cambiato": ["cambiare"],
-    "comprato": ["comprare"], "comprata": ["comprare"], "capito": ["capire"], "sentito": ["sentire"], "parlato": ["parlare"],
+    "cambiare": ["cangiâ", "cambiare"], "cambiato": ["cambiare"], "comprato": ["comprare"], "comprata": ["comprare"],
+    "capito": ["capire"], "sentito": ["sentire"], "parlato": ["parlare"],
     "tengo": ["tenere"], "tieni": ["tenere"], "tiene": ["tenere"], "teniamo": ["tenere"], "tengono": ["tenere"], "tenuto": ["tenere"],
     "rimango": ["rimanere"], "rimani": ["rimanere"], "rimane": ["rimanere"], "rimaniamo": ["rimanere"], "rimangono": ["rimanere"], "rimasto": ["rimanere"], "rimasta": ["rimanere"],
     "esco": ["uscire"], "esci": ["uscire"], "esce": ["uscire"], "usciamo": ["uscire"], "escono": ["uscire"], "uscito": ["uscire"], "uscita": ["uscire"],
-    "cado": ["cadere"], "cadi": ["cadere"], "cade": ["cadere"], "cadiamo": ["cadere"], "cadono": ["cadere"], "caduto": ["cadere"], "caduta": ["cadere"],
-    "muoio": ["morire"], "muori": ["morire"], "muore": ["morire"], "moriamo": ["morire"], "muoiono": ["morire"], "morto": ["morire"], "morta": ["morire"],
+    "cado": ["cadere"], "cadi": ["cadere"], "cade": ["cadere"], "cadono": ["cadere"], "caduto": ["cadere"], "caduta": ["cadere"],
+    "muoio": ["morire"], "muori": ["morire"], "muore": ["morire"], "muoiono": ["morire"], "morto": ["morire"], "morta": ["morire"],
     "nasco": ["nascere"], "nasci": ["nascere"], "nasce": ["nascere"], "nato": ["nascere"], "nata": ["nascere"], "nati": ["nascere"], "nate": ["nascere"],
     "apro": ["aprire"], "apri": ["aprire"], "apre": ["aprire"], "aperto": ["aprire"], "aperta": ["aprire"],
     "chiudo": ["chiudere"], "chiudi": ["chiudere"], "chiude": ["chiudere"], "chiuso": ["chiudere"], "chiusa": ["chiudere"],
@@ -146,69 +133,64 @@ IRREGOLARI_IT = {
     "conosco": ["conoscere"], "conosci": ["conoscere"], "conosce": ["conoscere"], "conosciuto": ["conoscere"],
     "rispondo": ["rispondere"], "rispondi": ["rispondere"], "risponde": ["rispondere"], "risposto": ["rispondere"],
     "chiesto": ["chiedere"], "chiedo": ["chiedere"], "chiedi": ["chiedere"], "chiede": ["chiedere"],
-    "vivo": ["vivere"], "vivi": ["vivere"], "vive": ["vivere"], "viviamo": ["vivere"], "vivono": ["vivere"], "vissuto": ["vivere"], "vissuta": ["vivere"],
+    "vivo": ["vivere"], "vivi": ["vivere"], "vive": ["vivere"], "vivono": ["vivere"], "vissuto": ["vivere"], "vissuta": ["vivere"],
     "divertito": ["divertirsi"], "divertita": ["divertirsi"], "diverto": ["divertirsi"],
     "ricordo": ["ricordarsi"], "ricordi": ["ricordarsi"], "ricorda": ["ricordarsi"], "ricordato": ["ricordarsi"],
-    "dimentico": ["dimenticarsi"], "dimentichi": ["dimenticarsi"], "dimentica": ["dimenticarsi"], "dimenticato": ["dimenticarsi"],
-    "finito": ["finire"], "finita": ["finire"], "finisco": ["finire"], "finisci": ["finire"], "finisce": ["finire"],
+    "dimentico": ["dimenticarsi"], "dimentica": ["dimenticarsi"], "dimenticato": ["dimenticarsi"],
+    "finito": ["finire"], "finita": ["finire"], "finisco": ["finire"], "finisce": ["finire"],
     "inizio": ["cominciare"], "iniziato": ["cominciare"], "comincio": ["cominciare"], "cominciato": ["cominciare"],
     "piango": ["piangere"], "piangi": ["piangere"], "piange": ["piangere"], "pianto": ["piangere"],
-    "rompo": ["rompere"], "rompi": ["rompere"], "rompe": ["rompere"], "rotto": ["rompere"], "rotta": ["rompere"], "rotti": ["rompere"], "rotte": ["rompere"],
-    "cuocio": ["cuocere"], "cuoci": ["cuocere"], "cuoce": ["cuocere"], "cotto": ["cuocere"], "cotta": ["cuocere"], "cotti": ["cuocere"], "cotte": ["cuocere"],
+    "rompo": ["rompere"], "rompe": ["rompere"], "rotto": ["rompere"], "rotta": ["rompere"], "rotti": ["rompere"], "rotte": ["rompere"],
+    "cuocio": ["cuocere"], "cuoce": ["cuocere"], "cotto": ["cuocere"], "cotta": ["cuocere"],
     "credo": ["credere"], "credi": ["credere"], "crede": ["credere"], "creduto": ["credere"],
-    "cresco": ["crescere"], "cresci": ["crescere"], "cresce": ["crescere"], "cresciuto": ["crescere"], "cresciuta": ["crescere"],
+    "cresco": ["crescere"], "cresce": ["crescere"], "cresciuto": ["crescere"], "cresciuta": ["crescere"],
     "valgo": ["valere"], "vale": ["valere"], "valgono": ["valere"], "valso": ["valere"],
     "piove": ["piovere"], "pioveva": ["piovere"], "piovera": ["piovere"], "piovuto": ["piovere"],
-    "raccolgo": ["raccogliere"], "raccogli": ["raccogliere"], "raccoglie": ["raccogliere"], "raccolto": ["raccogliere"], "raccolta": ["raccogliere"],
-    "nascondo": ["nascondere"], "nascondi": ["nascondere"], "nasconde": ["nascondere"], "nascosto": ["nascondere"], "nascosta": ["nascondere"],
-    "vinco": ["vincere"], "vinci": ["vincere"], "vince": ["vincere"], "vinto": ["vincere"], "vinta": ["vincere"],
-    "succede": ["succedere"], "successo": ["succedere"], "successa": ["succedere"], "succeduto": ["succedere"],
-    "perdo": ["perdere"], "perdi": ["perdere"], "perde": ["perdere"], "perso": ["perdere"], "persa": ["perdere"], "perduto": ["perdere"],
-    "prometto": ["promettere"], "prometti": ["promettere"], "promette": ["promettere"], "promesso": ["promettere"], "promessa": ["promettere"],
-    "scendo": ["scendere"], "scendi": ["scendere"], "scende": ["scendere"], "sceso": ["scendere"], "scesa": ["scendere"],
-    "salgo": ["salire"], "sali": ["salire"], "sale": ["salire"], "salito": ["salire"], "salita": ["salire"],
-    "muovo": ["muovere"], "muovi": ["muovere"], "muove": ["muovere"], "mosso": ["muovere"], "mossa": ["muovere"],
-    "scopro": ["scoprire"], "scopri": ["scoprire"], "scopre": ["scoprire"], "scoperto": ["scoprire"], "scoperta": ["scoprire"],
-    "dipingo": ["dipingere"], "dipingi": ["dipingere"], "dipinge": ["dipingere"], "dipinto": ["dipingere"], "dipinta": ["dipingere"],
+    "raccolgo": ["raccogliere"], "raccoglie": ["raccogliere"], "raccolto": ["raccogliere"], "raccolta": ["raccogliere"],
+    "nascondo": ["nascondere"], "nasconde": ["nascondere"], "nascosto": ["nascondere"], "nascosta": ["nascondere"],
+    "vinco": ["vincere"], "vince": ["vincere"], "vinto": ["vincere"], "vinta": ["vincere"],
+    "succede": ["succedere"], "successo": ["succedere"], "successa": ["succedere"],
+    "perdo": ["perdere"], "perde": ["perdere"], "perso": ["perdere"], "persa": ["perdere"], "perduto": ["perdere"],
+    "prometto": ["promettere"], "promette": ["promettere"], "promesso": ["promettere"],
+    "scendo": ["scendere"], "scende": ["scendere"], "sceso": ["scendere"], "scesa": ["scendere"],
+    "salgo": ["salire"], "sale": ["salire"], "salito": ["salire"], "salita": ["salire"],
+    "muovo": ["muovere"], "muove": ["muovere"], "mosso": ["muovere"], "mossa": ["muovere"],
+    "scopro": ["scoprire"], "scopre": ["scoprire"], "scoperto": ["scoprire"], "scoperta": ["scoprire"],
+    "dipingo": ["dipingere"], "dipinge": ["dipingere"], "dipinto": ["dipingere"],
     "addormentato": ["addormentarsi"], "addormentata": ["addormentarsi"],
-    "siedo": ["sedersi"], "siedi": ["sedersi"], "siede": ["sedersi"], "seduto": ["sedersi"], "seduta": ["sedersi"], "seduti": ["sedersi"],
-    "tolgo": ["togliere"], "togli": ["togliere"], "toglie": ["togliere"], "tolto": ["togliere"], "tolta": ["togliere"],
-    # Nuovi 50 verbi: forme irregolari e frequenti
-    "scelgo": ["scegliere"], "scegli": ["scegliere"], "sceglie": ["scegliere"], "scelto": ["scegliere"], "scelta": ["scegliere"], "scelti": ["scegliere"], "scelte": ["scegliere"],
-    "decido": ["decidere"], "decidi": ["decidere"], "decide": ["decidere"], "deciso": ["decidere"], "decisa": ["decidere"],
-    "spingo": ["spingere"], "spingi": ["spingere"], "spinge": ["spingere"], "spinto": ["spingere"], "spinta": ["spingere"],
-    "accendo": ["accendere"], "accendi": ["accendere"], "accende": ["accendere"], "acceso": ["accendere"], "accesa": ["accendere"],
-    "spengo": ["spegnere"], "spegni": ["spegnere"], "spegne": ["spegnere"], "spento": ["spegnere"], "spenta": ["spegnere"],
-    "copro": ["coprire"], "copri": ["coprire"], "copre": ["coprire"], "coperto": ["coprire"], "coperta": ["coprire"],
-    "riempio": ["riempire"], "riempi": ["riempire"], "riempie": ["riempire"], "riempito": ["riempire"], "riempita": ["riempire"],
-    "svuoto": ["svuotare"], "svuoti": ["svuotare"], "svuota": ["svuotare"], "svuotato": ["svuotare"],
-    "smetto": ["smettere"], "smetti": ["smettere"], "smette": ["smettere"], "smesso": ["smettere"], "smessa": ["smettere"],
-    "spendo": ["spendere"], "spendi": ["spendere"], "spende": ["spendere"], "speso": ["spendere"], "spesa": ["spendere"],
-    "aggiungo": ["aggiungere"], "aggiungi": ["aggiungere"], "aggiunge": ["aggiungere"], "aggiunto": ["aggiungere"], "aggiunta": ["aggiungere"],
-    "riesco": ["riuscire"], "riesci": ["riuscire"], "riesce": ["riuscire"], "riusciamo": ["riuscire"], "riescono": ["riuscire"], "riuscito": ["riuscire"], "riuscita": ["riuscire"],
-    "offendo": ["offendere"], "offendi": ["offendere"], "offende": ["offendere"], "offeso": ["offendere"], "offesa": ["offendere"],
-    "vesto": ["vestirsi"], "vesti": ["vestirsi"], "veste": ["vestirsi"], "vestito": ["vestirsi"], "vestita": ["vestirsi"],
-    "pulisco": ["pulire"], "pulisci": ["pulire"], "pulisce": ["pulire"], "pulito": ["pulire"], "pulita": ["pulire"],
-    "soffio": ["soffiare"], "soffi": ["soffiare"], "soffia": ["soffiare"], "soffiato": ["soffiare"],
-    "temo": ["temere"], "temi": ["temere"], "teme": ["temere"], "temuto": ["temere"],
-    "arrabbio": ["arrabbiarsi"], "arrabbi": ["arrabbiarsi"], "arrabbia": ["arrabbiarsi"], "arrabbiato": ["arrabbiarsi"], "arrabbiata": ["arrabbiarsi"],
-    "preoccupo": ["preoccuparsi"], "preoccupi": ["preoccuparsi"], "preoccupa": ["preoccuparsi"], "preoccupato": ["preoccuparsi"], "preoccupata": ["preoccuparsi"],
-    "fido": ["fidarsi"], "fidi": ["fidarsi"], "fida": ["fidarsi"], "fidato": ["fidarsi"],
+    "siedo": ["sedersi"], "siede": ["sedersi"], "seduto": ["sedersi"], "seduta": ["sedersi"], "seduti": ["sedersi"],
+    "tolgo": ["togliere"], "toglie": ["togliere"], "tolto": ["togliere"], "tolta": ["togliere"],
+    "scelgo": ["scegliere"], "sceglie": ["scegliere"], "scelto": ["scegliere"], "scelta": ["scegliere"], "scelti": ["scegliere"],
+    "decido": ["decidere"], "decide": ["decidere"], "deciso": ["decidere"], "decisa": ["decidere"],
+    "spingo": ["spingere"], "spinge": ["spingere"], "spinto": ["spingere"],
+    "accendo": ["accendere"], "accende": ["accendere"], "acceso": ["accendere"], "accesa": ["accendere"],
+    "spengo": ["spegnere"], "spegne": ["spegnere"], "spento": ["spegnere"], "spenta": ["spegnere"],
+    "copro": ["coprire"], "copre": ["coprire"], "coperto": ["coprire"], "coperta": ["coprire"],
+    "riempio": ["riempire"], "riempie": ["riempire"], "riempito": ["riempire"],
+    "svuoto": ["svuotare"], "svuota": ["svuotare"], "svuotato": ["svuotare"],
+    "smetto": ["smettere"], "smette": ["smettere"], "smesso": ["smettere"],
+    "spendo": ["spendere"], "spende": ["spendere"], "speso": ["spendere"], "spesa": ["spendere"],
+    "aggiungo": ["aggiungere"], "aggiunge": ["aggiungere"], "aggiunto": ["aggiungere"],
+    "riesco": ["riuscire"], "riesce": ["riuscire"], "riuscito": ["riuscire"], "riuscita": ["riuscire"],
+    "offendo": ["offendere"], "offende": ["offendere"], "offeso": ["offendere"],
+    "vesto": ["vestirsi"], "veste": ["vestirsi"], "vestito": ["vestirsi"], "vestita": ["vestirsi"],
+    "pulisco": ["pulire"], "pulisce": ["pulire"], "pulito": ["pulire"], "pulita": ["pulire"],
+    "soffio": ["soffiare"], "soffia": ["soffiare"], "soffiato": ["soffiare"],
+    "temo": ["temere"], "teme": ["temere"], "temuto": ["temere"],
+    "arrabbio": ["arrabbiarsi"], "arrabbia": ["arrabbiarsi"], "arrabbiato": ["arrabbiarsi"], "arrabbiata": ["arrabbiarsi"],
+    "preoccupo": ["preoccuparsi"], "preoccupa": ["preoccuparsi"], "preoccupato": ["preoccuparsi"], "preoccupata": ["preoccuparsi"],
+    "fido": ["fidarsi"], "fida": ["fidarsi"], "fidato": ["fidarsi"],
 }
 
 
 def normalizza_it(testo: str) -> str:
-    t = testo.lower()
-    t = unicodedata.normalize("NFKD", t)
-    t = "".join(c for c in t if not unicodedata.combining(c))
-    return re.sub(r"[^\w\s']", " ", t)
+    t = unicodedata.normalize("NFKD", testo.lower())
+    return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
 
 
 def normalizza_zen(testo: str) -> str:
-    t = testo.lower().replace("æ", "ae").replace("ç", "c")
-    t = unicodedata.normalize("NFKD", t)
-    t = "".join(c for c in t if not unicodedata.combining(c))
-    return re.sub(r"[^\w\s']", " ", t)
+    t = unicodedata.normalize("NFKD", testo.lower().replace("æ", "ae").replace("ç", "c"))
+    return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
 
 
 def espandi_zen_fuzzy(tok: str):
@@ -233,14 +215,9 @@ def espandi_candidati(tok: str):
     if len(tok) >= 4:
         if tok.endswith(("a", "e", "i")):
             cands.extend([tok[:-1] + "o", tok[:-1] + "a", tok[:-1] + "e"])
-        if tok.endswith("chi"):
-            cands.append(tok[:-3] + "co")
-        if tok.endswith("che"):
-            cands.append(tok[:-3] + "ca")
-        if tok.endswith("ghi"):
-            cands.append(tok[:-3] + "go")
-        if tok.endswith("ghe"):
-            cands.append(tok[:-3] + "ga")
+        for suf_pl, rep_pl in [("chi", "co"), ("che", "ca"), ("ghi", "go"), ("ghe", "ga")]:
+            if tok.endswith(suf_pl):
+                cands.append(tok[:-3] + rep_pl)
         for suf, rep in [
             ("ato", ["are", "arsi"]), ("ata", ["are", "arsi"]), ("ati", ["are", "arsi"]), ("ate", ["are", "arsi"]),
             ("ito", ["ire", "irsi"]), ("ita", ["ire", "irsi"]), ("iti", ["ire", "irsi"]), ("ite", ["ire", "irsi"]),
@@ -254,11 +231,10 @@ def espandi_candidati(tok: str):
         ]:
             if tok.endswith(suf) and len(tok) > len(suf) + 1:
                 rad = tok[:-len(suf)]
-                for r in rep:
-                    cands.append(rad + r)
+                cands.extend(rad + r for r in rep)
         if tok.endswith(("o", "i", "a", "e")) and len(tok) >= 5:
             rad = tok[:-1]
-            cands.extend([rad + "are", rad + "ere", rad + "ire", rad + "arsi", rad + "ersi", rad + "irsi"])
+            cands.extend([rad + s for s in ("are", "ere", "ire", "arsi", "ersi", "irsi")])
     return list(dict.fromkeys(cands))
 
 
@@ -282,9 +258,7 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
             it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
             if it_norm:
                 GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
-
         TIG_IT_LISTA.append((re.sub(r"\s+", " ", normalizza_it(it_key)).strip(), it_key, zen_val))
-
         zen_pulito = re.sub(r"\([^)]*\)", "", zen_val)
         zen_norm_full = re.sub(r"\s+", " ", normalizza_zen(zen_pulito)).strip()
         if zen_norm_full:
@@ -301,45 +275,111 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
 _indicizza_dizionario(GLOSSARIO_TIG, "TIG")
 _indicizza_dizionario(GLOSSARIO_EXTRA, "Extra")
 
+
+def _supa_config():
+    return os.environ.get("SUPABASE_URL", "").strip().rstrip("/"), os.environ.get("SUPABASE_KEY", "").strip()
+
+
+def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=None):
+    url, key = _supa_config()
+    if not url or not key:
+        raise RuntimeError("Supabase non configurato su Render (mancano SUPABASE_URL o SUPABASE_KEY).")
+    headers = {"apikey": key, "Content-Type": "application/json"}
+    if key.startswith("eyJ"):
+        headers["Authorization"] = f"Bearer {key}"
+    if extra_headers:
+        headers.update(extra_headers)
+    data = json.dumps(body_data).encode("utf-8") if body_data is not None else None
+    req = urllib.request.Request(f"{url}/rest/v1/istruzioni_tig{query_str}", data=data, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            raw = resp.read().decode("utf-8")
+            return json.loads(raw) if raw.strip() else []
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Errore Supabase HTTP {e.code}: {e.read().decode('utf-8', errors='ignore')}")
+
+
+def _applica_record_in_memoria(r: dict):
+    if not r.get("approvato", True):
+        return
+    tipo, it_t, lij_t, rid = r.get("tipo", ""), (r.get("testo_it") or "").strip(), (r.get("testo_lij") or "").strip(), r.get("id")
+    if tipo == "regola" and (it_t or lij_t):
+        testo_reg = it_t if it_t else lij_t
+        if not any(x["id"] == rid for x in REGOLE_EXTRA):
+            REGOLE_EXTRA.append({"id": rid, "testo": testo_reg})
+    elif tipo == "lemma" and it_t and lij_t:
+        _indicizza_dizionario({it_t.lower(): lij_t}, "SezioneSegreta")
+    elif tipo == "esempio" and it_t and lij_t:
+        if not any(x.get("supa_id") == rid for x in ESEMPI_WIKI):
+            ESEMPI_WIKI.append({
+                "supa_id": rid, "titolo": "Sezione Segreta", "it": it_t, "lij": lij_t, "peso": 8,
+                "parole_it_norm": set(normalizza_it(it_t).split()) - STOPWORDS_IT,
+                "parole_lij_norm": set(normalizza_zen(lij_t).split()) - STOPWORDS_LIJ,
+            })
+
+
+def carica_da_supabase():
+    url, key = _supa_config()
+    if not url or not key:
+        print(">>> Supabase non impostato (uso solo file locali).", flush=True)
+        return
+    try:
+        rows = _supa_req("GET", "?select=*&order=id.asc")
+        for r in rows:
+            _applica_record_in_memoria(r)
+        print(f">>> Caricate {len(rows)} voci permanenti da Supabase!", flush=True)
+    except Exception as e:
+        print(f">>> Avviso lettura Supabase: {e}", flush=True)
+
+
 for item in ESEMPI_WIKI:
     item["parole_it_norm"] = set(normalizza_it(item["it"]).split()) - STOPWORDS_IT
     item["parole_lij_norm"] = set(normalizza_zen(item["lij"]).split()) - STOPWORDS_LIJ
 
+carica_da_supabase()
+print(f"\n>>> Pronti {len(GLOSSARIO_TIG)} TIG + {len(GLOSSARIO_EXTRA)} extra + {len(ESEMPI_WIKI)} esempi + {len(REGOLE_EXTRA)} regole.", flush=True)
 
-SYSTEM_INSTRUCTION_IT_TO_LIJ = """Sei un traduttore esperto di lingua genovese dell'Académia Ligùstica do Brénno (zeneize.net/index.html, TIG e Gramatica zeneize).
-Scrivi ESCLUSIVAMENTE in Grafîa Ofiçiâ autentica. NON inventare parole né italianismi falsi (es. 'fâto', 'piaciûe', 'douçòu', 'int-rêgo', 'gelaîto' sono inesistenti!). NON usare mai la "grafia in U" (ziardua) né il piemontese/lombardo.
+SYSTEM_INSTRUCTION_IT_TO_LIJ = """Sei un traduttore esperto di lingua genovese dell'Académia Ligùstica do Brénno (zeneize.net, TIG, Gramatica zeneize).
+Scrivi ESCLUSIVAMENTE in Grafîa Ofiçiâ autentica. NON inventare parole né italianismi falsi ('fâto', 'piaciûe', 'douçòu', 'int-rêgo', 'gelaîto'). NON usare la "grafia in U" (ziardua) né piemontese/lombardo.
 
 REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
-1. Ortografia e consonanti:
-   - /u/ -> 'o'/'ó'/'ò'; /y/ -> 'u'; /ø/ -> 'eu' (ancheu, cheu, figgeu); /wa/ -> 'oa' (ægoa, léngoa, sêuxoa).
-   - NESSUNA parola genovese finisce in '-u'! La finale si scrive '-o' (es. 'òmmo', MAI 'òmmu'!).
-   - La 'n' sostituisce SEMPRE la 'm' prima di 'p' e 'b': scrivi sempre NP / NB (es. 'scinpàtico/a', 'ténpo', 'canpàgna', 'gànba', 'sànpa', 'conbinâ', 'inportànte' — MAI 'mp' o 'mb'!).
-   - 'z' = s sonora intervocalica (câza, câze, zenéize); 'æ' = e aperta lunga (mai accentata); 'ç' = s sorda davanti a e/i o in çia/çio/-çión; 'x' = j francese (piâxéi, piâxûo); 'nn-' = n velare intervocalica (carìnn-a, lùnn-a).
-   - Articoli determinativi: o/a/i/e. Indeterminativi: 'n / 'na (MAI "'nà" con l'accento!).
-2. Modelli dei 4 verbi regolari (da seguire per TUTTI i verbi regolari):
-   - I (-â, es. parlâ): Pres -o, -i, -a, -émmo, -æ, -an | Impf -âva | Fut -iö, -iæ, -iâ, -iêmo | Part -òu (m), -â (f), -æ (pl).
-   - II (-éi, es. taxéi): Pres -o, -i, -e, -émmo, -éi, -an | Impf -éiva | Fut -iö | Part -ûo/ûa/ûi/ûe.
-   - III (-e, es. vénde): Pres -o, -i, -e, -émmo, -éi, -an | Impf -éiva | Fut -iö | Part -ûo/ûa/ûi/ûe.
-   - IV (-î, es. sentî / -isc- capî): Pres -o/-ìscio, -i/-ìsci, -e/-ìsce, -ìmmo, -î, -an/-ìscian | Impf -îva | Fut -iö | Part -îo/îa/îi/îe.
-3. Regole verbali critiche e pronomi:
+1. Ortografia:
+   - /u/->'o'/'ó'/'ò'; /y/->'u'; /ø/->'eu' (ancheu, cheu, figgeu); /wa/->'oa' (ægoa, léngoa, sêuxoa).
+   - NESSUNA parola genovese finisce in '-u'! Usa '-o' (òmmo, MAI òmmu!).
+   - Prima di 'p' e 'b' scrivi SEMPRE 'n' (NP/NB: scinpàtico, ténpo, canpàgna, gànba, sànpa, conbinâ, inportànte — MAI mp/mb!).
+   - 'z'=s sonora intervocalica (câza, câze, zenéize); 'æ'=e aperta lunga (mai accentata); 'ç'=s sorda davanti a e/i o in çia/çio/-çión; 'x'=j francese (piâxéi, piâxûo); 'nn-'=n velare (carìnn-a, lùnn-a).
+   - Articoli: o/a/i/e, 'n/'na (MAI "'nà" con l'accento!).
+2. Verbi regolari:
+   - I (-â, parlâ): Pres -o,-i,-a,-émmo,-æ,-an | Impf -âva | Fut -iö,-iæ,-iâ,-iêmo | Part -òu(m),-â(f),-æ(pl).
+   - II (-éi, taxéi) & III (-e, vénde): Pres -o,-i,-e,-émmo,-éi,-an | Impf -éiva | Fut -iö | Part -ûo/ûa/ûi/ûe.
+   - IV (-î, sentî / -isc- capî): Pres -o/-ìscio,-i/-ìsci,-e/-ìsce,-ìmmo,-î,-an/-ìscian | Impf -îva | Fut -iö | Part -îo/îa/îi/îe.
+3. Regole critiche:
    - Se sotto compaiono "Coniugazioni ufficiali", seguile alla lettera!
-   - Participio passato di "fâ" (fare) = "fæto / fæta / fæti / fæte" (MAI "fâto"!).
-   - "suocera" = "sêuxoa" (con ê circonflessa), "suocero" = "sêuxo". "caratello" = "caratèllo".
-   - Nel genovese parlato moderno si usa il passato prossimo (o l'imperfetto) al posto del passato remoto.
-   - Con i pronomi oggetto davanti al verbo si usa SEMPRE avéi (MAI êse!): "me l'ò acatòu", "a se l'à mìsse" (concordato per 'e scàrpe'!), "se l'àn portâ vîa".
-   - Con i verbi modali/servili (dovêi, poéi, voéi) + infinito si usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
+   - Participio "fâ" = "fæto/a/i/e" (MAI fâto). "suocera" = "sêuxoa"; "caratello" = "caratèllo"; "piâxe" part. = "piâxûo/a/i/e".
+   - Nel parlato moderno usa passato prossimo (o imperfetto) al posto del passato remoto.
+   - Con pronomi oggetto davanti al verbo usa SEMPRE avéi: "me l'ò acatòu", "a se l'à mìsse", "se l'àn portâ vîa".
+   - Con modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
    - Quando il verbo PRECEDE il soggetto resta al maschile singolare: "gh'é di figêu", "l'é arivòu l'ôa", "dôve gh'é nasciûo mæ moæ".
-   - 1ª pers. passato prossimo di avéi = "Ò + participio" ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
-   - Imperativo negativo = "no stâ a + infinito" ("no stâ a fâlo!"). Pronomi atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
+   - 1ª pers. pass. prossimo di avéi = "Ò + part." ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
+   - Imperativo negativo = "no stâ a + inf.". Atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
    - "andâ" al passato usa êse NON riflessivo ("a l'é andæta", "són andæto").
-   - "piâxe": part. "piâxûo/a/i/e" (MAI "piaciûe"). "abitare": "stâ"/"vîve". "salire": "montâ". "bussare": "picâ a-a pòrta". "caldarroste": "rostîe".
-   - "sto/stai/sta + gerundio": "són/t'ê/o l'é aprêuvo a + infinito". "adesso": "òua". "qui": "chì". "al contrario": "a-a revèrsa".
-   - Preposizioni: into/inta/inti/inte, do/da/di/de, da-o/da-a, a-o/a-a, co-o/co-a, pe-o/pe-a; davanti a partitivi "con de/da", MAI "co-a de".
+   - "abitare"->"stâ/vîve"; "salire"->"montâ"; "bussare"->"picâ a-a pòrta"; "caldarroste"->"rostîe"; "sto + ger."->"són aprêuvo a + inf."; "adesso"->"òua"; "qui"->"chì"; "al contrario"->"a-a revèrsa".
+   - Preposizioni: into/inta/inti/inte, do/da/di/de, da-o/da-a, a-o/a-a, co-o/co-a, pe-o/pe-a; davanti a partitivi "con de/da".
 """
 
-SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno, zeneize.net e TIG) all'italiano.
-L'utente potrebbe scrivere in genovese con errori ortografici, senza accenti, scrivendo 'u' al posto di 'o', 'mp'/'mb' al posto di 'np'/'nb', ecc.
-Traduci fedelmente in italiano naturale, corretto e scorrevole (es. caratello, non carratello) il senso della frase genovese, senza commenti e senza inventare nulla."""
+SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ di zeneize.net e TIG) all'italiano.
+L'utente potrebbe scrivere con errori ortografici, senza accenti, scrivendo '-u' invece di '-o', 'mp'/'mb' invece di 'np'/'nb', ecc.
+Restituisci sempre in JSON:
+- 'traduzione_it': traduzione naturale in italiano corretto (es. caratello).
+- 'grafia_corretta': la stessa identica frase (corrispondente al significato tradotto in italiano) scritta però in perfetta Grafîa Ofiçiâ (niente '-u' finale, sempre NP/NB, accenti giusti, verbi e clitici corretti)."""
+
+
+def build_sys_it_to_lij():
+    if not REGOLE_EXTRA:
+        return SYSTEM_INSTRUCTION_IT_TO_LIJ
+    extra = "\n".join(f"- {r['testo']}" for r in REGOLE_EXTRA)
+    return SYSTEM_INSTRUCTION_IT_TO_LIJ + f"\n4. Regole aggiunte dall'amministratore (PRIORITARIE):\n{extra}\n"
+
 
 _GENAI_CLIENT = None
 
@@ -349,6 +389,41 @@ def get_client():
     if _GENAI_CLIENT is None:
         _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=20000))
     return _GENAI_CLIENT
+
+
+def _verifica_pin(pin: str):
+    pin_atteso = os.environ.get("ADMIN_PIN", "").strip()
+    if not pin_atteso:
+        raise HTTPException(status_code=500, detail="ADMIN_PIN non impostato su Render.")
+    if pin.strip() != pin_atteso:
+        raise HTTPException(status_code=403, detail="Password errata")
+
+
+def _chiama_gemini(contents, sys_instr, schema=None):
+    modelli = [
+        ("gemini-3.6-flash", "minimal"),
+        ("gemini-3.8-flash", "minimal"),
+        ("gemini-3.5-flash-lite", None),
+        ("gemini-3.1-flash-lite", None),
+    ]
+    ultimo_err = None
+    client = get_client()
+    for mod, think in modelli:
+        try:
+            cfg = {"system_instruction": sys_instr}
+            if think:
+                cfg["thinking_config"] = types.ThinkingConfig(thinking_level=think)
+            if schema is not None:
+                cfg["response_mime_type"] = "application/json"
+                cfg["response_schema"] = schema
+            risp = client.models.generate_content(
+                model=mod, contents=contents, config=types.GenerateContentConfig(**cfg)
+            )
+            return (risp.text or "").strip()
+        except Exception as e:
+            ultimo_err = e
+            print(f"[Fallback {mod}] {e}", flush=True)
+    raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
 
 class RichiestaTraduzione(BaseModel):
@@ -363,14 +438,46 @@ class RichiestaCorrezione(BaseModel):
     correzione_utente: str
 
 
-def cerca_aiuti_it_to_lij(frase_it: str):
-    frase_norm = re.sub(r"\s+", " ", normalizza_it(frase_it)).strip()
-    tokens = frase_norm.split()
-    voci_trovate = []
-    viste = set()
-    verbi_trovati = []
-    verbi_visti = set()
+class RichiestaAdminPin(BaseModel):
+    pin: str
 
+
+class RichiestaAdminAggiungi(BaseModel):
+    pin: str
+    tipo: str
+    testo_it: str = ""
+    testo_lij: str = ""
+
+
+class RichiestaAdminId(BaseModel):
+    pin: str
+    id: int
+
+
+class RichiestaImportaFile(BaseModel):
+    pin: str
+    nome_file: str
+    contenuto_base64: str
+
+
+class RispostaLijToIt(BaseModel):
+    traduzione_it: str
+    grafia_corretta: str
+
+
+class CoppiaEstratta(BaseModel):
+    it: str
+    lij: str
+
+
+class RisultatoEstrazione(BaseModel):
+    vocaboli: list[CoppiaEstratta]
+    frasi: list[CoppiaEstratta]
+
+
+def cerca_aiuti_it_to_lij(frase_it: str):
+    tokens = re.sub(r"\s+", " ", normalizza_it(frase_it)).strip().split()
+    voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
     for n in (4, 3, 2):
         for i in range(len(tokens) - n + 1):
             sub = " ".join(tokens[i:i + n])
@@ -380,9 +487,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
-
-    tokens_ordinati = [t for t in tokens if t not in STOPWORDS_IT] + [t for t in tokens if t in STOPWORDS_IT]
-    for tok in tokens_ordinati:
+    for tok in [t for t in tokens if t not in STOPWORDS_IT] + [t for t in tokens if t in STOPWORDS_IT]:
         cands = espandi_candidati(tok)
         for cand in cands:
             if cand in VERBI_CONIUGATI and cand not in verbi_visti:
@@ -396,47 +501,34 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
                 break
-
-    parole_chiave = set(tokens) - STOPWORDS_IT
-    if not parole_chiave:
-        parole_chiave = set(tokens)
-
+    parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
     punteggi = []
     for ex in ESEMPI_WIKI:
         comuni = parole_chiave & ex["parole_it_norm"]
         if comuni:
-            score = sum(len(w) for w in comuni) * ex.get("peso", 1)
-            punteggi.append((score, ex))
+            punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:25], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
+    return voci_trovate[:18], verbi_trovati[:4], [x[1] for x in punteggi[:4]]
 
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
     tokens = normalizza_zen(frase_lij).split()
-    voci_trovate = []
-    viste = set()
-    verbi_trovati = []
-    verbi_visti = set()
-
-    for n in (4, 3, 2):
+    voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
+    for n in (3, 2):
         for i in range(len(tokens) - n + 1):
             sub = " ".join(tokens[i:i + n])
             if sub in TIG_ZEN_FRASI_IDX:
-                for zen_v, it_k in TIG_ZEN_FRASI_IDX[sub][:2]:
-                    chiave = f"{zen_v}->{it_k}"
+                for zen_p, it_k in TIG_ZEN_FRASI_IDX[sub][:2]:
+                    chiave = f"{zen_p}->{it_k}"
                     if chiave not in viste:
-                        voci_trovate.append(f"- {zen_v} = {it_k}")
+                        voci_trovate.append(f"- {zen_p} = {it_k}")
                         viste.add(chiave)
-
-    tokens_ordinati = sorted(
-        [t for t in tokens if len(t) >= 2 and t not in STOPWORDS_LIJ],
-        key=len,
-        reverse=True,
-    )
-    for tok in tokens_ordinati:
+    for tok in tokens:
+        if len(tok) < 2 or tok in STOPWORDS_LIJ:
+            continue
         for var in espandi_zen_fuzzy(tok):
             if var in VERBI_LIJ_IDX:
-                for it_v in VERBI_LIJ_IDX[var]:
+                for it_v in list(VERBI_LIJ_IDX[var])[:2]:
                     if it_v not in verbi_visti:
                         verbi_trovati.append(f"- {it_v.upper()}: {VERBI_CONIUGATI[it_v]}")
                         verbi_visti.add(it_v)
@@ -447,134 +539,63 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
                         voci_trovate.append(f"- {zen_v} = {it_k}")
                         viste.add(chiave)
                 break
-
-    parole_chiave = set(tokens) - STOPWORDS_LIJ
+    parole_chiave = set()
+    for t in tokens:
+        if t not in STOPWORDS_LIJ:
+            parole_chiave.update(espandi_zen_fuzzy(t))
     if not parole_chiave:
         parole_chiave = set(tokens)
-
     punteggi = []
     for ex in ESEMPI_WIKI:
         comuni = parole_chiave & ex["parole_lij_norm"]
         if comuni:
-            score = sum(len(w) for w in comuni) * ex.get("peso", 1)
-            punteggi.append((score, ex))
+            punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:25], verbi_trovati[:5], [x[1] for x in punteggi[:4]]
+    return voci_trovate[:18], verbi_trovati[:4], [x[1] for x in punteggi[:4]]
 
 
-def traduci_it_to_lij_interno(client, testo_it: str) -> str:
-    voci_glossario, verbi_info, esempi_wiki = cerca_aiuti_it_to_lij(testo_it)
-    blocco_glossario = "\n".join(voci_glossario) if voci_glossario else "Nessuno."
-    blocco_verbi = "\n".join(verbi_info) if verbi_info else "Nessuno."
-    blocco_esempi = "\n".join(
-        [f"- ITA: {e['it'][:260]}\n  ZENÉIZE: {e['lij'][:260]}" for e in esempi_wiki]
-    ) if esempi_wiki else "Nessuno."
-
-    prompt = f"""Coniugazioni ufficiali in Grafîa Ofiçiâ (SEGUILE ALLA LETTERA):
-{blocco_verbi}
-
-Lemmi dai dizionari (preferisci sempre la forma [TIG] se presente; coniuga i verbi e declina genere/plurale!):
-{blocco_glossario}
-
-Esempi paralleli in Grafîa Ofiçiâ:
-{blocco_esempi}
-
-Traduci dall'italiano al genovese (grafîa ofiçiâ) questa frase. Rispondi SOLO con la traduzione, senza commenti:
-\"\"\"{testo_it}\"\"\""""
-
-    try:
-        risposta = client.models.generate_content(
-            model="gemini-3.6-flash",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_INSTRUCTION_IT_TO_LIJ,
-                thinking_config=types.ThinkingConfig(thinking_level="low"),
-            ),
-        )
-        return (risposta.text or "").strip()
-    except Exception as e_flash:
-        print(f"[3b] Fallback su gemini-3.5-flash-lite ({e_flash})", flush=True)
-        risposta = client.models.generate_content(
-            model="gemini-3.5-flash-lite",
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                system_instruction=SYSTEM_INSTRUCTION_IT_TO_LIJ,
-            ),
-        )
-        return (risposta.text or "").strip()
+@app.get("/")
+@app.get("/ping")
+def ping():
+    return {"status": "ok", "app": "tIG+"}
 
 
 @app.post("/traduci")
 def traduci(req: RichiestaTraduzione):
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
-
     testo = req.testo.strip()
     if not testo:
         raise HTTPException(status_code=400, detail="Testo vuoto")
-
     t0 = time.time()
-    print(f"\n[1] ({req.direzione}) Richiesta: {testo}", flush=True)
-    client = get_client()
+    print(f"\n[1] ({req.direzione}) {testo}", flush=True)
 
     if req.direzione == "lij_to_it":
-        voci_glossario, verbi_info, esempi_wiki = cerca_aiuti_lij_to_it(testo)
-        blocco_glossario = "\n".join(voci_glossario) if voci_glossario else "Nessuno."
-        blocco_verbi = "\n".join(verbi_info) if verbi_info else "Nessuno."
-        blocco_esempi = "\n".join(
-            [f"- ZENÉIZE: {e['lij'][:260]}\n  ITA: {e['it'][:260]}" for e in esempi_wiki]
-        ) if esempi_wiki else "Nessuno."
-        prompt_it = f"""Coniugazioni in Grafîa Ofiçiâ:
-{blocco_verbi}
-
-Lemmi dal TIG/Dizionari:
-{blocco_glossario}
-
-Esempi:
-{blocco_esempi}
-
-Traduci in italiano naturale questa frase genovese. Rispondi SOLO con la traduzione in italiano:
-\"\"\"{testo}\"\"\""""
-
+        voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
+        blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
+        blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
+        blocco_e = "\n".join([f"- ZEN: {e['lij'][:240]}\n  ITA: {e['it'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\nFrase genovese da tradurre e correggere:\n\"\"\"{testo}\"\"\""
         try:
-            try:
-                risposta_it = client.models.generate_content(
-                    model="gemini-3.6-flash",
-                    contents=prompt_it,
-                    config=types.GenerateContentConfig(
-                        system_instruction=SYSTEM_INSTRUCTION_LIJ_TO_IT,
-                        thinking_config=types.ThinkingConfig(thinking_level="minimal"),
-                    ),
-                )
-            except Exception as e_flash:
-                print(f"[3b] Fallback su gemini-3.5-flash-lite ({e_flash})", flush=True)
-                risposta_it = client.models.generate_content(
-                    model="gemini-3.5-flash-lite",
-                    contents=prompt_it,
-                    config=types.GenerateContentConfig(
-                        system_instruction=SYSTEM_INSTRUCTION_LIJ_TO_IT,
-                    ),
-                )
-            traduzione_it = (risposta_it.text or "").strip()
-
-            grafia_corretta = traduci_it_to_lij_interno(client, traduzione_it) if traduzione_it else ""
-
-            sec = round(time.time() - t0, 2)
-            print(f"[2] Tradotto in {sec}s: {traduzione_it} | Grafia da ITA: {grafia_corretta}", flush=True)
-            return {"traduzione": traduzione_it, "grafia_corretta": grafia_corretta}
+            dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt))
+            traduzione = (dati.get("traduzione_it") or "").strip()
+            grafia_corretta = (dati.get("grafia_corretta") or "").strip()
         except Exception as e:
-            print(f"[ERRORE] {e}", flush=True)
-            raise HTTPException(status_code=500, detail=f"Errore Gemini: {e}")
-
+            raise HTTPException(status_code=500, detail=str(e))
+        print(f"[2] {round(time.time() - t0, 2)}s -> {traduzione} | Corretta: {grafia_corretta}", flush=True)
+        return {"traduzione": traduzione, "grafia_corretta": grafia_corretta}
     else:
+        voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
+        blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
+        blocco_v = ("\nConiugazioni ufficiali:\n" + "\n".join(verbi_c)) if verbi_c else ""
+        blocco_e = "\n".join([f"- ITA: {e['it'][:240]}\n  ZEN: {e['lij'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (SOLO la traduzione):\n\"\"\"{testo}\"\"\""
         try:
-            traduzione = traduci_it_to_lij_interno(client, testo)
-            sec = round(time.time() - t0, 2)
-            print(f"[2] Tradotto in {sec}s: {traduzione}", flush=True)
-            return {"traduzione": traduzione, "grafia_corretta": ""}
+            traduzione = _chiama_gemini(prompt, build_sys_it_to_lij())
         except Exception as e:
-            print(f"[ERRORE] {e}", flush=True)
-            raise HTTPException(status_code=500, detail=f"Errore Gemini: {e}")
+            raise HTTPException(status_code=500, detail=str(e))
+        print(f"[2] {round(time.time() - t0, 2)}s -> {traduzione}", flush=True)
+        return {"traduzione": traduzione, "grafia_corretta": ""}
 
 
 @app.get("/cerca_tig")
@@ -582,14 +603,7 @@ def cerca_tig(q: str = "", verso: str = "it"):
     query = q.strip()
     if not query:
         return {"risultati": []}
-
-    if verso == "lij":
-        q_norm = re.sub(r"\s+", " ", normalizza_zen(query)).strip()
-        lista = TIG_ZEN_LISTA
-    else:
-        q_norm = re.sub(r"\s+", " ", normalizza_it(query)).strip()
-        lista = TIG_IT_LISTA
-
+    q_norm, lista = (re.sub(r"\s+", " ", normalizza_zen(query)).strip(), TIG_ZEN_LISTA) if verso == "lij" else (re.sub(r"\s+", " ", normalizza_it(query)).strip(), TIG_IT_LISTA)
     esatti, prefissi, parziali = [], [], []
     for norm_str, it_k, zen_v in lista:
         voce = {"ita": it_k, "zen": zen_v}
@@ -599,49 +613,163 @@ def cerca_tig(q: str = "", verso: str = "it"):
             prefissi.append(voce)
         elif q_norm in norm_str:
             parziali.append(voce)
-
-    risultati = (esatti + prefissi + parziali)[:35]
-    return {"risultati": risultati}
+    return {"risultati": (esatti + prefissi + parziali)[:35]}
 
 
 @app.post("/correggi")
 def salva_correzione(req: RichiestaCorrezione):
-    file_corr = "correzioni.json"
-    lista = []
-    if os.path.exists(file_corr):
+    url, key = _supa_config()
+    if url and key:
         try:
-            with open(file_corr, "r", encoding="utf-8") as f:
-                lista = json.load(f)
-        except Exception:
-            lista = []
-
-    lista.append({
-        "data": datetime.now().isoformat(timespec="seconds"),
-        "direzione": req.direzione,
-        "originale": req.originale,
-        "traduzione_app": req.traduzione_app,
-        "correzione_utente": req.correzione_utente,
-    })
-
-    with open(file_corr, "w", encoding="utf-8") as f:
-        json.dump(lista, f, ensure_ascii=False, indent=2)
-
-    if req.direzione == "it_to_lij":
-        it_txt, lij_txt = req.originale, req.correzione_utente
-    else:
-        it_txt, lij_txt = req.correzione_utente, req.originale
-
-    ESEMPI_WIKI.append({
-        "titolo": "Correzione utente",
-        "it": it_txt,
-        "lij": lij_txt,
-        "peso": 6,
-        "parole_it_norm": set(normalizza_it(it_txt).split()) - STOPWORDS_IT,
-        "parole_lij_norm": set(normalizza_zen(lij_txt).split()) - STOPWORDS_LIJ,
-    })
-
-    print(f"[CORREZIONE SALVATA E IMPARATA] {req.originale} -> {req.correzione_utente}", flush=True)
+            _supa_req("POST", "", {
+                "tipo": "correzione", "testo_it": f"[{req.direzione}] {req.originale}",
+                "testo_lij": req.correzione_utente, "approvato": False,
+            })
+        except Exception as e:
+            print(f"[Avviso correzione Supabase] {e}", flush=True)
     return {"ok": True}
+
+
+@app.post("/admin/verifica_pin")
+def admin_verifica_pin(req: RichiestaAdminPin):
+    _verifica_pin(req.pin)
+    return {"ok": True}
+
+
+@app.post("/admin/lista")
+def admin_lista(req: RichiestaAdminPin):
+    _verifica_pin(req.pin)
+    return {"voci": _supa_req("GET", "?select=*&order=id.desc")}
+
+
+@app.post("/admin/aggiungi")
+def admin_aggiungi(req: RichiestaAdminAggiungi):
+    _verifica_pin(req.pin)
+    if req.tipo not in ("regola", "lemma", "esempio"):
+        raise HTTPException(status_code=400, detail="Tipo non valido")
+    res = _supa_req("POST", "", {
+        "tipo": req.tipo, "testo_it": req.testo_it.strip(), "testo_lij": req.testo_lij.strip(), "approvato": True,
+    }, extra_headers={"Prefer": "return=representation"})
+    for r in res:
+        _applica_record_in_memoria(r)
+    return {"ok": True, "inserito": res}
+
+
+@app.post("/admin/approva_correzione")
+def admin_approva(req: RichiestaAdminId):
+    _verifica_pin(req.pin)
+    rows = _supa_req("GET", f"?id=eq.{req.id}")
+    if not rows:
+        raise HTTPException(status_code=404, detail="Voce non trovata")
+    r = rows[0]
+    orig = re.sub(r"^\[.*?\]\s*", "", r.get("testo_it", ""))
+    corr = r.get("testo_lij", "")
+    it_t, lij_t = (corr, orig) if "[lij_to_it]" in r.get("testo_it", "") else (orig, corr)
+    upd = _supa_req("PATCH", f"?id=eq.{req.id}", {
+        "tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True
+    }, extra_headers={"Prefer": "return=representation"})
+    for u in upd:
+        _applica_record_in_memoria(u)
+    return {"ok": True}
+
+
+@app.post("/admin/elimina")
+def admin_elimina(req: RichiestaAdminId):
+    _verifica_pin(req.pin)
+    _supa_req("DELETE", f"?id=eq.{req.id}")
+    REGOLE_EXTRA[:] = [x for x in REGOLE_EXTRA if x["id"] != req.id]
+    ESEMPI_WIKI[:] = [x for x in ESEMPI_WIKI if x.get("supa_id") != req.id]
+    return {"ok": True}
+
+
+def _salva_su_supabase_e_memoria(dati: dict):
+    da_inserire, nuovi_v, nuovi_f = [], 0, 0
+    for v in dati.get("vocaboli", []):
+        it = re.sub(r"\s+", " ", v.get("it", "")).strip().lower()
+        lij = re.sub(r"\s+", " ", v.get("lij", "")).strip()
+        if it and lij and len(it) >= 2 and len(it.split()) <= 5:
+            da_inserire.append({"tipo": "lemma", "testo_it": it, "testo_lij": lij, "approvato": True})
+            nuovi_v += 1
+    for fr in dati.get("frasi", []):
+        it = re.sub(r"\s+", " ", fr.get("it", "")).strip()
+        lij = re.sub(r"\s+", " ", fr.get("lij", "")).strip()
+        if len(it) >= 4 and len(lij) >= 4:
+            da_inserire.append({"tipo": "esempio", "testo_it": it[:280], "testo_lij": lij[:280], "approvato": True})
+            nuovi_f += 1
+    if da_inserire:
+        res = _supa_req("POST", "", da_inserire, extra_headers={"Prefer": "return=representation"})
+        for r in res:
+            _applica_record_in_memoria(r)
+    return nuovi_v, nuovi_f
+
+
+@app.post("/admin/importa_file")
+def admin_importa_file(req: RichiestaImportaFile):
+    _verifica_pin(req.pin)
+    try:
+        raw_bytes = base64.b64decode(req.contenuto_base64)
+    except Exception:
+        raise HTTPException(status_code=400, detail="File non valido")
+    if len(raw_bytes) > 10 * 1024 * 1024:
+        raise HTTPException(status_code=400, detail="File troppo grande (max 10 MB dal telefono)")
+
+    ext = os.path.splitext(req.nome_file.lower())[1]
+    mime_img = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+    tot_v, tot_f = 0, 0
+
+    try:
+        if ext in mime_img:
+            prompt = "Leggi tutto il lessico e le eventuali frasi in questa immagine. Metti parole/locuzioni brevi (1-4 parole) in 'vocaboli' e frasi complete in 'frasi' in Grafîa Ofiçiâ."
+            raw = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+            nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
+            tot_v += nv; tot_f += nf
+        else:
+            testo_estratto = ""
+            if ext == ".docx":
+                from docx import Document
+                doc = Document(io.BytesIO(raw_bytes))
+                righe = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+                for tab in doc.tables:
+                    for riga in tab.rows:
+                        c = [x.text.strip() for x in riga.cells if x.text.strip()]
+                        if c:
+                            righe.append(" | ".join(c))
+                testo_estratto = "\n".join(righe)
+            elif ext == ".pdf":
+                from pypdf import PdfReader
+                reader = PdfReader(io.BytesIO(raw_bytes))
+                testo_estratto = "\n".join([p.extract_text() or "" for p in reader.pages[:25]]).strip()
+                if len(testo_estratto) < 60:
+                    prompt = "Leggi questo PDF e estrai vocaboli/locuzioni in 'vocaboli' e frasi bilingui (it <-> lij in Grafîa Ofiçiâ) in 'frasi'."
+                    raw = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+                    nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
+                    return {"ok": True, "vocaboli": nv, "frasi": nf}
+            elif ext in (".txt", ".csv", ".md", ".json"):
+                try:
+                    testo_estratto = raw_bytes.decode("utf-8")
+                except UnicodeDecodeError:
+                    testo_estratto = raw_bytes.decode("cp1252", errors="replace")
+            elif ext == ".doc":
+                raise HTTPException(status_code=400, detail="Formato .doc troppo vecchio: salvalo prima in .docx o .pdf.")
+            else:
+                raise HTTPException(status_code=400, detail=f"Formato {ext} non supportato (usa immagini, .pdf, .docx o .txt).")
+
+            testo_estratto = re.sub(r"\s+", " ", testo_estratto).strip()
+            if not testo_estratto:
+                raise HTTPException(status_code=400, detail="Nessun testo leggibile trovato nel documento.")
+
+            for i in range(0, min(len(testo_estratto), 13200), 2200):
+                ch = testo_estratto[i:i + 2200]
+                prompt = f"Estrai da questo testo: 1) coppie di frasi (it <-> lij in Grafîa Ofiçiâ) in 'frasi', 2) vocaboli/locuzioni (1-4 parole) in 'vocaboli'.\n\nTESTO:\n{ch}"
+                raw = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+                nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
+                tot_v += nv; tot_f += nf
+    except HTTPException:
+        raise
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Errore elaborazione file: {e}")
+
+    return {"ok": True, "vocaboli": tot_v, "frasi": tot_f}
 
 
 if __name__ == "__main__":
