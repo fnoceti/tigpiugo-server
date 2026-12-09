@@ -75,6 +75,7 @@ if os.path.exists("mio_glossario.json"):
         print(f">>> Avviso mio_glossario.json: {e}", flush=True)
 
 REGOLE_EXTRA = []
+PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
 
 STOPWORDS_IT = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "a", "da", "in", "con", "su",
@@ -283,7 +284,7 @@ def _supa_config():
 def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=None):
     url, key = _supa_config()
     if not url or not key:
-        raise RuntimeError("Supabase non configurato su Render (mancano SUPABASE_URL o SUPABASE_KEY).")
+        raise RuntimeError("Supabase non configurato su Render.")
     headers = {"apikey": key, "Content-Type": "application/json"}
     if key.startswith("eyJ"):
         headers["Authorization"] = f"Bearer {key}"
@@ -359,7 +360,7 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
    - Nel parlato moderno usa passato prossimo (o imperfetto) al posto del passato remoto.
    - Con pronomi oggetto davanti al verbo usa SEMPRE avéi: "me l'ò acatòu", "a se l'à mìsse", "se l'àn portâ vîa".
    - Con modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
-   - Quando il verbo PRECEDE il soggetto resta al maschile singolare: "gh'é di figêu", "l'é arivòu l'ôa", "dôve gh'é nasciûo mæ moæ".
+   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome soggetto ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu" (MAI "O l'é..." né "I són arivæ..."), "Sono venute molte donne" -> "L'é vegnûo tànte dònne", "Sono passati tanti anni" -> "L'é pasòu tànti ànni". INVECE, se NON c'è un soggetto esplicito dopo il verbo (soggetto sottinteso oppure prima del verbo), concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto"; "Sono andate via" -> "Són andæte vîa".
    - 1ª pers. pass. prossimo di avéi = "Ò + part." ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
    - Imperativo negativo = "no stâ a + inf.". Atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
    - "andâ" al passato usa êse NON riflessivo ("a l'é andæta", "són andæto").
@@ -401,8 +402,8 @@ def _verifica_pin(pin: str):
 
 def _chiama_gemini(contents, sys_instr, schema=None):
     modelli = [
-        ("gemini-3.6-flash", "minimal"),
-        ("gemini-3.8-flash", "minimal"),
+        ("gemini-3.6-flash", "low"),
+        ("gemini-3.8-flash", "low"),
         ("gemini-3.5-flash-lite", None),
         ("gemini-3.1-flash-lite", None),
     ]
@@ -482,7 +483,8 @@ def cerca_aiuti_it_to_lij(frase_it: str):
         for i in range(len(tokens) - n + 1):
             sub = " ".join(tokens[i:i + n])
             if sub in GLOSSARIO_IDX:
-                for orig, trad, fonte in GLOSSARIO_IDX[sub][:2]:
+                ordinati = sorted(GLOSSARIO_IDX[sub], key=lambda x: PRIORITA_FONTE.get(x[2], 9))
+                for orig, trad, fonte in ordinati[:2]:
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
@@ -495,7 +497,8 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                 verbi_visti.add(cand)
         for cand in cands:
             if cand in GLOSSARIO_IDX:
-                for orig, trad, fonte in GLOSSARIO_IDX[cand][:2]:
+                ordinati = sorted(GLOSSARIO_IDX[cand], key=lambda x: PRIORITA_FONTE.get(x[2], 9))
+                for orig, trad, fonte in ordinati[:2]:
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
@@ -508,7 +511,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
         if comuni:
             punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:18], verbi_trovati[:4], [x[1] for x in punteggi[:4]]
+    return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
@@ -551,7 +554,7 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
         if comuni:
             punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:18], verbi_trovati[:4], [x[1] for x in punteggi[:4]]
+    return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
 
 @app.get("/")
@@ -631,6 +634,7 @@ def salva_correzione(req: RichiestaCorrezione):
 
 
 @app.post("/admin/verifica_pin")
+@app.post("/admin/verifica")
 def admin_verifica_pin(req: RichiestaAdminPin):
     _verifica_pin(req.pin)
     return {"ok": True}
