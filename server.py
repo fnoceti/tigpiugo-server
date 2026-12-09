@@ -360,7 +360,7 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
    - Nel parlato moderno usa passato prossimo (o imperfetto) al posto del passato remoto.
    - Con pronomi oggetto davanti al verbo usa SEMPRE avéi: "me l'ò acatòu", "a se l'à mìsse", "se l'àn portâ vîa".
    - Con modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
-   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome soggetto ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu" (MAI "O l'é..." né "I són arivæ..."), "Sono venute molte donne" -> "L'é vegnûo tànte dònne", "Sono passati tanti anni" -> "L'é pasòu tànti ànni". INVECE, se NON c'è un soggetto esplicito dopo il verbo (soggetto sottinteso oppure prima del verbo), concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto"; "Sono andate via" -> "Són andæte vîa".
+   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu" (MAI "O l'é..." né "I són arivæ..."), "Sono venute molte donne" -> "L'é vegnûo tànte dònne", "Sono passati tanti anni" -> "L'é pasòu tànti ànni". INVECE, se NON c'è un soggetto esplicito dopo il verbo (soggetto sottinteso oppure prima del verbo), concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto"; "Sono andate via" -> "Són andæte vîa".
    - 1ª pers. pass. prossimo di avéi = "Ò + part." ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
    - Imperativo negativo = "no stâ a + inf.". Atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
    - "andâ" al passato usa êse NON riflessivo ("a l'é andæta", "són andæto").
@@ -432,7 +432,15 @@ class RichiestaTraduzione(BaseModel):
     direzione: str = "it_to_lij"
 
 
+class RichiestaValutazione(BaseModel):
+    direzione: str
+    originale: str
+    traduzione_app: str
+    voto: int
+
+
 class RichiestaCorrezione(BaseModel):
+    pin: str = ""
     direzione: str
     originale: str
     traduzione_app: str
@@ -453,6 +461,7 @@ class RichiestaAdminAggiungi(BaseModel):
 class RichiestaAdminId(BaseModel):
     pin: str
     id: int
+    testo_corretto: str = ""
 
 
 class RichiestaImportaFile(BaseModel):
@@ -619,14 +628,33 @@ def cerca_tig(q: str = "", verso: str = "it"):
     return {"risultati": (esatti + prefissi + parziali)[:35]}
 
 
-@app.post("/correggi")
-def salva_correzione(req: RichiestaCorrezione):
+@app.post("/valuta")
+def salva_valutazione(req: RichiestaValutazione):
+    if req.voto < 1 or req.voto > 10:
+        raise HTTPException(status_code=400, detail="Il voto deve essere tra 1 e 10.")
     url, key = _supa_config()
     if url and key:
         try:
             _supa_req("POST", "", {
-                "tipo": "correzione", "testo_it": f"[{req.direzione}] {req.originale}",
-                "testo_lij": req.correzione_utente, "approvato": False,
+                "tipo": "valutazione",
+                "testo_it": f"[VOTO:{req.voto}][{req.direzione}] {req.originale.strip()[:230]}",
+                "testo_lij": req.traduzione_app.strip()[:280],
+                "approvato": False,
+            })
+        except Exception as e:
+            print(f"[Avviso valutazione Supabase] {e}", flush=True)
+    return {"ok": True}
+
+
+@app.post("/correggi")
+def salva_correzione(req: RichiestaCorrezione):
+    _verifica_pin(req.pin)
+    url, key = _supa_config()
+    if url and key:
+        try:
+            _supa_req("POST", "", {
+                "tipo": "correzione", "testo_it": f"[{req.direzione}] {req.originale.strip()[:240]}",
+                "testo_lij": req.correzione_utente.strip()[:280], "approvato": False,
             })
         except Exception as e:
             print(f"[Avviso correzione Supabase] {e}", flush=True)
@@ -643,7 +671,22 @@ def admin_verifica_pin(req: RichiestaAdminPin):
 @app.post("/admin/lista")
 def admin_lista(req: RichiestaAdminPin):
     _verifica_pin(req.pin)
-    return {"voci": _supa_req("GET", "?select=*&order=id.desc")}
+    rows = _supa_req("GET", "?select=*&order=id.desc")
+    voti = []
+    for r in rows:
+        if r.get("tipo") == "valutazione":
+            m = re.match(r"^\[VOTO:(\d+)\]", r.get("testo_it") or "")
+            if m:
+                v = int(m.group(1))
+                if 1 <= v <= 10:
+                    voti.append(v)
+    tot_v = len(voti)
+    media = round(sum(voti) / tot_v, 2) if tot_v else 0.0
+    sotto_6 = sum(1 for v in voti if v < 6)
+    return {
+        "voci": rows,
+        "statistiche": {"totale_voti": tot_v, "media_voti": media, "sotto_6": sotto_6},
+    }
 
 
 @app.post("/admin/aggiungi")
@@ -666,9 +709,10 @@ def admin_approva(req: RichiestaAdminId):
     if not rows:
         raise HTTPException(status_code=404, detail="Voce non trovata")
     r = rows[0]
-    orig = re.sub(r"^\[.*?\]\s*", "", r.get("testo_it", ""))
-    corr = r.get("testo_lij", "")
-    it_t, lij_t = (corr, orig) if "[lij_to_it]" in r.get("testo_it", "") else (orig, corr)
+    raw_it = r.get("testo_it", "")
+    orig = re.sub(r"^(?:\[VOTO:\d+\])?(?:\[[^\]]+\])?\s*", "", raw_it).strip()
+    corr = req.testo_corretto.strip() or r.get("testo_lij", "").strip()
+    it_t, lij_t = (corr, orig) if "[lij_to_it]" in raw_it else (orig, corr)
     upd = _supa_req("PATCH", f"?id=eq.{req.id}", {
         "tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True
     }, extra_headers={"Prefer": "return=representation"})
