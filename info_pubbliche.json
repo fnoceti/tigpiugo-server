@@ -1,0 +1,44 @@
+[
+  {
+    "nome": "TIG",
+    "descrizione": "Traduttore Italiano Genovese di Franco Bampi",
+    "logo": "assets/logo_dizionario.png"
+  },
+  {
+    "nome": "Académia Ligùstica do Brénno",
+    "descrizione": "Grafîa Ofiçiâ e Gramàtica Zenéize",
+    "logo": "assets/logo_academia.png",
+    "sito": "https://www.zeneize.net/index.html"
+  },
+  {
+    "nome": "A Compagna",
+    "descrizione": "Associazione culturale genovese",
+    "logo": "assets/logo_compagna.png",
+    "sito": "https://www.acompagna.org/",
+    "fb": "https://www.facebook.com/ACompagna"
+  },
+  {
+    "nome": "Consulta Ligure",
+    "descrizione": "Associazioni culturali e tradizioni liguri",
+    "logo": "assets/logo_consulta.png",
+    "sito": "https://www.consultaligure.org/",
+    "fb": "https://www.facebook.com/ConsultaLigure"
+  },
+  {
+    "nome": "Wikipedia Ligure",
+    "descrizione": "Voci in Grafîa Ofiçiâ (CC BY-SA 4.0)",
+    "logo": "assets/logo_wiki.png",
+    "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2"
+  },
+  {
+    "nome": "O Feipìn Zêna",
+    "descrizione": "Pagina Facebook dedicata al genovese",
+    "logo": "assets/logo_feipin.png",
+    "fb": "https://www.facebook.com/ofeipinzena"
+  },
+  {
+    "nome": "Ringraziamenti",
+    "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
+    "logo": "assets/logo_amici.png"
+  }
+]
