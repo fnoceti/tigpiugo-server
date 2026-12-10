@@ -1,238 +1,242 @@
 [
   {
     "sezione": "GRAFÎA E SUONI",
-    "titolo": "1.1 Vocali",
-    "sottotitolo": "Ogni vocale con le sue varianti aperte, chiuse, brevi e lunghe",
+    "titolo": "Vocali",
+    "sottotitolo": "Aperte, chiuse, brevi e lunghe dalla A alla U",
     "punti": [
       "[R]A[/R]",
-      "• **A / a** — breve, senza accento (es. màn, alantô).",
-      "• **À / à** — breve tonica (es. càssa, fàccia).",
-      "• **Â / â** — lunga «aa», tonica o atona (es. anâ, câza, mâ).",
+      "senza accento, breve – **A, a** – *màn, alantô*",
+      "accentata, breve – **À, à** – *càssa, fàccia*",
+      "con circonflesso, lunga («aa») – **Â, â** – *anâ, câza, mâ*",
       "[R]E[/R]",
-      "• **E / e** — chiusa breve, senza accento (es. metémmo, ségno).",
-      "• **É / é** — chiusa breve tonica, suono di 'vetro' (es. lê o l'é, ménoa).",
-      "• **Ê / ê** — chiusa lunga «ee», tonica o atona (es. carêga, pêtenâ, ti t'ê).",
-      "• **È / è** — aperta breve tonica, suono di 'festa' (es. pèrsego, bèllo). Per la E aperta lunga esiste invece la Æ.",
+      "senza accento, chiusa breve – **E, e** – *metémmo, ségno*",
+      "accentata, chiusa breve (come in 'vetro') – **É, é** – *lê o l'é, ménoa*",
+      "con circonflesso, chiusa lunga («ee») – **Ê, ê** – *carêga, pêtenâ, ti t'ê*",
+      "accentata, aperta breve (come in 'festa') – **È, è** – *pèrsego, bèllo*",
       "[R]Æ[/R]",
-      "• **Æ / æ** — aperta lunga «ee» («a e atacæ»). Non prende mai accenti (es. çitæ, ægoa, pægoa). Eccezione: nei gruppi **ænn-** e **-æn** finali ha suono breve aperto (es. ænn-a, tagiæn).",
+      "senza accento, aperta lunga («ee») – **Æ, æ** – *çitæ, ægoa, pægoa* (non prende mai accenti; nei gruppi *ænn-* e *-æn* finali è invece breve aperta, es. *ænn-a*, *tagiæn*)",
       "[R]EU[/R]",
-      "• **Eu / eu** — breve senza accento, suono arrotondato francese di 'fleur' (es. eugezâ); in fine di parola senza accento è sempre tonico e lungo (es. faxeu, ancheu).",
-      "• **Éu / éu** — breve tonico, accento sulla prima lettera (es. tréuggio, téuscego).",
-      "• **Êu / êu** — lungo, tonico o atono, accento sulla prima lettera (es. crêuzo, dêuviémmo, fêua).",
+      "senza accento, breve (suono arrotondato francese) – **Eu, eu** – *eugezâ* (in fine di parola è sempre lunga e accentata anche senza segno, es. *faxeu, ancheu*)",
+      "accentata sulla prima lettera, breve – **Éu, éu** – *tréuggio, téuscego*",
+      "con circonflesso sulla prima lettera, lunga – **Êu, êu** – *crêuzo, dêuviémmo, fêua*",
       "[R]I[/R]",
-      "• **I / i** — breve senza accento (es. picón), semivocale (es. piâxéi) o puro segno grafico in ci, gi, sci.",
-      "• **Ì / ì** — breve tonica (es. pìn, poscìbile).",
-      "• **Î / î** — lunga «ii», tonica o atona (es. finî, luxî, îsâ).",
+      "senza accento, breve (o muta in ci, gi, sci) – **I, i** – *picón, piâxéi*",
+      "accentata, breve – **Ì, ì** – *pìn, poscìbile*",
+      "con circonflesso, lunga («ii») – **Î, î** – *finî, luxî, îsâ*",
       "[R]O[/R]",
-      "• **O / o** — suono «u» italiana breve senza accento (es. mogógno). Eccezione: nel dittongo atono **ou** suona «o» aperta (es. gànbou).",
-      "• **Ó / ó** — suono «u» italiana breve tonica (es. scocozó, pónto).",
-      "• **Ô / ô** — suono «u» italiana lunga, tonica o atona (es. anciôa, dôçeménte).",
-      "• **Ò / ò** — suono «o» aperta breve, tonica o atona (es. mi ò, pòrta, òféiza).",
-      "• **Ö / ö** — suono «o» aperta lunga, tonica o atona (es. cöse, resciöo, öxélli).",
-      "• **Òu / òu** e **Ou / ou** — dittonghi pronunciati «ou» come in italiano (es. mangiòu, louâ).",
+      "senza accento, suono «u» italiana breve – **O, o** – *mogógno* (nel gruppo *ou* non accentato suona «o» aperta, es. *gànbou*)",
+      "accentata acuta, suono «u» italiana breve – **Ó, ó** – *scocozó, pónto*",
+      "con circonflesso, suono «u» italiana lunga – **Ô, ô** – *anciôa, dôçeménte*",
+      "accentata grave, suono «o» aperta breve – **Ò, ò** – *mi ò, pòrta, òféiza*",
+      "con dieresi (due puntini), suono «o» aperta lunga – **Ö, ö** – *cöse, resciöo, öxélli*",
+      "dittongo «òu» pronunciato come in italiano – **Òu / òu, Ou / ou** – *mangiòu, louâ*",
       "[R]U[/R]",
-      "• **U / u** — breve senza accento, suono «ü» francese/lombarda (es. ruménta). Suona «u» italiana solo dopo q (**qu** es. quànde) e nei dittonghi **òu / ou**. Nessuna parola genovese finisce in **-u** (si usa **-o**, es. òmmo).",
-      "• **Ù / ù** — breve tonica, suono «ü» francese (es. copùsso, tùtto, rùstego).",
-      "• **Û / û** — lunga, tonica o atona, suono «ü» francese (es. drûo, mû)."
+      "senza accento, suono «ü» francese – **U, u** – *ruménta* (suona «u» italiana solo dopo q, es. *quànde*, e nei dittonghi *òu / ou*; nessuna parola finisce in **-u**, si usa **-o**, es. *òmmo*)",
+      "accentata, suono «ü» francese breve – **Ù, ù** – *copùsso, tùtto, rùstego*",
+      "con circonflesso, suono «ü» francese lunga – **Û, û** – *drûo, mû*"
     ]
   },
   {
     "sezione": "GRAFÎA E SUONI",
-    "titolo": "1.2 Consonanti e Gruppi Speciali",
-    "sottotitolo": "Tutte le consonanti dalla B alla Z e i suoni tipici genovesi",
+    "titolo": "Consonanti e gruppi speciali",
+    "sottotitolo": "Dalla B alla Z e lettere caratteristiche",
     "punti": [
       "[R]B[/R]",
-      "• **B / b** — come in italiano (es. bàrba). Davanti a B si scrive **N**, mai M (es. gànba).",
+      "come in italiano – **B, b** – *bàrba* (prima di B si scrive **N**, mai M, es. *gànba*)",
       "[R]C[/R]",
-      "• **C / c** — dura [k] prima di a, o, u, h (es. càssa, chì); dolce [tʃ] prima di e, i (es. cêuve, ciæo).",
+      "dura prima di a, o, u, h – **C, c** – *càssa, chì*",
+      "dolce prima di e, i – **C, c** – *cêuve, ciæo*",
       "[R]Ç[/R]",
-      "• **Ç / ç** — suona sempre come la S sorda di 'sale'. Si usa solo prima di **e**, **i** e nei gruppi **çia, çio, -çión** (es. çitæ, gràçia, naçión). Prima di a, o, u si scrive sempre **S** (es. brasso, pansa, se lavémmo).",
+      "suono S sorda (come in 'sale') solo prima di e, i e in çia, çio, -çión – **Ç, ç** – *çitæ, gràçia, naçión* (prima di a, o, u si usa sempre **S**, es. *brasso, pansa*)",
       "[R]CS[/R]",
-      "• **CS / cs** — sostituisce la lettera 'x' nei prestiti (es. bòcs, bòcseur), perché in genovese la X ha suono francese.",
+      "sostituisce la X nei prestiti stranieri – **CS, cs** – *bòcs, bòcseur*",
       "[R]D[/R]",
-      "• **D / d** — come in italiano (es. dî, dònna).",
+      "come in italiano – **D, d** – *dî, dònna*",
       "[R]F[/R]",
-      "• **F / f** — come in italiano (es. fâ, fugàssa).",
+      "come in italiano – **F, f** – *fâ, fugàssa*",
       "[R]G[/R]",
-      "• **G / g** — dura prima di a, o, u, h (es. gælo, gh'é); dolce prima di e, i (es. gêxa, giæa). Il gruppo **GN / gn** suona come in italiano (es. lêgno, zùgno).",
+      "dura prima di a, o, u, h – **G, g** – *gælo, gh'é*",
+      "dolce prima di e, i e nel gruppo gn – **G, g** – *gêxa, giæa, lêgno*",
       "[R]H[/R]",
-      "• **H / h** — muta; **non si usa mai** nel verbo avéi (mi ò, ti t'æ, lê o l'à, lô àn). Serve nei gruppi **ch** e **gh** per mantenere il suono duro.",
+      "sempre muta (non si mette mai nel verbo avéi) – **H, h** – *mi ò, ti t'æ, lê o l'à, lô àn* (si usa in *ch, gh*)",
       "[R]J[/R]",
-      "• **J / j** — usata oggi quasi solo dopo c, g, sc per far sentire la 'i' in futuro e condizionale (es. mangjâ, lascjæ) o in poche voci come socjêtæ.",
+      "quasi in disuso, dopo c, g, sc nel futuro/condizionale – **J, j** – *mangjâ, lascjæ, socjêtæ*",
       "[R]L[/R]",
-      "• **L / l** — come in italiano (es. libbro, lêze).",
+      "come in italiano – **L, l** – *libbro, lêze*",
       "[R]M[/R]",
-      "• **M / m** — come in italiano (es. màio, mâ), ma davanti a **B** e **P** in Grafîa Ofiçiâ si scrive **N** (es. ténpo, canpànn-a).",
+      "come in italiano, ma prima di B e P si usa N – **M, m** – *màio, mâ* (ma *ténpo, canpànn-a*)",
       "[R]N[/R]",
-      "• **N / n** — dentale come in italiano prima di vocale (es. nòstro, canâ); velare nasale come 'ng' inglese a fine parola e prima di consonante (es. sapìn, cantón, 'n figeu). Davanti a P e B si scrive sempre N (**np / nb**: es. scinpàtico, gànba).",
+      "normale prima di vocale – **N, n** – *nòstro, canâ*",
+      "suono «nasale» (come 'ng' inglese) a fine parola e prima di consonante – **N, n** – *sapìn, cantón, 'n figeu* (sempre N davanti a P e B: **np / nb**)",
       "[R]NN-[/R]",
-      "• **NN- / nn-** — sempre col trattino, indica la N velare nasale tra due vocali dopo vocale tonica breve (es. lùnn-a, mænn-a, canpànn-a). Senza trattino **nn** suona come in italiano (es. cabànna).",
+      "sempre col trattino, indica la N «nasale» tra due vocali – **NN-, nn-** – *lùnn-a, mænn-a, canpànn-a* (senza trattino suona come in italiano, es. *cabànna*)",
       "[R]P[/R]",
-      "• **P / p** — come in italiano (es. poæ, pòrta). Davanti a P si scrive **N**, mai M (es. sànpa).",
+      "come in italiano – **P, p** – *poæ, pòrta* (prima di P si scrive **N**, mai M, es. *sànpa*)",
       "[R]Q[/R]",
-      "• **Q / q** — come in italiano, sempre seguito da u (**qu**: es. quésto, quéllo, quànde).",
+      "come in italiano, sempre seguito da u – **Q, q** – *quésto, quéllo, quànde*",
       "[R]R[/R]",
-      "• **R / r** — come in italiano, ma più leggera tra vocali (es. rîe, færo).",
+      "come in italiano, più leggera tra vocali – **R, r** – *rîe, færo*",
       "[R]S[/R]",
-      "• **S / s** — sempre sorda prima di vocale (es. pöso, sàsoa) e prima di c, f, p, q, t (es. spægo, stìmma); diventa sonora prima di b, d, g, l, m, n, r, v (es. sbàtte, disnâ).",
+      "sempre sorda prima di vocale e prima di c, f, p, q, t – **S, s** – *pöso, sàsoa, spægo, stìmma*",
+      "sonora prima di b, d, g, l, m, n, r, v – **S, s** – *sbàtte, disnâ*",
       "[R]SCC[/R]",
-      "• **SCC / scc** — gruppo tipico: suona 'sc' di sciare seguito subito da 'c' di ciao (es. sccétto, màsccio, scciùmma).",
+      "suono 'sc' di sciare seguito subito da 'c' di ciao – **SCC, scc** – *sccétto, màsccio, scciùmma*",
       "[R]T[/R]",
-      "• **T / t** — come in italiano (es. ténpo, têsta).",
+      "come in italiano – **T, t** – *ténpo, têsta*",
       "[R]V[/R]",
-      "• **V / v** — come in italiano (es. vìtta, vîve).",
+      "come in italiano – **V, v** – *vìtta, vîve*",
       "[R]X[/R]",
-      "• **X / x** — si legge come la J francese di 'jeux' (es. piâxéi, fôxe, xàtta, baxìn). Non si raddoppia mai.",
+      "suono della J francese (come 'jeux'), mai doppia – **X, x** – *piâxéi, fôxe, xàtta, baxìn*",
       "[R]Z[/R]",
-      "• **Z / z** — suona sempre sonora come in 'zero / presa' (es. câza, îzoa, zenéize)."
+      "sempre sonora (come in 'zero' o 'presa') – **Z, z** – *câza, îzoa, zenéize*"
     ]
   },
   {
     "sezione": "GRAFÎA E SUONI",
-    "titolo": "1.3 Accenti: Segni, Obblighi e Contesti",
-    "sottotitolo": "Quando l'accento è obbligatorio nella Grafîa Ofiçiâ",
+    "titolo": "Accenti",
+    "sottotitolo": "I segni usati e quando sono obbligatori",
     "punti": [
-      "• I segni usati sono quattro: **acuto (´)** per vocali brevi chiuse (é, ó), **grave (`)** per vocali brevi aperte o i/u/a (à, è, ì, ò, ù), **circonflesso (^)** per vocali lunghe (â, ê, î, ô, û), **dieresi (¨)** per la O aperta lunga (**ö**).",
-      "• **Sempre obbligatorio** sulle parole tronche (es. perché, parlâ, finiâ), sui monosillabi con due vocali (es. **ciù**, **sciù**) e sulle 4 voci verbali **ê** (tu sei), **é** (è), **ò** (ho), **à** (ha).",
-      "• L'Académia distingue 3 contesti: **didattico** (tutti gli accenti segnati per chi impara), **formale** (obbligatori + parole che altrimenti si confonderebbero), **confidenziale**."
+      "• **I quattro segni:** acuto (**´**) per vocali brevi chiuse (*é, ó*); grave (**`**) per vocali brevi aperte o a/i/u (*à, è, ì, ò, ù*); circonflesso (**^**) per vocali lunghe (*â, ê, î, ô, û*); dieresi (**¨**) per la O aperta lunga (**ö**).",
+      "• **Obbligatori sempre:** sulle parole con l'accento sull'ultima sillaba (*perché, parlâ, finiâ*), sulle parole corte con due vocali (**ciù**, **sciù**) e sulle quattro voci verbali **ê** (tu sei), **é** (è), **ò** (ho), **à** (ha).",
+      "• **Tre livelli di scrittura:** stile *«didattico»* (tutti gli accenti segnati per chi impara), *«formale»* (obbligatori più quelli utili a non confondere due parole) e *«confidenziale»*."
     ]
   },
   {
     "sezione": "GRAFÎA E SUONI",
-    "titolo": "1.4 Consonanti Doppie e Semplici",
-    "sottotitolo": "Dove si raddoppiano e dove restano sempre scempie",
+    "titolo": "Consonanti doppie e semplici",
+    "sottotitolo": "Dove raddoppiano e dove restano scempie",
     "punti": [
-      "• Si raddoppia la consonante **dopo vocale tonica corta** nelle parole piane che terminano per vocale semplice (es. **bèllo**, **càppo**, **lìbbro**, **tùtto**).",
-      "• Resta **semplice** dopo vocale lunga (es. **câza**, **mêzo**, **pâxo**) e nelle parole sdrucciole (es. **fràvego**, **rùstego**).",
-      "• Regola d'oro: **prima della vocale accentata la consonante è sempre semplice** (es. **afrontâ**, **balâ**, **caróggi**, **pasagiâ**, **comensâ**)."
+      "• **Raddoppiano** dopo una vocale accentata corta nelle parole che finiscono con una vocale semplice (es. **bèllo**, **càppo**, **lìbbro**, **tùtto**).",
+      "• Restano **semplici** dopo una vocale lunga (es. **câza**, **mêzo**, **pâxo**) e quando la voce cade tre sillabe prima della fine (es. **fràvego**, **rùstego**).",
+      "• **Regola d'oro:** prima della vocale su cui cade l'accento la consonante è sempre semplice (es. **afrontâ**, **balâ**, **caróggi**, **pasagiâ**, **comensâ**)."
     ]
   },
   {
     "sezione": "GRAFÎA E SUONI",
-    "titolo": "1.5 Fenomeni dei Suoni (Fonologîa)",
-    "sottotitolo": "Caduta di lettere, crasi col trattino e alternanza U/I",
+    "titolo": "Cambiamenti dei suoni",
+    "sottotitolo": "Lettere che cadono, trattini e alternanza U/I",
     "punti": [
-      "• **Caduta di consonanti tra vocali** (*Chéita de létie*): spesso R, L, D o V cadono lasciando la vocale lunga col circonflesso (es. **mâ** da mare, **pâxo** da parâxo, **rê** da rede).",
-      "• **Crasi col trattino** (*Crâxi*): quando due parole si fondono nella pronuncia si uniscono con il trattino (es. **da-o**, **pe-o**, **co-a**, **ma-a** invece di m'â).",
-      "• **Iotacismo della U**: in molte parole popolari una U atona prima dell'accento alterna con I (es. **butêga / bitêga**, **pugnàtta / pignàtta**, **muâgia / miâgia**)."
+      "• **Caduta di consonanti tra vocali:** spesso R, L, D o V spariscono lasciando una vocale lunga col circonflesso (es. **mâ** da mare, **pâxo** da palazzo, **rê** da rete).",
+      "• **Unione col trattino:** quando due paroline si fondono nella pronuncia si legano con un trattino (es. **da-o**, **pe-o**, **co-a**, **ma-a** invece di *m'â*).",
+      "• **Alternanza tra U e I:** in molte parole popolari una U non accentata all'inizio può diventare I (es. **butêga / bitêga**, **pugnàtta / pignàtta**, **muâgia / miâgia**)."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.1 L'Articolo",
+    "titolo": "L'articolo",
     "sottotitolo": "Determinativi, indeterminativi e partitivi",
     "punti": [
-      "• **Determinativi:** **o** (il), **a** (la), **i** (i/gli), **e** (le), **l'** (davanti a vocale).",
-      "• **Indeterminativi:** **'n** / **ûn** (maschile), **'na** / **unn-a** (femminile).",
-      "• Attenzione: **'na** articolo **non prende mai l'accento**; **unn-a** si usa come pronome o numerale (es. **'na** câza, ma ne vêu **unn-a**).",
-      "• **Partitivi:** **do** (del), **da** (della), **di** (dei/degli), **de-e** o **de** (delle)."
+      "• **Articoli determinativi:** **o** (il), **a** (la), **i** (i/gli), **e** (le), **l'** (davanti a vocale).",
+      "• **Articoli indeterminativi:** **'n** e **ûn** (maschile), **'na** e **unn-a** (femminile).",
+      "• **Attenzione a 'na:** quando **'na** fa da articolo non prende mai l'accento (es. **'na** câza); **unn-a** invece si usa come numero o pronome (es. ne vêu **unn-a**).",
+      "• **Articoli partitivi:** **do** (del), **da** (della), **di** (dei/degli), **de-e** oppure **de** (delle)."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.2 Il Nome e il Plurale",
-    "sottotitolo": "Desinenze regolari, invariabili e plurali speciali",
+    "titolo": "Il nome e il plurale",
+    "sottotitolo": "Come cambiano le parole dal singolare al plurale",
     "punti": [
-      "• **Plurali regolari:** **-o → -i** (libbro / libbri); **-a → -e** (câza / câze); **-ô → -oî** (profesô / profesoî); **-â → -æ** (cà / cæ, giornâ / giornæ).",
-      "• **Invariabili comuni:** **fræ** (fratello/i), **seu** (sorella/e), **moæ** (madre/i e mari), **vôxe** (voce/i), **ciâve** (chiave/i), **rê** (rete/i).",
-      "• **Casi speciali frequenti:** **òmmo / òmmi**; **ànno / ànni**; **ærbo / èrboi**; **ûn méi / e méie** (mela/mele); **ûn péi / e péie** (pera/pere); **cà / cæ** (sing. masch./femm.) vs **câza / câze**."
+      "• **Plurali regolari:** **-o → -i** (*libbro / libbri*); **-a → -e** (*câza / câze*); **-ô → -oî** (*profesô / profesoî*); **-â → -æ** (*cà / cæ*, *giornâ / giornæ*).",
+      "• **Parole che non cambiano al plurale:** **fræ** (fratello/i), **seu** (sorella/e), **moæ** (madre/i e mari), **vôxe** (voce/i), **ciâve** (chiave/i), **rê** (rete/i).",
+      "• **Casi speciali frequenti:** **òmmo / òmmi**; **ànno / ànni**; **ærbo / èrboi**; **ûn méi / e méie** (mela/mele); **ûn péi / e péie** (pera/pere); **cà / cæ** vs **câza / câze**."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.3 L'Aggettivo",
+    "titolo": "L'aggettivo",
     "sottotitolo": "Possessivi, dimostrativi e plurali particolari",
     "punti": [
-      "• **Possessivi:** **mæ** (mio/a/i/e, invariabile), **tò / teu** (tuo/a/i/e), **sò / seu** (suo/a/i/e e loro), **nòstro / nòstra / nòstri / nòstre**, **vòstro / vòstra / vòstri / vòstre**.",
-      "• **Dimostrativi:** **quésto chi** (questo), **quélla chi** (questa), **quéllo lì** (quello), **stó / stà / stì / sté** (questo/a/i/e davanti a nome).",
-      "• **Plurali notevoli:** **grànde** fa **gréndi** (m.pl.) e **grénde** (f.pl.); **bèllo** fa **bèlli / bèlle**."
+      "• **Possessivi:** **mæ** (mio/a/i/e, resta uguale), **tò / teu** (tuo/a/i/e), **sò / seu** (suo/a/i/e e loro), **nòstro / nòstra / nòstri / nòstre**, **vòstro / vòstra / vòstri / vòstre**.",
+      "• **Dimostrativi:** **quésto chi** (questo), **quélla chi** (questa), **quéllo lì** (quello), **stó / stà / stì / sté** davanti a un nome.",
+      "• **Plurali notevoli:** **grànde** diventa **gréndi** (m.pl.) e **grénde** (f.pl.); **bèllo** diventa **bèlli / bèlle**."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.4 Il Pronome",
-    "sottotitolo": "Tonici, clitici soggetto obbligatori e pronomi uniti al verbo",
+    "titolo": "Il pronome",
+    "sottotitolo": "Pronomi personali, pronomi corti obbligatori e forme unite",
     "punti": [
-      "• **Personali tonici:** **mi** (io), **ti** (tu), **lê** (lui/lei), **noî / niâtri** (noi), **voî / viâtri** (voi), **lô / liâtri** (loro).",
-      "• **Clitici soggetto obbligatori:** alla 2ª sing. **ti t'...** (es. ti **t'**ê), alla 3ª sing. **o** (masch.) e **a** (femm.) sono quasi sempre obbligatori davanti al verbo (**o** l'é, **a** l'é, **gh'**é).",
-      "• **Particelle e pronomi atoni:** **me**, **te**, **se**, **ne** (ci/ne), **ghe** / **gh'** (gli/le/ci/vi), **lo / o**, **la / a**, **li / i**, **le / e**.",
-      "• **Attaccati all'infinito/imperativo:** **dîme** (dimmi), **parlâghe** (parlargli), **piggighela** (prendigliela), **béivitene** (bevitene); **accoppiati:** **mò-u** (me lo), **tò-u** (te lo), **ghò-u** (glielo)."
+      "• **Personali forti:** **mi** (io), **ti** (tu), **lê** (lui/lei), **noî / niâtri** (noi), **voî / viâtri** (voi), **lô / liâtri** (loro).",
+      "• **Pronomi corti obbligatori davanti al verbo:** alla 2ª singolare **ti t'...** (es. ti **t'**ê), alla 3ª singolare **o** (maschile) e **a** (femminile) vanno messi quasi sempre (**o** l'é, **a** l'é, **gh'**é).",
+      "• **Particelle e altri pronomi:** **me**, **te**, **se**, **ne** (ci/ne), **ghe / gh'** (gli/le/ci/vi), **lo / o**, **la / a**, **li / i**, **le / e**.",
+      "• **Attaccati alla fine del verbo o uniti insieme:** *dîme* (dimmi), *parlâghe* (parlargli), *piggighela* (prendigliela), *béivitene* (bevitene); **mò-u** (me lo), **tò-u** (te lo), **ghò-u** (glielo)."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.5 Le Preposizioni",
-    "sottotitolo": "Semplici, articolate e uso davanti ai partitivi",
+    "titolo": "Le preposizioni",
+    "sottotitolo": "Semplici, unite all'articolo e forme doppie",
     "punti": [
       "• **Semplici:** **de** (di), **a** (a), **da** (da), **in** (in), **con** (con), **in sce** (su), **pe** (per), **tra / fra** (tra/fra).",
-      "• **Articolate:** **do, da, di, de-e** (del/la/i/le); **a-o, a-a, a-i, a-e** (al/la/i/le); **da-o, da-a, da-i, da-e** (dal/la/i/le); **into, inta, inti, inte** (nel/la/i/le); **co-o, co-a, co-i, co-e** (col/la/i/le); **pe-o, pe-a, pe-i, pe-e** (per il/la/i/le); **in scio, in scia, in sci, in sce** (sul/la/i/le).",
-      "• **Con i partitivi:** si usa **con** semplice davanti a **de / da** (es. **con de** cöse, **con da** ròba — mai co-a de!).",
-      "• **Preposizioni doppie tipiche:** **de d'âto** (in cima / di sopra), **de sótta** (sotto), **de là** (di là)."
+      "• **Unite all'articolo:** **do, da, di, de-e** (del/la/i/le); **a-o, a-a, a-i, a-e** (al/la/i/le); **da-o, da-a, da-i, da-e** (dal/la/i/le); **into, inta, inti, inte** (nel/la/i/le); **co-o, co-a, co-i, co-e** (col/la/i/le); **pe-o, pe-a, pe-i, pe-e** (per il/la/i/le); **in scio, in scia, in sci, in sce** (sul/la/i/le).",
+      "• **Con i partitivi:** si usa **con** semplice davanti a **de / da** (es. **con de** cöse, **con da** ròba — mai *co-a de*).",
+      "• **Preposizioni doppie tipiche:** **de d'âto** (di sopra / in cima), **de sótta** (sotto), **de là** (di là)."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.6 I Verbi",
-    "sottotitolo": "Ausiliari, 4 coniugazioni, modali e forme tipiche",
+    "titolo": "I verbi",
+    "sottotitolo": "Essere, avere, 4 gruppi regolari e forme tipiche",
     "punti": [
-      "• **Êse** (essere): mi **són**, ti **t'ê**, lê **o/a l'é**, noî **sémmo**, voî **séi**, lô **són / én**. Part.: **stæto / stæta / stæti / stæte**.",
-      "• **Avéi** (avere, senza H!): mi **ò**, ti **t'æ**, lê **o/a l'à**, noî **émmo**, voî **éi**, lô **àn**. Part.: **avûo**.",
-      "• **4 coniugazioni regolari:** I **-â** (parlâ → parlòu); II **-éi** (taxéi → taxûo); III **-e** (vénde → vendûo); IV **-î** (sentî → sentîo) e **-isc-** (capî → capìscio).",
-      "• **Tempi:** nel parlato moderno si usa il passato prossimo (o imperfetto) al posto del passato remoto.",
-      "• **Ausiliare avéi obbligatorio:** con i modali (**dovêi, poéi, voéi**) + infinito (es. ò dovûo corî) e quando ci sono pronomi oggetto davanti al verbo (es. me l'ò acatòu, a se l'à mìsse).",
-      "• **Forme tipiche:** **êse aprêuvo a + infinito** = stare + gerundio (es. són aprêuvo a parlâ); imperativo negativo = **no stâ a + infinito** (es. no stâ a fâlo!)."
+      "• **Êse** (essere): mi **són**, ti **t'ê**, lê **o/a l'é**, noî **sémmo**, voî **séi**, lô **són / én**. Participio: **stæto / stæta / stæti / stæte**.",
+      "• **Avéi** (avere, senza H!): mi **ò**, ti **t'æ**, lê **o/a l'à**, noî **émmo**, voî **éi**, lô **àn**. Participio: **avûo**.",
+      "• **I 4 gruppi regolari:** I **-â** (*parlâ → parlòu*); II **-éi** (*taxéi → taxûo*); III **-e** (*vénde → vendûo*); IV **-î** (*sentî → sentîo*) e **-isc-** (*capî → capìscio*).",
+      "• **Tempi:** nel parlato moderno si usa il passato prossimo (o l'imperfetto) al posto del passato remoto.",
+      "• **Uso obbligatorio di avéi:** con **dovêi, poéi, voéi** + infinito (es. *ò dovûo corî*) e quando prima del verbo ci sono pronomi oggetto (es. *me l'ò acatòu*, *a se l'à mìsse*).",
+      "• **Forme caratteristiche:** **êse aprêuvo a + infinito** significa stare facendo qualcosa (es. *són aprêuvo a parlâ*); divieto = **no stâ a + infinito** (es. *no stâ a fâlo!*)."
     ]
   },
   {
     "sezione": "MORFOLOGÎA",
-    "titolo": "2.7 Numeri, Date e Stagioni",
-    "sottotitolo": "Cardinali, elisioni, giorni del mese e stagioni",
+    "titolo": "Numeri, date e stagioni",
+    "sottotitolo": "Come contare, dire il giorno del mese e le stagioni",
     "punti": [
-      "• **Numeri:** **un / unn-a**, **doî / dôe**, **tréi / træ**, **quàttro**, **çìnque**, **séi**, **sètte**, **eutto**, **nêuve**, **dêxe**... Davanti a un/eutto cade la vocale finale (**trént'un**, **vint'eutto**, **duxént'òtant'e doî**).",
-      "• **Date:** schema **a-i** NUMERO **de** (o **d'** davanti a vocale) MESE **do** ANNO (es. **a-i** 9 **de** dexénbre **do** 2026; **a-i** 23 **d'**arvî **do** 2008). Se mancano parti, usa solo le preposizioni presenti.",
+      "• **Numeri:** **un / unn-a**, **doî / dôe**, **tréi / træ**, **quàttro**, **çìnque**, **séi**, **sètte**, **eutto**, **nêuve**, **dêxe**... Davanti a *un* ed *eutto* cade l'ultima vocale (*trént'un*, *vint'eutto*, *duxént'òtant'e doî*).",
+      "• **Date:** schema **a-i** NUMERO **de** (o **d'** davanti a vocale) MESE **do** ANNO (es. **a-i** 9 **de** dexénbre **do** 2026; **a-i** 23 **d'**arvî **do** 2008). Se mancano alcune parti, si usano solo le preposizioni degli elementi presenti.",
       "• **Il 1° del mese:** si dice **a-i prìmmi**, oppure **a l'ùn**, oppure **a-i 1** (es. **a l'ùn de** màzzo).",
       "• **Stagioni con «in»:** estate → **a-a stæ**; inverno → **a l'invèrno**; primavera → **in primavéia**; autunno → **in ötùnno / in aotùnno**."
     ]
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "3.1 Il Soggetto dopo il Verbo",
+    "titolo": "Il soggetto dopo il verbo",
     "sottotitolo": "Quando il verbo resta al singolare senza pronome",
     "punti": [
-      "• **Soggetto DOPO il verbo:** quando **êse** (anche al passato alla 3ª plurale) precede un soggetto esplicito, resta al maschile singolare **senza** pronome o/i/e (es. **L'é arivòu i figeu**, **L'é vegnûo tànte dònne**, **Gh'é tànte persónn-e**).",
-      "• **Soggetto PRIMA del verbo o sottinteso:** si concorda normalmente al plurale (es. **I figeu són arivæ**, **Són arivæ fîto**, **Són andæte vîa**).",
-      "• **Copula senza soggetto esplicito:** con aggettivo o nome predicativo al plurale si concorda (**Én ténpi dûi**)."
+      "• **Soggetto scritto DOPO il verbo:** quando **êse** (anche al passato alla 3ª plurale) precede un soggetto espresso, si declina al maschile singolare **senza** i pronomi **o / i / e** (es. *L'é arivòu i figeu*, *L'é vegnûo tànte dònne*, *Gh'é tànte persónn-e*).",
+      "• **Soggetto PRIMA del verbo o sottinteso:** concorda normalmente al plurale (es. *I figeu són arivæ*, *Són arivæ fîto*, *Són andæte vîa*).",
+      "• **Con aggettivo plurale senza soggetto:** concorda regolarmente al plurale (es. *Én ténpi dûi*)."
     ]
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "3.2 Clitici, Negazione e Domande",
-    "sottotitolo": "Ordine delle particelle nella frase",
+    "titolo": "Clitici, negazione e domande",
+    "sottotitolo": "Ordine delle paroline nella frase",
     "punti": [
-      "• **Clitico obbligatorio alla 3ª persona:** anche con il soggetto nominato prima, davanti al verbo resta **o** (masch.) o **a** (femm.): es. Mæ poæ **o** l'é andæto; A Maria **a** cànta.",
-      "• **Negazione:** **no** precede il verbo e i clitici (**no** ò capîo, **no-o** sò, **no** gh'é). Nelle forme forti si può rafforzare con **mìnga / pròpio**.",
-      "• **Domande:** alla 2ª singolare si mantiene spesso **ti** (**Cöse ti fæ?**, **Ti vêu vegnî?**)."
+      "• **Pronome corto alla 3ª persona:** anche quando il soggetto è nominato prima, davanti al verbo resta **o** (maschile) o **a** (femminile): es. *Mæ poæ **o** l'é andæto*; *A Maria **a** cànta*.",
+      "• **Negazione:** **no** si mette davanti al verbo e ai pronomi corti (**no** ò capîo, **no-o** sò, **no** gh'é). Si può rafforzare con **mìnga / pròpio**.",
+      "• **Domande:** alla 2ª persona singolare si mantiene spesso **ti** (*Cöse **ti** fæ?*, ***Ti** vêu vegnî?*)."
     ]
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "3.3 Forme di Cortesia (Ti, Voî, Voscià)",
-    "sottotitolo": "Come dare del tu, del voi o del «Lei» in genovese",
+    "titolo": "Forme di cortesia",
+    "sottotitolo": "Dare del tu, del voi o del «Lei» (voscià)",
     "punti": [
-      "• **Dâ do ti:** uso confidenziale tra amici, familiari e coetanei.",
-      "• **Dâ do voî:** forma tradizionale di rispetto verso persone più anziane o in contesti popolari.",
-      "• **Voscià (il «Lei» genovese):** si usa con **voscià** + **sciâ** e il verbo alla 3ª persona singolare (es. **Voscià a sciâ scûze**, **Cómme a sciâ stà, Voscià?**)."
+      "• **Dâ do ti:** uso normale tra amici, familiari e coetanei.",
+      "• **Dâ do voî:** forma tradizionale di rispetto verso persone più anziane.",
+      "• **Voscià (il «Lei» genovese):** si usa **voscià** + **sciâ** con il verbo alla 3ª persona singolare (es. *Voscià a **sciâ** scûze*, *Cómme a **sciâ** stà, Voscià?*)."
     ]
   },
   {
     "sezione": "LESSICO E FALSI AMICI",
-    "titolo": "4.1 Falsi Amici Frequenti",
+    "titolo": "Falsi amici frequenti",
     "sottotitolo": "Parole italiane che in genovese cambiano forma o significato",
     "punti": [
-      "• **Abitare** → **stâ** / **vîve** (non esiste 'abitare').",
-      "• **Salire** → **montâ** (dire 'salî' è sbagliato).",
-      "• **Bussare** → **picâ a-a pòrta** (non 'busâ').",
-      "• **Pucciare / intingere** → **tocâ** (es. tocâ a fugàssa into café e læte).",
+      "• **Abitare** → **stâ / vîve** (non si dice *abitare*).",
+      "• **Salire** → **montâ** (dire *salî* è sbagliato).",
+      "• **Bussare** → **picâ a-a pòrta** (non *busâ*).",
+      "• **Pucciare / intingere** → **tocâ** (es. *tocâ a fugàssa into café e læte*).",
       "• **Insegnare** → **mostrâ** | **Mostrare** → **fâ védde**.",
       "• **Morbido** → **sciòcco** | **Sciocco** → **sciòllo**.",
       "• **Adesso** → **òua** | **Ora (60 minuti)** → **ôa** | **Qui** → **chì**."
@@ -240,8 +244,8 @@
   },
   {
     "sezione": "LESSICO E FALSI AMICI",
-    "titolo": "4.2 Espressioni e Locuzioni Ricorrenti",
-    "sottotitolo": "Forme idiomatiche quotidiane della lingua viva",
+    "titolo": "Espressioni e locuzioni tipiche",
+    "sottotitolo": "Modi di dire quotidiani della lingua viva",
     "punti": [
       "• **de lóngo** (sempre / continuamente) | **a-a spedîa** (velocemente / di corsa).",
       "• **tutt'asémme** (tutt'a un tratto) | **de bòtto** (subito).",
