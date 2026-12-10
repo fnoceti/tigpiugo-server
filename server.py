@@ -576,6 +576,38 @@ def ping():
         "email": os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip(),
     }
 
+def _carica_regole_pubbliche():
+    if os.path.exists("regole_pubbliche.json"):
+        try:
+            with open("regole_pubbliche.json", "r", encoding="utf-8") as f:
+                dati = json.load(f)
+            if isinstance(dati, list) and dati:
+                return dati
+        except Exception as e:
+            print(f">>> Avviso regole_pubbliche.json: {e}", flush=True)
+    return []
+
+
+REGOLE_PUBBLICHE = _carica_regole_pubbliche()
+
+
+@app.get("/")
+@app.get("/ping")
+@app.get("/config")
+def ping():
+    risp = {
+        "status": "ok",
+        "app": "tIG+",
+        "email": os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip(),
+    }
+    if REGOLE_PUBBLICHE:
+        risp["regole"] = REGOLE_PUBBLICHE
+    return risp
+
+
+@app.get("/regole")
+def get_regole():
+    return {"regole": REGOLE_PUBBLICHE}
 
 @app.post("/traduci")
 def traduci(req: RichiestaTraduzione):
