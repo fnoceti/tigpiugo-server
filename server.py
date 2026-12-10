@@ -568,8 +568,13 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
 
 @app.get("/")
 @app.get("/ping")
+@app.get("/config")
 def ping():
-    return {"status": "ok", "app": "tIG+"}
+    return {
+        "status": "ok",
+        "app": "tIG+",
+        "email": os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip(),
+    }
 
 
 @app.post("/traduci")
