@@ -6,6 +6,7 @@ import re
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -43,15 +44,24 @@ if os.path.exists("miei_esempi.json"):
     except Exception as e:
         print(f">>> Avviso miei_esempi.json: {e}", flush=True)
 
-if os.path.exists("correzioni.json"):
+FRASI_LETTURA = []
+if os.path.exists("frasi_lettura_pronte.json"):
     try:
-        with open("correzioni.json", "r", encoding="utf-8") as f:
-            for c in json.load(f):
-                it_c, lij_c = (c.get("originale", ""), c.get("correzione_utente", "")) if c.get("direzione") == "it_to_lij" else (c.get("correzione_utente", ""), c.get("originale", ""))
-                if it_c and lij_c:
-                    ESEMPI_WIKI.append({"titolo": "Correzione", "it": it_c, "lij": lij_c, "peso": 6})
+        with open("frasi_lettura_pronte.json", "r", encoding="utf-8") as f:
+            raw_fl = json.load(f)
+        for idx, item in enumerate(raw_fl, 1):
+            lij = (item.get("zen") or item.get("lij") or "").strip()
+            if lij:
+                FRASI_LETTURA.append({"id": int(item.get("id", idx)), "lij": lij, "it": (item.get("it") or "").strip()})
+        print(f">>> Caricate {len(FRASI_LETTURA)} frasi di lettura.", flush=True)
     except Exception as e:
-        print(f">>> Avviso correzioni.json: {e}", flush=True)
+        print(f">>> Avviso frasi_lettura_pronte.json: {e}", flush=True)
+
+if not FRASI_LETTURA:
+    for idx, ex in enumerate(ESEMPI_WIKI[:600], 1):
+        lij = (ex.get("lij") or "").strip()
+        if 18 <= len(lij) <= 200:
+            FRASI_LETTURA.append({"id": idx, "lij": lij, "it": (ex.get("it") or "").strip()})
 
 VERBI_CONIUGATI = {}
 if os.path.exists("verbi_coniugati.json"):
@@ -75,6 +85,7 @@ if os.path.exists("mio_glossario.json"):
         print(f">>> Avviso mio_glossario.json: {e}", flush=True)
 
 REGOLE_EXTRA = []
+FRASI_SEGNALATE_IDS = set()
 PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
 
 STOPWORDS_IT = {
@@ -194,6 +205,12 @@ def normalizza_zen(testo: str) -> str:
     return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
 
 
+def _slug_nome(testo: str) -> str:
+    t = unicodedata.normalize("NFKD", testo.strip().lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]", "", t)
+
+
 def espandi_zen_fuzzy(tok: str):
     varianti = [tok]
     if tok.endswith("u") and len(tok) >= 3:
@@ -281,7 +298,7 @@ def _supa_config():
     return os.environ.get("SUPABASE_URL", "").strip().rstrip("/"), os.environ.get("SUPABASE_KEY", "").strip()
 
 
-def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=None):
+def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=None, tabella: str = "istruzioni_tig"):
     url, key = _supa_config()
     if not url or not key:
         raise RuntimeError("Supabase non configurato su Render.")
@@ -291,7 +308,7 @@ def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=No
     if extra_headers:
         headers.update(extra_headers)
     data = json.dumps(body_data).encode("utf-8") if body_data is not None else None
-    req = urllib.request.Request(f"{url}/rest/v1/istruzioni_tig{query_str}", data=data, headers=headers, method=method)
+    req = urllib.request.Request(f"{url}/rest/v1/{tabella}{query_str}", data=data, headers=headers, method=method)
     try:
         with urllib.request.urlopen(req, timeout=15) as resp:
             raw = resp.read().decode("utf-8")
@@ -300,10 +317,33 @@ def _supa_req(method: str, query_str: str = "", body_data=None, extra_headers=No
         raise RuntimeError(f"Errore Supabase HTTP {e.code}: {e.read().decode('utf-8', errors='ignore')}")
 
 
+def _supa_storage(method: str, path_part: str, body_bytes=None, content_type: str = "application/json"):
+    url, key = _supa_config()
+    if not url or not key:
+        raise RuntimeError("Supabase non configurato su Render.")
+    headers = {"apikey": key, "Content-Type": content_type}
+    if key.startswith("eyJ"):
+        headers["Authorization"] = f"Bearer {key}"
+    if method == "POST" and path_part.startswith("object/audio_tig/"):
+        headers["x-upsert"] = "true"
+    req = urllib.request.Request(f"{url}/storage/v1/{path_part}", data=body_bytes, headers=headers, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            raw = resp.read().decode("utf-8")
+            return json.loads(raw) if raw.strip() else {}
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Errore Storage HTTP {e.code}: {e.read().decode('utf-8', errors='ignore')}")
+
+
 def _applica_record_in_memoria(r: dict):
+    tipo, it_t, lij_t, rid = r.get("tipo", ""), (r.get("testo_it") or "").strip(), (r.get("testo_lij") or "").strip(), r.get("id")
+    if tipo == "frase_segnalata":
+        m = re.search(r"\[ID:(\d+)\]", it_t)
+        if m:
+            FRASI_SEGNALATE_IDS.add(int(m.group(1)))
+        return
     if not r.get("approvato", True):
         return
-    tipo, it_t, lij_t, rid = r.get("tipo", ""), (r.get("testo_it") or "").strip(), (r.get("testo_lij") or "").strip(), r.get("id")
     if tipo == "regola" and (it_t or lij_t):
         testo_reg = it_t if it_t else lij_t
         if not any(x["id"] == rid for x in REGOLE_EXTRA):
@@ -322,7 +362,7 @@ def _applica_record_in_memoria(r: dict):
 def carica_da_supabase():
     url, key = _supa_config()
     if not url or not key:
-        print(">>> Supabase non impostato (uso solo file locali).", flush=True)
+        print(">>> Supabase non impostato.", flush=True)
         return
     try:
         rows = _supa_req("GET", "?select=*&order=id.asc")
@@ -360,7 +400,7 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
    - Nel parlato moderno usa passato prossimo (o imperfetto) al posto del passato remoto.
    - Con pronomi oggetto davanti al verbo usa SEMPRE avéi: "me l'ò acatòu", "a se l'à mìsse", "se l'àn portâ vîa".
    - Con modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
-   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu" (MAI "O l'é..." né "I són arivæ..."), "Sono venute molte donne" -> "L'é vegnûo tànte dònne", "Sono passati tanti anni" -> "L'é pasòu tànti ànni". INVECE, se NON c'è un soggetto esplicito dopo il verbo (soggetto sottinteso oppure prima del verbo), concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto"; "Sono andate via" -> "Són andæte vîa".
+   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu", "Sono venute molte donne" -> "L'é vegnûo tànte dònne". INVECE, se NON c'è un soggetto esplicito dopo il verbo, concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto".
    - 1ª pers. pass. prossimo di avéi = "Ò + part." ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
    - Imperativo negativo = "no stâ a + inf.". Atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
    - "andâ" al passato usa êse NON riflessivo ("a l'é andæta", "són andæto").
@@ -392,12 +432,35 @@ def get_client():
     return _GENAI_CLIENT
 
 
-def _verifica_pin(pin: str):
-    pin_atteso = os.environ.get("ADMIN_PIN", "").strip()
-    if not pin_atteso:
-        raise HTTPException(status_code=500, detail="ADMIN_PIN non impostato su Render.")
-    if pin.strip() != pin_atteso:
-        raise HTTPException(status_code=403, detail="Password errata")
+def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
+    u_norm = username.strip().lower()
+    p_clean = pin.strip()
+    if not p_clean:
+        raise HTTPException(status_code=403, detail="Password mancante")
+
+    god_pin = os.environ.get("GOD_PIN", "").strip()
+    admin_pin = os.environ.get("ADMIN_PIN", "").strip()
+    # Accesso d'emergenza God (anche con solo ADMIN_PIN se non impostato GOD_PIN)
+    if (u_norm in ("god", "")) and ((god_pin and p_clean == god_pin) or (admin_pin and p_clean == admin_pin)):
+        if "god" in ruoli_permessi:
+            return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
+        raise HTTPException(status_code=403, detail="Accesso non consentito")
+
+    if not u_norm:
+        raise HTTPException(status_code=403, detail="Inserisci nome utente (cognome.nome)")
+
+    rows = _supa_req("GET", f"?username=eq.{urllib.parse.quote(u_norm)}&limit=1", tabella="utenti_tig")
+    if not rows:
+        raise HTTPException(status_code=403, detail="Nome utente o password errati")
+    u = rows[0]
+    if not u.get("attivo", True):
+        raise HTTPException(status_code=403, detail="Utente disattivato dall'amministratore")
+    if (u.get("password") or "") != p_clean:
+        raise HTTPException(status_code=403, detail="Nome utente o password errati")
+    ruolo = u.get("ruolo", "lettore")
+    if ruolo not in ruoli_permessi:
+        raise HTTPException(status_code=403, detail="Permessi insufficienti per questa sezione")
+    return u
 
 
 def _chiama_gemini(contents, sys_instr, schema=None):
@@ -417,9 +480,7 @@ def _chiama_gemini(contents, sys_instr, schema=None):
             if schema is not None:
                 cfg["response_mime_type"] = "application/json"
                 cfg["response_schema"] = schema
-            risp = client.models.generate_content(
-                model=mod, contents=contents, config=types.GenerateContentConfig(**cfg)
-            )
+            risp = client.models.generate_content(model=mod, contents=contents, config=types.GenerateContentConfig(**cfg))
             return (risp.text or "").strip()
         except Exception as e:
             ultimo_err = e
@@ -439,7 +500,13 @@ class RichiestaValutazione(BaseModel):
     voto: int
 
 
+class RichiestaLogin(BaseModel):
+    username: str = ""
+    pin: str
+
+
 class RichiestaCorrezione(BaseModel):
+    username: str = ""
     pin: str = ""
     direzione: str
     originale: str
@@ -447,11 +514,13 @@ class RichiestaCorrezione(BaseModel):
     correzione_utente: str
 
 
-class RichiestaAdminPin(BaseModel):
+class RichiestaAdminAuth(BaseModel):
+    username: str = ""
     pin: str
 
 
 class RichiestaAdminAggiungi(BaseModel):
+    username: str = ""
     pin: str
     tipo: str
     testo_it: str = ""
@@ -459,15 +528,69 @@ class RichiestaAdminAggiungi(BaseModel):
 
 
 class RichiestaAdminId(BaseModel):
+    username: str = ""
     pin: str
     id: int
     testo_corretto: str = ""
 
 
 class RichiestaImportaFile(BaseModel):
+    username: str = ""
     pin: str
     nome_file: str
     contenuto_base64: str
+
+
+class RichiestaCreaUtente(BaseModel):
+    username: str = ""
+    pin: str
+    nome: str
+    cognome: str
+    sesso: str
+    ruolo: str = "lettore"
+    password_utente: str
+
+
+class RichiestaStatoUtente(BaseModel):
+    username: str = ""
+    pin: str
+    id: int
+    attivo: bool
+
+
+class RichiestaProssimaFrase(BaseModel):
+    username: str = ""
+    pin: str
+    escludi_ids: list[int] = []
+
+
+class RichiestaInviaAudio(BaseModel):
+    username: str = ""
+    pin: str
+    id_frase: int
+    testo_lij: str
+    audio_base64: str
+    estensione: str = "m4a"
+
+
+class RichiestaSegnalaFrase(BaseModel):
+    username: str = ""
+    pin: str
+    id_frase: int
+    testo_lij: str
+
+
+class RichiestaListaAudio(BaseModel):
+    username: str = ""
+    pin: str
+    sesso: str = ""
+
+
+class RichiestaAudioFile(BaseModel):
+    username: str = ""
+    pin: str
+    id: int = 0
+    nome_file: str
 
 
 class RispostaLijToIt(BaseModel):
@@ -492,8 +615,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
         for i in range(len(tokens) - n + 1):
             sub = " ".join(tokens[i:i + n])
             if sub in GLOSSARIO_IDX:
-                ordinati = sorted(GLOSSARIO_IDX[sub], key=lambda x: PRIORITA_FONTE.get(x[2], 9))
-                for orig, trad, fonte in ordinati[:2]:
+                for orig, trad, fonte in sorted(GLOSSARIO_IDX[sub], key=lambda x: PRIORITA_FONTE.get(x[2], 9))[:2]:
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
@@ -506,19 +628,14 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                 verbi_visti.add(cand)
         for cand in cands:
             if cand in GLOSSARIO_IDX:
-                ordinati = sorted(GLOSSARIO_IDX[cand], key=lambda x: PRIORITA_FONTE.get(x[2], 9))
-                for orig, trad, fonte in ordinati[:2]:
+                for orig, trad, fonte in sorted(GLOSSARIO_IDX[cand], key=lambda x: PRIORITA_FONTE.get(x[2], 9))[:2]:
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
                 break
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
-    punteggi = []
-    for ex in ESEMPI_WIKI:
-        comuni = parole_chiave & ex["parole_it_norm"]
-        if comuni:
-            punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
+    punteggi = [(sum(len(w) for w in (parole_chiave & ex["parole_it_norm"])) * ex.get("peso", 1), ex) for ex in ESEMPI_WIKI if parole_chiave & ex["parole_it_norm"]]
     punteggi.sort(key=lambda x: x[0], reverse=True)
     return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
@@ -557,13 +674,19 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
             parole_chiave.update(espandi_zen_fuzzy(t))
     if not parole_chiave:
         parole_chiave = set(tokens)
-    punteggi = []
-    for ex in ESEMPI_WIKI:
-        comuni = parole_chiave & ex["parole_lij_norm"]
-        if comuni:
-            punteggi.append((sum(len(w) for w in comuni) * ex.get("peso", 1), ex))
+    punteggi = [(sum(len(w) for w in (parole_chiave & ex["parole_lij_norm"])) * ex.get("peso", 1), ex) for ex in ESEMPI_WIKI if parole_chiave & ex["parole_lij_norm"]]
     punteggi.sort(key=lambda x: x[0], reverse=True)
     return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
+
+
+def _leggi_json_locale(nome_file: str):
+    if os.path.exists(nome_file):
+        try:
+            with open(nome_file, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception as e:
+            print(f"[Avviso {nome_file}] {e}", flush=True)
+    return []
 
 
 @app.get("/")
@@ -574,40 +697,18 @@ def ping():
         "status": "ok",
         "app": "tIG+",
         "email": os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip(),
+        "logo_url": os.environ.get("LOGO_URL", "").strip(),
+        "sottotitolo_app": os.environ.get("SOTTOTITOLO_APP", "VERSIONE BETA").strip(),
+        "avviso_app": os.environ.get("AVVISO_APP", "").strip(),
+        "regole": _leggi_json_locale("regole_pubbliche.json"),
+        "info": _leggi_json_locale("info_pubbliche.json"),
     }
-
-def _carica_regole_pubbliche():
-    if os.path.exists("regole_pubbliche.json"):
-        try:
-            with open("regole_pubbliche.json", "r", encoding="utf-8") as f:
-                dati = json.load(f)
-            if isinstance(dati, list) and dati:
-                return dati
-        except Exception as e:
-            print(f">>> Avviso regole_pubbliche.json: {e}", flush=True)
-    return []
-
-
-REGOLE_PUBBLICHE = _carica_regole_pubbliche()
-
-
-@app.get("/")
-@app.get("/ping")
-@app.get("/config")
-def ping():
-    risp = {
-        "status": "ok",
-        "app": "tIG+",
-        "email": os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip(),
-    }
-    if REGOLE_PUBBLICHE:
-        risp["regole"] = REGOLE_PUBBLICHE
-    return risp
 
 
 @app.get("/regole")
-def get_regole():
-    return {"regole": REGOLE_PUBBLICHE}
+def get_regole_pubbliche():
+    return {"regole": _leggi_json_locale("regole_pubbliche.json")}
+
 
 @app.post("/traduci")
 def traduci(req: RichiestaTraduzione):
@@ -683,9 +784,29 @@ def salva_valutazione(req: RichiestaValutazione):
     return {"ok": True}
 
 
+@app.post("/auth/login")
+def auth_login(req: RichiestaLogin):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+    return {
+        "ok": True,
+        "username": u["username"],
+        "nome": u.get("nome", ""),
+        "cognome": u.get("cognome", ""),
+        "sesso": u.get("sesso", "xy"),
+        "ruolo": u.get("ruolo", "lettore"),
+    }
+
+
+@app.post("/admin/verifica_pin")
+@app.post("/admin/verifica")
+def admin_verifica_pin(req: RichiestaAdminAuth):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    return {"ok": True}
+
+
 @app.post("/correggi")
 def salva_correzione(req: RichiestaCorrezione):
-    _verifica_pin(req.pin)
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     url, key = _supa_config()
     if url and key:
         try:
@@ -698,16 +819,9 @@ def salva_correzione(req: RichiestaCorrezione):
     return {"ok": True}
 
 
-@app.post("/admin/verifica_pin")
-@app.post("/admin/verifica")
-def admin_verifica_pin(req: RichiestaAdminPin):
-    _verifica_pin(req.pin)
-    return {"ok": True}
-
-
 @app.post("/admin/lista")
-def admin_lista(req: RichiestaAdminPin):
-    _verifica_pin(req.pin)
+def admin_lista(req: RichiestaAdminAuth):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     rows = _supa_req("GET", "?select=*&order=id.desc")
     voti = []
     for r in rows:
@@ -720,15 +834,12 @@ def admin_lista(req: RichiestaAdminPin):
     tot_v = len(voti)
     media = round(sum(voti) / tot_v, 2) if tot_v else 0.0
     sotto_6 = sum(1 for v in voti if v < 6)
-    return {
-        "voci": rows,
-        "statistiche": {"totale_voti": tot_v, "media_voti": media, "sotto_6": sotto_6},
-    }
+    return {"voci": rows, "statistiche": {"totale_voti": tot_v, "media_voti": media, "sotto_6": sotto_6}}
 
 
 @app.post("/admin/aggiungi")
 def admin_aggiungi(req: RichiestaAdminAggiungi):
-    _verifica_pin(req.pin)
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     if req.tipo not in ("regola", "lemma", "esempio"):
         raise HTTPException(status_code=400, detail="Tipo non valido")
     res = _supa_req("POST", "", {
@@ -741,7 +852,7 @@ def admin_aggiungi(req: RichiestaAdminAggiungi):
 
 @app.post("/admin/approva_correzione")
 def admin_approva(req: RichiestaAdminId):
-    _verifica_pin(req.pin)
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     rows = _supa_req("GET", f"?id=eq.{req.id}")
     if not rows:
         raise HTTPException(status_code=404, detail="Voce non trovata")
@@ -760,7 +871,7 @@ def admin_approva(req: RichiestaAdminId):
 
 @app.post("/admin/elimina")
 def admin_elimina(req: RichiestaAdminId):
-    _verifica_pin(req.pin)
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     _supa_req("DELETE", f"?id=eq.{req.id}")
     REGOLE_EXTRA[:] = [x for x in REGOLE_EXTRA if x["id"] != req.id]
     ESEMPI_WIKI[:] = [x for x in ESEMPI_WIKI if x.get("supa_id") != req.id]
@@ -790,18 +901,16 @@ def _salva_su_supabase_e_memoria(dati: dict):
 
 @app.post("/admin/importa_file")
 def admin_importa_file(req: RichiestaImportaFile):
-    _verifica_pin(req.pin)
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     try:
         raw_bytes = base64.b64decode(req.contenuto_base64)
     except Exception:
         raise HTTPException(status_code=400, detail="File non valido")
     if len(raw_bytes) > 10 * 1024 * 1024:
         raise HTTPException(status_code=400, detail="File troppo grande (max 10 MB dal telefono)")
-
     ext = os.path.splitext(req.nome_file.lower())[1]
     mime_img = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
     tot_v, tot_f = 0, 0
-
     try:
         if ext in mime_img:
             prompt = "Leggi tutto il lessico e le eventuali frasi in questa immagine. Metti parole/locuzioni brevi (1-4 parole) in 'vocaboli' e frasi complete in 'frasi' in Grafîa Ofiçiâ."
@@ -837,12 +946,11 @@ def admin_importa_file(req: RichiestaImportaFile):
             elif ext == ".doc":
                 raise HTTPException(status_code=400, detail="Formato .doc troppo vecchio: salvalo prima in .docx o .pdf.")
             else:
-                raise HTTPException(status_code=400, detail=f"Formato {ext} non supportato (usa immagini, .pdf, .docx o .txt).")
+                raise HTTPException(status_code=400, detail=f"Formato {ext} non supportato.")
 
             testo_estratto = re.sub(r"\s+", " ", testo_estratto).strip()
             if not testo_estratto:
                 raise HTTPException(status_code=400, detail="Nessun testo leggibile trovato nel documento.")
-
             for i in range(0, min(len(testo_estratto), 13200), 2200):
                 ch = testo_estratto[i:i + 2200]
                 prompt = f"Estrai da questo testo: 1) coppie di frasi (it <-> lij in Grafîa Ofiçiâ) in 'frasi', 2) vocaboli/locuzioni (1-4 parole) in 'vocaboli'.\n\nTESTO:\n{ch}"
@@ -853,8 +961,150 @@ def admin_importa_file(req: RichiestaImportaFile):
         raise
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Errore elaborazione file: {e}")
-
     return {"ok": True, "vocaboli": tot_v, "frasi": tot_f}
+
+
+# =========================================================================
+# GESTIONE UTENTI & LETTORI VOCE
+# =========================================================================
+@app.post("/admin/utenti/lista")
+def admin_utenti_lista(req: RichiestaAdminAuth):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    return {"utenti": _supa_req("GET", "?select=*&order=id.desc", tabella="utenti_tig")}
+
+
+@app.post("/admin/utenti/crea")
+def admin_utenti_crea(req: RichiestaCreaUtente):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    nome, cognome = req.nome.strip(), req.cognome.strip()
+    sesso = req.sesso.strip().lower()
+    ruolo = req.ruolo.strip().lower()
+    pwd = req.password_utente.strip()
+    if not nome or not cognome or not pwd:
+        raise HTTPException(status_code=400, detail="Compila nome, cognome e password.")
+    if sesso not in ("xx", "xy"):
+        raise HTTPException(status_code=400, detail="Sesso non valido (usa xx o xy).")
+    if ruolo not in ("lettore", "admin"):
+        raise HTTPException(status_code=400, detail="Ruolo non valido (lettore o admin).")
+    uname = f"{_slug_nome(cognome)}.{_slug_nome(nome)}"
+    if len(uname) < 3 or uname in ("god", "."):
+        raise HTTPException(status_code=400, detail="Nome o cognome non validi.")
+    try:
+        res = _supa_req("POST", "", {
+            "nome": nome, "cognome": cognome, "username": uname,
+            "password": pwd, "sesso": sesso, "ruolo": ruolo, "attivo": True,
+        }, extra_headers={"Prefer": "return=representation"}, tabella="utenti_tig")
+        return {"ok": True, "utente": res[0] if res else {"username": uname}}
+    except RuntimeError as e:
+        if "409" in str(e) or "duplicate" in str(e).lower():
+            raise HTTPException(status_code=409, detail=f"L'utente '{uname}' esiste già.")
+        raise HTTPException(status_code=500, detail=str(e))
+
+
+@app.post("/admin/utenti/stato")
+def admin_utenti_stato(req: RichiestaStatoUtente):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    _supa_req("PATCH", f"?id=eq.{req.id}", {"attivo": req.attivo}, tabella="utenti_tig")
+    return {"ok": True}
+
+
+@app.post("/admin/utenti/elimina")
+def admin_utenti_elimina(req: RichiestaAdminId):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    _supa_req("DELETE", f"?id=eq.{req.id}", tabella="utenti_tig")
+    return {"ok": True}
+
+
+@app.post("/lettori/prossima_frase")
+def lettori_prossima_frase(req: RichiestaProssimaFrase):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+    uname = u["username"]
+    rows = _supa_req("GET", f"?username=eq.{urllib.parse.quote(uname)}&select=id_frase,numerale", tabella="audio_raccolti")
+    fatte_ids = {r["id_frase"] for r in rows if r.get("id_frase") is not None}
+    max_num = max((r.get("numerale", 0) for r in rows), default=0)
+    escluse = fatte_ids | set(req.escludi_ids) | FRASI_SEGNALATE_IDS
+    prossima = next((f for f in FRASI_LETTURA if f["id"] not in escluse), None)
+    return {
+        "finito": prossima is None,
+        "frase": prossima,
+        "fatte": len(fatte_ids),
+        "totale": len(FRASI_LETTURA),
+        "prossimo_numerale": max_num + 1,
+    }
+
+
+@app.post("/lettori/invia_audio")
+def lettori_invia_audio(req: RichiestaInviaAudio):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+    uname, sesso = u["username"], u.get("sesso", "xy")
+    try:
+        audio_bytes = base64.b64decode(req.audio_base64)
+    except Exception:
+        raise HTTPException(status_code=400, detail="Audio non valido")
+    if len(audio_bytes) < 500 or len(audio_bytes) > 6 * 1024 * 1024:
+        raise HTTPException(status_code=400, detail="Audio vuoto o troppo grande")
+
+    rows = _supa_req("GET", f"?username=eq.{urllib.parse.quote(uname)}&select=numerale&order=numerale.desc&limit=1", tabella="audio_raccolti")
+    next_num = (rows[0]["numerale"] + 1) if rows else 1
+    ext = "webm" if "webm" in req.estensione.lower() else "m4a"
+    ctype = "audio/webm" if ext == "webm" else "audio/mp4"
+    nome_file = f"{uname}.{sesso}.{next_num:04d}.{ext}"
+
+    _supa_storage("POST", f"object/audio_tig/{urllib.parse.quote(nome_file)}", body_bytes=audio_bytes, content_type=ctype)
+    _supa_req("POST", "", {
+        "username": uname, "sesso": sesso, "numerale": next_num,
+        "nome_file": nome_file, "id_frase": req.id_frase, "testo_lij": req.testo_lij.strip()[:280], "stato": "valido",
+    }, tabella="audio_raccolti")
+    print(f"[AUDIO SALVATO] {nome_file}", flush=True)
+    return {"ok": True, "nome_file": nome_file, "numerale": next_num}
+
+
+@app.post("/lettori/segnala_frase")
+def lettori_segnala_frase(req: RichiestaSegnalaFrase):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+    FRASI_SEGNALATE_IDS.add(req.id_frase)
+    _supa_req("POST", "", {
+        "tipo": "frase_segnalata",
+        "testo_it": f"[ID:{req.id_frase}][{u['username']}]",
+        "testo_lij": req.testo_lij.strip()[:280],
+        "approvato": False,
+    })
+    return {"ok": True}
+
+
+@app.post("/admin/audio/lista")
+def admin_audio_lista(req: RichiestaListaAudio):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    q = "?select=*&order=id.desc&limit=200"
+    if req.sesso in ("xx", "xy"):
+        q = f"?select=*&sesso=eq.{req.sesso}&order=id.desc&limit=200"
+    rows = _supa_req("GET", q, tabella="audio_raccolti")
+    tot_all = _supa_req("GET", "?select=sesso", tabella="audio_raccolti")
+    n_xx = sum(1 for r in tot_all if r.get("sesso") == "xx")
+    n_xy = sum(1 for r in tot_all if r.get("sesso") == "xy")
+    return {"audio": rows, "totale": len(tot_all), "xx": n_xx, "xy": n_xy}
+
+
+@app.post("/admin/audio/url")
+def admin_audio_url(req: RichiestaAudioFile):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    url, _ = _supa_config()
+    ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(req.nome_file)}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
+    signed = ris.get("signedURL") or ""
+    if not signed:
+        raise HTTPException(status_code=500, detail="Impossibile generare link audio")
+    return {"url": f"{url}/storage/v1{signed}"}
+
+
+@app.post("/admin/audio/elimina")
+def admin_audio_elimina(req: RichiestaAudioFile):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    try:
+        _supa_storage("DELETE", f"object/audio_tig/{urllib.parse.quote(req.nome_file)}")
+    except Exception as e:
+        print(f"[Avviso delete storage] {e}", flush=True)
+    _supa_req("DELETE", f"?id=eq.{req.id}", tabella="audio_raccolti")
+    return {"ok": True}
 
 
 if __name__ == "__main__":
