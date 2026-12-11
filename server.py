@@ -443,7 +443,7 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
     if u_norm == "god":
         if (god_pin and p_clean == god_pin) or (not god_pin and admin_pin and p_clean == admin_pin):
             if "god" in ruoli_permessi:
-                return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
+                return {"username": "god", "nome": "super", "cognome": "god", "sesso": "xy", "ruolo": "god", "primo_accesso": False}
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
 
     if not u_norm:
@@ -503,6 +503,12 @@ class RichiestaValutazione(BaseModel):
 class RichiestaLogin(BaseModel):
     username: str = ""
     pin: str
+
+
+class RichiestaCambiaPassword(BaseModel):
+    username: str
+    vecchia_password: str
+    nuova_password: str
 
 
 class RichiestaCorrezione(BaseModel):
@@ -794,7 +800,25 @@ def auth_login(req: RichiestaLogin):
         "cognome": u.get("cognome", ""),
         "sesso": u.get("sesso", "xy"),
         "ruolo": u.get("ruolo", "lettore"),
+        "primo_accesso": bool(u.get("primo_accesso", True)) if u.get("ruolo") != "god" else False,
     }
+
+
+@app.post("/auth/cambia_password")
+def auth_cambia_password(req: RichiestaCambiaPassword):
+    u_norm = req.username.strip().lower()
+    if u_norm in ("god", ""):
+        raise HTTPException(status_code=403, detail="La password di god si modifica solo su Render.")
+    _verifica_utente(u_norm, req.vecchia_password, ruoli_permessi=("lettore", "admin"))
+    nuova = req.nuova_password.strip()
+    if len(nuova) < 8:
+        raise HTTPException(status_code=400, detail="La nuova password deve avere almeno 8 caratteri.")
+    if not (re.search(r"[A-Za-z]", nuova) and re.search(r"\d", nuova)):
+        raise HTTPException(status_code=400, detail="La nuova password deve contenere almeno una lettera e un numero.")
+    if nuova == req.vecchia_password.strip():
+        raise HTTPException(status_code=400, detail="Scegli una password diversa da quella attuale.")
+    _supa_req("PATCH", f"?username=eq.{urllib.parse.quote(u_norm)}", {"password": nuova, "primo_accesso": False}, tabella="utenti_tig")
+    return {"ok": True, "primo_accesso": False}
 
 
 @app.post("/admin/verifica_pin")
@@ -966,28 +990,37 @@ def admin_importa_file(req: RichiestaImportaFile):
 
 @app.post("/admin/utenti/lista")
 def admin_utenti_lista(req: RichiestaAdminAuth):
-    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
-    return {"utenti": _supa_req("GET", "?select=*&order=id.desc", tabella="utenti_tig")}
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    rows = _supa_req("GET", "?select=*&order=id.desc", tabella="utenti_tig")
+    if u.get("ruolo") != "god":
+        for r in rows:
+            r.pop("password", None)
+    return {"utenti": rows, "is_god": u.get("ruolo") == "god"}
 
 
 @app.post("/admin/utenti/crea")
 def admin_utenti_crea(req: RichiestaCreaUtente):
-    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
-    nome, cognome = req.nome.strip(), req.cognome.strip()
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    nome, cognome = req.nome.strip().lower(), req.cognome.strip().lower()
     sesso, ruolo, pwd = req.sesso.strip().lower(), req.ruolo.strip().lower(), req.password_utente.strip()
     if not nome or not cognome or not pwd:
         raise HTTPException(status_code=400, detail="Compila nome, cognome e password.")
     if sesso not in ("xx", "xy") or ruolo not in ("lettore", "admin"):
         raise HTTPException(status_code=400, detail="Sesso o ruolo non valido.")
+    if ruolo == "admin" and u.get("ruolo") != "god":
+        raise HTTPException(status_code=403, detail="Solo god può creare nuovi Admin.")
     uname = f"{_slug_nome(cognome)}.{_slug_nome(nome)}"
     if len(uname) < 3 or uname in ("god", "."):
         raise HTTPException(status_code=400, detail="Nome o cognome non validi.")
     try:
         res = _supa_req("POST", "", {
             "nome": nome, "cognome": cognome, "username": uname,
-            "password": pwd, "sesso": sesso, "ruolo": ruolo, "attivo": True,
+            "password": pwd, "sesso": sesso, "ruolo": ruolo, "attivo": True, "primo_accesso": True,
         }, extra_headers={"Prefer": "return=representation"}, tabella="utenti_tig")
-        return {"ok": True, "utente": res[0] if res else {"username": uname}}
+        out = dict(res[0]) if res else {"username": uname}
+        if u.get("ruolo") != "god":
+            out.pop("password", None)
+        return {"ok": True, "utente": out}
     except RuntimeError as e:
         if "409" in str(e) or "duplicate" in str(e).lower():
             raise HTTPException(status_code=409, detail=f"L'utente '{uname}' esiste già.")
@@ -996,14 +1029,22 @@ def admin_utenti_crea(req: RichiestaCreaUtente):
 
 @app.post("/admin/utenti/stato")
 def admin_utenti_stato(req: RichiestaStatoUtente):
-    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    if u.get("ruolo") != "god":
+        target = _supa_req("GET", f"?id=eq.{req.id}&limit=1", tabella="utenti_tig")
+        if target and target[0].get("ruolo") == "admin":
+            raise HTTPException(status_code=403, detail="Solo god può modificare un Admin.")
     _supa_req("PATCH", f"?id=eq.{req.id}", {"attivo": req.attivo}, tabella="utenti_tig")
     return {"ok": True}
 
 
 @app.post("/admin/utenti/elimina")
 def admin_utenti_elimina(req: RichiestaAdminId):
-    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    if u.get("ruolo") != "god":
+        target = _supa_req("GET", f"?id=eq.{req.id}&limit=1", tabella="utenti_tig")
+        if target and target[0].get("ruolo") == "admin":
+            raise HTTPException(status_code=403, detail="Solo god può eliminare un Admin.")
     _supa_req("DELETE", f"?id=eq.{req.id}", tabella="utenti_tig")
     return {"ok": True}
 
@@ -1020,6 +1061,10 @@ def lettori_prossima_frase(req: RichiestaProssimaFrase):
     return {
         "finito": prossima is None, "frase": prossima,
         "fatte": len(fatte_ids), "totale": len(FRASI_LETTURA), "prossimo_numerale": max_num + 1,
+        "avviso_lettori": os.environ.get(
+            "AVVISO_LETTORI",
+            "Assicurarsi di registrare in una stanza chiusa e che non vi siano rumori di fondo; tenere il telefono a 15-20 cm circa dalla bocca (leggermente di lato)."
+        ).strip(),
     }
 
 
