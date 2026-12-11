@@ -440,11 +440,11 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
     god_pin = os.environ.get("GOD_PIN", "").strip()
     admin_pin = os.environ.get("ADMIN_PIN", "").strip()
-    # Accesso d'emergenza God (anche con solo ADMIN_PIN se non impostato GOD_PIN)
-    if (u_norm in ("god", "")) and ((god_pin and p_clean == god_pin) or (admin_pin and p_clean == admin_pin)):
-        if "god" in ruoli_permessi:
-            return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
-        raise HTTPException(status_code=403, detail="Accesso non consentito")
+    if u_norm == "god":
+        if (god_pin and p_clean == god_pin) or (not god_pin and admin_pin and p_clean == admin_pin):
+            if "god" in ruoli_permessi:
+                return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
+        raise HTTPException(status_code=403, detail="Nome utente o password errati")
 
     if not u_norm:
         raise HTTPException(status_code=403, detail="Inserisci nome utente (cognome.nome)")
@@ -964,9 +964,6 @@ def admin_importa_file(req: RichiestaImportaFile):
     return {"ok": True, "vocaboli": tot_v, "frasi": tot_f}
 
 
-# =========================================================================
-# GESTIONE UTENTI & LETTORI VOCE
-# =========================================================================
 @app.post("/admin/utenti/lista")
 def admin_utenti_lista(req: RichiestaAdminAuth):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
@@ -977,15 +974,11 @@ def admin_utenti_lista(req: RichiestaAdminAuth):
 def admin_utenti_crea(req: RichiestaCreaUtente):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     nome, cognome = req.nome.strip(), req.cognome.strip()
-    sesso = req.sesso.strip().lower()
-    ruolo = req.ruolo.strip().lower()
-    pwd = req.password_utente.strip()
+    sesso, ruolo, pwd = req.sesso.strip().lower(), req.ruolo.strip().lower(), req.password_utente.strip()
     if not nome or not cognome or not pwd:
         raise HTTPException(status_code=400, detail="Compila nome, cognome e password.")
-    if sesso not in ("xx", "xy"):
-        raise HTTPException(status_code=400, detail="Sesso non valido (usa xx o xy).")
-    if ruolo not in ("lettore", "admin"):
-        raise HTTPException(status_code=400, detail="Ruolo non valido (lettore o admin).")
+    if sesso not in ("xx", "xy") or ruolo not in ("lettore", "admin"):
+        raise HTTPException(status_code=400, detail="Sesso o ruolo non valido.")
     uname = f"{_slug_nome(cognome)}.{_slug_nome(nome)}"
     if len(uname) < 3 or uname in ("god", "."):
         raise HTTPException(status_code=400, detail="Nome o cognome non validi.")
@@ -1025,11 +1018,8 @@ def lettori_prossima_frase(req: RichiestaProssimaFrase):
     escluse = fatte_ids | set(req.escludi_ids) | FRASI_SEGNALATE_IDS
     prossima = next((f for f in FRASI_LETTURA if f["id"] not in escluse), None)
     return {
-        "finito": prossima is None,
-        "frase": prossima,
-        "fatte": len(fatte_ids),
-        "totale": len(FRASI_LETTURA),
-        "prossimo_numerale": max_num + 1,
+        "finito": prossima is None, "frase": prossima,
+        "fatte": len(fatte_ids), "totale": len(FRASI_LETTURA), "prossimo_numerale": max_num + 1,
     }
 
 
@@ -1064,10 +1054,8 @@ def lettori_segnala_frase(req: RichiestaSegnalaFrase):
     u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
     FRASI_SEGNALATE_IDS.add(req.id_frase)
     _supa_req("POST", "", {
-        "tipo": "frase_segnalata",
-        "testo_it": f"[ID:{req.id_frase}][{u['username']}]",
-        "testo_lij": req.testo_lij.strip()[:280],
-        "approvato": False,
+        "tipo": "frase_segnalata", "testo_it": f"[ID:{req.id_frase}][{u['username']}]",
+        "testo_lij": req.testo_lij.strip()[:280], "approvato": False,
     })
     return {"ok": True}
 
@@ -1080,9 +1068,11 @@ def admin_audio_lista(req: RichiestaListaAudio):
         q = f"?select=*&sesso=eq.{req.sesso}&order=id.desc&limit=200"
     rows = _supa_req("GET", q, tabella="audio_raccolti")
     tot_all = _supa_req("GET", "?select=sesso", tabella="audio_raccolti")
-    n_xx = sum(1 for r in tot_all if r.get("sesso") == "xx")
-    n_xy = sum(1 for r in tot_all if r.get("sesso") == "xy")
-    return {"audio": rows, "totale": len(tot_all), "xx": n_xx, "xy": n_xy}
+    return {
+        "audio": rows, "totale": len(tot_all),
+        "xx": sum(1 for r in tot_all if r.get("sesso") == "xx"),
+        "xy": sum(1 for r in tot_all if r.get("sesso") == "xy"),
+    }
 
 
 @app.post("/admin/audio/url")
