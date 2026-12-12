@@ -59,16 +59,29 @@ NON_NOMI_IT = {
     "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "cento", "mille",
 }
 
+SINGOLARE_SOLO_IT = {
+    "acqua", "aria", "fame", "sete", "sonno", "caldo", "freddo", "salute", "pace", "giustizia",
+    "liberta", "verita", "bonta", "cattiveria", "felicita", "tristezza", "rabbia", "paura", "coraggio",
+    "speranza", "fiducia", "pazienza", "noia", "stanchezza", "oro", "argento", "ferro", "rame",
+    "piombo", "stagno", "bronzo", "vetro", "legno", "carta", "sangue", "latte", "burro", "olio",
+    "aceto", "sale", "pepe", "zucchero", "caffe", "te", "miele", "farina", "riso", "grano", "mais",
+    "fieno", "neve", "pioggia", "grandine", "nebbia", "vento", "ghiaccio", "fuoco", "fumo", "polvere",
+    "fango", "sabbia", "musica", "storia", "geografia", "matematica", "chimica", "fisica", "biologia",
+    "filosofia", "religione", "poverta", "ricchezza", "gioventu", "vecchiaia", "infanzia", "morte",
+    "nascita", "buio", "silenzio", "roba", "gente", "folla", "umanita", "prossimo", "nord", "sud",
+    "est", "ovest", "ponente", "levante", "gennaio", "febbraio", "marzo", "aprile", "maggio",
+    "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
+}
+
 MASCHILI_IN_A_IT = {
     "problema", "sistema", "tema", "poeta", "papa", "programma", "clima", "panorama", "cinema",
     "dramma", "teorema", "schema", "lemma", "pilota", "artista", "turista", "giornalista", "pianeta",
     "telegramma", "diadema", "dilemma", "enigma", "fantasma", "pigiama", "stemma", "trauma", "aroma",
 }
-
 FEMMINILI_IN_O_IT = {"mano", "radio", "foto", "moto", "auto", "eco"}
-
 PLURALI_SOLO_F_IT = {"forbici", "nozze", "stoviglie", "mutande", "feci"}
 PLURALI_SOLO_M_IT = {"pantaloni", "occhiali", "baffi", "calzoni", "dintorni", "visceri", "soldi", "denari"}
+NOUNS_IN_OSO_IT = {"riposo", "sposo", "colosso", "maroso"}
 
 AGGETTIVI_COMUNI_IT = {
     "alto", "basso", "bello", "brutto", "buono", "cattivo", "grande", "piccolo", "lungo", "corto",
@@ -153,22 +166,71 @@ def _plurale_f(w: str) -> str:
     return w
 
 
-def _prima_voce_zen(zen_val: str) -> str:
-    prima = re.split(r"[|/;]", zen_val)[0]
-    prima = re.split(r",", prima)[0]
-    return re.sub(r"\([^)]*\)", "", prima).strip()
+def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: str):
+    n_prim = norm_zen(parola)
+    if n_prim in IRREG_MORFO:
+        return _applica_idem(IRREG_MORFO[n_prim])
+
+    inv = "inv" in tag_str
+    solo_pl = bool(re.search(r"\bpl\b", tag_str))
+    is_agg = "smf" in tag_str or "agg" in tag_str or (
+        not tag_str
+        and (
+            it_norm in AGGETTIVI_COMUNI_IT
+            or (it_norm.endswith(("oso", "abile", "ibile", "evole", "esco", "ivo", "issimo")) and it_norm not in NOUNS_IN_OSO_IT)
+        )
+    )
+
+    coppie = []
+    if is_agg:
+        ms = parola
+        fs = ms if inv else _femminile_da_m(ms)
+        mpl = ms if inv else _plurale_m(ms)
+        fpl = fs if inv else _plurale_f(fs)
+        coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", mpl), ("f.pl.", fpl)]
+    elif it_norm in SINGOLARE_SOLO_IT:
+        if re.search(r"\b(?:sf|f)\b", tag_str) or (not tag_str and ((it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or parola.endswith(("a", "â", "æ")))):
+            coppie = [("f.s.", parola)]
+        else:
+            coppie = [("m.s.", parola)]
+    elif re.search(r"\b(?:sm|m)\b", tag_str):
+        coppie = [("m.pl.", parola)] if solo_pl else [("m.s.", parola), ("m.pl.", parola if inv else _plurale_m(parola))]
+    elif re.search(r"\b(?:sf|f)\b", tag_str):
+        coppie = [("f.pl.", parola)] if solo_pl else [("f.s.", parola), ("f.pl.", parola if inv else _plurale_f(parola))]
+    elif not tag_str:
+        if it_norm in PLURALI_SOLO_F_IT:
+            coppie = [("f.pl.", parola)]
+        elif it_norm in PLURALI_SOLO_M_IT:
+            coppie = [("m.pl.", parola)]
+        elif (it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or it_norm.endswith(
+            ("zione", "sione", "gione", "trice", "ta", "tu", "forte", "notte", "parte", "arte", "morte", "sorte", "pelle", "luce", "voce", "chiave", "nave", "neve", "febbre", "fame", "sete", "gente")
+        ) or parola.endswith(("a", "â", "æ")):
+            coppie = [("f.s.", parola), ("f.pl.", _plurale_f(parola))]
+        elif it_norm in FEMMINILI_IN_O_IT:
+            coppie = [("f.s.", parola), ("f.pl.", _plurale_f(parola))]
+        elif it_base.endswith(("o", "e")) or parola.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
+            coppie = [("m.s.", parola), ("m.pl.", _plurale_m(parola))]
+
+    return _applica_idem(coppie)
 
 
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
-    it_base = re.sub(r"/\d+\b", "", it_key).strip().lower()
+    it_raw_clean = re.sub(r"/\d+\b", "", it_key).strip()
+    it_base = it_raw_clean.lower()
     it_norm = norm_it(it_base)
     zen_low = zen_val.lower()
-    prima_zen = _prima_voce_zen(zen_val)
-    parole_zen = prima_zen.split()
 
-    # 1. Verbi (solo forma singola)
-    if len(parole_zen) == 1:
-        parola_v = parole_zen[0].strip()
+    varianti = [re.sub(r"\([^)]*\)", "", p).strip() for p in re.split(r"[|,;/]", zen_val)]
+    varianti = [v for v in varianti if v]
+    if not varianti:
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+
+    prima_zen = varianti[0]
+    parole_prima = prima_zen.split()
+
+    # 1. Verbi (solo se la voce primaria è 1 singola parola verbo)
+    if len(parole_prima) == 1:
+        parola_v = parole_prima[0].strip()
         tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
         it_verbo = it_base in verbi_coniugati or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
         tabelle_norm = {norm_zen(k) for k in tabelle_verbi}
@@ -176,66 +238,40 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
             return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
 
-    # 2. Coppie esplicite (m) / (f)
+    # 2. Escludi nomi propri con iniziale maiuscola, frasi/perifrasi, non-nomi
+    if it_raw_clean[:1].isupper() or any(v[:1].isupper() for v in varianti):
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+    if " " in it_norm or it_norm in NON_NOMI_IT or it_norm.endswith(("mente", "ando", "endo")):
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+    if any(len(v.split()) > 2 for v in varianti) or any(ch in zen_val for ch in (":", "?", "!")):
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+
+    # 3. Coppia esplicita (m) / (f)
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))])}
 
-    if not prima_zen or len(parole_zen) > 2:
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
-
-    # 3. Eccezioni note
-    n_prim = norm_zen(prima_zen)
-    if n_prim in IRREG_MORFO:
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(IRREG_MORFO[n_prim])}
-
-    # 4. Escludi non-nomi / avverbi / preposizioni
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
     if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")):
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
-    inv = "inv" in tag_str
-    solo_pl = bool(re.search(r"\bpl\b", tag_str))
+    # 4. Calcola forme per TUTTE le traduzioni singole separate da virgola/| (fino a 3)
+    forme_tutte = []
+    viste_var = set()
+    for v in varianti[:3]:
+        if len(v.split()) != 1:
+            continue
+        vn = v.lower()
+        if vn in viste_var:
+            continue
+        viste_var.add(vn)
+        forme_v = _forme_per_singola_parola(v, it_base, it_norm, tag_str)
+        forme_tutte.extend(forme_v)
 
-    coppie = []
-    if "smf" in tag_str or "agg" in tag_str:
-        ms = prima_zen
-        fs = ms if inv else _femminile_da_m(ms)
-        mpl = ms if inv else _plurale_m(ms)
-        fpl = fs if inv else _plurale_f(fs)
-        coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", mpl), ("f.pl.", fpl)]
-    elif re.search(r"\b(?:sm|m)\b", tag_str):
-        coppie = [("m.pl.", prima_zen)] if solo_pl else [("m.s.", prima_zen), ("m.pl.", prima_zen if inv else _plurale_m(prima_zen))]
-    elif re.search(r"\b(?:sf|f)\b", tag_str):
-        coppie = [("f.pl.", prima_zen)] if solo_pl else [("f.s.", prima_zen), ("f.pl.", prima_zen if inv else _plurale_f(prima_zen))]
-    elif (
-        len(parole_zen) == 1
-        and " " not in it_norm
-        and it_norm not in NON_NOMI_IT
-        and not it_norm.endswith(("mente", "ando", "endo"))
-    ):
-        # Deduzione automatica quando TIG/Carlini non riporta (sm)/(sf)/(agg)
-        if it_norm in PLURALI_SOLO_F_IT:
-            coppie = [("f.pl.", prima_zen)]
-        elif it_norm in PLURALI_SOLO_M_IT:
-            coppie = [("m.pl.", prima_zen)]
-        elif it_norm in AGGETTIVI_COMUNI_IT:
-            ms = prima_zen
-            fs = _femminile_da_m(ms)
-            coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))]
-        elif (it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or it_norm.endswith(
-            ("zione", "sione", "gione", "trice", "ta", "tu", "forte", "notte", "parte", "arte", "morte", "sorte", "pelle", "luce", "voce", "chiave", "nave", "neve", "febbre", "fame", "sete", "gente")
-        ) or prima_zen.endswith(("a", "â", "æ")):
-            coppie = [("f.s.", prima_zen), ("f.pl.", _plurale_f(prima_zen))]
-        elif it_norm in FEMMINILI_IN_O_IT:
-            coppie = [("f.s.", prima_zen), ("f.pl.", _plurale_f(prima_zen))]
-        elif it_base.endswith(("o", "e")) or prima_zen.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
-            coppie = [("m.s.", prima_zen), ("m.pl.", _plurale_m(prima_zen))]
-
-    return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(coppie)}
+    return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme_tutte}
 
 
 def _formatta_righe_tempo(raw: str, is_imperativo: bool = False):

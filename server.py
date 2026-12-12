@@ -886,7 +886,10 @@ def cerca_tig(q: str = "", verso: str = "it"):
                 tier = 4
             else:
                 continue
-            candidati.append(((tier, is_not_tig, n_words, len(zen_norm), it_k), it_k, zen_v))
+            info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
+            is_v = 1 if info["is_verbo"] else 0
+            grp = 0 if tier <= 1 else tier
+            candidati.append(((grp, is_not_tig, tier, is_v, n_words, len(zen_norm), it_k), it_k, zen_v, info))
     else:
         q_norm = re.sub(r"\s+", " ", normalizza_it(query)).strip()
         q_cands = set(espandi_candidati(q_norm))
@@ -901,12 +904,26 @@ def cerca_tig(q: str = "", verso: str = "it"):
                 tier = 4
             else:
                 continue
-            candidati.append(((tier, is_not_tig, n_words, len(it_base_norm), it_k), it_k, zen_v))
+            info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
+            is_v = 1 if info["is_verbo"] else 0
+            grp = 0 if tier <= 1 else tier
+            candidati.append(((grp, is_not_tig, tier, is_v, n_words, len(it_base_norm), it_k), it_k, zen_v, info))
 
     candidati.sort(key=lambda x: x[0])
     out = []
-    for _, it_k, zen_v in candidati[:35]:
-        info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
+    viste_coppie = set()
+    forme_gia_coperte = set()
+    for (grp, is_not_tig, _, _, n_words, _, _), it_k, zen_v, info in candidati:
+        it_b = re.sub(r"/\d+\b", "", it_k).strip().lower()
+        zen_b = re.sub(r"\([^)]*\)", "", zen_v).strip().lower()
+        if (it_b, zen_b) in viste_coppie:
+            continue
+        if is_not_tig == 1 and n_words == 1 and zen_b in forme_gia_coperte:
+            continue
+        viste_coppie.add((it_b, zen_b))
+        for fm in info["forme"]:
+            if not fm["idem"]:
+                forme_gia_coperte.add(fm["val"].lower())
         out.append({
             "ita": it_k,
             "zen": zen_v,
@@ -915,6 +932,8 @@ def cerca_tig(q: str = "", verso: str = "it"):
             "verbo_it": info["verbo_it"],
             "forme": info["forme"],
         })
+        if len(out) >= 35:
+            break
     return {"risultati": out}
 
 
