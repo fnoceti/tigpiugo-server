@@ -24,7 +24,7 @@ IRREG_MORFO = {
     "mae": [("m.s.", "mæ"), ("f.s.", "mæ"), ("m.pl.", "mæ"), ("f.pl.", "mæ")],
     "to": [("m.s.", "tò"), ("f.s.", "tò"), ("m.pl.", "tò"), ("f.pl.", "tò")],
     "so": [("m.s.", "sò"), ("f.s.", "sò"), ("m.pl.", "sò"), ("f.pl.", "sò")],
-    "mei": [("m.s.", "méi"), ("m.pl.", "méie")],
+    "mei": [("m.s.", "méi"), ("f.pl.", "méie")],
     "pei": [("m.s.", "péi"), ("f.pl.", "péie")],
     "erbo": [("m.s.", "èrbo"), ("m.pl.", "èrboi")],
     "voxe": [("f.s.", "vôxe"), ("f.pl.", "vôxe")],
@@ -176,7 +176,7 @@ def _formatta_righe_tempo(raw: str, is_imperativo: bool = False):
         t_clean = t.replace("......", "").strip(" ,")
         if "," in t_clean:
             return [{"p": "•", "v": x.strip()} for x in t_clean.split(",") if x.strip()]
-        t_clean = re.sub(r"(?<=\b(?:ti|noî|niâtri|voî|viâtri|lô))\s+(?=\S)", "|", t_clean, flags=re.IGNORECASE)
+        t_clean = re.sub(r"(\b(?:ti|noî|niâtri|voî|viâtri|lô)\b)\s+(?=\S)", r"\1|", t_clean, flags=re.IGNORECASE)
         return [{"p": "•", "v": p.strip()} for p in t_clean.split("|") if p.strip()]
 
     prot = re.sub(r"\bti\s+ti\b", "ti__ti", t, flags=re.IGNORECASE)
