@@ -24,7 +24,7 @@ IRREG_MORFO = {
     "mae": [("m.s.", "mæ"), ("f.s.", "mæ"), ("m.pl.", "mæ"), ("f.pl.", "mæ")],
     "to": [("m.s.", "tò"), ("f.s.", "tò"), ("m.pl.", "tò"), ("f.pl.", "tò")],
     "so": [("m.s.", "sò"), ("f.s.", "sò"), ("m.pl.", "sò"), ("f.pl.", "sò")],
-    "mei": [("m.s.", "méi"), ("f.pl.", "méie")],
+    "mei": [("m.s.", "méi"), ("m.pl.", "méie")],
     "pei": [("m.s.", "péi"), ("f.pl.", "péie")],
     "erbo": [("m.s.", "èrbo"), ("m.pl.", "èrboi")],
     "voxe": [("f.s.", "vôxe"), ("f.pl.", "vôxe")],
@@ -109,7 +109,7 @@ def _plurale_f(w: str) -> str:
     return w
 
 
-def _prima_parola_zen(zen_val: str) -> str:
+def _prima_voce_zen(zen_val: str) -> str:
     prima = re.split(r"[|/;]", zen_val)[0]
     prima = re.split(r",", prima)[0]
     return re.sub(r"\([^)]*\)", "", prima).strip()
@@ -118,30 +118,30 @@ def _prima_parola_zen(zen_val: str) -> str:
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
     it_base = re.sub(r"/\d+\b", "", it_key).strip().lower()
     zen_low = zen_val.lower()
+    prima_zen = _prima_voce_zen(zen_val)
+    parole_zen = prima_zen.split()
 
-    tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
-    prima_zen = _prima_parola_zen(zen_val)
-    parola_v = (prima_zen.split()[0] if prima_zen else "").strip()
-    it_verbo = it_base in verbi_coniugati or bool(re.search(r"(are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
-
-    is_verbo = tag_verbo or (
-        it_verbo
-        and bool(parola_v)
-        and (
-            norm_zen(parola_v) in {norm_zen(k) for k in tabelle_verbi}
-            or bool(re.search(r"(â|éi|î|e|âse|êise|îse|ese)$", norm_zen(parola_v)))
+    # Coniugazione SOLO se la traduzione genovese principale è un singolo verbo (non modi di dire multi-parola!)
+    if len(parole_zen) == 1:
+        parola_v = parole_zen[0].strip()
+        tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
+        it_verbo = (
+            it_base in verbi_coniugati
+            or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
         )
-    )
-    if is_verbo and parola_v:
-        return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
+        tabelle_norm = {norm_zen(k) for k in tabelle_verbi}
+        ha_desinenza_v = bool(re.search(r"(?:â|éi|î|e|âse|êise|îse|ése|ese)$", parola_v.lower()))
+        if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
+            return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
 
+    # Coppia esplicita (m) / (f)
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))])}
 
-    if not prima_zen or len(prima_zen.split()) > 2:
+    if not prima_zen or len(parole_zen) > 2:
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
     n_prim = norm_zen(prima_zen)
@@ -224,6 +224,8 @@ def _formatta_righe_tempo(raw: str, is_imperativo: bool = False):
 
 def _arricchisci_tabella(tab: dict):
     out = dict(tab)
+    part = re.split(r"\*{3,}", (tab.get("participio") or ""))[0].strip()
+    out["participio"] = part
     out["indicativo_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("indicativo") or {}).items()}
     out["congiuntivo_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("congiuntivo") or {}).items()}
     out["condizionale_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("condizionale") or {}).items()}
@@ -237,13 +239,10 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
     z_norm = norm_zen(z_clean)
     it_clean = (verbo_it or "").strip().lower()
 
+    # Cerca SOLO per verbo genovese esatto (niente incroci sbagliati sull'italiano!)
     for k, tab in tabelle_verbi.items():
-        if norm_zen(k) == z_norm:
+        if norm_zen(k) == z_norm or (" - " in k and z_norm in [norm_zen(x) for x in k.split(" - ")]):
             return _arricchisci_tabella(tab)
-    if it_clean:
-        for _, tab in tabelle_verbi.items():
-            if it_clean in [x.lower() for x in tab.get("it", [])]:
-                return _arricchisci_tabella(tab)
 
     rad_ton, is_isc = None, False
     par = verbi_coniugati.get(it_clean, "")
