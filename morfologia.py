@@ -12,7 +12,6 @@ def norm_it(s: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c)).strip()
 
 
-# Forme irregolari o invariabili note (da zeneize.net e Bampi)
 IRREG_MORFO = {
     "ommo": [("m.s.", "òmmo"), ("m.pl.", "òmmi")],
     "anno": [("m.s.", "ànno"), ("m.pl.", "ànni")],
@@ -25,7 +24,7 @@ IRREG_MORFO = {
     "mae": [("m.s.", "mæ"), ("f.s.", "mæ"), ("m.pl.", "mæ"), ("f.pl.", "mæ")],
     "to": [("m.s.", "tò"), ("f.s.", "tò"), ("m.pl.", "tò"), ("f.pl.", "tò")],
     "so": [("m.s.", "sò"), ("f.s.", "sò"), ("m.pl.", "sò"), ("f.pl.", "sò")],
-    "mei": [("m.s.", "méi"), ("f.pl.", "méie")],
+    "mei": [("m.s.", "méi"), ("m.pl.", "méie")],
     "pei": [("m.s.", "péi"), ("f.pl.", "péie")],
     "erbo": [("m.s.", "èrbo"), ("m.pl.", "èrboi")],
     "voxe": [("f.s.", "vôxe"), ("f.pl.", "vôxe")],
@@ -42,8 +41,7 @@ IRREG_MORFO = {
 
 
 def _applica_idem(coppie: list):
-    visti = set()
-    out = []
+    visti, out = set(), []
     for label, val in coppie:
         v_clean = (val or "").strip()
         if not v_clean:
@@ -58,8 +56,7 @@ def _applica_idem(coppie: list):
 
 
 def _plurale_m(w: str) -> str:
-    n = norm_zen(w)
-    if n in ("ommo",):
+    if norm_zen(w) == "ommo":
         return "òmmi"
     if w.endswith("òu"):
         return w[:-2] + "æ"
@@ -115,15 +112,13 @@ def _plurale_f(w: str) -> str:
 def _prima_parola_zen(zen_val: str) -> str:
     prima = re.split(r"[|/;]", zen_val)[0]
     prima = re.split(r",", prima)[0]
-    prima = re.sub(r"\([^)]*\)", "", prima).strip()
-    return prima
+    return re.sub(r"\([^)]*\)", "", prima).strip()
 
 
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
     it_base = re.sub(r"/\d+\b", "", it_key).strip().lower()
     zen_low = zen_val.lower()
 
-    # 1. Verifica se è un verbo
     tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
     prima_zen = _prima_parola_zen(zen_val)
     parola_v = (prima_zen.split()[0] if prima_zen else "").strip()
@@ -140,28 +135,19 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
     if is_verbo and parola_v:
         return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
 
-    # 2. Cerca eventuale coppia esplicita (m) / (f) nella voce (es. "doî (m), dôe (f)" o "spôzo (m) / spôza (f)")
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
-        return {
-            "is_verbo": False,
-            "verbo_zen": "",
-            "verbo_it": "",
-            "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))]),
-        }
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))])}
 
-    # Non generare forme per espressioni multi-parola lunghe
     if not prima_zen or len(prima_zen.split()) > 2:
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
-    # 3. Controlla eccezioni irregolari note
     n_prim = norm_zen(prima_zen)
     if n_prim in IRREG_MORFO:
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(IRREG_MORFO[n_prim])}
 
-    # 4. Controlla etichetta grammaticale TIG
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
     inv = "inv" in tag_str
@@ -175,19 +161,75 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         fpl = fs if inv else _plurale_f(fs)
         coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", mpl), ("f.pl.", fpl)]
     elif re.search(r"\b(?:sm|m)\b", tag_str):
-        if solo_pl:
-            coppie = [("m.pl.", prima_zen)]
-        else:
-            mpl = prima_zen if inv else _plurale_m(prima_zen)
-            coppie = [("m.s.", prima_zen), ("m.pl.", mpl)]
+        coppie = [("m.pl.", prima_zen)] if solo_pl else [("m.s.", prima_zen), ("m.pl.", prima_zen if inv else _plurale_m(prima_zen))]
     elif re.search(r"\b(?:sf|f)\b", tag_str):
-        if solo_pl:
-            coppie = [("f.pl.", prima_zen)]
-        else:
-            fpl = prima_zen if inv else _plurale_f(prima_zen)
-            coppie = [("f.s.", prima_zen), ("f.pl.", fpl)]
+        coppie = [("f.pl.", prima_zen)] if solo_pl else [("f.s.", prima_zen), ("f.pl.", prima_zen if inv else _plurale_f(prima_zen))]
 
     return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(coppie)}
+
+
+def _formatta_righe_tempo(raw: str, is_imperativo: bool = False):
+    t = re.sub(r"\s+", " ", (raw or "").strip())
+    if not t:
+        return []
+    if is_imperativo:
+        t_clean = t.replace("......", "").strip(" ,")
+        if "," in t_clean:
+            return [{"p": "•", "v": x.strip()} for x in t_clean.split(",") if x.strip()]
+        t_clean = re.sub(r"(?<=\b(?:ti|noî|niâtri|voî|viâtri|lô))\s+(?=\S)", "|", t_clean, flags=re.IGNORECASE)
+        return [{"p": "•", "v": p.strip()} for p in t_clean.split("|") if p.strip()]
+
+    prot = re.sub(r"\bti\s+ti\b", "ti__ti", t, flags=re.IGNORECASE)
+    prot = re.sub(
+        r"(?:^|,\s*|\s+)((?:che\s+)?(?:mi|ti__ti|ti|lê|noî|niâtri|voî|viâtri|lô)\b)",
+        r"|\1",
+        prot,
+        flags=re.IGNORECASE,
+    )
+    pezzi = [p.strip(" ,|") for p in prot.split("|") if p.strip(" ,|")]
+    righe = []
+    for pz in pezzi:
+        pz = pz.replace("ti__ti", "ti ti")
+        che_pref = "Che " if pz.lower().startswith("che ") else ""
+        corpo = pz[4:].strip() if che_pref else pz
+
+        m_mi = re.match(r"^mi\s+(.+)$", corpo, re.IGNORECASE)
+        m_ti2 = re.match(r"^ti\s+ti\s+(.+)$", corpo, re.IGNORECASE)
+        m_ti1 = re.match(r"^ti\s+(.+)$", corpo, re.IGNORECASE)
+        m_le = re.match(r"^lê\s+(?:(o/a|o|a)\s+)?(.+)$", corpo, re.IGNORECASE)
+        m_noi = re.match(r"^(?:noî|niâtri)\s+(.+)$", corpo, re.IGNORECASE)
+        m_voi = re.match(r"^(?:voî|viâtri)\s+(.+)$", corpo, re.IGNORECASE)
+        m_lo = re.match(r"^lô\s+(.+)$", corpo, re.IGNORECASE)
+
+        if m_mi:
+            righe.append({"p": f"{che_pref}Mi –", "v": m_mi.group(1).strip()})
+        elif m_ti2:
+            righe.append({"p": f"{che_pref}Ti – ti", "v": m_ti2.group(1).strip()})
+        elif m_ti1:
+            righe.append({"p": f"{che_pref}Ti –", "v": m_ti1.group(1).strip()})
+        elif m_le:
+            cl = (m_le.group(1) or "").strip()
+            p_str = f"{che_pref}Lê – {cl}".strip() if cl else f"{che_pref}Lê –"
+            righe.append({"p": p_str, "v": m_le.group(2).strip()})
+        elif m_noi:
+            righe.append({"p": f"{che_pref}Niâtri –", "v": m_noi.group(1).strip()})
+        elif m_voi:
+            righe.append({"p": f"{che_pref}Viâtri –", "v": m_voi.group(1).strip()})
+        elif m_lo:
+            righe.append({"p": f"{che_pref}Lô –", "v": m_lo.group(1).strip()})
+        else:
+            righe.append({"p": "", "v": pz})
+    return righe
+
+
+def _arricchisci_tabella(tab: dict):
+    out = dict(tab)
+    out["indicativo_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("indicativo") or {}).items()}
+    out["congiuntivo_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("congiuntivo") or {}).items()}
+    out["condizionale_righe"] = {k: _formatta_righe_tempo(v) for k, v in (tab.get("condizionale") or {}).items()}
+    imp = (tab.get("imperativo") or "").strip()
+    out["imperativo_righe"] = _formatta_righe_tempo(imp, is_imperativo=True) if imp else []
+    return out
 
 
 def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coniugati: dict):
@@ -195,18 +237,15 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
     z_norm = norm_zen(z_clean)
     it_clean = (verbo_it or "").strip().lower()
 
-    # 1. Cerca tra le 99 tabelle complete di Bampi
     for k, tab in tabelle_verbi.items():
         if norm_zen(k) == z_norm:
-            return {**tab, "fonte": "Manuale Bampi-Carlini-Oddone"}
+            return _arricchisci_tabella(tab)
     if it_clean:
         for _, tab in tabelle_verbi.items():
             if it_clean in [x.lower() for x in tab.get("it", [])]:
-                return {**tab, "fonte": "Manuale Bampi-Carlini-Oddone"}
+                return _arricchisci_tabella(tab)
 
-    # 2. Ricava eventuale radice tonica dal paradigma in verbi_coniugati.json
-    rad_ton = None
-    is_isc = False
+    rad_ton, is_isc = None, False
     par = verbi_coniugati.get(it_clean, "")
     m_p = re.search(r"mi\s+([A-Za-zÀ-ÿ'’\-]+)", par)
     if m_p:
@@ -221,18 +260,15 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
     if not z_clean:
         return None
 
-    # 3. Coniugazione regolare secondo le 4 coniugazioni di Bampi
+    tab = None
     if z_clean.endswith("â"):
-        rad = z_clean[:-1]
-        rt = rad_ton or rad
+        rad, rt = z_clean[:-1], rad_ton or z_clean[:-1]
         rad_ei = (rad + "h") if rad.endswith(("c", "g")) else rad
         rt_ei = (rt + "h") if rt.endswith(("c", "g")) else rt
         if rad.endswith("i"):
             rad_ei, rt_ei = rad[:-1], rt[:-1]
-        return {
+        tab = {
             "zen": z_clean,
-            "it": [it_clean] if it_clean else [],
-            "fonte": "Regola 1ª coniugazione (-â, Bampi)",
             "indicativo": {
                 "Presente": f"mi {rt}o, ti ti {rt_ei}i, lê o/a {rt}a, noî {rad_ei}émmo, voî {rad}æ, lô {rt}an",
                 "Imperfetto": f"mi {rad}âva, ti ti {rad}âvi, lê o/a {rad}âva, noî {rad}âvimo, voî {rad}âvi, lô {rad}âvan",
@@ -242,23 +278,15 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
                 "Presente": f"che mi {rt_ei}e, che ti ti {rt_ei}i, che lê o/a {rt_ei}e, che noî {rad_ei}émmo, che voî {rad}æ, che lô {rt}an",
                 "Imperfetto": f"che mi {rad}ésse, che ti ti {rad}ésci, che lê o/a {rad}ésse, che noî {rad}éscimo, che voî {rad}ésci, che lô {rad}ésan",
             },
-            "condizionale": {
-                "Presente": f"mi {rad_ei}iéiva / {rad_ei}iæ, ti ti {rad_ei}iêsci, lê o/a {rad_ei}iéiva / {rad_ei}iæ, noî {rad_ei}iêscimo, voî {rad_ei}iêsci, lô {rad_ei}iéivan",
-            },
+            "condizionale": {"Presente": f"mi {rad_ei}iéiva / {rad_ei}iæ, ti ti {rad_ei}iêsci, lê o/a {rad_ei}iéiva / {rad_ei}iæ, noî {rad_ei}iêscimo, voî {rad_ei}iêsci, lô {rad_ei}iéivan"},
             "imperativo": f"{rt}a ti, ch'o/a {rt_ei}e lê, {rad_ei}émmo noî, {rad}æ voî, che {rt}an lô",
-            "infinito": z_clean,
-            "gerundio": f"{rad}àndo",
-            "participio": f"Passato: {rad}òu / {rad}â / {rad}æ",
+            "infinito": z_clean, "gerundio": f"{rad}àndo", "participio": f"Passato: {rad}òu / {rad}â / {rad}æ",
         }
-
-    if z_clean.endswith("î"):
-        rad = z_clean[:-1]
-        rt = rad_ton or rad
+    elif z_clean.endswith("î"):
+        rad, rt = z_clean[:-1], rad_ton or z_clean[:-1]
         if is_isc:
-            return {
+            tab = {
                 "zen": z_clean,
-                "it": [it_clean] if it_clean else [],
-                "fonte": "Regola 4ª coniugazione (-î in -ìscio, Bampi)",
                 "indicativo": {
                     "Presente": f"mi {rad}ìscio, ti ti {rad}ìsci, lê o/a {rad}ìsce, noî {rad}ìmmo, voî {rad}î, lô {rad}ìscian",
                     "Imperfetto": f"mi {rad}îva, ti ti {rad}îvi, lê o/a {rad}îva, noî {rad}îvimo, voî {rad}îvi, lô {rad}îvan",
@@ -268,43 +296,31 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
                     "Presente": f"che mi {rad}ìsce, che ti ti {rad}ìsci, che lê o/a {rad}ìsce, che noî {rad}ìmmo, che voî {rad}î, che lô {rad}ìscian",
                     "Imperfetto": f"che mi {rad}ìsse, che ti ti {rad}ìsci, che lê o/a {rad}ìsse, che noî {rad}ìscimo, che voî {rad}ìsci, che lô {rad}ìsan",
                 },
-                "condizionale": {
-                    "Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan",
-                },
+                "condizionale": {"Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan"},
                 "imperativo": f"{rad}ìsci ti, ch'o/a {rad}ìsce lê, {rad}ìmmo noî, {rad}î voî, che {rad}ìscian lô",
-                "infinito": z_clean,
-                "gerundio": f"{rad}ìndo",
-                "participio": f"Passato: {rad}îo / {rad}îa / {rad}îi / {rad}îe",
+                "infinito": z_clean, "gerundio": f"{rad}ìndo", "participio": f"Passato: {rad}îo / {rad}îa / {rad}îi / {rad}îe",
             }
-        return {
-            "zen": z_clean,
-            "it": [it_clean] if it_clean else [],
-            "fonte": "Regola 4ª coniugazione (-î, Bampi)",
-            "indicativo": {
-                "Presente": f"mi {rt}o, ti ti {rt}i, lê o/a {rt}e, noî {rad}ìmmo, voî {rad}î, lô {rt}an",
-                "Imperfetto": f"mi {rad}îva, ti ti {rad}îvi, lê o/a {rad}îva, noî {rad}îvimo, voî {rad}îvi, lô {rad}îvan",
-                "Futuro": f"mi {rad}iö, ti ti {rad}iæ, lê o/a {rad}iâ, noî {rad}iêmo, voî {rad}iéi, lô {rad}iàn",
-            },
-            "congiuntivo": {
-                "Presente": f"che mi {rt}e, che ti ti {rt}i, che lê o/a {rt}e, che noî {rad}ìmmo, che voî {rad}î, che lô {rt}an",
-                "Imperfetto": f"che mi {rad}ìsse, che ti ti {rad}ìsci, che lê o/a {rad}ìsse, che noî {rad}ìscimo, che voî {rad}ìsci, che lô {rad}ìsan",
-            },
-            "condizionale": {
-                "Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan",
-            },
-            "imperativo": f"{rt}i ti, ch'o/a {rt}e lê, {rad}ìmmo noî, {rad}î voî, che {rt}an lô",
-            "infinito": z_clean,
-            "gerundio": f"{rad}ìndo",
-            "participio": f"Passato: {rad}îo / {rad}îa / {rad}îi / {rad}îe",
-        }
-
-    if z_clean.endswith(("éi", "e")):
+        else:
+            tab = {
+                "zen": z_clean,
+                "indicativo": {
+                    "Presente": f"mi {rt}o, ti ti {rt}i, lê o/a {rt}e, noî {rad}ìmmo, voî {rad}î, lô {rt}an",
+                    "Imperfetto": f"mi {rad}îva, ti ti {rad}îvi, lê o/a {rad}îva, noî {rad}îvimo, voî {rad}îvi, lô {rad}îvan",
+                    "Futuro": f"mi {rad}iö, ti ti {rad}iæ, lê o/a {rad}iâ, noî {rad}iêmo, voî {rad}iéi, lô {rad}iàn",
+                },
+                "congiuntivo": {
+                    "Presente": f"che mi {rt}e, che ti ti {rt}i, che lê o/a {rt}e, che noî {rad}ìmmo, che voî {rad}î, che lô {rt}an",
+                    "Imperfetto": f"che mi {rad}ìsse, che ti ti {rad}ìsci, che lê o/a {rad}ìsse, che noî {rad}ìscimo, che voî {rad}ìsci, che lô {rad}ìsan",
+                },
+                "condizionale": {"Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan"},
+                "imperativo": f"{rt}i ti, ch'o/a {rt}e lê, {rad}ìmmo noî, {rad}î voî, che {rt}an lô",
+                "infinito": z_clean, "gerundio": f"{rad}ìndo", "participio": f"Passato: {rad}îo / {rad}îa / {rad}îi / {rad}îe",
+            }
+    elif z_clean.endswith(("éi", "e")):
         rad = z_clean[:-2] if z_clean.endswith("éi") else z_clean[:-1]
         rt = rad_ton or rad
-        return {
+        tab = {
             "zen": z_clean,
-            "it": [it_clean] if it_clean else [],
-            "fonte": "Modello 2ª/3ª coniugazione (Bampi)",
             "indicativo": {
                 "Presente": f"mi {rt}o, ti ti {rt}i, lê o/a {rt}e, noî {rad}émmo, voî {rad}éi, lô {rt}an",
                 "Imperfetto": f"mi {rad}éiva, ti ti {rad}éivi, lê o/a {rad}éiva, noî {rad}éivimo, voî {rad}éivi, lô {rad}éivan",
@@ -314,13 +330,9 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
                 "Presente": f"che mi {rt}e, che ti ti {rt}i, che lê o/a {rt}e, che noî {rad}émmo, che voî {rad}éi, che lô {rt}an",
                 "Imperfetto": f"che mi {rad}ésse, che ti ti {rad}ésci, che lê o/a {rad}ésse, che noî {rad}éscimo, che voî {rad}ésci, che lô {rad}ésan",
             },
-            "condizionale": {
-                "Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan",
-            },
+            "condizionale": {"Presente": f"mi {rad}iéiva / {rad}iæ, ti ti {rad}iêsci, lê o/a {rad}iéiva, noî {rad}iêscimo, voî {rad}iêsci, lô {rad}iéivan"},
             "imperativo": f"{rt}i ti, ch'o/a {rt}e lê, {rad}émmo noî, {rad}éi voî, che {rt}an lô",
-            "infinito": z_clean,
-            "gerundio": f"{rad}éndo",
-            "participio": f"Passato: {rad}ûo / {rad}ûa / {rad}ûi / {rad}ûe",
+            "infinito": z_clean, "gerundio": f"{rad}éndo", "participio": f"Passato: {rad}ûo / {rad}ûa / {rad}ûi / {rad}ûe",
         }
 
-    return None
+    return _arricchisci_tabella(tab) if tab else None
