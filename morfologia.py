@@ -97,7 +97,7 @@ AGGETTIVI_COMUNI_IT = {
 }
 
 
-def _applica_idem(coppie: list):
+def _applica_idem(coppie: list, gruppo: int = 0):
     visti, out = set(), []
     for label, val in coppie:
         v_clean = (val or "").strip()
@@ -105,10 +105,10 @@ def _applica_idem(coppie: list):
             continue
         chiave = v_clean.lower()
         if chiave in visti:
-            out.append({"label": label, "val": "idem", "idem": True})
+            out.append({"label": label, "val": "idem", "idem": True, "gruppo": gruppo})
         else:
             visti.add(chiave)
-            out.append({"label": label, "val": v_clean, "idem": False})
+            out.append({"label": label, "val": v_clean, "idem": False, "gruppo": gruppo})
     return out
 
 
@@ -166,10 +166,10 @@ def _plurale_f(w: str) -> str:
     return w
 
 
-def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: str):
+def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: str, gruppo: int = 0):
     n_prim = norm_zen(parola)
     if n_prim in IRREG_MORFO:
-        return _applica_idem(IRREG_MORFO[n_prim])
+        return _applica_idem(IRREG_MORFO[n_prim], gruppo=gruppo)
 
     inv = "inv" in tag_str
     solo_pl = bool(re.search(r"\bpl\b", tag_str))
@@ -211,7 +211,7 @@ def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: 
         elif it_base.endswith(("o", "e")) or parola.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
             coppie = [("m.s.", parola), ("m.pl.", _plurale_m(parola))]
 
-    return _applica_idem(coppie)
+    return _applica_idem(coppie, gruppo=gruppo)
 
 
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
@@ -228,7 +228,6 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
     prima_zen = varianti[0]
     parole_prima = prima_zen.split()
 
-    # 1. Verbi (solo se la voce primaria è 1 singola parola verbo)
     if len(parole_prima) == 1:
         parola_v = parole_prima[0].strip()
         tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
@@ -238,7 +237,6 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
             return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
 
-    # 2. Escludi nomi propri con iniziale maiuscola, frasi/perifrasi, non-nomi
     if it_raw_clean[:1].isupper() or any(v[:1].isupper() for v in varianti):
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
     if " " in it_norm or it_norm in NON_NOMI_IT or it_norm.endswith(("mente", "ando", "endo")):
@@ -246,21 +244,20 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
     if any(len(v.split()) > 2 for v in varianti) or any(ch in zen_val for ch in (":", "?", "!")):
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
-    # 3. Coppia esplicita (m) / (f)
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))])}
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))], gruppo=0)}
 
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
     if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")):
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
-    # 4. Calcola forme per TUTTE le traduzioni singole separate da virgola/| (fino a 3)
     forme_tutte = []
     viste_var = set()
+    gruppo_idx = 0
     for v in varianti[:3]:
         if len(v.split()) != 1:
             continue
@@ -268,7 +265,9 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         if vn in viste_var:
             continue
         viste_var.add(vn)
-        forme_v = _forme_per_singola_parola(v, it_base, it_norm, tag_str)
+        forme_v = _forme_per_singola_parola(v, it_base, it_norm, tag_str, gruppo=gruppo_idx)
+        if forme_v:
+            gruppo_idx += 1
         forme_tutte.extend(forme_v)
 
     return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme_tutte}
