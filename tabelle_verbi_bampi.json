@@ -1,0 +1,2359 @@
+{
+  "parlâ": {
+    "zen": "parlâ",
+    "it": [
+      "parlare",
+      "vociare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pàrlo ti ti pàrli lê o/a pàrla noî parlémmo voî parlæ lô pàrlan",
+      "Imperfetto": "mi parlâva - parlâvo ti ti parlâvi lê o/a parlâva noî parlâvimo voî parlâvi lô parlâvan",
+      "Futuro": "mi parliö ti ti parliæ lê o/a parliâ noî parliêmo voî parliéi lô parliàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pàrle che ti ti pàrli che lê o/a pàrle che noî parlémmo che voî parlæ che lô pàrlan",
+      "Imperfetto": "che mi parlésse che ti ti parlésci che lê o/a parlésse che noî parléscimo che voî parlésci che lô parlésan"
+    },
+    "condizionale": {
+      "Presente": "mi parliéiva - parliæ ti ti parliêsci lê o/a parliéiva - parliæ noî parliêscimo voî parliêsci lô parliéivan"
+    },
+    "imperativo": "..... pàrla ti ch'o/a pàrle lê perlémmo noî parlæ voî che pàrlan lô",
+    "infinito": "parlâ",
+    "gerundio": "parlàndo",
+    "participio": "Presente: parlànte Passato: parlòu ********** Verbo regolare. Vocale tematica “a” sempre corta."
+  },
+  "taxéi": {
+    "zen": "taxéi",
+    "it": [
+      "tacere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi tâxo ti ti tâxi lê o/a tâxe noî taxémmo voî taxéi lô tâxan",
+      "Imperfetto": "mi taxéiva - taxéivo ti ti taxéivi lê o/a taxéiva noî taxêivimo voî taxéivi lô taxéivan",
+      "Futuro": "mi taxiö ti ti taxiæ lê o/a taxiâ noî taxiêmo voî taxiéi lô taxiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi tâxe che ti ti tâxi che lê o/a tâxe che noî taxémmo che voî taxéi che lô tâxan",
+      "Imperfetto": "che mi taxésse che ti ti taxésci che lê o/a taxésse che noî taxéscimo che voî taxésci che lô taxésan"
+    },
+    "condizionale": {
+      "Presente": "mi taxiéiva - taxiæ ti ti taxiêsci lê o/a taxiéiva - taxiæ noî taxiêscimo voî taxiêsci lô taxiéivan"
+    },
+    "imperativo": "..... tâxi ti ch'o/a tâxe lê taxémmo noî taxéi voî che tâxan lô",
+    "infinito": "taxéi",
+    "gerundio": "taxéndo",
+    "participio": "Presente: taxénte Passato: taxûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “a” corta, tonica “â” lunga."
+  },
+  "vénde": {
+    "zen": "vénde",
+    "it": [
+      "vendere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi véndo ti ti véndi lê o/a vénde noî vendémmo voî vendéi lô véndan",
+      "Imperfetto": "mi vendéiva- vendéivo ti ti vendéivi lê o/a vendéiva noî vendéivimo voî vendéivi lô vendéivan",
+      "Futuro": "mi vendiö ti ti vendiæ lê o/a vendiâ noî vendiêmo voî vendiéi lô vendiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vénde che ti ti véndi che lê o/a vénde che noî vendémmo che voî vendéi che lô véndan",
+      "Imperfetto": "che mi vendésse che ti ti vendésci che lê o/a vendésse che noî vendéscimo che voî vendésci che lô vendésan"
+    },
+    "condizionale": {
+      "Presente": "mi vendiéiva - vendiæ ti ti vendiêsci lê o/a vendiéiva - vendiæ noî vendiêscimo voî vendiêsci lô vendiéivan"
+    },
+    "imperativo": "..... véndi ti ch'o/a vénde lê vendémmo noî vendéi voî che véndan lô",
+    "infinito": "vénde",
+    "gerundio": "vendéndo",
+    "participio": "Presente: vendénte Passato: vendûo/a//i/e ********** Verbo regolare. Vocale tematica “e” chiusa sempre corta."
+  },
+  "sentî": {
+    "zen": "sentî",
+    "it": [
+      "sentire",
+      "udire"
+    ],
+    "modello": true,
+    "indicativo": {
+      "Presente": "mi sénto ti ti sénti lê o/a sénte noî sentìmmo voî sentî lô séntan",
+      "Imperfetto": "mi sentîva  sentîvo ti ti sentîvi lê o/a sentîva noî sentîvimo voî sentîvi lô sentîvan",
+      "Futuro": "mi sentiö ti ti sentiæ lê o/a sentiâ noî sentiêmo voî sentiéi lô sentiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sénte che ti ti sénti che lê o/a sénte che noî sentìmmo che voî sentî che lô séntan",
+      "Imperfetto": "che mi sentìsse che ti ti sentìsci che lê o/a sentìsse che noî sentìscimo che voî sentìsci che lô sentìsan"
+    },
+    "condizionale": {
+      "Presente": "mi sentiéiva  sentiæ ti ti sentiêsci lê o/a sentiéiva  sentiæ noî sentiêscimo voî sentiêsci lô sentiéivan"
+    },
+    "imperativo": "..... sénti ti ch'o/a sénte lê sentìmmo noî sentî voî che séntan lô",
+    "infinito": "sentî",
+    "gerundio": "sentìndo",
+    "participio": "Presente: sentìnte Passato: sentîo/îa/îi/îe"
+  },
+  "finî": {
+    "zen": "finî",
+    "it": [
+      "finire",
+      "ultimare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi finìscio ti ti finìsci lê o/a finìsce noî finìmmo voî finî lô finìscian",
+      "Imperfetto": "mi finîva - finîvo ti ti finîvi lê o/a finîva noî finîvimo voî finîvi lô finîvan",
+      "Futuro": "mi finiö ti ti finiæ lê o/a finiâ noî finiêmo voî finiéi lô finiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi finìsce che ti ti finìsce che lê o/a finìsce che noî finìmmo che voî finî che lô finìscian",
+      "Imperfetto": "che mi finìsse che ti ti finìsci che lê o/a finìsse che noî finìscimo che voî finìsci che lô finìsan"
+    },
+    "condizionale": {
+      "Presente": "mi finiéiva - finiæ ti ti finiêsci lê o/a finiéiva - finiæ noî finiêscimo voî finiêsci lô finiéivan"
+    },
+    "imperativo": "..... finìsci ti ch'o/a finìsce lê finìmmo noî finî voî che finìscian lô",
+    "infinito": "finî",
+    "gerundio": "finìndo",
+    "participio": "Presente: finìnte Passato: finîo/a/i/e ********** Verbo regolare. Vocale tematica “i” sempre atona e corta."
+  },
+  "êse": {
+    "zen": "êse",
+    "it": [
+      "essere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi són ti t'ê lê o/a l'é noî sémmo voî séi lô són",
+      "Imperfetto": "mi êa - êo ti t'êi lê o/a l'êa noî êmo - éimo - éivimo voî êi lô êan",
+      "Futuro": "mi saiö - sö ti ti saiæ - sæ lê o/a saiâ - sâ noî saiêmo - sæmo voî saiéi - sài lô saiàn - sàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi ségge - sæ che ti ti séggi che lê o/a ségge - sæ che noî ségimo - segémmo che voî segéi - segiæ - séggi che lô ségian - ségen",
+      "Imperfetto": "che mi foîse - fîse che ti ti foîsci - fîsci che lê o/a foîse - fîse che noî foîscimo - fîscimo che voî foîsci - fîsci che lô foîsan - fîsan"
+    },
+    "condizionale": {
+      "Presente": "mi saiéiva - saiæ - sàiva - sæ ti t'saiêsci - sæsci lê o/a saiéiva - saiæ - sàiva - sæ noî saiêscimo - sæscimo voî saiêsci - sæsci lô saiéivan - sàivan - saiàn - sæn"
+    },
+    "imperativo": "..... séggi ti ch'o/a ségge lê ségimo - segémmo noî segéi - séggi - segiæ voî che ségian - ségen lô",
+    "infinito": "êse",
+    "gerundio": "eséndo",
+    "participio": "Presente: esénte Passato: stæto/a/i/e ********** Verbo ausiliare"
+  },
+  "avéi": {
+    "zen": "avéi",
+    "it": [
+      "avere",
+      "bisognare",
+      "partorire",
+      "temere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ò ti t'æ lê o/a l'à noî émmo voî éi lô àn",
+      "Imperfetto": "mi avéiva - àiva - àia - avéivo - àivo - àio ti t'avéivi - àivi lê o/a l'avéiva - àiva - àia noî avéivimo - àivimo - àimo -àvéimo voî avéivi - àivi lô avéivan - àivan -àian",
+      "Futuro": "mi aviö ti t'aviæ lê o/a l'aviâ noî aviêmo voî aviéi lô aviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi àgge che ti t'aggi che lê o/a l'àgge che noî àgimo - agémmo che voî agiæ - agéi - àggi che lô àgian - àgen",
+      "Imperfetto": "che mi avésse - æse - àise che ti t'avésci - æsci - àisci che lê o/a l'avésse - æse - àise che noî avéscimo - æscimo - àiscimo che voî avésci - æsci - àisci che lô avésan - æsan - àisan"
+    },
+    "condizionale": {
+      "Presente": "mi aviéiva - aviæ ti t'aviêsci lê o/a l'aviéiva - aviæ noî aviêscimo voî aviêsci lô aviéivan"
+    },
+    "imperativo": "….. àggi ti ch'o/a l'àgge lê àgimo - agémmo noî agiæ - àgei - àggi voî che àgian - àgen lô",
+    "infinito": "avéi",
+    "gerundio": "avéndo",
+    "participio": "Presente: avénte Passato: avûo/a/i/e ********** Verbo ausiliare VERBI PRINCIPALI CONIUGATI INTERAMENTE 1.a Coniugazione Infinito in “â” - Participio passato in “òu” Parlâ (mi pàrlo - parlòu) = parlare"
+  },
+  "andâ": {
+    "zen": "andâ",
+    "it": [
+      "andare",
+      "andare con le gambe aperte",
+      "incollerirsi",
+      "seguire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi vàddo ti ti væ lê o/a va noî andémmo voî andæ lô vàn",
+      "Imperfetto": "mi andâva - andâvo ti t'andâvi lê o/a l'andâva noî andâvimo voî andâvi lô andâvan",
+      "Futuro": "mi andiö ti t'andiæ lê o/a l'andiâ noî andiêmo voî andiéi lô andiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vàdde che ti ti vàddi che lê o/a vàdde che noî andémmo che voî andæ che lô vàdan",
+      "Imperfetto": "che mi andésse che ti t'andésci che lê o/a l'andésse che noî andéscimo che voî andésci che lô andésan"
+    },
+    "condizionale": {
+      "Presente": "mi andiéiva - andiæ ti t'andiêsci lê o/a l'andiéiva - andiæ noî andiêscimo voî andiêsci lô andiéivan"
+    },
+    "imperativo": "..... vànni ti ch'o/a vàdde lê andémmo noî andæ voî che vàdan lô",
+    "infinito": "andâ",
+    "gerundio": "andàndo",
+    "participio": "Presente: andànte Passato: andæto/a/i/e ********** Verbo irregolare. Nel parlare del popolo è diffusa la variante anâ che si coniuga allo stesso modo, basta sosti- tuire, dove necessario, and- con an-."
+  },
+  "aseguâ": {
+    "zen": "aseguâ",
+    "it": [
+      "assicurare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi asegûo ti t'asegûi lê o/a l'asegûa noî aseguêmo - aseguémmo voî aseguæ lô asegûan",
+      "Imperfetto": "mi aseguâva - aseguâvo ti t'aseguâvi lê o/a l'aseguâva noî aseguâvimo voî aseguâvi lô aseguâvan",
+      "Futuro": "mi aseguiö ti t'aseguiæ lê o/a l'aseguiâ noî aseguiêmo voî aseguiéi lô aseguiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi asegûe che ti t'asegûi che lê o/a l'asegûe che noî aseguêmo - aseguémmo che voî aseguæ che lô asegûan",
+      "Imperfetto": "che mi aseguêse - aseguésse che ti t'aseguêsci - aseguésci che lê o/a l'aseguêse - aseguésse che noî aseguêscimo - aseguéscimo che voî aseguêsci - aseguésci che lô aseguêsan - aseguésan"
+    },
+    "condizionale": {
+      "Presente": "mi aseguiéiva - aseguiæ ti t'aseguiêsci lê o/a l'aseguiéiva - aseguiæ noî aseguiêscimo voî aseguiêsci lô aseguiéivan"
+    },
+    "imperativo": "..... asegûa ti ch'o/a l'asegûe lê aseguêmo - aseguémmo noî aseguæ voî ch'asegûan lô",
+    "infinito": "aseguâ",
+    "gerundio": "aseguàndo",
+    "participio": "Presente: aseguànte Passato: aseguòu/â/æ ********** Verbo semiregolare a causa della formazione del dittongo ascendente “uê”. Vocale tematica: atona: “u” francese corta, tonica: “û” francese lunga. È registrato anche il verbo semiregolare: Aseghiâ (mi asegûo, aseghiòu) che differisce nelle voci in cui la vocale temati- ca è atona sostituendo “gu” con “ghi”: noî aseguêmo  noî aseghiêmo."
+  },
+  "balâ": {
+    "zen": "balâ",
+    "it": [
+      "ballare - danzare",
+      "ballare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi bàllo ti ti bàlli lê o/a bàlla noî balémmo voî balæ lô bàlan",
+      "Imperfetto": "mi balâva - balâvo ti ti balâvi lê o/a balâva noî balâvimo voî balâvi lô balâvan",
+      "Futuro": "mi baliö ti ti baliæ lê o/a baliâ noî baliêmo voî baliéi lô baliàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi bàlle che ti ti bàlli che lê o/a bàlle che noî balémmo che voî balæ che lô bàlan",
+      "Imperfetto": "che mi balésse che ti ti balésci che lê o/a balésse che noî baléscimo che voî balésci che lô balésan"
+    },
+    "condizionale": {
+      "Presente": "mi baliéiva - baliæ ti ti baliêsci lê o/a baliéiva - baliæ noî baliêscimo voî baliêsci lô baliéivan"
+    },
+    "imperativo": "..... bàlla ti ch'o/a bàlle lê belémmo noî balæ voî che bàlan lô",
+    "infinito": "balâ",
+    "gerundio": "balàndo",
+    "participio": "Presente: balànte Passato: balòu/â/æ ********** Verbo regolare. Vocale tematica “a” sempre corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “l” scempia, tonica: “ll” doppia."
+  },
+  "caciâ": {
+    "zen": "caciâ",
+    "it": [
+      "buttare - vomitare",
+      "buttare",
+      "gettare",
+      "vomitare",
+      "buttare – gettare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi càccio ti ti càcci lê o/a càccia noî cacémmo voî caciæ lô càcian",
+      "Imperfetto": "mi caciâva - caciâvo ti ti caciâvi lê o/a caciâva noî caciâvimo voî caciâvi lô caciâvan",
+      "Futuro": "mi cacjö ti ti cacjæ lê o/a cacjâ noî cacjêmo voî cacjéi lô cacjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi càcce che ti ti càcci che lê o/a càcce che noî cacémmo che voî caciæ che lô càcian",
+      "Imperfetto": "che mi cacésse che ti ti cacésci che lê o/a cacésse che noî cacéscimo che voî cacésci che lô cacésan"
+    },
+    "condizionale": {
+      "Presente": "mi cacjéiva - cacjæ ti ti cacjêsci lê o/a cacjéiva - cacjæ noî cacjêscimo voî cacjêsci lô cacjéivan"
+    },
+    "imperativo": "..... càccia ti ch'o/a càcce lê cacémmo noî caciæ voî che càcian lô",
+    "infinito": "caciâ",
+    "gerundio": "caciàndo",
+    "participio": "Presente: caciànte Passato: caciòu/â/æ/ ********** Verbo regolare. Vocale tematica “a” sempre corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “c” scempia, tonica: “cc” doppia. Si notino le voci verbali con la lettera “j” per indicare che occorre far sentire un pochino la “i” della desinenza."
+  },
+  "cantâ": {
+    "zen": "cantâ",
+    "it": [
+      "cantare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi cànto ti ti cànti lê o/a cànta noî cantémmo voî cantæ lô càntan",
+      "Imperfetto": "mi cantâva - cantâvo ti ti cantâvi lê o/a cantâva noî cantâvimo voî cantâvi lô cantâvan",
+      "Futuro": "mi cantiö ti ti cantiæ lê o/a cantiâ"
+    },
+    "congiuntivo": {},
+    "condizionale": {
+      "Presente": "mi cantiéiva, cantiæ ti ti cantiêsci lê o/a cantiéiva, cantiæ noî cantiêscimo voî cantiêsci lô cantiéivan"
+    },
+    "imperativo": "..... cànta ti ch'o/a cànte lê cantémmo noî cantæ voî che càntan lô",
+    "infinito": "cantâ",
+    "gerundio": "",
+    "participio": ""
+  },
+  "capitâ": {
+    "zen": "capitâ",
+    "it": [
+      "accadere - capitare",
+      "accadere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi càpito ti ti càpiti lê o/a càpita noî capitémmo voî capitæ lô càpitan",
+      "Imperfetto": "mi capitâva - capitâvo ti ti capitâvi lê o/a capitâva noî capiâvimo voî capitâvi lô capitâvan",
+      "Futuro": "mi capitiö ti ti capitiæ lê o/a capitiâ noî capitiêmo voî capitiéi lô capitiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi càpite che ti ti càpiti che lê o/a càpite che noî capitémmo che voî capitæ che lô càpitan",
+      "Imperfetto": "che mi capitésse che ti ti capitésci che lê o/a capitésse che noî capitéscimo che voî capitésci che lô capitésan"
+    },
+    "condizionale": {
+      "Presente": "mi capitiéiva - capitiæ ti ti capitiêsci lê o/a capitiéiva - capitiæ noî capitiêscimo voî capitiêsci lô capitiéivan"
+    },
+    "imperativo": "..... càpita ti ch'o/a càpite lê capitémmo noî capitæ voî che càpitan lô",
+    "infinito": "capitâ",
+    "gerundio": "capitàndo",
+    "participio": "Presente: capitànte Passato: capitòu/â/æ ********** Verbo regolare. Vocale tematica “a” sempre corta. È registrato anche il verbo regolare: Acapitâ (mi acàpito, acapitòu); in questo caso nella seconda persona si elide il secondo “ti”: ti t’acàpiti, ecc."
+  },
+  "cegâ": {
+    "zen": "cegâ",
+    "it": [
+      "piegare",
+      "piegare celebrâ (mi célebro",
+      "çenòu) i = cenare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi cêgo - céigo ti ti cêghi - céighi lê o/a cêga - céiga noî ceghémmo voî cegæ lô cêgan - céigan",
+      "Imperfetto": "mi cegâva - cegâvo ti ti cegâvi lê o/a cegâva noî cegâvimo voî cegâvi lô cegâvan",
+      "Futuro": "mi ceghiö ti ti ceghiæ lê o/a ceghiâ noî ceghiêmo voî ceghiéi lô ceghiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi cêghe che ti ti cêghi che lê o/a cêghe che noî ceghémmo che voî cegæ che lô cêgan",
+      "Imperfetto": "che mi ceghésse che ti ti ceghésci che lê o/a ceghésse che noî ceghéscimo che voî ceghésci che lô ceghésan"
+    },
+    "condizionale": {
+      "Presente": "mi ceghiéiva - ceghiæ ti ti ceghiêsci lê o/a ceghiéiva - ceghiæ noî ceghiêscimo voî ceghiêsci lô ceghiéivan"
+    },
+    "imperativo": "..... cêghi - céighi ti ch'o/a cêghe - céighe lê ceghémmo noî cegæ voî che cêgan - céigan lô",
+    "infinito": "cegâ",
+    "gerundio": "cegàndo",
+    "participio": "Presente: cegànte Passato: cegòu/â/æ ********** Verbo regolare. Vocale tematica: atona “e” chiusa corta, tonica “ê” chiusa lunga o dittongo “éi”."
+  },
+  "çenâ": {
+    "zen": "çenâ",
+    "it": [],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi çénn-o ti ti çénn-i lê o/a çénn-a noî çenémmo voî çenæ lô çénn-an",
+      "Imperfetto": "mi çenâva -çenâvo ti ti çenâvi lê o/a çenâva noî çenâvimo voî çenâvi lô çenâvan",
+      "Futuro": "mi çeniö ti ti çeniæ lê o/a çeniâ noî çeniêmo voî çeniéi lô çeniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi çénn-e che ti ti çénn-i che lê o/a çénn-e"
+    },
+    "condizionale": {
+      "Presente": "mi çeniéiva - çeniæ ti ti çeniêsci lê o/a çeniéiva - çeniæ noî çeniêscimo voî çeniêsci lô çeniéivan"
+    },
+    "imperativo": "..... çénn-a ti ch'o/a çénn-e lê çenémmo noî cenæ voî che çénn-an lô",
+    "infinito": "çenâ",
+    "gerundio": "çenàndo",
+    "participio": "Presente: çenànte Passato: çenòu/â/æ ********** Verbo regolare."
+  },
+  "comensâ": {
+    "zen": "comensâ",
+    "it": [
+      "cominciare",
+      "iniziare",
+      "ricominciare",
+      "intraprendere",
+      "principiare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi coménso ti ti coménsi lê o/a coménsa noî comensémmo voî comensæ lô coménsan",
+      "Imperfetto": "mi comensâva - comensâvo ti ti comensâvi lê o/a comensâva noî comensâvimo voî comensâvi lô comensâvan",
+      "Futuro": "mi comensiö ti ti comensiæ lê o/a comensiâ noî comensiêmo voî comensiéi lô comensiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi coménse che ti ti coménsi che lê o/a coménse che noî comensémmo che voî comensæ che lô coménsan",
+      "Imperfetto": "che mi comensésse che ti ti comensésci che lê o/a comensésse che noî comenséscimo che voî comensésci che lô comensésan"
+    },
+    "condizionale": {
+      "Presente": "mi comensiéiva - comensiæ ti ti comensiêsci lê o/a comensiéiva - comensiæ noî comensiêscimo voî comensiêsci lô comensiéivan"
+    },
+    "imperativo": "..... coménsa ti ch'o/a coménse lê comensémmo noî comensæ voî che coménsan lô",
+    "infinito": "comensâ",
+    "gerundio": "comensàndo",
+    "participio": "Presente: comensànte Passato: comensòu/â/æ ********** Verbo regolare. Vocale tematica “e” chiusa sempre corta. Sono registrati anche i verbi regolari: Cominsâ (mi comìnso, cominsòu), Incomensâ (mi incoménso, incomensòu)."
+  },
+  "creâ": {
+    "zen": "creâ",
+    "it": [
+      "creare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi crêo ti ti crêi lê o/a crêa noî crêémmo voî crêæ lô crêan",
+      "Imperfetto": "mi crêâva - crêâvo ti ti crêâvi lê o/a crêâva noî crêâvimo voî crêâvi lô crêâvan",
+      "Futuro": "mi crêiö ti ti crêiæ lê o/a crêiâ noî crêiêmo voî crêiéi lô crêiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi crêe che ti ti crêi che lê o/a crêe che noî crêémmo che voî crêæ che lô crêan",
+      "Imperfetto": "che mi crêésse che ti t'crêésci che lô crêésan che noî crêéscimo che voî crêésci che lô crêésan"
+    },
+    "condizionale": {
+      "Presente": "mi crêiéiva - crêiæ ti ti crêiêsci lê o/a crêiéiva - crêiæ noî crêiêscimo voî crêiêsci lô crêiéivan"
+    },
+    "imperativo": "..... crêa ti ch'o/a crêe lê crêémmo noî crêæ voî che crêan lô",
+    "infinito": "creâ",
+    "gerundio": "crêàndo",
+    "participio": "Presente: crêànte Passato: creòu/â/æ ********** Verbo regolare. Vocale tematica “ê” chiusa sempre lunga."
+  },
+  "dâ": {
+    "zen": "dâ",
+    "it": [
+      "accogliere",
+      "allattare",
+      "calciare",
+      "concimare",
+      "dare",
+      "imbiancare",
+      "partorire",
+      "picchiare",
+      "scalare",
+      "smetterla"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi dàggo ti ti dæ lê o/a da noî démmo voî dæ lô dàn",
+      "Imperfetto": "mi dâva - dâvo ti ti dâvi lê o/a dâva noî dâvimo voî dâvi lô dâvan",
+      "Futuro": "mi daiö - dö ti ti daiæ - dæ lê o/a daiâ - dâ noî daiêmo - dæmo voî daiêi - dài lô daiàn - dàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi dàgghe che ti ti dàgghi che lê o/a dàgghe"
+    },
+    "condizionale": {
+      "Presente": "mi daiéiva - daiæ - dàiva - dæ ti ti daiêsci - dæsci lê o/a daiéiva - daiæ - dàiva - dæ noî daiêscimo - dæscimo voî daiêsci - dæsci lô daiéivan - dàivan"
+    },
+    "imperativo": "..... dànni ti ch'o/a dàgghe lê démmo noî dæ voî che dàgan - dàghen lô",
+    "infinito": "dâ",
+    "gerundio": "dàndo",
+    "participio": "Presente: dànte Passato: dæto/a/i/e ********** Verbo irregolare."
+  },
+  "fâ": {
+    "zen": "fâ",
+    "it": [
+      "fare",
+      "abortire",
+      "amoreggiare",
+      "attardarsi",
+      "dispiacere",
+      "fallire",
+      "imbellire",
+      "impietosire",
+      "inacidire",
+      "sbrigarsi",
+      "scattare",
+      "vomitare",
+      "svolgere fabricâ (mi fàbrico",
+      "fabricòu) i = fabbricare",
+      "edificare façilitâ (mi façìlito",
+      "façilitòu) i = facilitare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi fàsso ti ti fæ lê o/a fa noî fémmo voî fæ lô fàn",
+      "Imperfetto": "mi faxéiva - fâva - faxéivo - fâvo ti ti faxéivi - fâvi lê o/a faxéiva - fâva noî faxéivimo - fâvimo voî faxéivi - fâvi lô faxéivan - fâvan",
+      "Futuro": "mi faiö - fö ti ti faiæ - fæ lê o/a faiâ - fâ noî faiêmo - fæmo voî faiéi - fài lô faiàn - fàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi fàsse che ti ti fàsci che lê o/a fàsse che noî fémmo - fàghimo che voî fæ - fàgghi - fagæ che lô fàsan - fàsen",
+      "Imperfetto": "che mi faxésse - fésse che ti ti faxésci - fésci che lê o/a faxésse - fésse che noî faxéscimo - féscimo che voî faxésci - fésci che lô faxésan - fésan"
+    },
+    "condizionale": {
+      "Presente": "mi faiéiva - faiæ - fàiva - fæ ti ti faiêsci - fæsci lê o/a faiéiva - faiæ - fàiva - fæ noî faiêscimo - fæscimo voî faiêsci - fæsci lô faiéivan - fàivan"
+    },
+    "imperativo": "..... fànni ti ch'o/a fàsse lê fémmo noî fæ voî che fàsan - fàsen lô",
+    "infinito": "fâ",
+    "gerundio": "fàndo",
+    "participio": "Presente: faxénte Passato: fæto/a/i/e ********** Verbo irregolare. Si segnala la forma fànni della seconda perso- na singolare dell'imperativo."
+  },
+  "gjâ": {
+    "zen": "gjâ",
+    "it": [
+      "girare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi gîo ti ti gîi lê o/a gîa noî gjêmo - gjémmo voî gjæ lô gîan",
+      "Imperfetto": "mi gjâva ti ti gjâvi lê o/a gjâva noî gjâvimo voî gjâvi lô gjâvan",
+      "Futuro": "mi gjiö ti ti gjiæ lê o/a gjiâ noî gjiêmo voî gjiéi lô gjiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi gîe che ti ti gîi"
+    },
+    "condizionale": {
+      "Presente": "mi gjiéiva - gjiæ ti ti gjiêsci lê o/a gjiéiva - gjiæ noî gjiêscimo voî gjiêsci lô gjiéivan"
+    },
+    "imperativo": "..... gîa ti ch'o/a gîe lê gjêmo - gjémmo noî gjæ voî che gîan lô",
+    "infinito": "gjâ",
+    "gerundio": "gjàndo",
+    "participio": "Presente: gjànte Passato: gjòu/â/æ **********"
+  },
+  "goâgnâ": {
+    "zen": "goâgnâ",
+    "it": [
+      "guadagnare - vincere",
+      "guadagnare",
+      "vincere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi goâgno ti ti goâgni lê o/a goâgna noî goâgnémmo voî goâgnæ lô goâgnan",
+      "Imperfetto": "mi goâgnâva - goâgnâvo ti ti goâgnâvi lê o/a goâgnâva noî goâgnâvimo voî goâgnâvi lô goâgnâvan",
+      "Futuro": "mi goâgniö ti ti goâgniæ lê o/a goâgniâ noî goâgniêmo voî goâgniéi lô goâgniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi goâgne che ti ti goâgni che lê o/a goâgne che noî goâgnémmo che voî goâgnæ che lô goâgnan",
+      "Imperfetto": "che mi goâgnésse che ti ti goâgnésci che lê o/a goâgnésse che noî goâgnéscimo che voî goâgnésci che lô goâgnésan"
+    },
+    "condizionale": {
+      "Presente": "mi goâgniéiva - goâgniæ ti ti goâgniêsci lê o/a goâgniéiva- goagniæ noî goâgniêscimo voî goâgniêsci lô goâgniéivan"
+    },
+    "imperativo": "..... goâgna ti ch'o/a goâgne lê goâgnémmo noî goâgnæ voî che goâgnan lô",
+    "infinito": "goâgnâ",
+    "gerundio": "goâgnàndo",
+    "participio": "Presente: goâgnànte Passato: goâgnòu/â/æ - goâgno/â/æ ********** Verbo regolare. Vocale tematica “â” sempre lunga. Al participio passato oltre alla forma regolare goâgnòu, usata raramente, presenta anche la forma irregolare goâgno d'uso comune."
+  },
+  "infainâ": {
+    "zen": "infainâ",
+    "it": [
+      "infarinare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi infænn-o ti t'infænn-i lê o/a l'infænn-a noî infainémmo voî infainæ lô infænn-an",
+      "Imperfetto": "mi infainâva - infainâvo ti t'infainâvi lê o/a l'infainâva noî infainâvimo voî infainâvi lô infainâvan",
+      "Futuro": "mi infainiö ti t'infainiæ lê o/a l'infainiâ noî infainiêmo voî infainiéi lô infainiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi infænn-e che ti t'infænn-i che lê o/a l'infænn-e che noî infainémmo che voî infainæ che lô infænn-an",
+      "Imperfetto": "che mi infainésse che ti t'infainésci che lô infainésan che noî infainéscimo che voî infainésci che lô infainésan"
+    },
+    "condizionale": {
+      "Presente": "mi infainiéiva - infainiæ ti t'infainiêsci lê o/a l'infainiéiva - infainiæ noî infainiêscimo voî infainiêsci lô infainiéivan"
+    },
+    "imperativo": "..... infænn-a ti ch'o/a l'infænn-e lê infainémmo noî infainæ voî ch'infænn-an lô",
+    "infinito": "infainâ",
+    "gerundio": "infainàndo",
+    "participio": "Presente: infainànte Passato: infainòu/â/æ ********** Verbo regolare. Vocale tematica: atona dittongo “ai”, tonica “e” aperta corta, scritta ‘æ'. Alternanza fra il gruppo “nn-” e la consonànte “n” secondo questo schema: vocale tematica: atona: consonante “n”, tonica: gruppo “nn-”."
+  },
+  "mesciâ": {
+    "zen": "mesciâ",
+    "it": [
+      "muovere",
+      "rimuovere",
+      "smuovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi méscio ti ti mésci lê o/a méscia noî mescémmo voî mesciæ lô méscian",
+      "Imperfetto": "mi mesciâva - mesciâvo ti ti mesciâvi lê o/a mesciâva noî mescivimo voî mesciâvi lô mesciâvan",
+      "Futuro": "mi mescjö ti ti mescjæ lê o/a mescjâ noî mescjêmo voî mescjéi lô mescjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi mésce che ti ti mésci che lê o/a mésce che noî mescémmo che voî mesciæ che lô méscian",
+      "Imperfetto": "che mi mescésse che ti ti mescésci che lê o/a mescésse che noî mescéscimo che voî mescésci che lô mescésan"
+    },
+    "condizionale": {
+      "Presente": "mi mescjéiva - mescjæ ti ti mescjêsci lê o/a mescjéiva - mescjæ noî mescjêscimo voî mescjêsci lô mescjéivan"
+    },
+    "imperativo": "..... méscia ti ch'o/mésce lê mescémmo noî mesciæ voî che méscian lô",
+    "infinito": "mesciâ",
+    "gerundio": "mesciàndo",
+    "participio": "Presente: mesciànte Passato: mesciòu/â/æ ********** Verbo regolare. Vocale tematica “e” chiusa sempre corta. Si notino le voci verbali con la lettera “j” per indicare che occorre far sentire un pochino la “i” della desinenza. È registrato anche il verbo quasi-regolare: Mêuve (mi mêuvo, mòsso) di identico significato."
+  },
+  "molâ": {
+    "zen": "molâ",
+    "it": [
+      "mollare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi mòllo ti ti mòlli lê o/a mòlla noî molémmo voî molæ lô mòlan",
+      "Imperfetto": "mi molâva - molâvo ti ti molâvi lê o/a molâva noî molâvimo voî molâvi lô molâvan",
+      "Futuro": "mi moliö ti ti moliæ lê o/a moliæ noî moliêmo voî moliéi lô moliàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi mòlle che ti ti mòlli che lê o/a mòlle che noî molémmo che voî molæ che lô mòlan",
+      "Imperfetto": "che mi molésse che ti ti molésci che lê o/a molésse che noî moléscimo che voî molésci che lô molésan"
+    },
+    "condizionale": {
+      "Presente": "mi moliéiva - moliæ ti ti moliêsci lê o/a moliéiva - moliæ noî moliêscimo voî moliêsci lô moliéivan"
+    },
+    "imperativo": "..... mòlla ti ch'o/a mòlle lê noî molémmo molæ voî che mòlan lô",
+    "infinito": "molâ",
+    "gerundio": "molàndo",
+    "participio": "Presente: molànte Passato: molòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “l” scempia, tonica: “ll” doppia."
+  },
+  "neiâ": {
+    "zen": "neiâ",
+    "it": [
+      "nevicare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ti ti néia noî voî lô",
+      "Imperfetto": "mi ti ti neiâva noî voî lô",
+      "Futuro": "mi ti ti neiâ noî voî lô"
+    },
+    "congiuntivo": {
+      "Presente": "che mi che ti ti"
+    },
+    "condizionale": {
+      "Presente": "mi ti ti neiéiva noî voî lô"
+    },
+    "imperativo": "..... ti che néie noî voî che lô",
+    "infinito": "neiâ",
+    "gerundio": "neiàndo",
+    "participio": "Presente: Passato: neiòu **********"
+  },
+  "peiâ": {
+    "zen": "peiâ",
+    "it": [
+      "pelare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi péio ti ti péii - péi lê o/a péia noî peiêmo - peiémmo voî peiæ lô péian",
+      "Imperfetto": "mi peiâva - peiâvo ti ti peiâvi lê o/a peiâva noî peiâvimo voî peiâvi lô peiâvan",
+      "Futuro": "mi peiö ti ti peiæ lê o/a peiâ noî peiêmo voî peiéi lô peiàn"
+    },
+    "congiuntivo": {},
+    "condizionale": {
+      "Presente": "mi peiéiva - peiæ ti ti peiêsci lê o/a peiéiva - peiæ noî peiêscimo voî peiêsci lô peiéivan"
+    },
+    "imperativo": "..... péia ti ch'o/a péie lê peiêmo - peiémmo noî peiæ voî che péian lô",
+    "infinito": "peiâ",
+    "gerundio": "peiàndo",
+    "participio": "Presente: peiànte"
+  },
+  "pezoâ": {
+    "zen": "pezoâ",
+    "it": [
+      "peggiorare",
+      "peggiorare piasâ (mi piàsso",
+      "piâxûo) ii = piacere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pezôo ti ti pezôi lê o/a pezôa noî pezoémmo voî pezoæ lô pezôan",
+      "Imperfetto": "mi pezoâva - pezoâvo ti ti pezoâvi lê o/a pezoâva noî pezoâvimo voî pezoâvi lô pezoâvan",
+      "Futuro": "mi pezoiö ti ti pezoiæ lê o/a pezoiâ noî pezoiêmo voî pezoiéi lô pezoiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pezôe che ti ti pezôi che lê o/a pezôe che noî pezoémmo che voî pezoæ che lô pezôan",
+      "Imperfetto": "che mi pezoésse che ti ti pezoésci che lê o/a pezoésse che noî pezoéscimo che voî pezoésci che lô pezoésan"
+    },
+    "condizionale": {
+      "Presente": "mi pezoiéiva - pezoiæ ti ti pezoiêsci lê o/a pezoiéiva - pezoiæ noî pezoiêscimo voî pezoiêsci lô pezoiéivan"
+    },
+    "imperativo": "..... pezôa ti ch'o/a pezôe lê pezoémmo noî pezoæ voî che pezôan lô",
+    "infinito": "pezoâ",
+    "gerundio": "Pezoàndo",
+    "participio": "Presente: pezoànte Passato: pezoòu/â/æ ********** Verbo regolare. Vocale tematica: atona: “u” italiana corta, scritta ‘o', tonica: “u” italiana lunga, scritta ‘ô'."
+  },
+  "pösâ": {
+    "zen": "pösâ",
+    "it": [
+      "posare - riposare",
+      "deporre",
+      "posare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pöso ti ti pösi lê o/a pösa noî pösémmo voî pösæ lô pösan",
+      "Imperfetto": "mi pösâva - pösâvo ti ti pösâvi lê o/a pösâva noî pösâvimo voî pösâvi lô pösâvan",
+      "Futuro": "mi pösiö ti ti pösiæ lê o/a pösiâ noî pösiêmo voî pösiéi lô pösiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pöse che ti ti pösi che lê o/a pöse che noî pösémmo che voî pösæ che lô pösan",
+      "Imperfetto": "che mi pösésse che ti ti pösésci che lê o/a pösésse che noî pöséscimo che voî pösésci che lô pösésan"
+    },
+    "condizionale": {
+      "Presente": "mi pösiéiva - pösiæ ti ti pösiêsci lê o/a pösiéiva - pösiæ noî pösiêscimo voî pösiêsci lô pösiéivan"
+    },
+    "imperativo": "..... pösa ti ch'o/a pöse lê pösémmo noî pösæ voî che pösan lô",
+    "infinito": "pösâ",
+    "gerundio": "pösàndo",
+    "participio": "Presente: pösànte Passato: pösòu/â/æ ********** Verbo regolare. Vocale tematica “ö” italiana sempre lunga."
+  },
+  "risparmiâ": {
+    "zen": "risparmiâ",
+    "it": [
+      "risparmiare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rispàrmio ti ti rispàrmi lê o/a rispàrmia noî risparmiémmo voî risparmiæ lô rispàrmian",
+      "Imperfetto": "mi risparmiâva - risparmiâvo ti ti risparmiâvi lê o/a risparmiâva noî risparmiâvimo voî risparmiâvi lô risparmiâvan",
+      "Futuro": "mi risparmiö ti ti risparmiæ lê o/a risparmiâ noî risparmiêmo voî risparmiéi lô risparmiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rispàrmie che ti ti rispàrmi che lê o/a rispàrmie che noî risparmiémmo che voî risparmiæ che lô rispàrmian",
+      "Imperfetto": "che mi risparmiésse che ti ti risparmiésci che lê o/a risparmiésse che noî risparmiéscimo che voî risparmiésci che lô risparmiésan"
+    },
+    "condizionale": {
+      "Presente": "mi risparmiéiva - risparmiæ ti ti risparmiêsci lê o/a risparmiéiva - risparmiæ noî risparmiêscimo voî risparmiêsci lô risparmiéivan"
+    },
+    "imperativo": "..... rispàrmia ti ch'o/a rispàrmie lê risparmiémmo noî risparmiæ voî che rispàrmian lô",
+    "infinito": "risparmiâ",
+    "gerundio": "Risparmiàndo",
+    "participio": "Presente: risparmiànte Passato: risparmiòu/â/æ ********** Verbo regolare. Vocale tematica “a” sempre corta."
+  },
+  "sâtâ": {
+    "zen": "sâtâ",
+    "it": [
+      "saltare",
+      "saltare savéi (mi sò",
+      "sbafòu) = sbaffare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sâto ti ti sâti lê o/a sâta noî sâtémmo voî sâtæ lô sâtan",
+      "Imperfetto": "mi sâtâva ti ti sâtâvi lê o/a sâtâva noî sâtâvimo voî sâtâvi lô sâtâvan",
+      "Futuro": "mi sâtiö ti ti sâtiæ lê o/a sâtiâ noî sâtiêmo voî sâtiéi lô sâtiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sâte che ti ti sâti che lê o/a sâte"
+    },
+    "condizionale": {
+      "Presente": "mi sâtiéiva - sâtiæ ti ti sâtiêsci lê o/a sâtiéiva - sâtiæ noî sâtiêscimo voî sâtiêsci lô sâtiéivan"
+    },
+    "imperativo": "..... sâta ti ch'o/a sâte lê sâtémmo noî sâtæ voî che sâtan lô",
+    "infinito": "sâtâ",
+    "gerundio": "sâtàndo",
+    "participio": "Presente: sâtànte Passato: sâtòu/â/æ ********** Verbo regolare."
+  },
+  "scciupâ": {
+    "zen": "scciupâ",
+    "it": [
+      "scoppiare - esplodere",
+      "crepare",
+      "scoppiare",
+      "scoppiare scenegiâ (mi scenéggio",
+      "scentòu) i = scomparire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi scéuppo ti ti sccéuppi lê o/a sccéuppa noî scciupémmo voî scciupæ lô sccéupan",
+      "Imperfetto": "mi scciupâva ti ti scciupâvi lê o/a scciupâva noî scciupâvimo voî scciupâvi lô scciupâvan",
+      "Futuro": "mi scciupiö ti ti scciupiæ lê o/a scciupiâ noî scciupiêmo voî scciupiéi lô scciupiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sccéuppe che ti ti sccéuppi che lê o/a sccéuppe che noî scciupémmo che voî scciupæ che lô sccéupan",
+      "Imperfetto": "che mi scciupésse che ti ti scciupésci che lê o/a scciupésse che noî scciupéscimo che voî scciupésci che lô scciupésan"
+    },
+    "condizionale": {
+      "Presente": "mi scciupiéiva - scciupiæ ti ti scciupiêsci lê o/a scciupiéiva - scciupiæ noî scciupiêscimo voî scciupiêsci lô scciupiéivan"
+    },
+    "imperativo": "..... sccéuppa ti ch'o/a sccéuppe lê scciupémmo noî scciupæ voî che sccéupan lô",
+    "infinito": "scciupâ",
+    "gerundio": "scciupàndo",
+    "participio": "Presente: scciupànte Passato: scciupòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” francese corta, tonica “éu” francese corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “p” scempia, tonica: “pp” doppia."
+  },
+  "sciusciâ": {
+    "zen": "sciusciâ",
+    "it": [
+      "soffiare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sciùscio ti ti sciùsci lê o/a sciùscia noî sciuscémmo voî sciusciæ lô sciùscian",
+      "Imperfetto": "mi sciusciâva - sciusciâvo ti ti sciusciâvi lê o/a sciusciâva noî sciusciâvimo voî sciusciâvi lô scisusciâvan",
+      "Futuro": "mi sciuscjö ti ti sciuscjæ lê o/a sciuscjâ noî sciuscjêmo voî sciuscjéi lô sciuscjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sciùsce che ti ti sciùsci che lê o/a sciùsce che noî sciuscémmo che voî sciusciæ che lô sùscian",
+      "Imperfetto": "che mi sciuscésse che ti ti sciuscésci che lê o/a sciuscésse che noî sciuscéscimo che voî sciuscésci che lô sciuscésan"
+    },
+    "condizionale": {
+      "Presente": "mi sciuscjéiva - sciuscjæ ti ti sciuscjêsci lê o/a sciuscjéiva - sciuscjæ noî sciuscjêscimo voî sciuscjêsci lô sciuscjéivan"
+    },
+    "imperativo": "..... sciùscia ti ch'o/a sciùsce lê sciuscémmo noî sciusciæ voî che sciùscian lô",
+    "infinito": "sciusciâ",
+    "gerundio": "sciusciàndo",
+    "participio": "Presente: sciusciànte Passato: sciusciòu/â/æ ********** Verbo regolare. Vocale tematica “u” francese sempre corta. Si notino le voci verbali con la lettera “j” per indicare che occorre far sentire un pochino la “i” della desinenza. È registrato anche il verbo regolare: Bofâ (mi bóffo, bofòu) di identico significato."
+  },
+  "soâ": {
+    "zen": "soâ",
+    "it": [
+      "risuolare - suolare",
+      "socórso) iv = soccorrere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sêuo ti ti sêui lê o/a sêua noî soêmo - soémmo voî soæ lô sêuan",
+      "Imperfetto": "mi soâva ti ti soâvi lê o/a soâva noî soâvimo voî soâvi lô soâvan",
+      "Futuro": "mi soiö ti ti soiæ lê o/a soiâ noî soiêmo voî soiéi lô soiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sêue che ti ti sêui che lê o/a sêue che noî soêmo - soémmo che voî soæ che lô sêuan",
+      "Imperfetto": "che mi soêse - soésse che ti ti soêsci - soésci che lê o/a soêse - soésse che noî soêscimo - soéscimo che voî soêsci - soésci che lô soêsan - soésan"
+    },
+    "condizionale": {
+      "Presente": "mi soiéiva - soiæ ti ti soiêsci lê o/a soiéiva - soiæ noî soiêscimo voî soiêsci lô soiéivan"
+    },
+    "imperativo": "..... sêua ti ch'o/a sêue lê soêmo - soémmo noî soæ voî che sêuan lô",
+    "infinito": "soâ",
+    "gerundio": "soàndo",
+    "participio": "Presente: soànte Passato: soòu/â/æ ********** Verbo semiregolare a causa della formazione del dittongo ascendente “oê”. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga."
+  },
+  "stâ": {
+    "zen": "stâ",
+    "it": [
+      "abitare",
+      "galleggiare",
+      "stare",
+      "ascoltare",
+      "dimorare",
+      "abitare stabilî (mi stabilìscio",
+      "stancòu) i = stancare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi stàggo ti ti stæ lê o/a sta noî stémmo voî stæ lô stàn",
+      "Imperfetto": "mi stâva - stâvo ti ti stâvi lê o/a stâva noî stâvimo voî stâvi lô stâvan",
+      "Futuro": "mi staiö ti ti staiæ lê o/a staiâ noî staiêmo voî staiêi lô staiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi stàgghe che ti ti stàgghi che lê o/a stàgghe"
+    },
+    "condizionale": {
+      "Presente": "mi staiéiva - staiæ ti ti staiêsci lê o/a staiéiva - staiæ noî staiêscimo voî staiêsci lô staiéivan"
+    },
+    "imperativo": "..... stànni ti ch'o/a stàgghe lê stémmo noî stæ voî che stàgan lô",
+    "infinito": "stâ",
+    "gerundio": "stàndo",
+    "participio": "Presente: stànte Passato: stæto/a/i/e ********** Verbo irregolare."
+  },
+  "stocâ": {
+    "zen": "stocâ",
+    "it": [
+      "spezzare",
+      "rompere",
+      "spezzare stonâ (mi stónn",
+      "stornòu) i = stornare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi stòcco ti ti stòcchi lê o/a stòcca noî stochémmo voî stocæ lô stòcan",
+      "Imperfetto": "mi stocâva - stocâvo ti ti stocâvi lê o/a stocâva noî stocâvimo voî stocâvi lô stocâvan",
+      "Futuro": "mi stochiö ti ti stochiæ lê o/a stochiâ noî stochiêmo voî stochiéi lô stochiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi stòcche che ti ti stòcchi che lê o/a stòcche che noî stochémmo che voî stocæ che lô stòcan",
+      "Imperfetto": "che mi stochésse che ti ti stochésci che lê o/a stochésse che noî stochéscimo che voî stochésci che lô stochésan"
+    },
+    "condizionale": {
+      "Presente": "mi stochiéiva - stochiæ ti ti stochiêsci lê o/a stochiêiva - stochiæ noî stochiêscimo voî stochiêsci lô stochiéivan"
+    },
+    "imperativo": "..... stòcca ti ch'o/a stòcche lê stochémmo noî stocæ voî che stòcan lô",
+    "infinito": "stocâ",
+    "gerundio": "stocàndo",
+    "participio": "Presente: stocànte Passato: stocòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “c” scempia, tonica: “cc” doppia."
+  },
+  "sunâ": {
+    "zen": "sunâ",
+    "it": [
+      "suonare",
+      "squillare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi séunno ti ti séunni lê o/a séunna noî sunémmo voî sunæ lô séunan",
+      "Imperfetto": "mi sunâva - sunâvo ti ti sunâvi lê o/a sunâva noî sunâvimo voî sunâvi lô sunâvan",
+      "Futuro": "mi suniö ti ti suniæ lê o/a suniâ noî suniêmo voî suniéi lô suniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi séunne che ti ti séunni che lê o/a séunne che noî sunémmo che voî sunæ che lô séunan",
+      "Imperfetto": "che mi sunésse che ti ti sunésci che lê o/a sunésse che noî sunéscimo che voî sunésci che lô sunésan"
+    },
+    "condizionale": {
+      "Presente": "mi suniéiva - suniæ ti ti suniêsci lê o/a suniéiva - suniæ noî suniêscimo voî suniêsci lô suniéivan"
+    },
+    "imperativo": "..... séunna ti ch'o/a séunne lê sunémmo noî sunæ voî che séunan lô",
+    "infinito": "sunâ",
+    "gerundio": "sunàndo",
+    "participio": "Presente: sunànte Passato: sunòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” francese corta, tonica “éu” francese corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “n” scempia, tonica: “nn” doppia."
+  },
+  "trovâ": {
+    "zen": "trovâ",
+    "it": [
+      "trovare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi trêuvo ti ti trêuvi lê o/a trêuva noî trovémmo voî trovæ lô trêuvan",
+      "Imperfetto": "mi trovâva - trovâvo ti ti trovâvi lê o/a trovâva noî trovâvimo voî trovâvi lô trovâvan",
+      "Futuro": "mi troviö ti ti troviæ lê o/a troviâ noî troviêmo voî troviéi lô troviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi trêuve che ti ti trêuvi che lê o/a trêuve che noî trovémmo che voî trovæ che lô trêuvan",
+      "Imperfetto": "che mi trovésse che ti ti trovésci che lê o/a trovésse che noî trovéscimo che voî trovésci che lô trovésan"
+    },
+    "condizionale": {
+      "Presente": "mi troviéiva - troviæ ti ti troviêsci lê o/a troviéiva - troviæ noî troviêscimo voî troviêsci lô troviéivan"
+    },
+    "imperativo": "..... trêuva ti ch'o/a trêuve lê trovémmo noî trovæ voî che trêuvan lô",
+    "infinito": "trovâ",
+    "gerundio": "trovàndo",
+    "participio": "Presente: trovànte Passato: trovòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga."
+  },
+  "vuâ": {
+    "zen": "vuâ",
+    "it": [
+      "vuotare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi vêuo ti ti vêui lê o/a vêua noî vuêmo - vuémmo voî vuæ lô vêuan",
+      "Imperfetto": "mi vuâva - vuâvo ti ti vuâvi lê o/a vuâva noî vuâvimo voî vuâvi lô vuâvan",
+      "Futuro": "mi vuiö ti ti vuiæ lê o/a vuiâ noî vuiêmo voî vuiéi lô vuiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vêue che ti ti vêui che lê o/a vêue che noî vuêmo - vuémmo che voî vuæ che lô vuan",
+      "Imperfetto": "che mi vuêse - vuésse che ti ti vuêsci - vuésci che lê o/a vuêse - vuésse che noî vuêscimo - vuéscimo che voî vuêsci - vuésci che lô vuêsan - vuésan"
+    },
+    "condizionale": {
+      "Presente": "mi vuiéiva - vuiæ ti ti vuiêsci lê o/a vuiéiva - vuiæ noî vuiêscimo voî vuiêsci lô vuiéivan"
+    },
+    "imperativo": "..... vêua ti ch'o/a vêue lê vuêmo - vuémmo noî vuæ voî che vêuan lô",
+    "infinito": "vuâ",
+    "gerundio": "vuàndo",
+    "participio": "Presente: vuànte Passato: vuòu/â/æ ********** Verbo semiregolare a causa della formazione del dittongo ascendente “uê”. Vocale tematica: atona “u” francese corta, tonica “êu” francese lunga. Sono registrati anche i verbi semiregolari: Veuâ (mi vêuo, veuòu), Viâ (mi vêuo, viòu)."
+  },
+  "xoâ": {
+    "zen": "xoâ",
+    "it": [
+      "volare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi xêuo ti ti xêui lê o/a xêua noî xoêmo - xoémmo voî xoæ lô xêuan",
+      "Imperfetto": "mi xoâva - xoâvo ti ti xoâvi lê o/a xoâva noî xoâvimo voî xoâvi lô xoâvan",
+      "Futuro": "mi xoiö ti ti xoiæ lê o/a xoiâ noî xoiêmo voî xoiéi lô xoiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi xêue che ti ti xêui"
+    },
+    "condizionale": {
+      "Presente": "mi xoiéiva - xoiæ ti ti xoiêsci lê o/a xoiéiva -xoiæ noî xoiêscimo voî xoiêsci lô xoiéivan"
+    },
+    "imperativo": "..... xêua ti ch'o/a xêue lê xoêmo - xoémmo noî xoæ voî che xêuan lô",
+    "infinito": "xoâ",
+    "gerundio": "xoàndo",
+    "participio": "Presente: xoànte Passato: xoòu/â/æ **********"
+  },
+  "zugâ": {
+    "zen": "zugâ",
+    "it": [
+      "giocare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi zêugo ti ti zêughi lê o/a zêuga noî zughémmo voî zugæ lô zêugan",
+      "Imperfetto": "mi zugâva - zugâvo ti ti zugâvi lê o/a zugâva noî zugâvimo voî zugâvi lô zugâvan",
+      "Futuro": "mi zughiö ti ti zughiæ lê o/a zughiâ noî zughiêmo voî zughiéi lô zughiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi zêughe che ti ti zêughi che lê o/a zêughe che noî zughémmo che voî zugæ che lô zêugan",
+      "Imperfetto": "che mi zughésse che ti ti zughésci che lê o/a zughésse che noî zughéscimo che voî zughésci che lô zughésan"
+    },
+    "condizionale": {
+      "Presente": "mi zughiéiva - zughiæ ti ti zughiêsci lê o/a zughiéiva - zughiæ noî zughiêscimo voî zughiêsci lô zughiéivan"
+    },
+    "imperativo": "..... zêuga ti ch'o/a zêughe lê zughémmo noî zugæ voî che zêugan lô",
+    "infinito": "zugâ",
+    "gerundio": "zugàndo",
+    "participio": "Presente: zugànte Passato: zugòu/â/æ ********** Verbo regolare. Vocale tematica: atona “u” francese corta, tonica “êu” francese lunga. 2.a Coniugazione Infinito in “éi” - Participio passato in “ûo” Taxéi (mi tâxo - taxûo) = tacere Dovéi = dovere Pài (paéi) = parere - sembrare (irregolare) Piâxéi = piacere"
+  },
+  "dovéi": {
+    "zen": "dovéi",
+    "it": [
+      "dovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi dêvo ti ti dêvi lê o/a dêve noî dêvimo - dovémmo voî dêvi - dovéi lô dêvan",
+      "Imperfetto": "mi dovéiva - dovéivo ti ti dovéivi lê o/a dovéiva noî dovéivimo voî dovéivi lô dovéivan",
+      "Futuro": "mi doviö ti ti doviæ lê o/a doviâ noî doviêmo voî doviéi lô doviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi dêve che ti ti dêvi che lê o/a dêve che noî dêvimo - dovémmo"
+    },
+    "condizionale": {
+      "Presente": "mi doviéiva - doviæ ti ti doviêsci lê o/a doviéiva - doviæ noî doviêscimo voî doviêsci lô doviéivan"
+    },
+    "imperativo": "..... dêvi ti ch'o/a dêve lê dêvimo - dovémmo noî dêvi - dovéi voî che dêvan lô",
+    "infinito": "dovéi",
+    "gerundio": "dovéndo",
+    "participio": "Presente: dovénte Passato: dovûo/a/i/e ********** Verbo regolare. Vocale tematica:"
+  },
+  "pài": {
+    "zen": "pài",
+    "it": [
+      "parere - sembrare",
+      "digerire",
+      "sembrare",
+      "parere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pâo - pàggio ti ti pâi - pàggi lê o/a pâ noî pàimo - pàgimo voî pài - pagéi - pàggi lô pàn",
+      "Imperfetto": "mi pàiva - pàivo - pàia ti ti pàivi lê o/a pàiva - pàia noî pàivimo voî pàivi lô pàivan - pàian",
+      "Futuro": "mi pariö ti ti pariæ lê o/a pariâ noî pariêmo voî pariéi lô pariàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pàgge che ti ti pàggi che lê o/a pàgge che noî pagémmo - pàgimo che voî pagéi - pagiæ che lô pàgian - pàgen",
+      "Imperfetto": "che mi pàise - pæse che ti ti pàisci - pæsci che lê o/a pàise - pæse che noî pàiscimo - pæscimo che voî pàisci - pæsci che lô pàisan - pæsan"
+    },
+    "condizionale": {
+      "Presente": "mi pariéiva - pariæ ti ti pariêsci lê o/a pariéiva - pariæ noî pariêscimo voî pariêsci lô pariéivan"
+    },
+    "imperativo": "..... pàggi ti ch'o/a pàgge lê pagémmo - pàgimo noî pagéi - pagiæ voî che pàgian - pàgen lô",
+    "infinito": "pài",
+    "gerundio": "pàindo",
+    "participio": "Presente: pàinte Passato: parsciûo/a/i/e ********** Verbo irregolare. Forma il futuro e il condizionale con l'aggiunta della “r”. È registrato anche il verbo irregolare: Paéi. Diffusa la forma me pài al posto di me pâ, per dire “mi sembra”."
+  },
+  "poéi": {
+    "zen": "poéi",
+    "it": [
+      "potere",
+      "potere ponderâ (mi póndero",
+      "ponderòu) i = riflettere pónn",
+      "e (mi pónn",
+      "pòsto) iii = porre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pòsso ti ti peu lê o/a peu noî poêmo - poémmo voî poéi lô pêuan",
+      "Imperfetto": "mi poéiva - poéivo ti ti poéivi lê o/a poéiva noî poéivimo voî poéivi lô poéivan",
+      "Futuro": "mi poriö ti ti poriæ lê o/a poriâ noî poriêmo voî poriéi lô poriàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pòsse che ti ti pòsci che lê o/a pòsse che noî poêmo - poémmo - pòscimo che voî poéi - pòsci che lô pòsan - pòsen",
+      "Imperfetto": "che mi poêse - poésse che ti ti poêsci - poésci che lê o/a poêse - poésse che noî poêscimo - poéscimo che voî poêsci - poésci che lô poêsan - poésan"
+    },
+    "condizionale": {
+      "Presente": "mi poriéiva - poriæ ti ti poriêsci lê o/a poriéiva - poriæ noî poriêscimo voî poriêsci lô poriéivan"
+    },
+    "imperativo": "..... pòsci ti ch'o/a pòsse lê poêmo - poémmo - pòscimo noî poéi - pòsci voî che pòsan - pòsen lô",
+    "infinito": "poéi",
+    "gerundio": "poéndo",
+    "participio": "Presente: poénte - poténte Passato: posciûo/a/i/e ********** Verbo irregolare. Si segnala che quando si forma il dittongo ascendente “oê” si scempia la consonante seguente. Forma il futuro e il condizionale con l'aggiunta della “r”."
+  },
+  "vài": {
+    "zen": "vài",
+    "it": [
+      "valere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi vâo ti ti vâi lê o/a vâ noî vàimo voî vài lô vàn",
+      "Imperfetto": "mi vàiva - vàivo - vàia ti ti vàivi lê o/a vàiva - vàia noî vàivimo voî vàivi lô vàivan",
+      "Futuro": "mi variö ti ti variæ lê o/a variâ noî variêmo voî variéi lô variàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vàgge che ti ti vàggi che lê o/a vàgge"
+    },
+    "condizionale": {
+      "Presente": "mi variéiva -variæ ti ti variêsci lê o/a variéiva - variæ noî variêscimo voî variêsci lô variéivan"
+    },
+    "imperativo": "..... vâggi ti ch'o/a vàgge lê vagémmo vàgimo noî vagéi - vagiæ voî che vàgian - vàgen lô",
+    "infinito": "vài",
+    "gerundio": "vàindo",
+    "participio": "Presente: vàinte Passato: varsciûo/i/a/e ********** Verbo irregolare"
+  },
+  "véi": {
+    "zen": "véi",
+    "it": [
+      "vedere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi véggo ti ti véi lê o/a vê noî viêmo - viémmo voî viéi lô vén",
+      "Imperfetto": "mi viéiva - viéivo ti ti viéivi lê o/a viéiva noî viéivimo voî viéivi lô viéivan",
+      "Futuro": "mi viö ti ti viæ lê o/a viâ noî viêmo voî viéi lô viàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi végghe che ti ti végghi che lê o/a végghe che noî viêmo - viémmo che voî viéi che lô vén",
+      "Imperfetto": "che mi vìsse che ti ti vìsci che lê o/a vìsse che noî vìscimo che voî vìsci che lô vìsan"
+    },
+    "condizionale": {
+      "Presente": "mi viéiva - viæ ti ti viêsci lê o/a viéiva - viæ noî viêscimo voî viêsci lô viéivan"
+    },
+    "imperativo": "..... végghi ti ch'o/a végghe lê viêmo - viémmo noî viéi voî che vén lô",
+    "infinito": "véi",
+    "gerundio": "viéndo",
+    "participio": "Presente: viénte Passato: vìsto/a/i/e ********** Verbo irregolare. Si segnala che quando si forma il dittongo ascendente “iê” si scempia la consonante seguente. Forma arcaica del verbo védde ancora utilizza- ta in alcune zone della Liguria."
+  },
+  "adûe": {
+    "zen": "adûe",
+    "it": [
+      "addurre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi adûo ti t'adûi lê o/a l'adûa noî aduêmo - aduémmo voî aduæ lô adûan",
+      "Imperfetto": "mi aduâva ti t'aduâvi lê o/a l'aduâva noî aduâvimo voî aduâvi lô aduâvan",
+      "Futuro": "mi aduiö ti t'aduiæ lê o/a l'aduiâ noî aduiêmo voî aduiéi lô aduiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi adûe che ti t'adûi che lê o/a l'adûe che noî aduêmo - aduémmo che voî aduæ che lô adûan",
+      "Imperfetto": "che mi aduêse - aduésse che ti t'aduêsci - aduésci che lê o/a l'aduêse - aduésse che noî aduêscimo - aduéscimo che voî aduêsci - aduésci che lô aduêsan - aduésan"
+    },
+    "condizionale": {
+      "Presente": "mi aduiéiva - aduiæ ti t'aduiêsci lê o/a l'aduiéiva - aduiæ noî aduiêscimo voî aduiêsci lô aduiéivan"
+    },
+    "imperativo": "..... adûi ti ch'o/al'adûe lê aduêmo - aduémmo noî aduæ voî ch'adûan lô",
+    "infinito": "adûe",
+    "gerundio": "aduéndo",
+    "participio": "Presente: aduénte Passato: adûto/i/a/e ********** Verbo quasi-regolare e semiregolare a causa della formazione del dittongo ascendente “uê”. Vocale tematica: atona “u” francese corta, tonica “û” francese lunga. In tutta la coniugazione, dopo la “u”, può essere inserita la “x” (mi adûo - mi adûxo)."
+  },
+  "ascónde": {
+    "zen": "ascónde",
+    "it": [
+      "nascondere",
+      "celare",
+      "nascondere ascóndise (mi m'ascóndo",
+      "ascordòu) i = dimenticare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ascóndo ti t'ascóndi lê o/a l'ascónde noî ascondémmo voî ascondéi lô ascóndan",
+      "Imperfetto": "mi ascondéiva - ascondéivo ti t'ascondéivi lê o/a l'ascondéiva noî ascondéivimo voî ascondéivi lô ascondéivan",
+      "Futuro": "mi ascondiö ti t'ascondiæ lê o/a l'ascondiâ noî ascondiêmo voî ascondiéi lô ascondiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi ascónde che ti t'ascóndi che lê o/a l'ascónde che noî ascondémmo che voî ascondéi che lô ascóndan",
+      "Imperfetto": "che mi ascondésse che ti t'ascondésci che lê o/a l'ascondésse che noî ascondéscimo che voî ascondésci che lô ascondésan"
+    },
+    "condizionale": {
+      "Presente": "mi ascondiéiva - ascondiæ ti t'ascondiêsci lê o/a l'ascondiéiva- ascondiæ noî ascondiêscimo voî ascondiêsci lô ascondiéivan"
+    },
+    "imperativo": "..... ascóndi ti ch'o/a l'ascónde lê ascondémmo noî ascondéi voî ch'ascóndan lô",
+    "infinito": "ascónde",
+    "gerundio": "ascondéndo",
+    "participio": "Presente: ascondénte Passato: ascôzo ********** Verbo quasi-regolare. Vocale tematica “u” italiana, scritta ‘o', sempre corta."
+  },
+  "bàtte": {
+    "zen": "bàtte",
+    "it": [
+      "battere",
+      "palpitare",
+      "picchiare",
+      "percuotere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi bàtto ti ti bàtti lê o/a bàtte noî batémmo voî batéi lô bàtan",
+      "Imperfetto": "mi batéiva - batéivo ti ti batéivi lê o/a batéiva noî batéivimo voî batéivi lô batéivan",
+      "Futuro": "mi batiö ti ti batiæ lê o/a batiâ noî batiêmo voî batiéi lô batiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi bàtte che ti ti bàtti che lê o/a bàtte che noî batémmo"
+    },
+    "condizionale": {
+      "Presente": "mi batiéiva - batiæ ti ti batiêsci lê o/a batiéiva - batiæ noî batiêscimo voî batiêsci lô batiéivan"
+    },
+    "imperativo": "..... bàtti ti ch'o/a bàtte lê batémmo noî batéi voî che bàtan lô",
+    "infinito": "bàtte",
+    "gerundio": "baténdo",
+    "participio": "Presente: baténte Passato: batûo/a/i/e ********** Verbo regolare."
+  },
+  "béive - béie": {
+    "zen": "béive - béie",
+    "it": [
+      "bere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi béivo - béio ti ti béivi - béii lê o/a béive - béie noî bevémmo voî bevéi lô béivan - béian",
+      "Imperfetto": "mi bevéiva - bevéivo ti ti bevéivi lê o/a bevéiva noî bevéivimo voî bevéivi lô bevéivan",
+      "Futuro": "mi beviö ti ti beviæ lê o/a beviâ noî beviêmo voî beviéi lô beviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi béive - béie che ti ti béivi – béii - béi che lê o/a béive - béie che noî bevémmo - béivimo che voî bevéi che lô béivan - béiven - béian - béien",
+      "Imperfetto": "che mi bevésse che ti ti bevésci che lê o/a bevésse che noî bevéscimo che voî bevésci che lô bevésan"
+    },
+    "condizionale": {
+      "Presente": "mi beviéiva - beviæ ti ti beviêsci lê o/a beviéiva - beviæ noî beviêscimo voî beviêsci lô beviéivan"
+    },
+    "imperativo": "..... béivi - béii - béi ti ch'o/a béive - béie lê bevémmo noî bevéi voî che béivan - béiven - béian - béien lô",
+    "infinito": "béive - béie",
+    "gerundio": "bevéndo",
+    "participio": "Presente: bevénte Passato: bevûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “e” chiusa corta, tonica dittongo “éi”. È registrato anche il verbo irregolare: Béie (mi béivo, béuio)."
+  },
+  "càzze": {
+    "zen": "càzze",
+    "it": [
+      "cadere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi càzzo ti ti càzzi lê o/a càzze noî cazémmo voî cazéi lô càzan",
+      "Imperfetto": "mi cazéiva - cazéivo ti ti cazéivi lê o/a cazéiva noî cazéivimo voî cazéivi lô cazéivan",
+      "Futuro": "mi caziö ti ti caziæ lê o/a caziâ noî caziêmo voî caziéi lô caziàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi càzze che ti ti càzzi che lê o/a càzze"
+    },
+    "condizionale": {
+      "Presente": "mi caziéiva - caziæ ti ti caziêsci lê o/a caziéiva - caziæ noî caziêscimo voî caziêsci lô caziéivan"
+    },
+    "imperativo": "..... càzzi ti ch'o/a càzze lê cazémmo noî cazéi voî che càzan lô",
+    "infinito": "càzze",
+    "gerundio": "cazéndo",
+    "participio": "Presente: cazénte Passato: chéito/a/i/e ********** Verbo quasi-regolare."
+  },
+  "çèrne": {
+    "zen": "çèrne",
+    "it": [
+      "scegliere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi çèrno ti ti çèrni lê o/a çèrne noî çernémmo voî çernéi lô çèrnan",
+      "Imperfetto": "mi çernéiva - çernéivo ti ti çernéivi lê o/a çernéiva noî çernéivimo voî çernéivi lô çernéivan",
+      "Futuro": "mi çerniö ti ti çerniæ lê o/a çerniâ noî çerniêmo voî çerniéi lô çerniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi çèrne che ti ti çèrni che lê o/a çèrne che noî çernémmo che voî çernéi che lô çèrnan",
+      "Imperfetto": "che mi çernésse che ti ti çernésci che lê o/a çernésse che noî çernéscimo che voî çernèsci che lô çernesàn"
+    },
+    "condizionale": {
+      "Presente": "mi çerniéiva - çerniæ ti ti çerniêsci lê o/a çerniéiva - çerniæ noî çerniêscimo voî çerniêsci lô çerniéivan"
+    },
+    "imperativo": "..... çèrni ti ch'o/a çèrne lê çernémmo noî çernéi voî che çèrnan lô",
+    "infinito": "çèrne",
+    "gerundio": "çernéndo",
+    "participio": "Presente: çernénte Passato: çernûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “e” chiusa corta, tonica “è” aperta corta."
+  },
+  "céuve": {
+    "zen": "céuve",
+    "it": [
+      "piovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ti ti céuve noî voî lô",
+      "Imperfetto": "mi ti ti ciuvéiva noî voî lô",
+      "Futuro": "mi ti ti ciuviâ"
+    },
+    "congiuntivo": {},
+    "condizionale": {
+      "Presente": "mi ti ti ciuviéiva - ciuviæ noî voî lô"
+    },
+    "imperativo": "..... ti che céuve noî voî che lô",
+    "infinito": "céuve",
+    "gerundio": "",
+    "participio": ""
+  },
+  "chéuxe": {
+    "zen": "chéuxe",
+    "it": [
+      "cuocere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi chêuxo ti ti chêuxi lê o/a chêuxe noî cheuxémmo voî cheuxéi lô chêuxan",
+      "Imperfetto": "mi cheuxéiva - cheuxéivo ti ti cheuxéivi lê o/a cheuxéiva noî cheuxéivimo voî cheuxéivi lô cheuxéivan",
+      "Futuro": "mi cheuxiö ti ti cheuxiæ lê o/a cheuxiâ noî cheuxiêmo voî cheuxiéi lô cheuxiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi chéuxe che ti ti chéuxi che lê o/a chéuxe che noî cheuxémmo che voî cheuxéi che lô chéuxan",
+      "Imperfetto": "che mi cheuxésse che ti ti cheuxésci che lê o/a cheuxésse che noî cheuxéscimo che voî cheuxésci che lô cheuxésan"
+    },
+    "condizionale": {
+      "Presente": "mi cheuxiéiva - cheuxiæ ti ti cheuxiêsci lê o/a cheuxiéiva - cheuxiæ noî cheuxiêscimo voî cheuxiêsci lô cheuxiéivan"
+    },
+    "imperativo": "..... chêuxi ti ch'o/a chêuxe lê cheuxémmo noî cheuxéi voî che chêuxan lô",
+    "infinito": "chéuxe",
+    "gerundio": "cheuxéndo",
+    "participio": "Presente: cheuxénte Passato: chéutto ********** Verbo quasi-regolare. Vocale tematica: atona “eu” francese corta, tonica “êu” francese lunga. È registrata anche la coniugazione in cui la vocale tematica atona è la “u” francese corta invece della “eu”."
+  },
+  "comêuve": {
+    "zen": "comêuve",
+    "it": [
+      "commuovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi comêuvo ti ti comêuvi lê o/a comêuve noî comovémmo voî comovéi lô comêuvan",
+      "Imperfetto": "mi comovéiva - comovéivo ti ti comovéivi lê o/a comovéiva noî comovéivimo voî comovéivi lô comovéivan",
+      "Futuro": "mi comoviö ti ti comoviæ lê o/a comoviâ noî comoviêmo voî comoviéi lô comoviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi comêuve che ti ti comêuvi che lê o/a comêuve che noî comovémmo che voî comovéi che lô comêuvan",
+      "Imperfetto": "che mi comovésse che ti ti comovésci che lê o/a comovésse che noî comovéscimo che voî comovésci che lô comovésan"
+    },
+    "condizionale": {
+      "Presente": "mi comoviéiva - comoviæ ti ti comoviêsci lê o/a comoviéiva - comoviæ noî comoviêscimo voî comoviêsci lô comoviéivan"
+    },
+    "imperativo": "..... comêuvi ti ch'o/a comêuve lê comovémmo noî comovéi voî che comêuvan lô",
+    "infinito": "comêuve",
+    "gerundio": "comovéndo",
+    "participio": "Presente: comovénte Passato: comòsso ********** Verbo quasi-regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga."
+  },
+  "conpónn-e": {
+    "zen": "conpónn-e",
+    "it": [
+      "comporre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi conpónn-o ti ti conpónn-i lê o/a conpónn-e noî conponémmo voî conponéi lô conpónn-an",
+      "Imperfetto": "mi conponéiva - conponéivo ti ti conponéivi lê o/a conponéiva noî conponéivimo voî conponéivi lô conponéivan",
+      "Futuro": "mi conponiö ti ti conponiæ lê o/a conponiâ noî conponiêmo voî conponiéi lô conponiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi conpónn-e che ti ti conpónn-i che lê o/a conpónn-e che noî conponémmo che voî conponéi che lô conpónn-an",
+      "Imperfetto": "che mi conponésse che ti ti conponésci che lê o/a conponésse che noî conponéscimo che voî conponésci che lô conponésan"
+    },
+    "condizionale": {
+      "Presente": "mi conponiéiva - conponiæ ti ti conponiêsci lê o/a conponiéiva - conponiæ noî conponiêscimo voî conponiêsci lô conponiéivan"
+    },
+    "imperativo": "..... conpónn-i ti ch'o/a conpónn-e lê conponémmo noî conponéi voî che conpónn-an lô",
+    "infinito": "conpónn-e",
+    "gerundio": "conponéndo",
+    "participio": "Presente: conponénte Passato: conpòsto/a/i/e ********** Verbo quasi-regolare. Vocale tematica “u” italiana, scritta ‘o', sempre corta. Alternanza fra il gruppo “nn-” e la consonànte “n” secondo questo schema: vocale tematica: atona: consonante “n”, tonica: gruppo “nn-”."
+  },
+  "destrûe": {
+    "zen": "destrûe",
+    "it": [
+      "distruggere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi destrûo ti ti destrûi lê o/a destrûe noî destruêmo - destruémmo voî destruéi lô destrûan",
+      "Imperfetto": "mi destruéiva - destruéivo ti ti destruéivi lê o/a destruéiva noî destruéivimo voî destruéivi lô destruéivan",
+      "Futuro": "mi destruiö ti ti destruiæ lê o/a destruiâ noî destruiêmo voî destruiéi lô destruiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi destrûe che ti ti destrûi che lê o/a destrûe che noî destruêmo - destruémmo che voî destruéi che lô destrûan",
+      "Imperfetto": "che mi destruêse - destruésse che ti ti destruêsci - destruésci che lê o/a destruêse - destruésse che noî destruêscimo - destruéscimo che voî destruêsci - destruésci che lô destruêsan - destruésan"
+    },
+    "condizionale": {
+      "Presente": "mi destruiéiva - destruiæ ti ti destruiêsci lê o/a destruiéiva - destruiæ noî destruiêscimo voî destruiêsci lô destruiéivan"
+    },
+    "imperativo": "..... destrûi ti ch'o/a destrûe lê destruêmo - destruémmo noî destruéi voî che destrûan lô",
+    "infinito": "destrûe",
+    "gerundio": "destruéndo",
+    "participio": "Presente: destruénte Passato: destrûto/a/i/e ********** Verbo quasi-regolare e semiregolare a causa della formazione del dittongo ascendente “uê”. Vocale tematica: atona “u” francese corta, tonica “û francese lunga."
+  },
+  "estrâe": {
+    "zen": "estrâe",
+    "it": [
+      "estrarre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi estràggo - estrâo ti t'estræ lê o/a l'estrâ noî estrémmo voî estræ lô estràn",
+      "Imperfetto": "mi estrâva - estrâvo ti t'estrâvi lê o/a l'estrâva noî estrâvimo voî estrâvi lô estrâvan",
+      "Futuro": "mi estraiö ti t'estraiæ lê o/a l'estraiâ noî estraiêmo voî estraiéi lô estraiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi estràgghe che ti t'estràgghi che lê o/a l'estràgghe che noî estrémmo che voî estræ che lô estràgan - estràghen",
+      "Imperfetto": "che mi estrésse che ti t'estrésci che lê o/a l'estrésse che noî estréscimo che voî estrésci che lô estrésan"
+    },
+    "condizionale": {
+      "Presente": "mi estraiéiva - estraiæ - estràiva - estræ ti t'estraiêsci - estræsci lê o/a l'estraiéiva - estraiæ - estràiva - estræ noî estraiêscimo - estræscimo voî estraiêsci - estræsci lô estraiéivan - estràivan"
+    },
+    "imperativo": "..... estrànni ti ch'o/a l'estràgghe lê estrémmo - estràgimo noî estræ voî che estràgan - estràghen lô",
+    "infinito": "estrâe",
+    "gerundio": "estràndo",
+    "participio": "Presente: estrànte Passato: estræto/a/i/e ********** Verbo irregolare. Si segnala la forma estrànni della seconda per- sona singolare dell'imperativo."
+  },
+  "lêze": {
+    "zen": "lêze",
+    "it": [
+      "leggere",
+      "leggere liberâ (mi lìbero",
+      "ligòu) i = legare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi lêzo ti ti lêzi lê o/a lêze noî lezémmo voî lezéi lô lêzan",
+      "Imperfetto": "mi lezéiva - lezéivo ti ti lezéivi lê o/a lezéiva noî lezéivimo voî lezéivi lô lezéivan",
+      "Futuro": "mi leziö ti ti leziæ lê o/a leziâ noî leziêmo voî leziéi lô leziàn"
+    },
+    "congiuntivo": {},
+    "condizionale": {
+      "Presente": "mi leziéiva - leziæ ti ti leziêsci lê o/a leziéiva - leziæ noî leziêscimo voî leziêsci lô leziéivan"
+    },
+    "imperativo": "..... lêzi ti ch'o/a lêze lê lezémmo noî lezéi voî che lêzan lô",
+    "infinito": "lêze",
+    "gerundio": "lezéndo",
+    "participio": "Presente: lezénte"
+  },
+  "mêuve": {
+    "zen": "mêuve",
+    "it": [
+      "muovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi mêuvo ti ti mêuvi lê o/a mêuve noî movémmo voî movéi lô mêuvan",
+      "Imperfetto": "mi movéiva - muvéivo ti ti movéivi lê o/a movéiva noî movéivimo voî movéivi lô movéivan",
+      "Futuro": "mi moviö ti ti moviæ lê o/a moviâ noî moviêmo voî moviéi lô moviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi mêuve che ti ti mêuvi che lê o/a mêuve che noî movémmo che voî movéi che lô mêuvan",
+      "Imperfetto": "che mi movésse che ti ti movésci che lê o/a movésse che noî movéscimo che voî movèsci che lô movesàn"
+    },
+    "condizionale": {
+      "Presente": "mi moviéiva - moviæ ti ti moviêsci lê o/a moviéiva - moviæ noî moviêscimo voî moviêsci lô moviéivan"
+    },
+    "imperativo": "..... mêuvi ti ch'o/a mêuve lê movémmo noî movéi voî che mêuvan lô",
+    "infinito": "mêuve",
+    "gerundio": "movéndo",
+    "participio": "Presente: movénte Passato: mòsso/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga. È registrato anche il verbo regolare: Mesciâ (mi méscio, mèsciòu) di identico significato."
+  },
+  "pónn-e": {
+    "zen": "pónn-e",
+    "it": [
+      "porre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pónn-o ti ti pónn-i lê o/a pónn-e noî ponémmo voî ponéi lô pónn-an",
+      "Imperfetto": "mi ponéiva - ponéivo ti ti ponéivi lê o/a ponéiva noî ponéivimo voî ponéivi lô ponéivan",
+      "Futuro": "mi poniö ti ti poniæ lê o/a poniâ noî poniêmo voî poniéi lô poniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pónn-e che ti ti pónn-i che lê o/a pónn-e che noî ponémmo"
+    },
+    "condizionale": {
+      "Presente": "mi poniéiva - poniæ ti ti poniêsci lê o/a poniéiva - poniæ noî poniêscimo voî poniêsci lô poniéivan"
+    },
+    "imperativo": "..... pónn-i ti ch'o/a pónn-e lê ponémmo noî ponéi voî che ponn-an lô",
+    "infinito": "pónn-e",
+    "gerundio": "ponéndo",
+    "participio": "Presente: ponénte Passato: pòsto/a/i/e ********** Verbo quasi-regolare."
+  },
+  "pòrze": {
+    "zen": "pòrze",
+    "it": [
+      "porgere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi pòrzo ti ti pòrzi lê o/a pòrze noî porzémmo voî porzéi lô pòrzan",
+      "Imperfetto": "mi porzéiva - porzéivo ti ti porzéivi lê o/a porzéiva noî porzéivimo voî porzéivi lô porzéivan",
+      "Futuro": "mi porziö ti ti porziæ lê o/a porziâ noî porziêmo voî porziéi lô porziàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi pòrze che ti ti pòrzi che lê o/a pòrze che noî porzémmo che voî porzéi che lô pòrzan",
+      "Imperfetto": "che mi porzésse che ti ti porzésci che lê o/a porzésse che noî porzéscimo che voî porzésci che lô porzésan"
+    },
+    "condizionale": {
+      "Presente": "mi porziéiva - porziæ ti ti porziêsci lê o/a porziéiva - porziæ noî porziêscimo voî porziêsci lô porziéivan"
+    },
+    "imperativo": "..... pòrzi ti ch'o/a pòrze lê porzémmo noî porzéi voî che pòrzan lô",
+    "infinito": "pòrze",
+    "gerundio": "porzéndo",
+    "participio": "Presente: porzénte Passato: porzûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta."
+  },
+  "promêuve": {
+    "zen": "promêuve",
+    "it": [
+      "promuovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi promêuvo ti ti promêuvi lê o/a promêuve noî promovémmo voî promovéi lô promêuvan",
+      "Imperfetto": "mi promovéiva - promovéivo ti ti promovéivi lê o/a promovéiva noî promovéivimo voî promovéivi lô promovéivan",
+      "Futuro": "mi promoviö ti ti promoviæ lê o/a promoviâ noî promoviêmo voî promoviéi lô promoviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi promêuve che ti ti promêuvi che lê o/a promêuve che noî promovémmo che voî promovéi che lô promêuvan",
+      "Imperfetto": "che mi promovésse che ti ti promovésci che lê o/a promovésse che noî promivéscimo che voî promovésci che lô promovésan"
+    },
+    "condizionale": {
+      "Presente": "mi promoviéva - promoviæ ti ti promoviêsci lê o/a promoviéiva - promoviæ noî promoviêscimo voî promoviêsci lô promoviéivan"
+    },
+    "imperativo": "..... promêuvi ti ch'o/a promêuve lê promovémmo noî promovéi voî che promêuvan lô",
+    "infinito": "promêuve",
+    "gerundio": "promovéndo",
+    "participio": "Presente: promovénte Passato: promòsso/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga."
+  },
+  "rêze": {
+    "zen": "rêze",
+    "it": [
+      "reggere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rêzo ti ti rêzi lê o/a rêze noî rezémmo voî rezéi lô rêzan",
+      "Imperfetto": "mi rezéiva - rezéivo ti ti rezéivi lê o/a rezéiva noî rezéivimo voî rezéivi lô rezéivan",
+      "Futuro": "mi reziö ti ti reziæ lê o/a reziâ noî reziêmo voî reziéi lô reziàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rêze che ti ti rêzi che lê o/a rêze che noî rezémmo che voî rezéi che lô rêzan",
+      "Imperfetto": "che mi rezésse che ti ti rezésci che lê o/a rezésse che noî rezéscimo che voî rezésci che lô rezésan"
+    },
+    "condizionale": {
+      "Presente": "mi reziéiva - reziæ ti ti reziêsci lê o/a reziéiva - reziæ noî reziêscimo voî reziêsci lô reziéivan"
+    },
+    "imperativo": "..... rêzi ti ch'o/a rêze lê rezémmo noî rezéi voî che rêzan lô",
+    "infinito": "rêze",
+    "gerundio": "rezéndo",
+    "participio": "Presente: rezénte Passato: rezûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “e” chiusa corta, tonica “ê” chiusa lunga. È registrato anche il verbo regolare: Arêze (mi arêzo, arezûo)."
+  },
+  "rispónde": {
+    "zen": "rispónde",
+    "it": [
+      "rispondere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rispóndo ti ti rispóndi lê o/a rispónde noî rispondémmo voî rispondéi lô rispóndan",
+      "Imperfetto": "mi rispondéiva - rispondéivo ti ti rispondéivi lê o/a rispondéiva noî rispondéivimo voî rispondéivi lô rispondéivan",
+      "Futuro": "mi rispondiö ti ti rispondiæ lê o/a rispondiâ noî rispondiêmo voî rispondiéi lô rispondiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rispónde che ti ti rispóndi che lê o/a rispónde che noî rispondémmo che voî rispondéi che lô rispóndan",
+      "Imperfetto": "che mi rispondésse che ti ti rispondésci che lê o/a rispondésse che noî rispondéscimo che voî rispondésci che lô rispondésan"
+    },
+    "condizionale": {
+      "Presente": "mi rispondiéiva - rispondiæ ti ti rispondiêsci lê o/a rispondiéiva - rispondiæ noî rispondiêscimo voî rispóndiêsci lô rispondiéivan"
+    },
+    "imperativo": "..... rispóndi ti ch'o/a rispónde lê rispondémmo noî rispondéi voî che rispóndan lô",
+    "infinito": "rispónde",
+    "gerundio": "rispondéndo",
+    "participio": "Presente: rispondénte Passato: rispòsto/a/i/e ********** Verbo quasi-regolare. Vocale tematica “u” italiana, scritta ‘o', sempre corta."
+  },
+  "rîe": {
+    "zen": "rîe",
+    "it": [
+      "ridere",
+      "ridacchiare riepilogâ (mi riepìlogo",
+      "riêscîo) iv = riuscire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rîo ti ti rîi lê o/a rîe noî riêmo - riémmo voî riéi lô rîan",
+      "Imperfetto": "mi riéiva - riéivo ti ti riéivi lê o/a riéiva noî riévimo voî riéivi lô riéivan",
+      "Futuro": "mi riö ti ti riæ lê o/a riâ noî riêmo voî riéi lô riàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rîe che ti ti rîi"
+    },
+    "condizionale": {
+      "Presente": "mi riéiva - riæ ti ti riêsci lê o/a riéiva - riæ noî riêscimo voî riêsci lô riéivan"
+    },
+    "imperativo": "..... rîi ti ch'o/a rîe lê riêmo - riémmo noî riéi voî che rîan lô",
+    "infinito": "rîe",
+    "gerundio": "riéndo",
+    "participio": "Presente: riénte Passato: rîzo **********"
+  },
+  "rödî": {
+    "zen": "rödî",
+    "it": [
+      "rodere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rödo ti ti rödi lê o/a röde noî rödémmo voî rödéi lô rödan",
+      "Imperfetto": "mi rödéiva - rödéivo ti ti rödéivi lê o/a rödéiva noî rödéivimo voî rödéivi lô rödéivan",
+      "Futuro": "mi rödiö ti ti rödiæ lê o/a rödiâ noî rödiêmo voî rödiéi lô rödiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi röde che ti ti rödi che lê o/a röde che noî rödémmo che voî rödéi che lô rödan",
+      "Imperfetto": "che mi rödésse che ti ti rödésci che lê o/a rödésse che noî rödéscimo che voî rödésci che lô rödésan"
+    },
+    "condizionale": {
+      "Presente": "mi rödiéiva - rödiæ ti ti rödiêsci lê o/a rödiéiva - rödiæ noî rödiêscimo voî rödiêsci lô rödiéivan"
+    },
+    "imperativo": "..... rödi ti ch'o/a röde lê rödémmo noî rödéi voî che rödan lô",
+    "infinito": "rödî",
+    "gerundio": "rödéndo",
+    "participio": "Presente: rödénte Passato: rözo/a/i/e ********** Verbo quasi-regolare. Vocale tematica “ö” italiana sempre lunga."
+  },
+  "scrîve": {
+    "zen": "scrîve",
+    "it": [
+      "scrivere",
+      "vergare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi scrîvo ti ti scrîvi lê o/a scrîve noî scrivémmo voî scrivéi lô scrîvan",
+      "Imperfetto": "mi scrivéiva - scrivéivo ti ti scrivéivi lê o/a scrivéiva noî scrivéivimo voî scrivéivi lô scrivéivan",
+      "Futuro": "mi scriviö ti ti scriviæ lê o/a scriviâ noî scriviêmo voî scriviéi lô scriviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi scrîve che ti ti scrîvi che lê o/a scrîve che noî scrivémmo che voî scrivéi che lô scrîvan",
+      "Imperfetto": "che mi scrivésse che ti ti scrivésci che lê o/a scrivésse che noî scrivéscimo che voî scrivésci che lô scrivésan"
+    },
+    "condizionale": {
+      "Presente": "mi scriviéiva - scriviæ ti ti scriviêsci lê o/a scriviéiva - scriviæ noî scriviêscimo voî scriviêsci lô scriviéivan"
+    },
+    "imperativo": "..... scrîvi ti ch'o/a scrîve lê scrivémmo noî scrivéi voî che scrîvan lô",
+    "infinito": "scrîve",
+    "gerundio": "scrivéndo",
+    "participio": "Presente: scrivénte Passato: scrîto/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “i” corta, tonica “î” lunga."
+  },
+  "spòrze": {
+    "zen": "spòrze",
+    "it": [
+      "sporgere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi spòrzo ti ti spòrzi lê o/a spòrze noî sporzémmo voî sporzéi lô spòrzan",
+      "Imperfetto": "mi sporzéiva - sporzéivo ti ti sporzéivi lê o/a sporzéiva noî sporzéivimo voî sporzéivi lô sporzéivan",
+      "Futuro": "mi sporziö ti ti sporziæ lê o/a sporziâ noî sporziêmo voî sporziéi lô sporziàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi spòrze che ti ti spòrzi che lê o/a spòrze che noî sporzémmo che voî sporzéi che lô spòrzan",
+      "Imperfetto": "che mi sporzésse che ti ti sporzésci che lê o/a sporzésse che noî sporzéscimo che voî sporzésci che lô sporzésan"
+    },
+    "condizionale": {
+      "Presente": "mi sporziéiva - sporziæ ti ti sporziêsci lê o/a sporziéiva - sporziæ noî sporziêscimo voî sporziêsci lô sporziéivan"
+    },
+    "imperativo": "..... spòrzi ti ch'o/a spòrze lê sporzémmo noî sporzéi voî che spòrzan lô",
+    "infinito": "spòrze",
+    "gerundio": "sporzéndo",
+    "participio": "Presente: sporzénte Passato: sporzûo/a/i/e ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta."
+  },
+  "ténze": {
+    "zen": "ténze",
+    "it": [
+      "tingere",
+      "tingere terminâ (mi tèrmino",
+      "tesciûo) iii = tessere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ténzo ti ti ténzi lê o/a ténze noî tenzémmo voî tenzéi lô ténzan",
+      "Imperfetto": "mi tenzéiva - tenzéivo ti ti tenzéivi lê o/a tenzéiva noî tenzéivimo voî tenzéivi lô tenzéivan",
+      "Futuro": "mi tenziö ti ti tenziæ lê o/a tenziâ noî tenziêmo voî tenziéi lô tenziàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi ténze che ti ti ténzi che lê o/a ténze"
+    },
+    "condizionale": {
+      "Presente": "mi tenziéiva - tenziæ ti ti tenziêsci lê o/a tenziéiva - tenziæ noî tenziêscimo voî tenziêsci lô tenziéivan"
+    },
+    "imperativo": "..... ténzi ti ch'o/a ténze lê tenzémmo noî tenzéi voî che ténzan lô",
+    "infinito": "ténze",
+    "gerundio": "tenzéndo",
+    "participio": "Presente: tenzénte Passato: ténto/a/i/e ********** Verbo quasi-regolare."
+  },
+  "tradûe": {
+    "zen": "tradûe",
+    "it": [
+      "tradurre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi tradûo ti ti tradûi lê o/a tradûe noî traduêmo - traduémmo voî traduéi lô tradûan",
+      "Imperfetto": "mi traduéiva - traduéivo ti ti traduéivi lê o/a traduéiva noî traduéivimo voî traduéivi lô traduéivan",
+      "Futuro": "mi traduiö ti ti traduiæ lê o/a traduiâ noî traduiêmo voî traduiéi lô traduiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi tradûe che ti ti tradûi che lê o/a tradûe che noî traduêmo - traduémmo che voî traduéi che lô tradûan",
+      "Imperfetto": "che mi traduêse - traduésse che ti ti traduêsci - traduésci che lê o/a traduêse - traduésse che noî traduêscimo - traduéscimo che voî traduêsci - traduésci che lô traduêsan - traduésan"
+    },
+    "condizionale": {
+      "Presente": "mi traduiéiva - traduiæ ti ti traduiêsci lê o/a traduiéiva - traduiæ noî traduiêscimo voî traduiêsci lô traduiéivan"
+    },
+    "imperativo": "..... tradûi ti ch'o/a tradûe lê traduêmo - traduémmo noî traduéi voî che tradûan lô",
+    "infinito": "tradûe",
+    "gerundio": "traduéndo",
+    "participio": "Presente: traduénte Passato: tradûto/a/i/e ********** Verbo quasi-regolare e semiregolare a causa della formazione del dittongo ascendente “uê”. Vocale tematica: atona “u” francese corta, tonica “û” francese lunga. In tutta la coniugazione, dopo la “u”, può esse- re inserita la “x” (mi tradûo - mi tradûxo). Infine, può essere coniugato come se fosse del- la 4.a coniugazione (noî traduêmo - noî traduîmo)."
+  },
+  "védde": {
+    "zen": "védde",
+    "it": [
+      "vedere",
+      "scorgere"
+    ],
+    "modello": true,
+    "indicativo": {
+      "Presente": "mi véddo ti ti véddi lê o/a védde noî vedémmo voî vedéi lô védan",
+      "Imperfetto": "mi vedéiva  vedéivo ti ti vedéivi lê o/a vedéiva noî vedéivimo voî vedéivi lô vedéivan",
+      "Futuro": "mi vediö ti ti vediæ lê o/a vediâ noî vediêmo voî vediéi lô vediàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi védde che ti ti véddi che lê o/a védde"
+    },
+    "condizionale": {
+      "Presente": "mi vediéiva  vediæ ti ti vediêsci lê o/a vediéiva  vediæ noî vediêscimo voî vediêsci lô vediéivan"
+    },
+    "imperativo": "..... véddi ti ch'o/a védde lê vedémmo noî vedéi voî che védan lô",
+    "infinito": "védde",
+    "gerundio": "vedéndo",
+    "participio": "Presente: vedénte Passato: vìsto/a/i/e ********** Verbo quasiregolare."
+  },
+  "vîve": {
+    "zen": "vîve",
+    "it": [
+      "vivere",
+      "vivere vixitâ (mi vìxito"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi vîvo ti ti vîvi lê o/a vîve noî vivémmo voî vivéi lô vîvan",
+      "Imperfetto": "mi vivéiva - vivéivo ti ti vivéivi lê o/a vivéiva noî vivéivimo voî vivéivi lô vivéivan",
+      "Futuro": "mi viviö ti ti viviæ lê o/a viviâ noî viviêmo voî viviéi lô viviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vîve che ti ti vîvi che lê o/a vîve che noî vivémmo che voî vivéi che lô vîvan",
+      "Imperfetto": "che mi vivésse che ti ti vivésci che lê o/a vivésse che noî vivéscimo che voî vivésci che lô vivésan"
+    },
+    "condizionale": {
+      "Presente": "mi viviéiva - viviæ ti ti viviêsci lê o/a viviéiva - viviæ noî viviêscimo voî viviêsci lô viviéivan"
+    },
+    "imperativo": "..... vîvi ti ch'o/a vîve lê vivémmo noî vivéi voî che vîvan lô",
+    "infinito": "vîve",
+    "gerundio": "vivéndo",
+    "participio": "Presente: vivénte Passato: visciûo/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “i” corta, tonica “î” lunga. 4.a Coniugazione Infinito in “î” - Participio passato in “îo”"
+  },
+  "agî": {
+    "zen": "agî",
+    "it": [
+      "agire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi agìscio ti t'agìsci lê o/a l'agìsce noî agìmmo voî agî lô agìscian",
+      "Imperfetto": "mi agîva - agîvo ti t'agîvi lê o/a l'agîva noî agîvimo voî agîvi lô agîvan",
+      "Futuro": "mi agjö ti t'agjæ lê o/a l'agjâ noî agjêmo voî agjéi lô agjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi agìsce che ti t'agìsci che lê o/a l'agìsce"
+    },
+    "condizionale": {
+      "Presente": "mi agjéiva - agjæ ti t'agjêsci lê o/a l'agjéiva - agjæ noî agjêscimo voî agjêsci lô agjéivan"
+    },
+    "imperativo": "..... agìsci ti ch'o/a l'agìsce lê agìmmo noî agî voî ch'agìscian lô",
+    "infinito": "agî",
+    "gerundio": "agìndo",
+    "participio": "Presente: agìnte Passato: agîo/a/i/e ********** Verbo regolare."
+  },
+  "aparî": {
+    "zen": "aparî",
+    "it": [
+      "apparire",
+      "apparire apartâse (mi m'apàrto",
+      "apartoîo) iv = partorire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi aparìscio ti t'aparìsci lê o/a l'aparìsce noî aparìmmo voî aparî lô aparìscian",
+      "Imperfetto": "mi aparîva ti t'aparîvi lê o/a l'aparîva noî aparîvimo voî aparîvi lô aparîvan",
+      "Futuro": "mi apariö ti t'apariæ lê o/a l'apariâ noî apariêmo voî apariéi lô apariàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi aparìsce che ti t'aparìsci che lê o/a l'aparìsce che noî aparìscimo che voî aparî che lô aparìscian",
+      "Imperfetto": "che mi aparìsse che ti t'aparìsci che lê o/a l'aparìsse che noî aparìscimo che voî aparìsci che lô aparìsan"
+    },
+    "condizionale": {
+      "Presente": "mi apariéiva - apariæ ti t'apariêsci lê o/a l'apariéiva - apariæ noî apariêscimo voî apariêsci lô apariéivan"
+    },
+    "imperativo": "..... aparìsci ti ch'o/a l'aparìsce lê aparìmmo noî aparî voî ch'aparìscian lô",
+    "infinito": "aparî",
+    "gerundio": "aparìndo",
+    "participio": "Presente: aparìnte Passato: aparîo/a/i/e - apàrso/a/i/e ********** Verbo regolare. Vocale tematica “a” sempre atona e corta. Si notino i due participi passati"
+  },
+  "arvî": {
+    "zen": "arvî",
+    "it": [
+      "aprire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi àrvo ti t'àrvi lê o/a l'àrve noî arvìmmo voî arvî lô àrvan",
+      "Imperfetto": "mi arvîva - arvîvo ti t'arvîvi lê o/a l'arvîva noî arvîvimo voî arvîvi lô arvîvan",
+      "Futuro": "mi arviö ti t'arviæ lê o/a l'arviâ noî arviêmo voî arviéi lô arviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi àrve che ti t'àrvi che lê o/a l'àrve"
+    },
+    "condizionale": {
+      "Presente": "mi arviéiva - arviæ ti t'arviêsci lê o/a l'arviéiva - arviæ noî arviêscimo voî arviêsci lô arviéivan"
+    },
+    "imperativo": "..... àrvi ti ch'o/a l'àrve lê arvìmmo noî arvî voî ch'àrvan lô",
+    "infinito": "arvî",
+    "gerundio": "arvìndo",
+    "participio": "Presente: arvìnte Passato: avèrto/a/i/e ********** Verbo quasi-regolare."
+  },
+  "ascciaî": {
+    "zen": "ascciaî",
+    "it": [
+      "rischiarare",
+      "schiarire",
+      "schiarire asccianâ (mi ascciànn",
+      "asccianòu) i = spianare",
+      "appianare ascidiâ (mi ascìdio",
+      "ascidiòu) i = molestare",
+      "seccare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ascciaìscio ti t'ascciaìsci lê o/a l'ascciaìsce noî ascciaìmmo voî ascciaî lô ascciaìscian",
+      "Imperfetto": "mi ascciaîva - ascciaîvo ti t'ascciaîvi lê o/a l'ascciaîva noî ascciaîvimo voî ascciaîvi lô ascciaîvan",
+      "Futuro": "mi ascciaiö ti t'ascciaiæ lê o/a l'ascciaiâ noî ascciaiêmo voî ascciaiéi lô ascciaiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi ascciaìsce che ti t'ascciaìsci che lê o/a l'ascciaìsce che noî ascciaìmmo che voî ascciaî che lô ascciaìscian",
+      "Imperfetto": "che mi ascciaìsse che ti t'ascciaìsci che lê o/a l'ascciaìsse che noî ascciaìscimo che voî ascciaìsci che lô ascciaìsan"
+    },
+    "condizionale": {
+      "Presente": "mi ascciaiéiva - ascciaiæ ti t'ascciaiêsci lê o/a l'ascciaiéiva - ascciaiæ noî ascciaiêscimo voî ascciaiêsci lô ascciaiéivan"
+    },
+    "imperativo": "..... ascciaìsci ti ch'o/a l'ascciaìsce lê ascciaìmmo noî ascciaî voî ch'ascciaìscian lô",
+    "infinito": "ascciaî",
+    "gerundio": "ascciaìndo",
+    "participio": "Presente: ascciaìnte Passato: ascciaîo/a/i/e ********** Verbo regolare. Vocale tematica “a” sempre atona e corta. È registrato anche il verbo regolare: Ascciæî (mi ascciæìscio, ascciæîo)."
+  },
+  "bogî": {
+    "zen": "bogî",
+    "it": [
+      "bollire - lessare",
+      "bollire",
+      "lessare bolâ (mi bóllo",
+      "bolòu) i = bollare",
+      "marchiare bolâse (mi bóllo",
+      "bolòu) i = tuffarsi"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi bóggio ti ti bóggi lê o/a bógge noî bogìmmo voî bogî lô bógian",
+      "Imperfetto": "mi bogîva - bogîvo ti ti bogîvi lê o/a bogîva noî bogîvimo voî bogîvi lô bogîvan",
+      "Futuro": "mi bogjö ti ti bogjæ lê o/a bogjâ noî bogjêmo voî bogjéi lô bogjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi bógge che ti ti bóggi che lê o/a bógge che noî bogìmmo che voî bogî che lô bógian",
+      "Imperfetto": "che mi bogìsse che ti ti bogìsci che lê o/a bogìsse che noî bogìscimo che voî bogìsci che lô bogìsan"
+    },
+    "condizionale": {
+      "Presente": "mi bogjéiva - bogjæ ti ti bogjêsci lê o/a bogjéiva - bogjæ noî bogjêscimo voî bogjêsci lô bogjéivan"
+    },
+    "imperativo": "..... bóggi ti ch'o/a bógge lê bogìmmo noî bogî voî che bógian lô",
+    "infinito": "bogî",
+    "gerundio": "bogìndo",
+    "participio": "Presente: bogénte Passato: bogîo/a/i/e ********** Verbo regolare. Vocale tematica “o” italiana sempre corta. La regola per il raddoppio della consonante dà luogo a questa situazione: vocale tematica: atona: “g” scempia, tonica: “gg” doppia. Si notino le voci verbali con la lettera “j” per indicare che occorre far sentire un pochino la “i” della desinenza."
+  },
+  "condî": {
+    "zen": "condî",
+    "it": [
+      "condire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi condìscio ti ti condìsci lê o/a condìsce noî condìmmo voî condî lô condìscian",
+      "Imperfetto": "mi condîva - condîvo ti ti condîvi lê o/a condîva noî condîvimo voî condîvi lô condîvan",
+      "Futuro": "mi condiö ti ti condiæ lê o/a condiâ noî condiêmo voî condiéi lô condiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi condìsce che ti ti condìsci che lê o/a condìsce che noî condìmmo che voî condî che lô condìscian",
+      "Imperfetto": "che mi condìsse che ti ti condìsci che lê o/a l'condìsse che noî condìscimo che voî condìsci che lô condìsan"
+    },
+    "condizionale": {
+      "Presente": "mi condiéiva - condiæ ti ti condiêsci lê o/a condiéiva - condiæ noî condiêscimo voî condiêsci lô condiéivan"
+    },
+    "imperativo": "..... condìsci ti ch'o/a condìsce lê condìmmo noî condî voî ch'condìscian lô",
+    "infinito": "condî",
+    "gerundio": "condìndo",
+    "participio": "Presente: condìnte Passato: condîo/a/i/e ********** Verbo regolare. Vocale tematica “u” italiana, scritta ‘o', sempre atona e corta."
+  },
+  "corî": {
+    "zen": "corî",
+    "it": [
+      "correre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi côro ti ti côri lê o/a côre noî corìmmo voî corî lô côran",
+      "Imperfetto": "mi corîva - corîvo ti ti corîvi lê o/a corîva noî corîvimo voî corîvi lô corîvan",
+      "Futuro": "mi coriô ti ti coriæ lê o/a coriâ noî coriêmo voî coriéi lô coriàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi côre che ti ti côri che lê o/a côre che noî corìmmo"
+    },
+    "condizionale": {
+      "Presente": "mi coriéiva - coriæ ti ti coriêsci lê o/a coriéiva - coriæ noî coriêscimo voî coriêsci lô coriéivan"
+    },
+    "imperativo": "..... côri ti ch'o/a côre lê corìmmo noî corî voî che côran lô",
+    "infinito": "corî",
+    "gerundio": "corìndo",
+    "participio": "Presente: corìnte Passato: corîo/a/i/e ********** Verbo regolare. Vocale tematica:"
+  },
+  "costroî": {
+    "zen": "costroî",
+    "it": [
+      "costruire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi costroìscio ti ti costroìsci lê o/a costroìsce noî costroìmmo voî costroî lô costroìscian",
+      "Imperfetto": "mi costroîva - costroîvo ti ti costroîvi lê o/a costroîva noî costroîvimo voî costroîvi lô costroîvan",
+      "Futuro": "mi costroiö ti ti costroiæ lê o/a costroiâ noî costroiêmo voî costroiéi lô costroiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi costroìsce che ti ti costroìsci che lê o/a costroìsce che noî costroìmmo che voî costroî che lô costroìscian",
+      "Imperfetto": "che mi costroìsse che ti ti costroìsci che lê o/a costroìsse che noî costroìscimo che voî costroìsci che lô costroìscian"
+    },
+    "condizionale": {
+      "Presente": "mi costroiéiva - costroiæ ti ti costroiêsci lê o/a costroiéiva - costroiæ noî costroiêscimo voî costroiêsci lô costroiéivan"
+    },
+    "imperativo": "..... costroìsci ti ch'o/a costroìsce lê costroìmmo noî costroî voî che costroìscian lô",
+    "infinito": "costroî",
+    "gerundio": "costroìndo",
+    "participio": "Presente: costroìnte Passato: costroîo/a/i/e ********** Verbo regolare. Vocale tematica “u” italiana, scritta ‘o', sempre atona e corta."
+  },
+  "dî": {
+    "zen": "dî",
+    "it": [
+      "dire",
+      "bestemmiare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi dìggo ti ti dîxi lê o/a dîxe noî dìmmo voî dî lô dîxan",
+      "Imperfetto": "mi dîva - dîvo - dixéiva - dixéivo ti ti dîvi - dixéivi lê o/a dîva - dixéiva noî dîvimo - dixéivimo voî dîvi - dixéivi lô dîvan - dixéivan",
+      "Futuro": "mi diö ti ti diæ lê o/a diâ noî diêmo voî diéi lô diàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi dìgghe che ti ti dìgghi che lê o/a dìgghe che noî dìmmo - dìghimo che voî dî - dìgghi che lô dìgan - dìghen",
+      "Imperfetto": "che mi dìsse - dixésse che ti ti dìsci - dixésci che lê o/a dìsse - dixésse che noî dìscimo - dixéscimo che voî dìsci - dixésci che lô dìsan - dixésan"
+    },
+    "condizionale": {
+      "Presente": "mi diéiva - diæ ti ti diêsci lê o/a diéiva - diæ noî diêscimo voî diêsci lô diéivan"
+    },
+    "imperativo": "..... dìnni ti ch'o/a dìgghe lê dìmmo noî dî voî che dìgan - dìghen lô",
+    "infinito": "dî",
+    "gerundio": "dìndo - dixéndo",
+    "participio": "Presente: dixénte Passato: dîto/a/i/e ********** Verbo irregolare. Si segnala la forma dìnni della seconda per- sona singolare dell'imperativo."
+  },
+  "doîse": {
+    "zen": "doîse",
+    "it": [
+      "dolersi"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi me dêuo ti ti te dêui lê o/a se dêue noî se doîmo - doìmmo voî ve doî lô se dêuan",
+      "Imperfetto": "mi me doîva - doîvo ti ti te doîvi lê o/a se doîva noî se doîvimo voî ve doîvi lô se doîvan",
+      "Futuro": "mi me doiö ti ti te doiæ lê o/a se doiâ noî se doiêmo voî ve doiéi lô se doiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi me dêue che ti ti te dêui"
+    },
+    "condizionale": {
+      "Presente": "mi me doiéiva - doiæ ti ti te doiêsci lê o/a se doiéiva - doiæ noî se doiêscimo voî ve doiêsci lô se doiéivan"
+    },
+    "imperativo": "..... dêuite ti ch'o/a se dêue lê doîmose - doìmose noî doîve voî che se dêuan lô",
+    "infinito": "doîse",
+    "gerundio": "doìndose",
+    "participio": "Presente: doìnte Passato: doîo/a/i/e **********"
+  },
+  "dormî": {
+    "zen": "dormî",
+    "it": [
+      "dormire",
+      "dormire dovéi (mi dêvo",
+      "dovûo) ii = dovere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi dòrmo ti ti dòrmi lê o/a dòrme noî dormìmmo voî dormî lô dòrman",
+      "Imperfetto": "mi dormîva - dormîvo ti ti dormîvi lê o/a dormîva noî dormîvimo voî dormîvi lô dormîvan",
+      "Futuro": "mi dormiö ti ti dormiæ lê o/a dormiâ noî dormiêmo voî dormiéi lô dormiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi dòrme che ti ti dòrmi che lê o/a dòrme che noî dormìmmo che voî dormî che lô dòrman",
+      "Imperfetto": "che mi dormìsse che ti ti dormìsci che lê o/a dormìsse che noî dormìscimo che voî dormìsci che lô dormìsan"
+    },
+    "condizionale": {
+      "Presente": "mi dormiéiva - dormiæ ti ti dormiêsci lê o/a dormiêiva - dormiæ noî dormiêscimo voî dormiêsci lô dormiéivan"
+    },
+    "imperativo": "..... dòrmi ti ch'o/a dòrme lê dormìmmo noî dormî voî che dòrman lô",
+    "infinito": "dormî",
+    "gerundio": "dormìndo",
+    "participio": "Presente: dormìnte Passato: dormîo/a/i/e ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta."
+  },
+  "gödî": {
+    "zen": "gödî",
+    "it": [],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi gödo ti ti gödi lê o/a göde noî gödìmmo voî gödî lô gödan",
+      "Imperfetto": "mi gödîva - gödîvo ti ti gödîvi lê o/a gödîva noî gödîvimo voî gödîvi lô gödîvan",
+      "Futuro": "mi gödiö ti ti gödiæ lê o/a gödiâ noî gödiêmo voî gödiéi lô gödiàn"
+    },
+    "congiuntivo": {},
+    "condizionale": {
+      "Presente": "mi gödiéiva - gödiæ ti ti gödiêsci lê o/a gödiéiva - gödiæ noî gödiêscimo voî gödiêsci lô gödiéivan"
+    },
+    "imperativo": "..... gödi ti ch'o/a göde lê gödìmmo noî gödî voî che gödan - göden lô",
+    "infinito": "gödî",
+    "gerundio": "gödìndo",
+    "participio": "Presente: gödìnte"
+  },
+  "ingianchî": {
+    "zen": "ingianchî",
+    "it": [
+      "imbiancare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi ingianchìscio ti t'ingianchìsci lê o/a l'ingianchìsce noî ingianchìmmo voî ingianchî lô ingianchìscian",
+      "Imperfetto": "mi ingianchîva - ingianchîvo ti ti ingianchîvi lê o/a ingianchîva noî ingianchîvimo voî ingianchîvi lô ingianchîvan",
+      "Futuro": "mi ingianchiö ti ti ingianchiæ lê o/a ingianchiâ noî ingianchiêmo voî ingianchiéi lô ingianchiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi ingianchìsce che ti ti ingianchìsci che lê o/a l'ingianchìsce che noî ingianchìmmo che voî ingianchî che lô ingianchìscian",
+      "Imperfetto": "che mi ingianchìsse che ti ti ingianchìsci che lê o/a ingianchìsse che noî ingianchìscimo che voî ingianchìsci che lô ingianchìsan"
+    },
+    "condizionale": {
+      "Presente": "mi ingianchiéiva - ingianchiæ ti ti ingianchiêsci lê o/a ingianchiéiva - ingianchiæ noî ingianchiêscimo voî ingianchiêsci lô ingianchiéivan"
+    },
+    "imperativo": "..... ingianchìsci ti ch'o/a l'ingiànchìsce lê ingianchìmmo noî ingianchî voî che ingianchìscian lô",
+    "infinito": "ingianchî",
+    "gerundio": "ingianchìndo",
+    "participio": "Presente: ingianchìnte Passato: ingianchîo/a/i/e ********** Verbo regolare. Vocale tematica “a” sempre atona e corta."
+  },
+  "inséi": {
+    "zen": "inséi",
+    "it": [
+      "innestare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi inséiscio ti t'inséisci lê o/a inséisce noî inséimo voî inséi lô inséiscian",
+      "Imperfetto": "mi inséiva - inséivo ti t'inséivi lê o/a l'inséiva noî inséivimo voî inséivi lô inséivan",
+      "Futuro": "mi inseiö ti t'inseiæ lê o/a l'inseiâ noî inseiêmo voî inseiéi lô inseiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi inséisce che ti t'inséisci che lê o/a l'inséisce che noî inséimo che voî inséi che lô inséiscian",
+      "Imperfetto": "che mi inséise che ti t'inséisci che lê o/a l'inséise che noî inséiscimo che voî inséisci che lô inséisan"
+    },
+    "condizionale": {
+      "Presente": "mi inseiéiva - inseiæ ti t'inseiêsci lê o/a l'inseiéiva - inseiæ noî inseiêscimo voî inseiêsci lô inseiéivan"
+    },
+    "imperativo": "..... inséisci ti ch'o/a l'inséisce lê inséimo noî inséi voî che inséiscian - inséiscen lô",
+    "infinito": "inséi",
+    "gerundio": "inséìndo",
+    "participio": "Presente: inséinte Passato: inséio/a/i/e ********** Verbo irregolare. Questo verbo, ormai in disuso, si forma da inserìscio, con la caduta della “r” intervocalica e la ritrazione dell'accento dalla “i” alla “e”. È registrato anche il verbo regolare: Inseî (inseìscio, inseîo)."
+  },
+  "moî": {
+    "zen": "moî",
+    "it": [
+      "morire",
+      "perire molâ (mi mòllo",
+      "molòu) i = mollare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi mêuo ti ti mêui lê o/a mêue noî moîmo - moìmmo voî moî lô mêuan",
+      "Imperfetto": "mi moîva - moîvo ti ti moîvi lê o/a moîva noî moîvimo voî moîvi lô moîvan",
+      "Futuro": "mi moiö ti ti moiæ lê o/a moiâ noî moiêmo voî moiéi lô moiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi mêuo che ti ti mêui"
+    },
+    "condizionale": {
+      "Presente": "mi moiéiva - moiæ ti ti moiêsci lê o/a moiéiva - moiæ noî moiêscimo voî moiêsci lô moiéivan"
+    },
+    "imperativo": "..... mêui ti ch'o/a mêue lê moîmo - moìmmo noî moî voî che mêuan lô",
+    "infinito": "moî",
+    "gerundio": "moìndo",
+    "participio": "Presente: moìnte Passato: mòrto/a/i/e **********"
+  },
+  "òtegnî": {
+    "zen": "òtegnî",
+    "it": [
+      "ottenere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi òtêgno ti t'òtêgni lê o/a l'òtêgne - òtén noî òtegnìmmo voî òtegnî lô òtêgnan",
+      "Imperfetto": "mi òtegnîva - òtegnîvo ti t'òtegnîvi lê o/a l'òtegnîva noî òtegnîvimo voî òtegnîvi lô òtegnîvan",
+      "Futuro": "mi òtegniö ti t'òtegniæ lê o/a l'òtegniâ noî òtegniêmo voî òtegniéi lô òtegnàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi òtêgne che ti t'òtêgni che lê o/a l'òtêgne - òtén che noî òtegnìmmo che voî òtegnî che lô òtêgnan",
+      "Imperfetto": "che mi òtegnìsse che ti t'òtegnìsci che lê o/a l'òtegnìsse che noî òtegnìscimo che voî òtegnìsci che lô òtegnìsan"
+    },
+    "condizionale": {
+      "Presente": "mi òtegniéiva - òtegniæ ti t'òtegniêsci lê o/a l'òtegniéiva- òtegniæ noî òtegniêscimo voî òtegniêsci lô òtegniéivan"
+    },
+    "imperativo": "..... òtêgni ti ch'o/a l'òtêgne - òtén lê òtegnìmmo noî òtegnî voî ch'òtêgnan lô",
+    "infinito": "òtegnî",
+    "gerundio": "òtegnìndo",
+    "participio": "Presente: òtegnìnte Passato: òtegnûo/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “e” chiusa corta, tonica “ê” chiusa lunga. Si segnala la forma òtén della terza persona singolare dell'indicatîvo, del congiuntivo e dell'imperativo presente."
+  },
+  "preferî": {
+    "zen": "preferî",
+    "it": [
+      "preferire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi preferìscio ti ti preferìsci lê o/a preferìsce noî preferìmmo voî preferî lô preferìscian",
+      "Imperfetto": "mi preferîva - preferîvo ti ti preferîvi lê o/a preferîva noî preferîvimo voî preferîvi lô preferîvan",
+      "Futuro": "mi preferiö ti ti preferiæ lê o/a preferiâ noî preferiêmo voî preferiéi lô preferiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi preferìsce che ti ti preferìsci che lê o/a preferìsce che noî preferìmmo che voî preferî che lô preferìscian",
+      "Imperfetto": "che mi preferìsse che ti ti preferìsci che lê o/a preferìsse che noî preferìscimo che voî preferìsci che lô preferìsan"
+    },
+    "condizionale": {
+      "Presente": "mi preferiéiva - preferiæ ti ti preferiêsci lê o/a preferiéiva - preferiæ noî preferiêscimo voî preferiêsci lô preferiéivan"
+    },
+    "imperativo": "..... preferìsci ti ch'o/a preferìsce lê preferìmmo noî preferî voî che preferìscian lô",
+    "infinito": "preferî",
+    "gerundio": "preferìndo",
+    "participio": "Presente: preferìnte Passato: preferîo/a/i/e ********** Verbo regolare. Vocale tematica “e” chiusa sempre atona e corta."
+  },
+  "riêscî": {
+    "zen": "riêscî",
+    "it": [
+      "riuscire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi riêscio ti riêsci lê o/a riêsce noî riêscìmmo voî riêscî lô riêscian",
+      "Imperfetto": "mi riêscîva - riêscîvo ti ti riêscîvi lê o/a riêscîva noî riêscîvimo voî riêscîvi lô riêscîvan",
+      "Futuro": "mi riêscjö ti ti riêscjæ lê o/a riêscjâ noî riêscjêmo voî riêscjéi lô riêscjàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi riêsce che ti ti riêsci che lê o/a riêsce che noî riêscìmmo che voî riêscî che lô riêscian",
+      "Imperfetto": "che mi riêscìsse che ti ti riêscìsci che lê o/a riêscìsse che noî riêscìscimo che voî riêscìsci che lô riêscìsan"
+    },
+    "condizionale": {
+      "Presente": "mi riêscjéiva - riêscjæ ti ti riêscjêsci lê o/a riêscjéiva - riêscjæ noî riêscjêscimo voî riêscjêsci lô riêscjéivan"
+    },
+    "imperativo": "..... riêsci ti ch'o/a riêsce lê riêscìmmo noî riêscî voî che riêscian lô",
+    "infinito": "riêscî",
+    "gerundio": "riêscìndo",
+    "participio": "Presente: riêscìnte Passato: riêscîo/a/i/e ********** Verbo regolare. Vocale tematica “ê” chiusa sempre lunga. Si notino le voci verbali con la lettera “j” per indicare che occorre far sentire un pochino la “i” della desinenza."
+  },
+  "rionî": {
+    "zen": "rionî",
+    "it": [],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rionìscio ti ti rionìsci lê o/a rionìsce noî rionìmmo voî rionî lô rionìscian",
+      "Imperfetto": "mi rionîva - rionîvo ti ti rionîvi lê o/a rionîva noî rionîvimo voî rionîvi lô rionîvan",
+      "Futuro": "mi rioniö ti ti rioniæ lê o/a rioniâ noî rioniêmo voî rioniéi lô rioniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rionìsce che ti ti rionìsci che lê o/a rionìsce"
+    },
+    "condizionale": {
+      "Presente": "mi rioniéiva - rioniæ ti ti rioniêsci lê o/a rioniéiva - rioniæ noî rioniêscimo voî rioniêsci lô rioniéivan"
+    },
+    "imperativo": "..... rionìsci ti ch'o/a rionìsce lê rionìmmo noî rionî voî che rionìscian lô",
+    "infinito": "rionî",
+    "gerundio": "rionìndo",
+    "participio": "Presente: rionìnte Passato: rionîo/a/i/e ********** Verbo regolare."
+  },
+  "ronpî": {
+    "zen": "ronpî",
+    "it": [
+      "rompere",
+      "spezzare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi rónpo ti ti rónpi lê o/a rónpe noî ronpìmmo voî ronpî lô rónpan",
+      "Imperfetto": "mi ronpîva - ronpîvo ti ti ronpîvi lê o/a ronpîva noî ronpîvimo voî ronpîvi lô ronpîvan",
+      "Futuro": "mi ronpiö ti ti ronpiæ lê o/a ronpiâ noî ronpiêmo voî ronpiéi lô ronpiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi rónpo che ti ti rónpi che lê o/a rónpe che noî ronpìmmo che voî ronpî che lô rónpan",
+      "Imperfetto": "che mi ronpìsse che ti ti ronpìsci che lê o/a ronpìsse che noî ronpìscimo che voî ronpìsci che lô ronpìsan"
+    },
+    "condizionale": {
+      "Presente": "mi ronpiéiva - ronpiæ ti ti ronpiêsci lê o/a ronpiéiva - ronpiæ noî ronpiêscimo voî ronpiêsci lô ronpiéivan"
+    },
+    "imperativo": "..... rónpi ti ch'o/a rónpe lê ronpìmmo noî ronpî voî che rónpan lô",
+    "infinito": "ronpî",
+    "gerundio": "ronpìndo",
+    "participio": "Presente: ronpìnte Passato: rótto/a/i/e ********** Verbo regolare. Vocale tematica “u” italiana, scritta ‘o', sempre corta."
+  },
+  "sciortî": {
+    "zen": "sciortî",
+    "it": [
+      "uscire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sciòrto ti ti sciòrti lê o/a sciòrte noî sciortìmmo voî sciortî lô sciòrtan",
+      "Imperfetto": "mi sciortîva - sciortîvo ti ti sciortîvi lê o/a sciortîva noî sciortîvimo voî sciortîvi lô sciortîvan",
+      "Futuro": "mi sciortiö ti ti sciortiæ lê o/a sciortiâ noî sciortiêmo voî sciortiéi lô sciortiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sciòrte che ti ti sciòrti che lê o/a sciòrte che noî sciortìmmo che voî sciortî che lô sciòrtan",
+      "Imperfetto": "che mi sciortìsse che ti ti sortìsci che lê o/a sciortìsse che noî sciortìscimo che voî sortìsci che lô sciortìsan"
+    },
+    "condizionale": {
+      "Presente": "mi sciortiéiva - sciortiæ ti ti sciortiêsci lê o/a sciortiéiva - sciortiæ noî sciortiêscimo voî sciortiêsci lô sciortiéivan"
+    },
+    "imperativo": "..... sciòrti ti ch'o/a sciòrte lê sciortìmmo noî sciortî voî che sciòrtan lô",
+    "infinito": "sciortî",
+    "gerundio": "sciortìndo",
+    "participio": "Presente: sciortìnte Passato: sciortîo/a/i/e ********** Verbo regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “ò” italiana corta."
+  },
+  "scrovî": {
+    "zen": "scrovî",
+    "it": [
+      "scoprire",
+      "scoprire scrutinâ (mi scrutinn",
+      "scuöto) i = lustrare"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi scrêuvo ti ti scrêuvi lê o/a scrêuve noî scrovìmmo voî scrovî lô scrêuvan",
+      "Imperfetto": "mi scrovîva - scrovîvo ti ti scrovîvi lê o/a scrovîva noî scrovîvimo voî scrovîvi lô scrovivàn",
+      "Futuro": "mi scroviö ti ti scroviæ lê o/a scroviâ noî scroviêmo voî scroviéi lô scroviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi scrêuve che ti ti scrêuvi che lê o/a scrêuve che noî scrovìmmo che voî scrovî che lô scrêuvan",
+      "Imperfetto": "che mi scrovìsse che ti ti scrovìsci che lê o/a scrovìsse che noî scrovìscimo che voî scrovìsci che lô scrovìsan"
+    },
+    "condizionale": {
+      "Presente": "mi scroviéiva - scroviæ ti ti scroviêsci lê o/a scroviéiva - scroviæ noî scroviêscimo voî scroviêsci lô scroviéivan"
+    },
+    "imperativo": "..... scrêuvi ti ch'o/a scrêuve lê scrovìmmo noî scrovî voî che scrêuvan lô",
+    "infinito": "scrovî",
+    "gerundio": "scrovìndo",
+    "participio": "Presente: scrovìnte Passato: scovèrto/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “u” italiana corta, scritta ‘o', tonica “êu” francese lunga."
+  },
+  "servî": {
+    "zen": "servî",
+    "it": [
+      "servire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sèrvo ti ti sèrvi lê o/a sèrve noî servìmmo voî servî lô sèrvan",
+      "Imperfetto": "mi servîva - servîvo ti ti servîvi lê o/a servîva noî servîvimo voî servîvi lô servîvan",
+      "Futuro": "mi serviö ti ti serviæ lê o/a serviâ noî serviêmo voî serviéi lô serviàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sèrve che ti ti sèrvi che lê o/a sèrve che noî servìmmo che voî servî che lô sèrvan",
+      "Imperfetto": "che mi servìsse che ti ti servìsci che lê o/a servìsse che noî servìscimo che voî servìsci che lô servìsan"
+    },
+    "condizionale": {
+      "Presente": "mi serviéiva - serviæ ti ti serviêsci lê o/a serviéiva - serviæ noî serviêscimo voî serviêsci lô serviéivan"
+    },
+    "imperativo": "..... sèrvi ti ch'o/a sèrve lê servìmmo noî servî voî che sèrvan lô",
+    "infinito": "servî",
+    "gerundio": "servìndo",
+    "participio": "Presente: servìnte Passato: servîo/a/i/e ********** Verbo regolare. Vocale tematica: atona “e” chiusa corta, tonica “è” aperta corta."
+  },
+  "sofrî": {
+    "zen": "sofrî",
+    "it": [
+      "soffrire"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi söfro ti ti söfri lê o/a söfre noî sofrìmmo voî sofrî lô söfran",
+      "Imperfetto": "mi sofrîva - sofrîvo ti ti sofrîvi lê o/a sofrîva noî sofrîvimo voî sofrîvi lô sofrîvan",
+      "Futuro": "mi sofriö ti ti sofriæ lê o/a sofriâ noî sofriêmo voî sofriéi lô sofriàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi söfre che ti ti söfri che lê o/a söfre che noî sofrìmmo"
+    },
+    "condizionale": {
+      "Presente": "Presofre mi sofriéiva - sofriæ ti ti sofriêsci lê o/a sofriéiva - sofriæ noî sofriêscimo voî sofriêsci lô sofriéivan"
+    },
+    "imperativo": "..... söfri ti ch'o/a söfre lê sofrìmmo noî sofrî voî che söfran lô",
+    "infinito": "sofrî",
+    "gerundio": "sofrìndo",
+    "participio": "Presente: sofrìnte Passato: sofèrto/a/i/e ********** Verbo quasi-regolare. Vocale tematica:"
+  },
+  "sostitoî": {
+    "zen": "sostitoî",
+    "it": [
+      "sostituire",
+      "sostituire soterâ (mi sotæro",
+      "soteròu) i = seppellire",
+      "sotterrare sotilizâ (mi sotilìzzo",
+      "sotræto) iii = sottrarre"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi sostitoìscio ti ti sostitoìsci lê o/a l'sostitoìsce noî sostitoîmo - sostitoìmmo voî sostitoî lô sostitoìscian",
+      "Imperfetto": "mi sostitoîva - sostitoîvo ti ti sostitoîvi lê o/a l'sostitoîva noî sostitoîvimo voî sostitoîvi lô sostitoîvan",
+      "Futuro": "mi sostitoiö ti ti sostitoiæ lê o/a l'sostitoiâ noî sostitoiêmo voî sostitoiéi lô sostitoiàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi sostitoìsce che ti ti sostitoìsci che lê o/a l'sostitoìsce che noî sostitoìscimo che voî sostitoî che lô sostitoìscian",
+      "Imperfetto": "che mi sostitoîse - sostitoìsse che ti ti sostitoîsci - sostitoìsci che lê o/a sostitoîse - sostitoìsse che noî sostitoîscimo - sostitoìscimo che voî sostitoîsci - sostitoìsci che lô sostitoîsan - sostitoìsan"
+    },
+    "condizionale": {
+      "Presente": "mi sostitoiéiva - sostitoiæ ti ti sostitoiêsci lê o/a l'sostitoiéiva - sostitoiæ noî sostitoiêscimo voî sostitoiêsci lô sostitoiéivan"
+    },
+    "imperativo": "..... sostitoìsci ti ch'o/a l'sostitoìsce lê sostitoîmo - sostitoìmmo noî sostitoî voî ch'sostitoìscian lô",
+    "infinito": "sostitoî",
+    "gerundio": "sostitoìndo",
+    "participio": "Presente: sostitoìnte Passato: sostitoîo/a/i/e ********** Verbo semiregolare a causa della formazione del dittongo ascendente “oî”. Vocale tematica “i” sempre corta."
+  },
+  "tegnî": {
+    "zen": "tegnî",
+    "it": [
+      "tenere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi têgno ti ti têgni lê o/a têgne - tén noî tegnìmmo voî tegnî lô têgnan",
+      "Imperfetto": "mi tegnîva - tegnîvo ti ti tegnîvi lê o/a tegnîva noî tegnîvimo voî tegnîvi lô tegnîvan",
+      "Futuro": "mi tegniö ti ti tegniæ lê o/a tegniâ noî tegniêmo voî tegniéi lô tegniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi têgne che ti ti têgni che lê o/a têgne - tén che noî tegnìmmo che voî tegnî"
+    },
+    "condizionale": {
+      "Presente": "mi tegniéiva - tegniæ ti ti tegniêsci lê o/a tegniéiva- tegniæ noî tegniêscimo voî tegniêsci lô tegniéivan"
+    },
+    "imperativo": "..... têgni ti ch'o/a têgne - tén lê tegnìmmo noî tegnî voî che têgnan lô",
+    "infinito": "tegnî",
+    "gerundio": "tegnìndo",
+    "participio": "Presente: tegnìnte Passato: tegnûo/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “e” chiusa corta,"
+  },
+  "vegnî": {
+    "zen": "vegnî",
+    "it": [
+      "venire",
+      "arrossire",
+      "crescere",
+      "impallidire",
+      "incanutire",
+      "ingrassare",
+      "rallegrarsi",
+      "scendere"
+    ],
+    "modello": false,
+    "indicativo": {
+      "Presente": "mi vêgno ti ti vêgni lê o/a vêgne - vén noî vegnìmmo voî vegnî lô vêgnan",
+      "Imperfetto": "mi vegnîva - vegnîvo ti ti vegnîvi lê o/a vegnîva noî vegnîvimo voî vegnîvi lô vegnîvan",
+      "Futuro": "mi vegniö ti ti vegniæ lê o/a vegniâ noî vegniêmo voî vegniéi lô vegniàn"
+    },
+    "congiuntivo": {
+      "Presente": "che mi vêgne che ti ti vêgni che lê o/a vêgne - vén che noî vegnìmmo che voî vegnî che lô vêgnan",
+      "Imperfetto": "che mi vegnìsse che ti ti vegnìsci che lê o/a vegnìsse che noî vegnìscimo che voî vegnìsci che lô vegnìsan"
+    },
+    "condizionale": {
+      "Presente": "mi vegniéiva - vegniæ ti ti vegniêsci lê o/a vegniéiva- vegniæ noî vegniêscimo voî vegniêsci lô vegniéivan"
+    },
+    "imperativo": "..... vêgni ti ch'o/a vêgne - vén lê vegnìmmo noî vegnî voî che vêgnan lô",
+    "infinito": "vegnî",
+    "gerundio": "vegnìndo",
+    "participio": "Presente: vegnìnte Passato: vegnûo/a/i/e ********** Verbo quasi-regolare. Vocale tematica: atona “e” chiusa corta, tonica “ê” chiusa lunga. Si segnala la forma vén della terza persona singolare dell'indicatîvo, del congiuntivo e dell'imperativo presente. PARTE TERZA AIUTI TECNICI Glossario Grafia ofiçiâ Alfabeto fonetico Glossario Per comodità del lettore riportiamo alcune spiegazioni di termini tecnici che saranno liberamente utilizzati nel testo."
+  }
+}
