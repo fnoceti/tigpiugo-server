@@ -24,7 +24,7 @@ IRREG_MORFO = {
     "mae": [("m.s.", "mæ"), ("f.s.", "mæ"), ("m.pl.", "mæ"), ("f.pl.", "mæ")],
     "to": [("m.s.", "tò"), ("f.s.", "tò"), ("m.pl.", "tò"), ("f.pl.", "tò")],
     "so": [("m.s.", "sò"), ("f.s.", "sò"), ("m.pl.", "sò"), ("f.pl.", "sò")],
-    "mei": [("m.s.", "méi"), ("m.pl.", "méie")],
+    "mei": [("m.s.", "méi"), ("f.pl.", "méie")],
     "pei": [("m.s.", "péi"), ("f.pl.", "péie")],
     "erbo": [("m.s.", "èrbo"), ("m.pl.", "èrboi")],
     "voxe": [("f.s.", "vôxe"), ("f.pl.", "vôxe")],
@@ -33,10 +33,54 @@ IRREG_MORFO = {
     "fi": [("m.s.", "fî"), ("m.pl.", "fî")],
     "di": [("m.s.", "dî"), ("m.pl.", "dî")],
     "man": [("f.s.", "màn"), ("f.pl.", "màn")],
+    "neutte": [("f.s.", "néutte"), ("f.pl.", "néutte")],
+    "donna": [("f.s.", "dònna"), ("f.pl.", "dònne")],
+    "can": [("m.s.", "càn"), ("m.pl.", "chén")],
+    "pan": [("m.s.", "pàn"), ("m.pl.", "pàn")],
+    "cheu": [("m.s.", "cheu"), ("m.pl.", "cheu")],
+    "figgeu": [("m.s.", "figgeu"), ("f.s.", "figgeua"), ("m.pl.", "figgeu"), ("f.pl.", "figgeue")],
+    "figeu": [("m.s.", "figeu"), ("f.s.", "figeua"), ("m.pl.", "figeu"), ("f.pl.", "figeue")],
+    "amigo": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
+    "amiga": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
     "bon": [("m.s.", "bòn"), ("f.s.", "bónn-a"), ("m.pl.", "boìn"), ("f.pl.", "bónn-e")],
     "bello": [("m.s.", "bèllo"), ("f.s.", "bèlla"), ("m.pl.", "bèlli"), ("f.pl.", "bèlle")],
     "grande": [("m.s.", "grànde"), ("f.s.", "grànde"), ("m.pl.", "gràndi"), ("f.pl.", "gràndi")],
     "picin": [("m.s.", "picìn"), ("f.s.", "picìnn-a"), ("m.pl.", "picìn"), ("f.pl.", "picìnn-e")],
+}
+
+NON_NOMI_IT = {
+    "anche", "sempre", "oggi", "ieri", "domani", "adesso", "ora", "qui", "qua", "la", "li", "dove",
+    "come", "quando", "perche", "molto", "poco", "tanto", "troppo", "piu", "meno", "bene", "male",
+    "subito", "presto", "tardi", "forse", "quasi", "gia", "ancora", "mai", "niente", "nulla", "tutto",
+    "con", "senza", "sopra", "sotto", "dentro", "fuori", "prima", "dopo", "contro", "verso", "tra", "fra",
+    "su", "per", "di", "da", "in", "a", "che", "chi", "cui", "se", "ma", "o", "e", "ne", "non", "si", "no",
+    "ciao", "grazie", "prego", "buongiorno", "buonasera", "buonanotte", "almeno", "allora", "ormai",
+    "dunque", "infatti", "invece", "piuttosto", "magari", "davvero", "ecco", "pure", "pero", "solo",
+    "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "cento", "mille",
+}
+
+MASCHILI_IN_A_IT = {
+    "problema", "sistema", "tema", "poeta", "papa", "programma", "clima", "panorama", "cinema",
+    "dramma", "teorema", "schema", "lemma", "pilota", "artista", "turista", "giornalista", "pianeta",
+    "telegramma", "diadema", "dilemma", "enigma", "fantasma", "pigiama", "stemma", "trauma", "aroma",
+}
+
+FEMMINILI_IN_O_IT = {"mano", "radio", "foto", "moto", "auto", "eco"}
+
+PLURALI_SOLO_F_IT = {"forbici", "nozze", "stoviglie", "mutande", "feci"}
+PLURALI_SOLO_M_IT = {"pantaloni", "occhiali", "baffi", "calzoni", "dintorni", "visceri", "soldi", "denari"}
+
+AGGETTIVI_COMUNI_IT = {
+    "alto", "basso", "bello", "brutto", "buono", "cattivo", "grande", "piccolo", "lungo", "corto",
+    "largo", "stretto", "nuovo", "vecchio", "giovane", "anziano", "ricco", "povero", "caro", "chiaro",
+    "scuro", "bianco", "nero", "rosso", "verde", "giallo", "azzurro", "blu", "grigio", "marrone",
+    "pulito", "sporco", "caldo", "freddo", "tiepido", "vero", "falso", "giusto", "sbagliato",
+    "contento", "felice", "triste", "stanco", "malato", "sano", "vivo", "morto", "forte", "debole",
+    "duro", "morbido", "tenero", "dolce", "amaro", "salato", "pieno", "vuoto", "aperto", "chiuso",
+    "vicino", "lontano", "facile", "difficile", "leggero", "pesante", "veloce", "lento", "svelto",
+    "primo", "secondo", "terzo", "ultimo", "stesso", "altro", "tutto", "certo", "sicuro", "pronto",
+    "libero", "solo", "intero", "pazzo", "matto", "furbo", "sciocco", "bravo", "gentile", "simpatico",
+    "antipatico", "genovese", "italiano", "ligure", "antico", "moderno", "strano", "normale",
 }
 
 
@@ -117,24 +161,22 @@ def _prima_voce_zen(zen_val: str) -> str:
 
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
     it_base = re.sub(r"/\d+\b", "", it_key).strip().lower()
+    it_norm = norm_it(it_base)
     zen_low = zen_val.lower()
     prima_zen = _prima_voce_zen(zen_val)
     parole_zen = prima_zen.split()
 
-    # Coniugazione SOLO se la traduzione genovese principale è un singolo verbo (non modi di dire multi-parola!)
+    # 1. Verbi (solo forma singola)
     if len(parole_zen) == 1:
         parola_v = parole_zen[0].strip()
         tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
-        it_verbo = (
-            it_base in verbi_coniugati
-            or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
-        )
+        it_verbo = it_base in verbi_coniugati or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
         tabelle_norm = {norm_zen(k) for k in tabelle_verbi}
         ha_desinenza_v = bool(re.search(r"(?:â|éi|î|e|âse|êise|îse|ése|ese)$", parola_v.lower()))
         if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
             return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
 
-    # Coppia esplicita (m) / (f)
+    # 2. Coppie esplicite (m) / (f)
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
@@ -144,12 +186,17 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
     if not prima_zen or len(parole_zen) > 2:
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
 
+    # 3. Eccezioni note
     n_prim = norm_zen(prima_zen)
     if n_prim in IRREG_MORFO:
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(IRREG_MORFO[n_prim])}
 
+    # 4. Escludi non-nomi / avverbi / preposizioni
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
+    if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")):
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+
     inv = "inv" in tag_str
     solo_pl = bool(re.search(r"\bpl\b", tag_str))
 
@@ -164,6 +211,29 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         coppie = [("m.pl.", prima_zen)] if solo_pl else [("m.s.", prima_zen), ("m.pl.", prima_zen if inv else _plurale_m(prima_zen))]
     elif re.search(r"\b(?:sf|f)\b", tag_str):
         coppie = [("f.pl.", prima_zen)] if solo_pl else [("f.s.", prima_zen), ("f.pl.", prima_zen if inv else _plurale_f(prima_zen))]
+    elif (
+        len(parole_zen) == 1
+        and " " not in it_norm
+        and it_norm not in NON_NOMI_IT
+        and not it_norm.endswith(("mente", "ando", "endo"))
+    ):
+        # Deduzione automatica quando TIG/Carlini non riporta (sm)/(sf)/(agg)
+        if it_norm in PLURALI_SOLO_F_IT:
+            coppie = [("f.pl.", prima_zen)]
+        elif it_norm in PLURALI_SOLO_M_IT:
+            coppie = [("m.pl.", prima_zen)]
+        elif it_norm in AGGETTIVI_COMUNI_IT:
+            ms = prima_zen
+            fs = _femminile_da_m(ms)
+            coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))]
+        elif (it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or it_norm.endswith(
+            ("zione", "sione", "gione", "trice", "ta", "tu", "forte", "notte", "parte", "arte", "morte", "sorte", "pelle", "luce", "voce", "chiave", "nave", "neve", "febbre", "fame", "sete", "gente")
+        ) or prima_zen.endswith(("a", "â", "æ")):
+            coppie = [("f.s.", prima_zen), ("f.pl.", _plurale_f(prima_zen))]
+        elif it_norm in FEMMINILI_IN_O_IT:
+            coppie = [("f.s.", prima_zen), ("f.pl.", _plurale_f(prima_zen))]
+        elif it_base.endswith(("o", "e")) or prima_zen.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
+            coppie = [("m.s.", prima_zen), ("m.pl.", _plurale_m(prima_zen))]
 
     return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem(coppie)}
 
@@ -239,7 +309,6 @@ def coniuga_verbo(verbo_zen: str, verbo_it: str, tabelle_verbi: dict, verbi_coni
     z_norm = norm_zen(z_clean)
     it_clean = (verbo_it or "").strip().lower()
 
-    # Cerca SOLO per verbo genovese esatto (niente incroci sbagliati sull'italiano!)
     for k, tab in tabelle_verbi.items():
         if norm_zen(k) == z_norm or (" - " in k and z_norm in [norm_zen(x) for x in k.split(" - ")]):
             return _arricchisci_tabella(tab)
