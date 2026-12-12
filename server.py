@@ -108,6 +108,7 @@ if os.path.exists("mio_glossario.json"):
 REGOLE_EXTRA = []
 FRASI_SEGNALATE_IDS = set()
 PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
+_COOLDOWN_MODELLI = {}
 
 STOPWORDS_IT = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "a", "da", "in", "con", "su",
@@ -296,6 +297,13 @@ def _espandi_zen_ricerca(q_norm: str):
     return list(dict.fromkeys(cands))
 
 
+def _parole_pulite_zen(zen_val: str) -> int:
+    prima = re.split(r"[|/;]", zen_val)[0]
+    prima = re.split(r",", prima)[0]
+    prima = re.sub(r"\([^)]*\)", "", prima).strip()
+    return len(prima.split()) if prima else 99
+
+
 GLOSSARIO_IDX = {}
 TIG_IT_LISTA = []
 TIG_ZEN_LISTA = []
@@ -310,17 +318,22 @@ for it_v, tab_v in VERBI_CONIUGATI.items():
 
 
 def _indicizza_dizionario(dizionario: dict, fonte: str):
+    is_not_tig = 0 if fonte == "TIG" else 1
     for it_key, zen_val in dizionario.items():
         it_senza_num = re.sub(r"/\d+\b", "", it_key).strip()
+        it_base_norm = re.sub(r"\s+", " ", normalizza_it(it_senza_num)).strip()
+        n_words = _parole_pulite_zen(zen_val)
         for variante in {it_key, it_senza_num}:
             it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
             if it_norm:
                 GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
-        TIG_IT_LISTA.append((re.sub(r"\s+", " ", normalizza_it(it_key)).strip(), it_key, zen_val, fonte))
+        if it_base_norm:
+            TIG_IT_LISTA.append((it_base_norm, n_words, is_not_tig, it_key, zen_val))
         zen_pulito = re.sub(r"\([^)]*\)", "", zen_val)
         zen_norm_full = re.sub(r"\s+", " ", normalizza_zen(zen_pulito)).strip()
         if zen_norm_full:
-            TIG_ZEN_LISTA.append((zen_norm_full, it_key, zen_val, fonte))
+            prima_w = zen_norm_full.split()[0] if zen_norm_full.split() else ""
+            TIG_ZEN_LISTA.append((zen_norm_full, prima_w, n_words, is_not_tig, it_key, zen_val))
         for parte in re.split(r"[|,;/]", zen_pulito):
             p_norm = re.sub(r"\s+", " ", normalizza_zen(parte)).strip()
             if " " in p_norm:
@@ -468,7 +481,7 @@ _GENAI_CLIENT = None
 def get_client():
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
-        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=22000))
+        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=18000))
     return _GENAI_CLIENT
 
 
@@ -501,9 +514,13 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 def _chiama_gemini(contents, sys_instr, schema=None):
     modelli = [("gemini-3.6-flash", "low"), ("gemini-3.8-flash", "low"), ("gemini-3.5-flash-lite", None), ("gemini-3.1-flash-lite", None)]
+    ora = time.time()
+    attivi = [(m, t) for m, t in modelli if _COOLDOWN_MODELLI.get(m, 0) <= ora]
+    if not attivi:
+        attivi = modelli
     ultimo_err = None
     client = get_client()
-    for mod, think in modelli:
+    for mod, think in attivi:
         try:
             cfg = {"system_instruction": sys_instr}
             if think:
@@ -515,6 +532,9 @@ def _chiama_gemini(contents, sys_instr, schema=None):
             return (risp.text or "").strip()
         except Exception as e:
             ultimo_err = e
+            err_s = str(e)
+            if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s:
+                _COOLDOWN_MODELLI[mod] = time.time() + 600
             print(f"[Fallback {mod}] {e}", flush=True)
     raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
@@ -789,7 +809,7 @@ def traduci(req: RichiestaTraduzione):
         elif stile == "idiomatica":
             nota_stile = "Traduci in italiano naturale e scorrevole rendendo eventuali metafore o modi di dire genovesi con il corrispondente senso italiano. Lascia 'letterale_it' vuoto."
         else:
-            nota_stile = "Metti in 'traduzione_it' la traduzione naturale/idiomatica e in 'letterale_it' la resa più letterale (se coincidono quasi del tutto lascia 'letterale_it' vuoto)."
+            nota_stile = "Metti in 'traduzione_it' la traduzione naturale/idiomatica (rendendo i modi di dire in buon italiano) e in 'letterale_it' la traduzione parola per parola (se coincidono del tutto lascia 'letterale_it' vuoto)."
         prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\n{nota_stile}\nFrase genovese:\n\"\"\"{testo}\"\"\""
         try:
             dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt))
@@ -822,7 +842,17 @@ def traduci(req: RichiestaTraduzione):
                 raise HTTPException(status_code=500, detail=str(e))
             return {"traduzione": trad, "letterale": "", "grafia_corretta": ""}
         else:
-            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nRestituisci in JSON:\n- 'traduzione': la traduzione in genovese (Grafîa Ofiçiâ) più autentica, naturale e idiomatica (usando modi di dire o metafore genovesi se esistono).\n- 'letterale': la versione più vicina alla lettera in Grafîa Ofiçiâ (se quasi identica a 'traduzione', lascia stringa vuota \"\").\nFrase:\n\"\"\"{testo}\"\"\""
+            prompt = f"""Lemmi TIG:
+{blocco_g}{blocco_v}
+
+Esempi Grafîa Ofiçiâ:
+{blocco_e}
+
+Restituisci in JSON:
+- 'traduzione': la traduzione in genovese (Grafîa Ofiçiâ) più autentica e idiomatica (con modi di dire/metafore genovesi quando naturali, es. per "Ho una fame da lupi" -> "No ghe véddo da-a fàmme").
+- 'letterale': la versione più vicina alla lettera in Grafîa Ofiçiâ (es. "Ò 'na fàmme da lôvi"). Se la frase non ha modi di dire ed entrambe sarebbero uguali, lascia "".
+Frase:
+\"\"\"{testo}\"\"\""""
             try:
                 dati = json.loads(_chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe))
                 trad = (dati.get("traduzione") or "").strip()
@@ -835,13 +865,6 @@ def traduci(req: RichiestaTraduzione):
             return {"traduzione": trad, "letterale": lett, "grafia_corretta": ""}
 
 
-def _parole_pulite_zen(zen_val: str) -> int:
-    prima = re.split(r"[|/;]", zen_val)[0]
-    prima = re.split(r",", prima)[0]
-    prima = re.sub(r"\([^)]*\)", "", prima).strip()
-    return len(prima.split()) if prima else 99
-
-
 @app.get("/cerca_tig")
 def cerca_tig(q: str = "", verso: str = "it"):
     query = q.strip()
@@ -852,29 +875,22 @@ def cerca_tig(q: str = "", verso: str = "it"):
     if verso == "lij":
         q_norm = re.sub(r"\s+", " ", normalizza_zen(query)).strip()
         q_cands = set(_espandi_zen_ricerca(q_norm))
-        for norm_str, it_k, zen_v, fonte in TIG_ZEN_LISTA:
-            parole = norm_str.split()
-            prima_w = parole[0] if parole else ""
-            n_words = _parole_pulite_zen(zen_v)
-            is_not_tig = 0 if fonte == "TIG" else 1
-            if norm_str == q_norm or prima_w == q_norm:
+        for zen_norm, prima_w, n_words, is_not_tig, it_k, zen_v in TIG_ZEN_LISTA:
+            if zen_norm == q_norm or prima_w == q_norm:
                 tier = 0 if n_words <= 2 else 2
             elif prima_w in q_cands:
                 tier = 1 if n_words <= 2 else 2
-            elif norm_str.startswith(q_norm):
+            elif zen_norm.startswith(q_norm):
                 tier = 3
-            elif q_norm in norm_str:
+            elif q_norm in zen_norm:
                 tier = 4
             else:
                 continue
-            candidati.append(((tier, is_not_tig, n_words, len(norm_str), it_k), it_k, zen_v))
+            candidati.append(((tier, is_not_tig, n_words, len(zen_norm), it_k), it_k, zen_v))
     else:
         q_norm = re.sub(r"\s+", " ", normalizza_it(query)).strip()
         q_cands = set(espandi_candidati(q_norm))
-        for norm_str, it_k, zen_v, fonte in TIG_IT_LISTA:
-            it_base_norm = re.sub(r"\s+", " ", normalizza_it(re.sub(r"/\d+\b", "", it_k))).strip()
-            n_words = _parole_pulite_zen(zen_v)
-            is_not_tig = 0 if fonte == "TIG" else 1
+        for it_base_norm, n_words, is_not_tig, it_k, zen_v in TIG_IT_LISTA:
             if it_base_norm == q_norm:
                 tier = 0 if n_words <= 2 else 2
             elif it_base_norm in q_cands:
