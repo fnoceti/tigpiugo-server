@@ -13,6 +13,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
 from google.genai import types
+from morfologia import analizza_voce, coniuga_verbo
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
@@ -44,6 +45,17 @@ if os.path.exists("miei_esempi.json"):
     except Exception as e:
         print(f">>> Avviso miei_esempi.json: {e}", flush=True)
 
+if os.path.exists("metafore.json"):
+    try:
+        with open("metafore.json", "r", encoding="utf-8") as f:
+            METAFORE = json.load(f)
+        for item in METAFORE:
+            item["peso"] = 6
+        ESEMPI_WIKI.extend(METAFORE)
+        print(f">>> Caricate {len(METAFORE)} metafore e modi di dire.", flush=True)
+    except Exception as e:
+        print(f">>> Avviso metafore.json: {e}", flush=True)
+
 FRASI_LETTURA = []
 if os.path.exists("frasi_lettura_pronte.json"):
     try:
@@ -71,6 +83,15 @@ if os.path.exists("verbi_coniugati.json"):
         print(f">>> Caricati {len(VERBI_CONIUGATI)} verbi coniugati.", flush=True)
     except Exception as e:
         print(f">>> Avviso verbi_coniugati.json: {e}", flush=True)
+
+TABELLE_VERBI = {}
+if os.path.exists("tabelle_verbi_bampi.json"):
+    try:
+        with open("tabelle_verbi_bampi.json", "r", encoding="utf-8") as f:
+            TABELLE_VERBI = json.load(f)
+        print(f">>> Caricate {len(TABELLE_VERBI)} tabelle verbi complete.", flush=True)
+    except Exception as e:
+        print(f">>> Avviso tabelle_verbi_bampi.json: {e}", flush=True)
 
 with open("glossario.json", "r", encoding="utf-8") as f:
     GLOSSARIO_TIG = json.load(f)
@@ -362,7 +383,6 @@ def _applica_record_in_memoria(r: dict):
 def carica_da_supabase():
     url, key = _supa_config()
     if not url or not key:
-        print(">>> Supabase non impostato.", flush=True)
         return
     try:
         rows = _supa_req("GET", "?select=*&order=id.asc")
@@ -411,8 +431,9 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
 SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ di zeneize.net e TIG) all'italiano.
 L'utente potrebbe scrivere con errori ortografici, senza accenti, scrivendo '-u' invece di '-o', 'mp'/'mb' invece di 'np'/'nb', ecc.
 Restituisci sempre in JSON:
-- 'traduzione_it': traduzione naturale in italiano corretto (es. caratello).
-- 'grafia_corretta': la stessa identica frase (corrispondente al significato tradotto in italiano) scritta però in perfetta Grafîa Ofiçiâ (niente '-u' finale, sempre NP/NB, accenti giusti, verbi e clitici corretti)."""
+- 'traduzione_it': traduzione italiana secondo lo stile richiesto (idiomatica/naturale oppure letterale).
+- 'letterale_it': solo se richiesto 'entrambe', eventuale resa italiana più vicina alla lettera (se uguale, lascia stringa vuota "").
+- 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ (niente '-u' finale, sempre NP/NB, accenti giusti, verbi e clitici corretti)."""
 
 
 def build_sys_it_to_lij():
@@ -428,7 +449,7 @@ _GENAI_CLIENT = None
 def get_client():
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
-        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=20000))
+        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=22000))
     return _GENAI_CLIENT
 
 
@@ -437,18 +458,15 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
     p_clean = pin.strip()
     if not p_clean:
         raise HTTPException(status_code=403, detail="Password mancante")
-
     god_pin = os.environ.get("GOD_PIN", "").strip()
     admin_pin = os.environ.get("ADMIN_PIN", "").strip()
     if u_norm == "god":
         if (god_pin and p_clean == god_pin) or (not god_pin and admin_pin and p_clean == admin_pin):
             if "god" in ruoli_permessi:
-                return {"username": "god", "nome": "super", "cognome": "god", "sesso": "xy", "ruolo": "god", "primo_accesso": False}
+                return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
-
     if not u_norm:
         raise HTTPException(status_code=403, detail="Inserisci nome utente (cognome.nome)")
-
     rows = _supa_req("GET", f"?username=eq.{urllib.parse.quote(u_norm)}&limit=1", tabella="utenti_tig")
     if not rows:
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
@@ -457,19 +475,13 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
         raise HTTPException(status_code=403, detail="Utente disattivato dall'amministratore")
     if (u.get("password") or "") != p_clean:
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
-    ruolo = u.get("ruolo", "lettore")
-    if ruolo not in ruoli_permessi:
+    if u.get("ruolo", "lettore") not in ruoli_permessi:
         raise HTTPException(status_code=403, detail="Permessi insufficienti per questa sezione")
     return u
 
 
 def _chiama_gemini(contents, sys_instr, schema=None):
-    modelli = [
-        ("gemini-3.6-flash", "low"),
-        ("gemini-3.8-flash", "low"),
-        ("gemini-3.5-flash-lite", None),
-        ("gemini-3.1-flash-lite", None),
-    ]
+    modelli = [("gemini-3.6-flash", "low"), ("gemini-3.8-flash", "low"), ("gemini-3.5-flash-lite", None), ("gemini-3.1-flash-lite", None)]
     ultimo_err = None
     client = get_client()
     for mod, think in modelli:
@@ -491,6 +503,18 @@ def _chiama_gemini(contents, sys_instr, schema=None):
 class RichiestaTraduzione(BaseModel):
     testo: str
     direzione: str = "it_to_lij"
+    stile: str = "entrambe"
+
+
+class RispostaItToLijEntrambe(BaseModel):
+    traduzione: str
+    letterale: str = ""
+
+
+class RispostaLijToIt(BaseModel):
+    traduzione_it: str
+    letterale_it: str = ""
+    grafia_corretta: str
 
 
 class RichiestaValutazione(BaseModel):
@@ -599,11 +623,6 @@ class RichiestaAudioFile(BaseModel):
     nome_file: str
 
 
-class RispostaLijToIt(BaseModel):
-    traduzione_it: str
-    grafia_corretta: str
-
-
 class CoppiaEstratta(BaseModel):
     it: str
     lij: str
@@ -612,6 +631,18 @@ class CoppiaEstratta(BaseModel):
 class RisultatoEstrazione(BaseModel):
     vocaboli: list[CoppiaEstratta]
     frasi: list[CoppiaEstratta]
+
+
+class ConiugazioneGemini(BaseModel):
+    presente: str
+    imperfetto: str
+    futuro: str
+    cong_presente: str
+    cong_imperfetto: str
+    condizionale: str
+    imperativo: str
+    participio: str
+    gerundio: str
 
 
 def cerca_aiuti_it_to_lij(frase_it: str):
@@ -690,8 +721,8 @@ def _leggi_json_locale(nome_file: str):
         try:
             with open(nome_file, "r", encoding="utf-8") as f:
                 return json.load(f)
-        except Exception as e:
-            print(f"[Avviso {nome_file}] {e}", flush=True)
+        except Exception:
+            pass
     return []
 
 
@@ -723,35 +754,66 @@ def traduci(req: RichiestaTraduzione):
     testo = req.testo.strip()
     if not testo:
         raise HTTPException(status_code=400, detail="Testo vuoto")
+    stile = req.stile.lower().strip()
+    if stile not in ("idiomatica", "letterale", "entrambe"):
+        stile = "entrambe"
     t0 = time.time()
-    print(f"\n[1] ({req.direzione}) {testo}", flush=True)
+    print(f"\n[1] ({req.direzione} | {stile}) {testo}", flush=True)
 
     if req.direzione == "lij_to_it":
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ZEN: {e['lij'][:240]}\n  ITA: {e['it'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
-        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\nFrase genovese da tradurre e correggere:\n\"\"\"{testo}\"\"\""
+        if stile == "letterale":
+            nota_stile = "Traduci in italiano nel modo più fedele e letterale possibile al testo genovese. Lascia 'letterale_it' vuoto."
+        elif stile == "idiomatica":
+            nota_stile = "Traduci in italiano naturale e scorrevole rendendo eventuali metafore o modi di dire genovesi con il corrispondente senso italiano. Lascia 'letterale_it' vuoto."
+        else:
+            nota_stile = "Metti in 'traduzione_it' la traduzione naturale/idiomatica e in 'letterale_it' la resa più letterale (se coincidono quasi del tutto lascia 'letterale_it' vuoto)."
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\n{nota_stile}\nFrase genovese:\n\"\"\"{testo}\"\"\""
         try:
             dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt))
-            traduzione = (dati.get("traduzione_it") or "").strip()
-            grafia_corretta = (dati.get("grafia_corretta") or "").strip()
+            trad = (dati.get("traduzione_it") or "").strip()
+            lett = (dati.get("letterale_it") or "").strip()
+            graf = (dati.get("grafia_corretta") or "").strip()
+            if lett.lower() == trad.lower():
+                lett = ""
         except Exception as e:
             raise HTTPException(status_code=500, detail=str(e))
-        print(f"[2] {round(time.time() - t0, 2)}s -> {traduzione} | Corretta: {grafia_corretta}", flush=True)
-        return {"traduzione": traduzione, "grafia_corretta": grafia_corretta}
+        print(f"[2] {round(time.time() - t0, 2)}s -> {trad}", flush=True)
+        return {"traduzione": trad, "letterale": lett, "grafia_corretta": graf}
     else:
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni ufficiali:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ITA: {e['it'][:240]}\n  ZEN: {e['lij'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
-        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (SOLO la traduzione):\n\"\"\"{testo}\"\"\""
-        try:
-            traduzione = _chiama_gemini(prompt, build_sys_it_to_lij())
-        except Exception as e:
-            raise HTTPException(status_code=500, detail=str(e))
-        print(f"[2] {round(time.time() - t0, 2)}s -> {traduzione}", flush=True)
-        return {"traduzione": traduzione, "grafia_corretta": ""}
+        if stile == "letterale":
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo PIÙ LETTERALE possibile (senza sostituire con metafore libere). Rispondi SOLO con la traduzione:\n\"\"\"{testo}\"\"\""
+            try:
+                trad = _chiama_gemini(prompt, build_sys_it_to_lij())
+            except Exception as e:
+                raise HTTPException(status_code=500, detail=str(e))
+            return {"traduzione": trad, "letterale": "", "grafia_corretta": ""}
+        elif stile == "idiomatica":
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo AUTENTICO e IDIOMATICO (usando modi di dire e metafore genovesi quando naturali). Rispondi SOLO con la traduzione:\n\"\"\"{testo}\"\"\""
+            try:
+                trad = _chiama_gemini(prompt, build_sys_it_to_lij())
+            except Exception as e:
+                raise HTTPException(status_code=500, detail=str(e))
+            return {"traduzione": trad, "letterale": "", "grafia_corretta": ""}
+        else:
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nRestituisci in JSON:\n- 'traduzione': la traduzione in genovese (Grafîa Ofiçiâ) più autentica, naturale e idiomatica (usando modi di dire o metafore genovesi se esistono).\n- 'letterale': la versione più vicina alla lettera in Grafîa Ofiçiâ (se quasi identica a 'traduzione', lascia stringa vuota \"\").\nFrase:\n\"\"\"{testo}\"\"\""
+            try:
+                dati = json.loads(_chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe))
+                trad = (dati.get("traduzione") or "").strip()
+                lett = (dati.get("letterale") or "").strip()
+                if lett.lower() == trad.lower():
+                    lett = ""
+            except Exception as e:
+                raise HTTPException(status_code=500, detail=str(e))
+            print(f"[2] {round(time.time() - t0, 2)}s -> {trad}", flush=True)
+            return {"traduzione": trad, "letterale": lett, "grafia_corretta": ""}
 
 
 @app.get("/cerca_tig")
@@ -762,14 +824,54 @@ def cerca_tig(q: str = "", verso: str = "it"):
     q_norm, lista = (re.sub(r"\s+", " ", normalizza_zen(query)).strip(), TIG_ZEN_LISTA) if verso == "lij" else (re.sub(r"\s+", " ", normalizza_it(query)).strip(), TIG_IT_LISTA)
     esatti, prefissi, parziali = [], [], []
     for norm_str, it_k, zen_v in lista:
-        voce = {"ita": it_k, "zen": zen_v}
         if norm_str == q_norm:
-            esatti.append(voce)
+            esatti.append((it_k, zen_v))
         elif norm_str.startswith(q_norm):
-            prefissi.append(voce)
+            prefissi.append((it_k, zen_v))
         elif q_norm in norm_str:
-            parziali.append(voce)
-    return {"risultati": (esatti + prefissi + parziali)[:35]}
+            parziali.append((it_k, zen_v))
+    selezionate = (esatti + prefissi + parziali)[:35]
+    out = []
+    for it_k, zen_v in selezionate:
+        info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
+        out.append({
+            "ita": it_k,
+            "zen": zen_v,
+            "is_verbo": info["is_verbo"],
+            "verbo_zen": info["verbo_zen"],
+            "verbo_it": info["verbo_it"],
+            "forme": info["forme"],
+        })
+    return {"risultati": out}
+
+
+@app.get("/coniuga")
+def api_coniuga(zen: str = "", it: str = ""):
+    res = coniuga_verbo(zen, it, TABELLE_VERBI, VERBI_CONIUGATI)
+    if res is not None:
+        return res
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=404, detail="Coniugazione non trovata")
+    prompt = f"Coniuga il verbo genovese '{zen}' (italiano: '{it}') in Grafîa Ofiçiâ secondo le regole dell'Académia Ligùstica do Brénno (mi, ti ti, lê o/a, noî, voî, lô)."
+    try:
+        dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=ConiugazioneGemini))
+        tab = {
+            "zen": zen.strip(),
+            "it": [it.strip()] if it.strip() else [],
+            "fonte": "Generata con regole Académia",
+            "indicativo": {"Presente": dati["presente"], "Imperfetto": dati["imperfetto"], "Futuro": dati["futuro"]},
+            "congiuntivo": {"Presente": dati["cong_presente"], "Imperfetto": dati["cong_imperfetto"]},
+            "condizionale": {"Presente": dati["condizionale"]},
+            "imperativo": dati["imperativo"],
+            "infinito": zen.strip(),
+            "gerundio": dati["gerundio"],
+            "participio": dati["participio"],
+        }
+        if zen.strip():
+            TABELLE_VERBI[zen.strip().lower()] = tab
+        return tab
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Errore coniugazione: {e}")
 
 
 @app.post("/valuta")
@@ -800,25 +902,23 @@ def auth_login(req: RichiestaLogin):
         "cognome": u.get("cognome", ""),
         "sesso": u.get("sesso", "xy"),
         "ruolo": u.get("ruolo", "lettore"),
-        "primo_accesso": bool(u.get("primo_accesso", True)) if u.get("ruolo") != "god" else False,
+        "primo_accesso": False if u["username"] == "god" else bool(u.get("primo_accesso", True)),
     }
 
 
 @app.post("/auth/cambia_password")
 def auth_cambia_password(req: RichiestaCambiaPassword):
     u_norm = req.username.strip().lower()
-    if u_norm in ("god", ""):
+    if u_norm == "god":
         raise HTTPException(status_code=403, detail="La password di god si modifica solo su Render.")
     _verifica_utente(u_norm, req.vecchia_password, ruoli_permessi=("lettore", "admin"))
     nuova = req.nuova_password.strip()
-    if len(nuova) < 8:
-        raise HTTPException(status_code=400, detail="La nuova password deve avere almeno 8 caratteri.")
-    if not (re.search(r"[A-Za-z]", nuova) and re.search(r"\d", nuova)):
-        raise HTTPException(status_code=400, detail="La nuova password deve contenere almeno una lettera e un numero.")
+    if len(nuova) < 6:
+        raise HTTPException(status_code=400, detail="La nuova password deve avere almeno 6 caratteri.")
     if nuova == req.vecchia_password.strip():
-        raise HTTPException(status_code=400, detail="Scegli una password diversa da quella attuale.")
+        raise HTTPException(status_code=400, detail="La nuova password deve essere diversa dalla precedente.")
     _supa_req("PATCH", f"?username=eq.{urllib.parse.quote(u_norm)}", {"password": nuova, "primo_accesso": False}, tabella="utenti_tig")
-    return {"ok": True, "primo_accesso": False}
+    return {"ok": True}
 
 
 @app.post("/admin/verifica_pin")
@@ -885,9 +985,7 @@ def admin_approva(req: RichiestaAdminId):
     orig = re.sub(r"^(?:\[VOTO:\d+\])?(?:\[[^\]]+\])?\s*", "", raw_it).strip()
     corr = req.testo_corretto.strip() or r.get("testo_lij", "").strip()
     it_t, lij_t = (corr, orig) if "[lij_to_it]" in raw_it else (orig, corr)
-    upd = _supa_req("PATCH", f"?id=eq.{req.id}", {
-        "tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True
-    }, extra_headers={"Prefer": "return=representation"})
+    upd = _supa_req("PATCH", f"?id=eq.{req.id}", {"tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True}, extra_headers={"Prefer": "return=representation"})
     for u in upd:
         _applica_record_in_memoria(u)
     return {"ok": True}
@@ -990,25 +1088,23 @@ def admin_importa_file(req: RichiestaImportaFile):
 
 @app.post("/admin/utenti/lista")
 def admin_utenti_lista(req: RichiestaAdminAuth):
-    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    chiamante = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     rows = _supa_req("GET", "?select=*&order=id.desc", tabella="utenti_tig")
-    if u.get("ruolo") != "god":
+    if chiamante.get("ruolo") != "god":
         for r in rows:
             r.pop("password", None)
-    return {"utenti": rows, "is_god": u.get("ruolo") == "god"}
+    return {"utenti": rows}
 
 
 @app.post("/admin/utenti/crea")
 def admin_utenti_crea(req: RichiestaCreaUtente):
-    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     nome, cognome = req.nome.strip().lower(), req.cognome.strip().lower()
     sesso, ruolo, pwd = req.sesso.strip().lower(), req.ruolo.strip().lower(), req.password_utente.strip()
     if not nome or not cognome or not pwd:
         raise HTTPException(status_code=400, detail="Compila nome, cognome e password.")
     if sesso not in ("xx", "xy") or ruolo not in ("lettore", "admin"):
-        raise HTTPException(status_code=400, detail="Sesso o ruolo non valido.")
-    if ruolo == "admin" and u.get("ruolo") != "god":
-        raise HTTPException(status_code=403, detail="Solo god può creare nuovi Admin.")
+        raise HTTPException(status_code=400, detail="Sesso o ruolo non validi.")
     uname = f"{_slug_nome(cognome)}.{_slug_nome(nome)}"
     if len(uname) < 3 or uname in ("god", "."):
         raise HTTPException(status_code=400, detail="Nome o cognome non validi.")
@@ -1017,10 +1113,7 @@ def admin_utenti_crea(req: RichiestaCreaUtente):
             "nome": nome, "cognome": cognome, "username": uname,
             "password": pwd, "sesso": sesso, "ruolo": ruolo, "attivo": True, "primo_accesso": True,
         }, extra_headers={"Prefer": "return=representation"}, tabella="utenti_tig")
-        out = dict(res[0]) if res else {"username": uname}
-        if u.get("ruolo") != "god":
-            out.pop("password", None)
-        return {"ok": True, "utente": out}
+        return {"ok": True, "utente": res[0] if res else {"username": uname}}
     except RuntimeError as e:
         if "409" in str(e) or "duplicate" in str(e).lower():
             raise HTTPException(status_code=409, detail=f"L'utente '{uname}' esiste già.")
@@ -1029,22 +1122,14 @@ def admin_utenti_crea(req: RichiestaCreaUtente):
 
 @app.post("/admin/utenti/stato")
 def admin_utenti_stato(req: RichiestaStatoUtente):
-    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
-    if u.get("ruolo") != "god":
-        target = _supa_req("GET", f"?id=eq.{req.id}&limit=1", tabella="utenti_tig")
-        if target and target[0].get("ruolo") == "admin":
-            raise HTTPException(status_code=403, detail="Solo god può modificare un Admin.")
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     _supa_req("PATCH", f"?id=eq.{req.id}", {"attivo": req.attivo}, tabella="utenti_tig")
     return {"ok": True}
 
 
 @app.post("/admin/utenti/elimina")
 def admin_utenti_elimina(req: RichiestaAdminId):
-    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
-    if u.get("ruolo") != "god":
-        target = _supa_req("GET", f"?id=eq.{req.id}&limit=1", tabella="utenti_tig")
-        if target and target[0].get("ruolo") == "admin":
-            raise HTTPException(status_code=403, detail="Solo god può eliminare un Admin.")
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     _supa_req("DELETE", f"?id=eq.{req.id}", tabella="utenti_tig")
     return {"ok": True}
 
@@ -1058,14 +1143,7 @@ def lettori_prossima_frase(req: RichiestaProssimaFrase):
     max_num = max((r.get("numerale", 0) for r in rows), default=0)
     escluse = fatte_ids | set(req.escludi_ids) | FRASI_SEGNALATE_IDS
     prossima = next((f for f in FRASI_LETTURA if f["id"] not in escluse), None)
-    return {
-        "finito": prossima is None, "frase": prossima,
-        "fatte": len(fatte_ids), "totale": len(FRASI_LETTURA), "prossimo_numerale": max_num + 1,
-        "avviso_lettori": os.environ.get(
-            "AVVISO_LETTORI",
-            "Assicurarsi di registrare in una stanza chiusa e che non vi siano rumori di fondo; tenere il telefono a 15-20 cm circa dalla bocca (leggermente di lato)."
-        ).strip(),
-    }
+    return {"finito": prossima is None, "frase": prossima, "fatte": len(fatte_ids), "totale": len(FRASI_LETTURA), "prossimo_numerale": max_num + 1}
 
 
 @app.post("/lettori/invia_audio")
@@ -1078,19 +1156,13 @@ def lettori_invia_audio(req: RichiestaInviaAudio):
         raise HTTPException(status_code=400, detail="Audio non valido")
     if len(audio_bytes) < 500 or len(audio_bytes) > 6 * 1024 * 1024:
         raise HTTPException(status_code=400, detail="Audio vuoto o troppo grande")
-
     rows = _supa_req("GET", f"?username=eq.{urllib.parse.quote(uname)}&select=numerale&order=numerale.desc&limit=1", tabella="audio_raccolti")
     next_num = (rows[0]["numerale"] + 1) if rows else 1
     ext = "webm" if "webm" in req.estensione.lower() else "m4a"
     ctype = "audio/webm" if ext == "webm" else "audio/mp4"
     nome_file = f"{uname}.{sesso}.{next_num:04d}.{ext}"
-
     _supa_storage("POST", f"object/audio_tig/{urllib.parse.quote(nome_file)}", body_bytes=audio_bytes, content_type=ctype)
-    _supa_req("POST", "", {
-        "username": uname, "sesso": sesso, "numerale": next_num,
-        "nome_file": nome_file, "id_frase": req.id_frase, "testo_lij": req.testo_lij.strip()[:280], "stato": "valido",
-    }, tabella="audio_raccolti")
-    print(f"[AUDIO SALVATO] {nome_file}", flush=True)
+    _supa_req("POST", "", {"username": uname, "sesso": sesso, "numerale": next_num, "nome_file": nome_file, "id_frase": req.id_frase, "testo_lij": req.testo_lij.strip()[:280], "stato": "valido"}, tabella="audio_raccolti")
     return {"ok": True, "nome_file": nome_file, "numerale": next_num}
 
 
@@ -1098,26 +1170,17 @@ def lettori_invia_audio(req: RichiestaInviaAudio):
 def lettori_segnala_frase(req: RichiestaSegnalaFrase):
     u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
     FRASI_SEGNALATE_IDS.add(req.id_frase)
-    _supa_req("POST", "", {
-        "tipo": "frase_segnalata", "testo_it": f"[ID:{req.id_frase}][{u['username']}]",
-        "testo_lij": req.testo_lij.strip()[:280], "approvato": False,
-    })
+    _supa_req("POST", "", {"tipo": "frase_segnalata", "testo_it": f"[ID:{req.id_frase}][{u['username']}]", "testo_lij": req.testo_lij.strip()[:280], "approvato": False})
     return {"ok": True}
 
 
 @app.post("/admin/audio/lista")
 def admin_audio_lista(req: RichiestaListaAudio):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
-    q = "?select=*&order=id.desc&limit=200"
-    if req.sesso in ("xx", "xy"):
-        q = f"?select=*&sesso=eq.{req.sesso}&order=id.desc&limit=200"
+    q = f"?select=*&sesso=eq.{req.sesso}&order=id.desc&limit=200" if req.sesso in ("xx", "xy") else "?select=*&order=id.desc&limit=200"
     rows = _supa_req("GET", q, tabella="audio_raccolti")
     tot_all = _supa_req("GET", "?select=sesso", tabella="audio_raccolti")
-    return {
-        "audio": rows, "totale": len(tot_all),
-        "xx": sum(1 for r in tot_all if r.get("sesso") == "xx"),
-        "xy": sum(1 for r in tot_all if r.get("sesso") == "xy"),
-    }
+    return {"audio": rows, "totale": len(tot_all), "xx": sum(1 for r in tot_all if r.get("sesso") == "xx"), "xy": sum(1 for r in tot_all if r.get("sesso") == "xy")}
 
 
 @app.post("/admin/audio/url")
@@ -1136,8 +1199,8 @@ def admin_audio_elimina(req: RichiestaAudioFile):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     try:
         _supa_storage("DELETE", f"object/audio_tig/{urllib.parse.quote(req.nome_file)}")
-    except Exception as e:
-        print(f"[Avviso delete storage] {e}", flush=True)
+    except Exception:
+        pass
     _supa_req("DELETE", f"?id=eq.{req.id}", tabella="audio_raccolti")
     return {"ok": True}
 
