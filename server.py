@@ -323,17 +323,22 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
         it_senza_num = re.sub(r"/\d+\b", "", it_key).strip()
         it_base_norm = re.sub(r"\s+", " ", normalizza_it(it_senza_num)).strip()
         n_words = _parole_pulite_zen(zen_val)
+        is_v_hint = 1 if (n_words == 1 and (bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_val.lower())) or it_base_norm in VERBI_CONIUGATI or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base_norm)))) else 0
         for variante in {it_key, it_senza_num}:
             it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
             if it_norm:
                 GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
         if it_base_norm:
-            TIG_IT_LISTA.append((it_base_norm, n_words, is_not_tig, it_key, zen_val))
+            TIG_IT_LISTA.append((it_base_norm, n_words, is_not_tig, is_v_hint, it_key, zen_val))
         zen_pulito = re.sub(r"\([^)]*\)", "", zen_val)
         zen_norm_full = re.sub(r"\s+", " ", normalizza_zen(zen_pulito)).strip()
         if zen_norm_full:
-            prima_w = zen_norm_full.split()[0] if zen_norm_full.split() else ""
-            TIG_ZEN_LISTA.append((zen_norm_full, prima_w, n_words, is_not_tig, it_key, zen_val))
+            varianti_norm = tuple(
+                re.sub(r"\s+", " ", normalizza_zen(p)).strip()
+                for p in re.split(r"[|,;/]", zen_pulito)
+                if re.sub(r"\s+", " ", normalizza_zen(p)).strip()
+            )
+            TIG_ZEN_LISTA.append((zen_norm_full, varianti_norm, n_words, is_not_tig, is_v_hint, it_key, zen_val))
         for parte in re.split(r"[|,;/]", zen_pulito):
             p_norm = re.sub(r"\s+", " ", normalizza_zen(parte)).strip()
             if " " in p_norm:
@@ -875,51 +880,52 @@ def cerca_tig(q: str = "", verso: str = "it"):
     if verso == "lij":
         q_norm = re.sub(r"\s+", " ", normalizza_zen(query)).strip()
         q_cands = set(_espandi_zen_ricerca(q_norm))
-        for zen_norm, prima_w, n_words, is_not_tig, it_k, zen_v in TIG_ZEN_LISTA:
-            if zen_norm == q_norm or prima_w == q_norm:
+        for zen_norm, varianti_norm, n_words, is_not_tig, is_v_hint, it_k, zen_v in TIG_ZEN_LISTA:
+            if zen_norm == q_norm or q_norm in varianti_norm:
                 tier = 0 if n_words <= 2 else 2
-            elif prima_w in q_cands:
+            elif any(v in q_cands for v in varianti_norm):
                 tier = 1 if n_words <= 2 else 2
-            elif zen_norm.startswith(q_norm):
+            elif zen_norm.startswith(q_norm) or any(v.startswith(q_norm) for v in varianti_norm):
                 tier = 3
-            elif q_norm in zen_norm:
+            elif q_norm in zen_norm.split():
                 tier = 4
+            elif len(q_norm) >= 3 and q_norm in zen_norm:
+                tier = 5
             else:
                 continue
-            info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
-            is_v = 1 if info["is_verbo"] else 0
             grp = 0 if tier <= 1 else tier
-            candidati.append(((grp, is_not_tig, tier, is_v, n_words, len(zen_norm), it_k), it_k, zen_v, info))
+            candidati.append(((grp, is_not_tig, tier, is_v_hint, n_words, len(zen_norm), it_k), is_not_tig, n_words, it_k, zen_v))
     else:
         q_norm = re.sub(r"\s+", " ", normalizza_it(query)).strip()
         q_cands = set(espandi_candidati(q_norm))
-        for it_base_norm, n_words, is_not_tig, it_k, zen_v in TIG_IT_LISTA:
+        for it_base_norm, n_words, is_not_tig, is_v_hint, it_k, zen_v in TIG_IT_LISTA:
             if it_base_norm == q_norm:
                 tier = 0 if n_words <= 2 else 2
             elif it_base_norm in q_cands:
                 tier = 1 if n_words <= 2 else 2
             elif it_base_norm.startswith(q_norm):
                 tier = 3
-            elif q_norm in it_base_norm:
+            elif q_norm in it_base_norm.split():
                 tier = 4
+            elif len(q_norm) >= 3 and q_norm in it_base_norm:
+                tier = 5
             else:
                 continue
-            info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
-            is_v = 1 if info["is_verbo"] else 0
             grp = 0 if tier <= 1 else tier
-            candidati.append(((grp, is_not_tig, tier, is_v, n_words, len(it_base_norm), it_k), it_k, zen_v, info))
+            candidati.append(((grp, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
 
     candidati.sort(key=lambda x: x[0])
     out = []
     viste_coppie = set()
     forme_gia_coperte = set()
-    for (grp, is_not_tig, _, _, n_words, _, _), it_k, zen_v, info in candidati:
+    for _, is_not_tig, n_words, it_k, zen_v in candidati[:65]:
         it_b = re.sub(r"/\d+\b", "", it_k).strip().lower()
         zen_b = re.sub(r"\([^)]*\)", "", zen_v).strip().lower()
         if (it_b, zen_b) in viste_coppie:
             continue
         if is_not_tig == 1 and n_words == 1 and zen_b in forme_gia_coperte:
             continue
+        info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
         viste_coppie.add((it_b, zen_b))
         for fm in info["forme"]:
             if not fm["idem"]:
