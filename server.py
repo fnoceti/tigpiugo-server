@@ -277,6 +277,25 @@ def espandi_candidati(tok: str):
     return list(dict.fromkeys(cands))
 
 
+def _espandi_zen_ricerca(q_norm: str):
+    cands = [q_norm]
+    if " " not in q_norm and len(q_norm) >= 3:
+        if q_norm.endswith(("a", "e", "i")):
+            cands.extend([q_norm[:-1] + "o", q_norm[:-1] + "a", q_norm[:-1] + "e"])
+        if q_norm.endswith("ae"):
+            cands.extend([q_norm[:-2] + "a", q_norm[:-2] + "ou"])
+        if q_norm.endswith("oi"):
+            cands.append(q_norm[:-2] + "o")
+        if q_norm.endswith("oin"):
+            cands.append(q_norm[:-3] + "on")
+        if q_norm.endswith("ixi"):
+            cands.append(q_norm[:-3] + "ize")
+        for s_pl, s_sg in [("chi", "co"), ("che", "ca"), ("ghi", "go"), ("ghe", "ga"), ("nna", "n"), ("nne", "n")]:
+            if q_norm.endswith(s_pl) and len(q_norm) > len(s_pl) + 1:
+                cands.append(q_norm[:-len(s_pl)] + s_sg)
+    return list(dict.fromkeys(cands))
+
+
 GLOSSARIO_IDX = {}
 TIG_IT_LISTA = []
 TIG_ZEN_LISTA = []
@@ -297,11 +316,11 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
             it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
             if it_norm:
                 GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
-        TIG_IT_LISTA.append((re.sub(r"\s+", " ", normalizza_it(it_key)).strip(), it_key, zen_val))
+        TIG_IT_LISTA.append((re.sub(r"\s+", " ", normalizza_it(it_key)).strip(), it_key, zen_val, fonte))
         zen_pulito = re.sub(r"\([^)]*\)", "", zen_val)
         zen_norm_full = re.sub(r"\s+", " ", normalizza_zen(zen_pulito)).strip()
         if zen_norm_full:
-            TIG_ZEN_LISTA.append((zen_norm_full, it_key, zen_val))
+            TIG_ZEN_LISTA.append((zen_norm_full, it_key, zen_val, fonte))
         for parte in re.split(r"[|,;/]", zen_pulito):
             p_norm = re.sub(r"\s+", " ", normalizza_zen(parte)).strip()
             if " " in p_norm:
@@ -816,23 +835,61 @@ def traduci(req: RichiestaTraduzione):
             return {"traduzione": trad, "letterale": lett, "grafia_corretta": ""}
 
 
+def _parole_pulite_zen(zen_val: str) -> int:
+    prima = re.split(r"[|/;]", zen_val)[0]
+    prima = re.split(r",", prima)[0]
+    prima = re.sub(r"\([^)]*\)", "", prima).strip()
+    return len(prima.split()) if prima else 99
+
+
 @app.get("/cerca_tig")
 def cerca_tig(q: str = "", verso: str = "it"):
     query = q.strip()
     if not query:
         return {"risultati": []}
-    q_norm, lista = (re.sub(r"\s+", " ", normalizza_zen(query)).strip(), TIG_ZEN_LISTA) if verso == "lij" else (re.sub(r"\s+", " ", normalizza_it(query)).strip(), TIG_IT_LISTA)
-    esatti, prefissi, parziali = [], [], []
-    for norm_str, it_k, zen_v in lista:
-        if norm_str == q_norm:
-            esatti.append((it_k, zen_v))
-        elif norm_str.startswith(q_norm):
-            prefissi.append((it_k, zen_v))
-        elif q_norm in norm_str:
-            parziali.append((it_k, zen_v))
-    selezionate = (esatti + prefissi + parziali)[:35]
+
+    candidati = []
+    if verso == "lij":
+        q_norm = re.sub(r"\s+", " ", normalizza_zen(query)).strip()
+        q_cands = set(_espandi_zen_ricerca(q_norm))
+        for norm_str, it_k, zen_v, fonte in TIG_ZEN_LISTA:
+            parole = norm_str.split()
+            prima_w = parole[0] if parole else ""
+            n_words = _parole_pulite_zen(zen_v)
+            is_not_tig = 0 if fonte == "TIG" else 1
+            if norm_str == q_norm or prima_w == q_norm:
+                tier = 0 if n_words <= 2 else 2
+            elif prima_w in q_cands:
+                tier = 1 if n_words <= 2 else 2
+            elif norm_str.startswith(q_norm):
+                tier = 3
+            elif q_norm in norm_str:
+                tier = 4
+            else:
+                continue
+            candidati.append(((tier, is_not_tig, n_words, len(norm_str), it_k), it_k, zen_v))
+    else:
+        q_norm = re.sub(r"\s+", " ", normalizza_it(query)).strip()
+        q_cands = set(espandi_candidati(q_norm))
+        for norm_str, it_k, zen_v, fonte in TIG_IT_LISTA:
+            it_base_norm = re.sub(r"\s+", " ", normalizza_it(re.sub(r"/\d+\b", "", it_k))).strip()
+            n_words = _parole_pulite_zen(zen_v)
+            is_not_tig = 0 if fonte == "TIG" else 1
+            if it_base_norm == q_norm:
+                tier = 0 if n_words <= 2 else 2
+            elif it_base_norm in q_cands:
+                tier = 1 if n_words <= 2 else 2
+            elif it_base_norm.startswith(q_norm):
+                tier = 3
+            elif q_norm in it_base_norm:
+                tier = 4
+            else:
+                continue
+            candidati.append(((tier, is_not_tig, n_words, len(it_base_norm), it_k), it_k, zen_v))
+
+    candidati.sort(key=lambda x: x[0])
     out = []
-    for it_k, zen_v in selezionate:
+    for _, it_k, zen_v in candidati[:35]:
         info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
         out.append({
             "ita": it_k,
@@ -857,8 +914,6 @@ def api_coniuga(zen: str = "", it: str = ""):
         dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=ConiugazioneGemini))
         tab = {
             "zen": zen.strip(),
-            "it": [it.strip()] if it.strip() else [],
-            "fonte": "Generata con regole Académia",
             "indicativo": {"Presente": dati["presente"], "Imperfetto": dati["imperfetto"], "Futuro": dati["futuro"]},
             "congiuntivo": {"Presente": dati["cong_presente"], "Imperfetto": dati["cong_imperfetto"]},
             "condizionale": {"Presente": dati["condizionale"]},
@@ -869,7 +924,8 @@ def api_coniuga(zen: str = "", it: str = ""):
         }
         if zen.strip():
             TABELLE_VERBI[zen.strip().lower()] = tab
-        return tab
+        from morfologia import _arricchisci_tabella
+        return _arricchisci_tabella(tab)
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Errore coniugazione: {e}")
 
