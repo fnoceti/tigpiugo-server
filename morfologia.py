@@ -437,7 +437,7 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         tabelle_norm = {norm_zen(k) for k in tabelle_verbi}
         ha_desinenza_v = bool(re.search(r"(?:â|éi|î|e|âse|êise|îse|ése|ese)$", parola_v.lower()))
         if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
-            forme_v = [{"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99}] if ipa_str else []
+            forme_v = [{"label": "IPA", "val": ipa_str, "idem": True, "gruppo": 99}] if ipa_str else []
             return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": forme_v}
 
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
@@ -446,13 +446,13 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
         forme = _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))], gruppo=0)
         if ipa_str:
-            forme.append({"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99})
+            forme.append({"label": "IPA", "val": ipa_str, "idem": True, "gruppo": 99})
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme}
 
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
     if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")) or not varianti_raw:
-        forme = [{"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99}] if ipa_str else []
+        forme = [{"label": "IPA", "val": ipa_str, "idem": True, "gruppo": 99}] if ipa_str else []
         return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme}
 
     inv = "inv" in tag_str
@@ -466,7 +466,7 @@ def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugat
         forme_tutte.extend(_forme_singola_parola(p_var, it_base, it_norm, tag_str, solo_pl, inv, g_idx))
 
     if ipa_str:
-        forme_tutte.append({"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99})
+        forme_tutte.append({"label": "IPA", "val": ipa_str, "idem": True, "gruppo": 99})
     return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme_tutte}
 
 
