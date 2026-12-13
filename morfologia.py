@@ -38,10 +38,22 @@ IRREG_MORFO = {
     "can": [("m.s.", "càn"), ("m.pl.", "chén")],
     "pan": [("m.s.", "pàn"), ("m.pl.", "pàn")],
     "cheu": [("m.s.", "cheu"), ("m.pl.", "cheu")],
-    "figgeu": [("m.s.", "figgeu"), ("f.s.", "figgeua"), ("m.pl.", "figgeu"), ("f.pl.", "figgeue")],
-    "figeu": [("m.s.", "figeu"), ("f.s.", "figeua"), ("m.pl.", "figeu"), ("f.pl.", "figeue")],
+    "fraze": [("f.s.", "frâze"), ("f.pl.", "frâxi")],
+    "euvo": [("m.s.", "êuvo"), ("f.pl.", "êuve")],
+    "dio": [("m.s.", "dîo"), ("f.pl.", "dîe")],
+    "lerfo": [("m.s.", "lèrfo"), ("f.pl.", "lèrfe")],
+    "zenoggio": [("m.s.", "zenóggio"), ("f.pl.", "zenógge")],
+    "carcagno": [("m.s.", "carcàgno"), ("f.pl.", "carcàgne")],
+    "brasso": [("m.s.", "bràsso"), ("f.pl.", "bràsse")],
+    "osso": [("m.s.", "òsso"), ("f.pl.", "òsse")],
+    "pa": [("m.s.", "pâ"), ("f.pl.", "poæa")],
+    "centana": [("m.s.", "çentanâ"), ("f.pl.", "çentanæa")],
+    "miggia": [("m.s.", "miggiâ"), ("f.pl.", "miggiæa")],
+    "figgeu": [("m.s.", "figgeu"), ("f.s.", "figgêua"), ("m.pl.", "figgeu"), ("f.pl.", "figgêue")],
+    "figeu": [("m.s.", "figeu"), ("f.s.", "figêua"), ("m.pl.", "figeu"), ("f.pl.", "figêue")],
     "amigo": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
     "amiga": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
+    "nemigo": [("m.s.", "nemîgo"), ("f.s.", "nemîga"), ("m.pl.", "nemîxi"), ("f.pl.", "nemîghe")],
     "bon": [("m.s.", "bòn"), ("f.s.", "bónn-a"), ("m.pl.", "boìn"), ("f.pl.", "bónn-e")],
     "bello": [("m.s.", "bèllo"), ("f.s.", "bèlla"), ("m.pl.", "bèlli"), ("f.pl.", "bèlle")],
     "grande": [("m.s.", "grànde"), ("f.s.", "grànde"), ("m.pl.", "gràndi"), ("f.pl.", "gràndi")],
@@ -69,14 +81,16 @@ SINGOLARE_SOLO_IT = {
     "fango", "sabbia", "musica", "storia", "geografia", "matematica", "chimica", "fisica", "biologia",
     "filosofia", "religione", "poverta", "ricchezza", "gioventu", "vecchiaia", "infanzia", "morte",
     "nascita", "buio", "silenzio", "roba", "gente", "folla", "umanita", "prossimo", "nord", "sud",
-    "est", "ovest", "ponente", "levante", "gennaio", "febbraio", "marzo", "aprile", "maggio",
-    "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
+    "est", "ovest", "ponente", "levante", "equatore", "oriente", "fogliame",
+    "vaiolo", "malaria", "morbillo", "tosse", "tifo",
+    "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
 }
 
 MASCHILI_IN_A_IT = {
     "problema", "sistema", "tema", "poeta", "papa", "programma", "clima", "panorama", "cinema",
     "dramma", "teorema", "schema", "lemma", "pilota", "artista", "turista", "giornalista", "pianeta",
     "telegramma", "diadema", "dilemma", "enigma", "fantasma", "pigiama", "stemma", "trauma", "aroma",
+    "collega", "geometra", "monarca", "gorilla",
 }
 FEMMINILI_IN_O_IT = {"mano", "radio", "foto", "moto", "auto", "eco"}
 PLURALI_SOLO_F_IT = {"forbici", "nozze", "stoviglie", "mutande", "feci"}
@@ -112,37 +126,59 @@ def _applica_idem(coppie: list, gruppo: int = 0):
     return out
 
 
-def _plurale_m(w: str) -> str:
+def _plurale_m(w: str, is_part_o_agg: bool = False) -> str:
     if norm_zen(w) == "ommo":
         return "òmmi"
+    # Invarianti per regola Bampi
+    if w.endswith(("æ", "æn", "ê", "è", "éi", "én", "eu", "i", "î", "ìn", "in", "ò", "ù", "û")):
+        return w
+    if w.endswith(("à", "â")):
+        return w[:-1] + "æ"
+    if w.endswith(("àn", "an")):
+        return w[:-2] + "én"
+    if w.endswith(("aize", "eize")):
+        return w[:-2] + "xi"
     if w.endswith("òu"):
-        return w[:-2] + "æ"
+        return (w[:-2] + "æ") if is_part_o_agg else (w[:-2] + "oéi")
+    if w.endswith("ou"):
+        return w[:-2] + "ai"
+    if w.endswith("îo"):
+        return w[:-1] + "i"
+    if w.endswith("io") and len(w) > 3:
+        rad = w[:-2]
+        if rad[-1] in "bcdfglmnpqrstvz":
+            return rad + rad[-1] + "i"
+        return rad + "i"
     if w.endswith("co"):
         return w[:-2] + "chi"
     if w.endswith("go"):
         return w[:-2] + "ghi"
+    if re.search(r"[aeiouàèéìòóùâêîôû]zo$", w):
+        return w[:-2] + "xi"
     if w.endswith("o"):
         return w[:-1] + "i"
     if w.endswith("ô"):
         return w[:-1] + "oî"
     if w.endswith(("ón", "òn")):
         return w[:-2] + "oìn"
-    if w.endswith(("ìn", "in")):
-        return w
-    if w.endswith("ze"):
-        return w[:-2] + "xi"
+    if w.endswith(("ùn", "un")):
+        return w[:-2] + "uìn"
     if w.endswith("e"):
         return w[:-1] + "i"
     return w
 
 
-def _femminile_da_m(w: str) -> str:
-    if w.endswith("òu"):
-        return w[:-2] + "â"
-    if w.endswith("o"):
-        return w[:-1] + "a"
+def _femminile_da_m(w: str, it_norm: str = "") -> str:
+    if w.endswith("â"):
+        return w[:-1] + "æa"
+    if w.endswith("ê"):
+        return w + "a"
+    if w.endswith("eu"):
+        return w[:-2] + "êua"
     if w.endswith("ô"):
         return w + "a"
+    if w.endswith("òu"):
+        return (w[:-2] + "éuia") if it_norm.endswith("tore") else (w[:-2] + "â")
     if w.endswith("ìn"):
         return w[:-2] + "ìnn-a"
     if w.endswith("àn"):
@@ -151,6 +187,8 @@ def _femminile_da_m(w: str) -> str:
         return w[:-2] + "ónn-a"
     if w.endswith("òn"):
         return w[:-2] + "ònn-a"
+    if w.endswith("o"):
+        return w[:-1] + "a"
     return w
 
 
@@ -159,10 +197,17 @@ def _plurale_f(w: str) -> str:
         return w[:-2] + "che"
     if w.endswith("ga"):
         return w[:-2] + "ghe"
+    if w.endswith(("cia", "gia")):
+        return w[:-2] + "e"
     if w.endswith("a"):
         return w[:-1] + "e"
-    if w.endswith("â"):
+    if w.endswith(("â", "à")):
         return w[:-1] + "æ"
+    if w.endswith("eize"):
+        return w[:-2] + "xi"
+    if w.endswith("ón"):
+        return w[:-2] + "oìn"
+    # Femminili in -e, -æ, -i, -î, -ù, -û, -eu restano invariati (frâze -> frâxi già in IRREG_MORFO)
     return w
 
 
@@ -184,8 +229,8 @@ def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: 
     coppie = []
     if is_agg:
         ms = parola
-        fs = ms if inv else _femminile_da_m(ms)
-        mpl = ms if inv else _plurale_m(ms)
+        fs = ms if inv else _femminile_da_m(ms, it_norm)
+        mpl = ms if inv else _plurale_m(ms, is_part_o_agg=True)
         fpl = fs if inv else _plurale_f(fs)
         coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", mpl), ("f.pl.", fpl)]
     elif it_norm in SINGOLARE_SOLO_IT:
