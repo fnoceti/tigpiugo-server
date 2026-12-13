@@ -12,6 +12,215 @@ def norm_it(s: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c)).strip()
 
 
+VOCALI_ACCENTATE = set("àâèéêæìîòóôöùû")
+VOCALI_TUTTE = set("aeiouàâèéêæìîòóôöùû")
+
+
+def _parola_a_ipa(parola: str) -> str:
+    w = (parola or "").strip().lower()
+    if not w or not re.search(r"[a-zàâèéêæìîòóôöùû]", w):
+        return ""
+    w_clean = w.replace("'", "").replace("’", "")
+    if not w_clean:
+        return ""
+
+    accent_pos = [idx for idx, ch in enumerate(w_clean) if ch in VOCALI_ACCENTATE]
+    stress_idx = accent_pos[-1] if accent_pos else -1
+    if stress_idx == -1:
+        eu_m = re.search(r"eu", w_clean)
+        if eu_m:
+            stress_idx = eu_m.start()
+
+    tokens = []
+    i, n = 0, len(w_clean)
+    while i < n:
+        ch = w_clean[i]
+        rem = w_clean[i:]
+
+        if rem.startswith("nn-"):
+            tokens.append(("ŋŋ", False, False))
+            i += 3
+            continue
+        if rem.startswith("n-"):
+            tokens.append(("ŋ", False, False))
+            i += 2
+            continue
+        if rem.startswith("scc") and i + 3 < n and w_clean[i + 3] in "eiéèêìî":
+            tokens.append(("ʃtʃ", False, False))
+            i += 3
+            continue
+        if rem.startswith("sc"):
+            if i + 2 < n and w_clean[i + 2] == "i" and i + 3 < n and w_clean[i + 3] in "aoòóôöàuùû":
+                tokens.append(("ʃ", False, False))
+                i += 3
+                continue
+            if i + 2 < n and w_clean[i + 2] in "eiéèêìî":
+                tokens.append(("ʃ", False, False))
+                i += 2
+                continue
+        if rem.startswith("gg") and i + 2 < n and w_clean[i + 2] in "eiéèêìî":
+            if w_clean[i + 2] == "i" and i + 3 < n and w_clean[i + 3] in "aoòóôöàuùû":
+                tokens.append(("dʒ", False, False))
+                i += 3
+                continue
+            tokens.append(("dʒ", False, False))
+            i += 2
+            continue
+        if rem.startswith("gn"):
+            tokens.append(("ɲ", False, False))
+            i += 2
+            continue
+        if rem.startswith("gl") and i + 2 < n and w_clean[i + 2] == "i":
+            if i + 3 < n and w_clean[i + 3] in "aoòóôöàuùûeéè":
+                tokens.append(("ʎ", False, False))
+                i += 3
+            else:
+                tokens.append(("ʎ", False, False))
+                tokens.append(("i", True, i + 2 == stress_idx))
+                i += 3
+            continue
+        if rem.startswith("ch") and i + 2 < n and w_clean[i + 2] in "eiéèêìîæ":
+            tokens.append(("k", False, False))
+            i += 2
+            continue
+        if rem.startswith("gh") and i + 2 < n and w_clean[i + 2] in "eiéèêìîæ":
+            tokens.append(("g", False, False))
+            i += 2
+            continue
+        if rem.startswith("qu") and i + 2 < n and w_clean[i + 2] in VOCALI_TUTTE:
+            tokens.append(("kw", False, False))
+            i += 2
+            continue
+        if rem.startswith("go") and i + 2 < n and w_clean[i + 2] in "aeiàâèéêæìîòó":
+            tokens.append(("gw", False, False))
+            i += 2
+            continue
+        if ch == "c" and i + 1 < n and w_clean[i + 1] in "eiéèêìî":
+            if w_clean[i + 1] == "i" and i + 2 < n and w_clean[i + 2] in "aoòóôöàuùû":
+                tokens.append(("tʃ", False, False))
+                i += 2
+                continue
+            tokens.append(("tʃ", False, False))
+            i += 1
+            continue
+        if ch == "g" and i + 1 < n and w_clean[i + 1] in "eiéèêìî":
+            if w_clean[i + 1] == "i" and i + 2 < n and w_clean[i + 2] in "aoòóôöàuùû":
+                tokens.append(("dʒ", False, False))
+                i += 2
+                continue
+            tokens.append(("dʒ", False, False))
+            i += 1
+            continue
+
+        if rem.startswith("êu"):
+            tokens.append(("øː", True, i <= stress_idx <= i + 1))
+            i += 2
+            continue
+        if rem.startswith("eu"):
+            tokens.append(("ø", True, i <= stress_idx <= i + 1))
+            i += 2
+            continue
+        if rem.startswith("òu"):
+            tokens.append(("ɔw", True, i == stress_idx))
+            i += 2
+            continue
+        if rem.startswith("éi") or rem.startswith("èi"):
+            tokens.append(("ej" if rem.startswith("éi") else "ɛj", True, i == stress_idx))
+            i += 2
+            continue
+        if ch == "æ":
+            tokens.append(("ɛ" if rem.startswith("ænn-") else "ɛː", True, i == stress_idx))
+            i += 1
+            continue
+
+        v_map = {
+            "â": "aː", "à": "a", "a": "a",
+            "ê": "eː", "é": "e", "è": "ɛ", "e": "e",
+            "î": "iː", "ì": "i", "i": "i",
+            "ô": "uː", "ó": "u", "ò": "ɔ", "o": "u",
+            "ö": "ɔː",
+            "û": "yː", "ù": "y", "u": "y",
+        }
+        if ch in v_map:
+            if ch == "i" and i != stress_idx and i + 1 < n and w_clean[i + 1] in VOCALI_TUTTE:
+                tokens.append(("j", False, False))
+            else:
+                tokens.append((v_map[ch], True, i == stress_idx))
+            i += 1
+            continue
+
+        if ch == "n":
+            if i + 1 == n or w_clean[i + 1] in "pbcqk" or (w_clean[i + 1] == "g" and not (i + 2 < n and w_clean[i + 2] in "eiéèêìî")):
+                tokens.append(("ŋ", False, False))
+            else:
+                tokens.append(("n", False, False))
+            i += 1
+            continue
+
+        c_map = {
+            "ç": "s", "x": "ʒ", "z": "z", "c": "k", "q": "k",
+            "b": "b", "d": "d", "f": "f", "g": "g", "l": "l",
+            "m": "m", "p": "p", "r": "r", "s": "s", "t": "t", "v": "v",
+        }
+        if ch in c_map:
+            tokens.append((c_map[ch], False, False))
+        i += 1
+
+    v_indices = [idx for idx, (_, is_v, _) in enumerate(tokens) if is_v]
+    s_tok = next((idx for idx, (_, is_v, is_s) in enumerate(tokens) if is_v and is_s), -1)
+    if s_tok == -1 and len(v_indices) >= 2:
+        s_tok = v_indices[-2]
+    elif s_tok == -1 and len(v_indices) == 1:
+        s_tok = v_indices[0]
+
+    if s_tok != -1 and len(v_indices) >= 2:
+        prev_v = max([v for v in v_indices if v < s_tok], default=-1)
+        cons_between = s_tok - prev_v - 1
+        if prev_v == -1:
+            onset_idx = 0
+        elif cons_between == 0:
+            onset_idx = s_tok
+        elif cons_between == 1:
+            onset_idx = s_tok - 1
+        else:
+            c1 = tokens[s_tok - 2][0] if s_tok >= 2 else ""
+            c2 = tokens[s_tok - 1][0] if s_tok >= 1 else ""
+            onset_idx = (s_tok - 2) if (c1 in ("p", "t", "k", "b", "d", "g", "f") and c2 in ("r", "l")) else (s_tok - 1)
+        res = "".join(("ˈ" + s if idx == onset_idx else s) for idx, (s, _, _) in enumerate(tokens))
+    else:
+        res = "".join(s for s, _, _ in tokens)
+    return res
+
+
+def _frase_a_ipa(testo_zen: str) -> str:
+    pulito = re.sub(r"\([^)]*\)", "", testo_zen or "").strip()
+    if not pulito or len(pulito.split()) > 4:
+        return ""
+    parti = []
+    for tok in pulito.split():
+        if "-" in tok and not re.search(r"nn?-", tok.lower()):
+            sub = [_parola_a_ipa(x) for x in tok.split("-") if _parola_a_ipa(x)]
+            if sub:
+                parti.append("-".join(sub))
+        else:
+            p_ipa = _parola_a_ipa(tok)
+            if p_ipa:
+                parti.append(p_ipa)
+    return f"/{' '.join(parti)}/" if parti else ""
+
+
+def _genera_ipa_voce(zen_val: str) -> str:
+    senza_tag = re.sub(r"\([^)]*\)", "", zen_val or "")
+    varianti = [v.strip() for v in re.split(r"[|,;/]", senza_tag) if v.strip()]
+    viste, out = set(), []
+    for v in varianti[:3]:
+        ipa = _frase_a_ipa(v)
+        if ipa and ipa not in viste:
+            viste.add(ipa)
+            out.append(ipa)
+    return " · ".join(out)
+
+
 IRREG_MORFO = {
     "ommo": [("m.s.", "òmmo"), ("m.pl.", "òmmi")],
     "anno": [("m.s.", "ànno"), ("m.pl.", "ànni")],
@@ -38,22 +247,10 @@ IRREG_MORFO = {
     "can": [("m.s.", "càn"), ("m.pl.", "chén")],
     "pan": [("m.s.", "pàn"), ("m.pl.", "pàn")],
     "cheu": [("m.s.", "cheu"), ("m.pl.", "cheu")],
-    "fraze": [("f.s.", "frâze"), ("f.pl.", "frâxi")],
-    "euvo": [("m.s.", "êuvo"), ("f.pl.", "êuve")],
-    "dio": [("m.s.", "dîo"), ("f.pl.", "dîe")],
-    "lerfo": [("m.s.", "lèrfo"), ("f.pl.", "lèrfe")],
-    "zenoggio": [("m.s.", "zenóggio"), ("f.pl.", "zenógge")],
-    "carcagno": [("m.s.", "carcàgno"), ("f.pl.", "carcàgne")],
-    "brasso": [("m.s.", "bràsso"), ("f.pl.", "bràsse")],
-    "osso": [("m.s.", "òsso"), ("f.pl.", "òsse")],
-    "pa": [("m.s.", "pâ"), ("f.pl.", "poæa")],
-    "centana": [("m.s.", "çentanâ"), ("f.pl.", "çentanæa")],
-    "miggia": [("m.s.", "miggiâ"), ("f.pl.", "miggiæa")],
-    "figgeu": [("m.s.", "figgeu"), ("f.s.", "figgêua"), ("m.pl.", "figgeu"), ("f.pl.", "figgêue")],
-    "figeu": [("m.s.", "figeu"), ("f.s.", "figêua"), ("m.pl.", "figeu"), ("f.pl.", "figêue")],
+    "figgeu": [("m.s.", "figgeu"), ("f.s.", "figgeua"), ("m.pl.", "figgeu"), ("f.pl.", "figgeue")],
+    "figeu": [("m.s.", "figeu"), ("f.s.", "figeua"), ("m.pl.", "figeu"), ("f.pl.", "figeue")],
     "amigo": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
     "amiga": [("m.s.", "amîgo"), ("f.s.", "amîga"), ("m.pl.", "amîxi"), ("f.pl.", "amîghe")],
-    "nemigo": [("m.s.", "nemîgo"), ("f.s.", "nemîga"), ("m.pl.", "nemîxi"), ("f.pl.", "nemîghe")],
     "bon": [("m.s.", "bòn"), ("f.s.", "bónn-a"), ("m.pl.", "boìn"), ("f.pl.", "bónn-e")],
     "bello": [("m.s.", "bèllo"), ("f.s.", "bèlla"), ("m.pl.", "bèlli"), ("f.pl.", "bèlle")],
     "grande": [("m.s.", "grànde"), ("f.s.", "grànde"), ("m.pl.", "gràndi"), ("f.pl.", "gràndi")],
@@ -71,31 +268,24 @@ NON_NOMI_IT = {
     "uno", "due", "tre", "quattro", "cinque", "sei", "sette", "otto", "nove", "dieci", "cento", "mille",
 }
 
-SINGOLARE_SOLO_IT = {
-    "acqua", "aria", "fame", "sete", "sonno", "caldo", "freddo", "salute", "pace", "giustizia",
-    "liberta", "verita", "bonta", "cattiveria", "felicita", "tristezza", "rabbia", "paura", "coraggio",
-    "speranza", "fiducia", "pazienza", "noia", "stanchezza", "oro", "argento", "ferro", "rame",
-    "piombo", "stagno", "bronzo", "vetro", "legno", "carta", "sangue", "latte", "burro", "olio",
-    "aceto", "sale", "pepe", "zucchero", "caffe", "te", "miele", "farina", "riso", "grano", "mais",
-    "fieno", "neve", "pioggia", "grandine", "nebbia", "vento", "ghiaccio", "fuoco", "fumo", "polvere",
-    "fango", "sabbia", "musica", "storia", "geografia", "matematica", "chimica", "fisica", "biologia",
-    "filosofia", "religione", "poverta", "ricchezza", "gioventu", "vecchiaia", "infanzia", "morte",
-    "nascita", "buio", "silenzio", "roba", "gente", "folla", "umanita", "prossimo", "nord", "sud",
-    "est", "ovest", "ponente", "levante", "equatore", "oriente", "fogliame",
-    "vaiolo", "malaria", "morbillo", "tosse", "tifo",
-    "gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre", "novembre", "dicembre",
+SOLO_SINGOLARI_IT = {
+    "latte", "sangue", "fame", "sete", "oro", "argento", "ferro", "rame", "piombo", "bronzo",
+    "sale", "pepe", "zucchero", "caffe", "te", "vino", "acqua", "aria", "fuoco", "sole", "neve",
+    "pioggia", "grandine", "vento", "caldo", "freddo", "buio", "luce", "pace", "guerra", "fede",
+    "salute", "coraggio", "paura", "rabbia", "gioia", "dolore", "sonno", "riposo", "silenzio",
+    "burro", "olio", "aceto", "farina", "pane", "miele", "carne", "pesce", "riso", "grano",
+    "fieno", "legna", "carta", "vetro", "lana", "seta", "cotone", "denaro", "tempo",
 }
 
 MASCHILI_IN_A_IT = {
     "problema", "sistema", "tema", "poeta", "papa", "programma", "clima", "panorama", "cinema",
     "dramma", "teorema", "schema", "lemma", "pilota", "artista", "turista", "giornalista", "pianeta",
     "telegramma", "diadema", "dilemma", "enigma", "fantasma", "pigiama", "stemma", "trauma", "aroma",
-    "collega", "geometra", "monarca", "gorilla",
 }
+
 FEMMINILI_IN_O_IT = {"mano", "radio", "foto", "moto", "auto", "eco"}
 PLURALI_SOLO_F_IT = {"forbici", "nozze", "stoviglie", "mutande", "feci"}
 PLURALI_SOLO_M_IT = {"pantaloni", "occhiali", "baffi", "calzoni", "dintorni", "visceri", "soldi", "denari"}
-NOUNS_IN_OSO_IT = {"riposo", "sposo", "colosso", "maroso"}
 
 AGGETTIVI_COMUNI_IT = {
     "alto", "basso", "bello", "brutto", "buono", "cattivo", "grande", "piccolo", "lungo", "corto",
@@ -108,6 +298,7 @@ AGGETTIVI_COMUNI_IT = {
     "primo", "secondo", "terzo", "ultimo", "stesso", "altro", "tutto", "certo", "sicuro", "pronto",
     "libero", "solo", "intero", "pazzo", "matto", "furbo", "sciocco", "bravo", "gentile", "simpatico",
     "antipatico", "genovese", "italiano", "ligure", "antico", "moderno", "strano", "normale",
+    "allegro", "sereno", "scontento",
 }
 
 
@@ -126,59 +317,39 @@ def _applica_idem(coppie: list, gruppo: int = 0):
     return out
 
 
-def _plurale_m(w: str, is_part_o_agg: bool = False) -> str:
+def _plurale_m(w: str) -> str:
     if norm_zen(w) == "ommo":
         return "òmmi"
-    # Invarianti per regola Bampi
-    if w.endswith(("æ", "æn", "ê", "è", "éi", "én", "eu", "i", "î", "ìn", "in", "ò", "ù", "û")):
-        return w
-    if w.endswith(("à", "â")):
-        return w[:-1] + "æ"
-    if w.endswith(("àn", "an")):
-        return w[:-2] + "én"
-    if w.endswith(("aize", "eize")):
-        return w[:-2] + "xi"
     if w.endswith("òu"):
-        return (w[:-2] + "æ") if is_part_o_agg else (w[:-2] + "oéi")
-    if w.endswith("ou"):
-        return w[:-2] + "ai"
-    if w.endswith("îo"):
-        return w[:-1] + "i"
-    if w.endswith("io") and len(w) > 3:
-        rad = w[:-2]
-        if rad[-1] in "bcdfglmnpqrstvz":
-            return rad + rad[-1] + "i"
-        return rad + "i"
+        return w[:-2] + "æ"
+    if w.endswith(("ôzo", "òzo", "ózo")):
+        return w[:-2] + "xi"
     if w.endswith("co"):
         return w[:-2] + "chi"
     if w.endswith("go"):
         return w[:-2] + "ghi"
-    if re.search(r"[aeiouàèéìòóùâêîôû]zo$", w):
-        return w[:-2] + "xi"
     if w.endswith("o"):
         return w[:-1] + "i"
     if w.endswith("ô"):
         return w[:-1] + "oî"
     if w.endswith(("ón", "òn")):
         return w[:-2] + "oìn"
-    if w.endswith(("ùn", "un")):
-        return w[:-2] + "uìn"
+    if w.endswith(("ìn", "in")):
+        return w
+    if w.endswith("ze"):
+        return w[:-2] + "xi"
     if w.endswith("e"):
         return w[:-1] + "i"
     return w
 
 
-def _femminile_da_m(w: str, it_norm: str = "") -> str:
-    if w.endswith("â"):
-        return w[:-1] + "æa"
-    if w.endswith("ê"):
-        return w + "a"
-    if w.endswith("eu"):
-        return w[:-2] + "êua"
+def _femminile_da_m(w: str) -> str:
+    if w.endswith("òu"):
+        return w[:-2] + "â"
+    if w.endswith("o"):
+        return w[:-1] + "a"
     if w.endswith("ô"):
         return w + "a"
-    if w.endswith("òu"):
-        return (w[:-2] + "éuia") if it_norm.endswith("tore") else (w[:-2] + "â")
     if w.endswith("ìn"):
         return w[:-2] + "ìnn-a"
     if w.endswith("àn"):
@@ -187,8 +358,6 @@ def _femminile_da_m(w: str, it_norm: str = "") -> str:
         return w[:-2] + "ónn-a"
     if w.endswith("òn"):
         return w[:-2] + "ònn-a"
-    if w.endswith("o"):
-        return w[:-1] + "a"
     return w
 
 
@@ -197,124 +366,107 @@ def _plurale_f(w: str) -> str:
         return w[:-2] + "che"
     if w.endswith("ga"):
         return w[:-2] + "ghe"
-    if w.endswith(("cia", "gia")):
-        return w[:-2] + "e"
     if w.endswith("a"):
         return w[:-1] + "e"
-    if w.endswith(("â", "à")):
+    if w.endswith("â"):
         return w[:-1] + "æ"
-    if w.endswith("eize"):
-        return w[:-2] + "xi"
-    if w.endswith("ón"):
-        return w[:-2] + "oìn"
-    # Femminili in -e, -æ, -i, -î, -ù, -û, -eu restano invariati (frâze -> frâxi già in IRREG_MORFO)
     return w
 
 
-def _forme_per_singola_parola(parola: str, it_base: str, it_norm: str, tag_str: str, gruppo: int = 0):
-    n_prim = norm_zen(parola)
+def _forme_singola_parola(parola_zen: str, it_base: str, it_norm: str, tag_str: str, solo_pl: bool, inv: bool, gruppo: int):
+    if not parola_zen or " " in parola_zen or parola_zen[0].isupper():
+        return []
+    n_prim = norm_zen(parola_zen)
     if n_prim in IRREG_MORFO:
         return _applica_idem(IRREG_MORFO[n_prim], gruppo=gruppo)
 
-    inv = "inv" in tag_str
-    solo_pl = bool(re.search(r"\bpl\b", tag_str))
-    is_agg = "smf" in tag_str or "agg" in tag_str or (
-        not tag_str
-        and (
-            it_norm in AGGETTIVI_COMUNI_IT
-            or (it_norm.endswith(("oso", "abile", "ibile", "evole", "esco", "ivo", "issimo")) and it_norm not in NOUNS_IN_OSO_IT)
-        )
-    )
-
+    solo_sing = it_norm in SOLO_SINGOLARI_IT
     coppie = []
+    is_agg = ("smf" in tag_str or "agg" in tag_str or it_norm in AGGETTIVI_COMUNI_IT or it_norm.endswith("oso"))
     if is_agg:
-        ms = parola
-        fs = ms if inv else _femminile_da_m(ms, it_norm)
-        mpl = ms if inv else _plurale_m(ms, is_part_o_agg=True)
+        ms = parola_zen
+        fs = ms if inv else _femminile_da_m(ms)
+        mpl = ms if inv else _plurale_m(ms)
         fpl = fs if inv else _plurale_f(fs)
         coppie = [("m.s.", ms), ("f.s.", fs), ("m.pl.", mpl), ("f.pl.", fpl)]
-    elif it_norm in SINGOLARE_SOLO_IT:
-        if re.search(r"\b(?:sf|f)\b", tag_str) or (not tag_str and ((it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or parola.endswith(("a", "â", "æ")))):
-            coppie = [("f.s.", parola)]
-        else:
-            coppie = [("m.s.", parola)]
     elif re.search(r"\b(?:sm|m)\b", tag_str):
-        coppie = [("m.pl.", parola)] if solo_pl else [("m.s.", parola), ("m.pl.", parola if inv else _plurale_m(parola))]
+        if solo_pl:
+            coppie = [("m.pl.", parola_zen)]
+        elif solo_sing:
+            coppie = [("m.s.", parola_zen)]
+        else:
+            coppie = [("m.s.", parola_zen), ("m.pl.", parola_zen if inv else _plurale_m(parola_zen))]
     elif re.search(r"\b(?:sf|f)\b", tag_str):
-        coppie = [("f.pl.", parola)] if solo_pl else [("f.s.", parola), ("f.pl.", parola if inv else _plurale_f(parola))]
-    elif not tag_str:
+        if solo_pl:
+            coppie = [("f.pl.", parola_zen)]
+        elif solo_sing:
+            coppie = [("f.s.", parola_zen)]
+        else:
+            coppie = [("f.s.", parola_zen), ("f.pl.", parola_zen if inv else _plurale_f(parola_zen))]
+    elif " " not in it_norm and it_norm not in NON_NOMI_IT and not it_norm.endswith(("mente", "ando", "endo")):
         if it_norm in PLURALI_SOLO_F_IT:
-            coppie = [("f.pl.", parola)]
+            coppie = [("f.pl.", parola_zen)]
         elif it_norm in PLURALI_SOLO_M_IT:
-            coppie = [("m.pl.", parola)]
+            coppie = [("m.pl.", parola_zen)]
         elif (it_base.endswith(("a", "à")) and it_norm not in MASCHILI_IN_A_IT) or it_norm.endswith(
             ("zione", "sione", "gione", "trice", "ta", "tu", "forte", "notte", "parte", "arte", "morte", "sorte", "pelle", "luce", "voce", "chiave", "nave", "neve", "febbre", "fame", "sete", "gente")
-        ) or parola.endswith(("a", "â", "æ")):
-            coppie = [("f.s.", parola), ("f.pl.", _plurale_f(parola))]
+        ) or parola_zen.endswith(("a", "â", "æ")):
+            coppie = [("f.s.", parola_zen)] if solo_sing else [("f.s.", parola_zen), ("f.pl.", _plurale_f(parola_zen))]
         elif it_norm in FEMMINILI_IN_O_IT:
-            coppie = [("f.s.", parola), ("f.pl.", _plurale_f(parola))]
-        elif it_base.endswith(("o", "e")) or parola.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
-            coppie = [("m.s.", parola), ("m.pl.", _plurale_m(parola))]
+            coppie = [("f.s.", parola_zen)] if solo_sing else [("f.s.", parola_zen), ("f.pl.", _plurale_f(parola_zen))]
+        elif it_base.endswith(("o", "e")) or parola_zen.endswith(("o", "ô", "òu", "ón", "òn", "ìn", "àn", "ê", "é")):
+            coppie = [("m.s.", parola_zen)] if solo_sing else [("m.s.", parola_zen), ("m.pl.", _plurale_m(parola_zen))]
 
     return _applica_idem(coppie, gruppo=gruppo)
 
 
 def analizza_voce(it_key: str, zen_val: str, tabelle_verbi: dict, verbi_coniugati: dict):
-    it_raw_clean = re.sub(r"/\d+\b", "", it_key).strip()
-    it_base = it_raw_clean.lower()
+    it_base = re.sub(r"/\d+\b", "", it_key).strip().lower()
     it_norm = norm_it(it_base)
     zen_low = zen_val.lower()
+    senza_tag = re.sub(r"\([^)]*\)", "", zen_val)
+    varianti_raw = [v.strip() for v in re.split(r"[|,;/]", senza_tag) if v.strip()]
+    prima_zen = varianti_raw[0] if varianti_raw else ""
+    parole_zen = prima_zen.split()
+    ipa_str = _genera_ipa_voce(zen_val)
 
-    varianti = [re.sub(r"\([^)]*\)", "", p).strip() for p in re.split(r"[|,;/]", zen_val)]
-    varianti = [v for v in varianti if v]
-    if not varianti:
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
-
-    prima_zen = varianti[0]
-    parole_prima = prima_zen.split()
-
-    if len(parole_prima) == 1:
-        parola_v = parole_prima[0].strip()
+    if len(parole_zen) == 1 and not prima_zen[0].isupper():
+        parola_v = parole_zen[0].strip()
         tag_verbo = bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_low))
         it_verbo = it_base in verbi_coniugati or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base))
         tabelle_norm = {norm_zen(k) for k in tabelle_verbi}
         ha_desinenza_v = bool(re.search(r"(?:â|éi|î|e|âse|êise|îse|ése|ese)$", parola_v.lower()))
         if tag_verbo or (it_verbo and (norm_zen(parola_v) in tabelle_norm or ha_desinenza_v)):
-            return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": []}
-
-    if it_raw_clean[:1].isupper() or any(v[:1].isupper() for v in varianti):
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
-    if " " in it_norm or it_norm in NON_NOMI_IT or it_norm.endswith(("mente", "ando", "endo")):
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
-    if any(len(v.split()) > 2 for v in varianti) or any(ch in zen_val for ch in (":", "?", "!")):
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+            forme_v = [{"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99}] if ipa_str else []
+            return {"is_verbo": True, "verbo_zen": parola_v, "verbo_it": it_base, "forme": forme_v}
 
     m_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*m\s*\)", zen_val, re.IGNORECASE)
     f_espl = re.search(r"([A-Za-zÀ-ÿ'’\-]+)\s*\(\s*f\s*\)", zen_val, re.IGNORECASE)
     if m_espl and f_espl:
         ms, fs = m_espl.group(1).strip(), f_espl.group(1).strip()
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))], gruppo=0)}
+        forme = _applica_idem([("m.s.", ms), ("f.s.", fs), ("m.pl.", _plurale_m(ms)), ("f.pl.", _plurale_f(fs))], gruppo=0)
+        if ipa_str:
+            forme.append({"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99})
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme}
 
     tags = [t.strip().lower() for t in re.findall(r"\(([^)]+)\)", zen_val)]
     tag_str = " ".join(tags)
-    if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")):
-        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": []}
+    if any(x in tag_str for x in ("avv", "prep", "cong", "inter", "pron", "escl", "num", "loc")) or not varianti_raw:
+        forme = [{"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99}] if ipa_str else []
+        return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme}
+
+    inv = "inv" in tag_str
+    solo_pl = bool(re.search(r"\bpl\b", tag_str))
 
     forme_tutte = []
-    viste_var = set()
-    gruppo_idx = 0
-    for v in varianti[:3]:
-        if len(v.split()) != 1:
+    for g_idx, var in enumerate(varianti_raw[:4]):
+        p_var = var.strip()
+        if " " in p_var:
             continue
-        vn = v.lower()
-        if vn in viste_var:
-            continue
-        viste_var.add(vn)
-        forme_v = _forme_per_singola_parola(v, it_base, it_norm, tag_str, gruppo=gruppo_idx)
-        if forme_v:
-            gruppo_idx += 1
-        forme_tutte.extend(forme_v)
+        forme_tutte.extend(_forme_singola_parola(p_var, it_base, it_norm, tag_str, solo_pl, inv, g_idx))
 
+    if ipa_str:
+        forme_tutte.append({"label": "IPA", "val": ipa_str, "idem": False, "gruppo": 99})
     return {"is_verbo": False, "verbo_zen": "", "verbo_it": "", "forme": forme_tutte}
 
 
