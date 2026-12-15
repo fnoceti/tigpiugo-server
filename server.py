@@ -1,4 +1,5 @@
 import base64
+from collections import defaultdict, deque
 import io
 import json
 import os
@@ -8,7 +9,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -17,7 +18,8 @@ from morfologia import analizza_voce, coniuga_verbo
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-app = FastAPI(title="tIG+ API")
+# Documentazione API disabilitata verso l'esterno
+app = FastAPI(title="tIG+ API", docs_url=None, redoc_url=None, openapi_url=None)
 
 app.add_middleware(
     CORSMiddleware,
@@ -25,6 +27,30 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+_RATE_BUCKETS = defaultdict(deque)
+
+
+def _ip_client(request: Request) -> str:
+    xff = request.headers.get("x-forwarded-for", "").split(",")[0].strip()
+    if xff:
+        return xff
+    return request.client.host if request.client else "unknown"
+
+
+def _controlla_rate_limit(request: Request, gruppo: str, max_req: int, finestra_sec: int):
+    if len(_RATE_BUCKETS) > 3000:
+        _RATE_BUCKETS.clear()
+    ip = _ip_client(request)
+    chiave = f"{gruppo}:{ip}"
+    ora = time.time()
+    coda = _RATE_BUCKETS[chiave]
+    while coda and coda[0] < ora - finestra_sec:
+        coda.popleft()
+    if len(coda) >= max_req:
+        raise HTTPException(status_code=429, detail="Troppe richieste. Attendi qualche secondo.")
+    coda.append(ora)
+
 
 if not os.path.exists("esempi_wiki.json"):
     raise RuntimeError("Manca esempi_wiki.json! Esegui prima: python prepara_dati.py")
@@ -55,15 +81,6 @@ if os.path.exists("metafore.json"):
         print(f">>> Caricate {len(METAFORE)} metafore e modi di dire.", flush=True)
     except Exception as e:
         print(f">>> Avviso metafore.json: {e}", flush=True)
-
-PAROLE_GATTO = ["belìn", "móssa", "mossa", "mèrda", "càsso", "casso", "cû", "balle", "cogge", "cógge"]
-if os.path.exists("parole_del_gatto.json"):
-    try:
-        with open("parole_del_gatto.json", "r", encoding="utf-8") as f:
-            PAROLE_GATTO = [str(w).strip().lower() for w in json.load(f) if str(w).strip()]
-        print(f">>> Caricate {len(PAROLE_GATTO)} parole del gatto.", flush=True)
-    except Exception as e:
-        print(f">>> Avviso parole_del_gatto.json: {e}", flush=True)
 
 FRASI_LETTURA = []
 if os.path.exists("frasi_lettura_pronte.json"):
@@ -223,59 +240,7 @@ IRREGOLARI_IT = {
     "arrabbio": ["arrabbiarsi"], "arrabbia": ["arrabbiarsi"], "arrabbiato": ["arrabbiarsi"], "arrabbiata": ["arrabbiarsi"],
     "preoccupo": ["preoccuparsi"], "preoccupa": ["preoccuparsi"], "preoccupato": ["preoccuparsi"], "preoccupata": ["preoccuparsi"],
     "fido": ["fidarsi"], "fida": ["fidarsi"], "fidato": ["fidarsi"],
-    "costato": ["costare"], "costata": ["costare"], "costati": ["costare"], "costate": ["costare"],
 }
-
-
-def _norm_solo_accenti(s: str) -> str:
-    t = unicodedata.normalize("NFKD", s.lower())
-    return "".join(c for c in t if not unicodedata.combining(c))
-
-
-def _compila_regex_gatto():
-    if not PAROLE_GATTO:
-        return None, None
-    esatte = sorted({w.lower() for w in PAROLE_GATTO}, key=len, reverse=True)
-    senza_acc = sorted({_norm_solo_accenti(w) for w in PAROLE_GATTO}, key=len, reverse=True)
-    r_es = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in esatte) + r")\b", re.IGNORECASE)
-    r_no = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in senza_acc) + r")\b", re.IGNORECASE)
-    return r_es, r_no
-
-
-_RX_GATTO_ES, _RX_GATTO_NO = _compila_regex_gatto()
-
-
-def contiene_parola_gatto(testo: str) -> bool:
-    if not testo or not _RX_GATTO_ES:
-        return False
-    return bool(_RX_GATTO_ES.search(testo) or _RX_GATTO_NO.search(_norm_solo_accenti(testo)))
-
-
-def _post_pulisci_genovese(t: str) -> str:
-    if not t:
-        return ""
-    s = re.sub(r"\b([lgnstLGNST])['’]è\b", r"\1'é", t)
-    s = re.sub(r"\b['’]nà\b", "'na", s)
-    s = re.sub(r"\bchiónque\b", "chi se sæ", s, flags=re.IGNORECASE)
-    return s.strip()
-
-
-def _ordina_e_marca_senso(lista_frasi: list, principale_letterale: str = ""):
-    pulite, colorite, viste = [], [], set()
-    lett_norm = principale_letterale.strip().lower()
-    for raw in lista_frasi:
-        s = _post_pulisci_genovese(str(raw))
-        if not s or len(s) < 2:
-            continue
-        low = s.lower()
-        if low in viste or (lett_norm and low == lett_norm):
-            continue
-        viste.add(low)
-        if contiene_parola_gatto(s):
-            colorite.append({"testo": s, "attenzione": True})
-        else:
-            pulite.append({"testo": s, "attenzione": False})
-    return (pulite + colorite)[:3]
 
 
 def normalizza_it(testo: str) -> str:
@@ -470,12 +435,10 @@ def _applica_record_in_memoria(r: dict):
     elif tipo == "lemma" and it_t and lij_t:
         _indicizza_dizionario({it_t.lower(): lij_t}, "SezioneSegreta")
     elif tipo == "esempio" and it_t and lij_t:
-        it_clean = re.sub(r"^\[metafora\]\s*", "", it_t, flags=re.IGNORECASE).strip()
-        peso = 10 if "[metafora]" in it_t.lower() else 8
         if not any(x.get("supa_id") == rid for x in ESEMPI_WIKI):
             ESEMPI_WIKI.append({
-                "supa_id": rid, "titolo": "Sezione Segreta", "it": it_clean, "lij": lij_t, "peso": peso,
-                "parole_it_norm": set(normalizza_it(it_clean).split()) - STOPWORDS_IT,
+                "supa_id": rid, "titolo": "Sezione Segreta", "it": it_t, "lij": lij_t, "peso": 8,
+                "parole_it_norm": set(normalizza_it(it_t).split()) - STOPWORDS_IT,
                 "parole_lij_norm": set(normalizza_zen(lij_t).split()) - STOPWORDS_LIJ,
             })
 
@@ -500,50 +463,52 @@ for item in ESEMPI_WIKI:
 carica_da_supabase()
 print(f"\n>>> Pronti {len(GLOSSARIO_TIG)} TIG + {len(GLOSSARIO_EXTRA)} extra + {len(ESEMPI_WIKI)} esempi + {len(REGOLE_EXTRA)} regole.", flush=True)
 
-SYSTEM_INSTRUCTION_IT_TO_LIJ = """Sei un traduttore esperto di lingua genovese dell'Académia Ligùstica do Brénno (zeneize.net, manuale Bampi-Carlini-Oddone, TIG).
+SYSTEM_INSTRUCTION_IT_TO_LIJ = """Sei un traduttore esperto di lingua genovese dell'Académia Ligùstica do Brénno (zeneize.net, TIG, Gramatica zeneize).
 Scrivi ESCLUSIVAMENTE in Grafîa Ofiçiâ autentica. NON inventare parole né italianismi falsi ('fâto', 'piaciûe', 'douçòu', 'int-rêgo', 'gelaîto'). NON usare la "grafia in U" (ziardua) né piemontese/lombardo.
 
-REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA DELL'ACADÉMIA:
-1. Accenti e Ortografia:
-   - /u/->'o'/'ó'/'ò'; /y/->'u'; /ø/->'eu'; /wa/->'oa' (ægoa, léngoa, sêuxoa).
-   - NESSUNA parola genovese finisce in '-u'! Usa '-o' (òmmo, MAI òmmu).
-   - ACCENTI OBBLIGATORI su: êse -> "mi són", "ti t'ê", "lê o/a l'é", "gh'é", "n'é", "s'é" (SEMPRE 'é' acuto, MAI "l'è" o "n'è"!); avéi -> "mi ò", "ti t'æ", "lê o/a l'à", "lô àn" (SENZA h!).
-   - Prima di 'p' e 'b' scrivi SEMPRE 'n' (NP/NB: tenpo/ténpo, gànba, scinpàtico — MAI mp/mb!).
-   - 'gl' NON esiste (usa 'gi'/'gg': sbàlio, quâgia, schéuggio); 'z'=s sonora intervocalica (câza, câze, zenéize); 'x'=j francese (piâxéi, piâxûo); 'nn-'=n velare intervocalica (lànn-a, lùnn-a).
-   - Consonante doppia SOLO dopo vocale accentata breve in parola piana finita in vocale semplice (bèllo, fìggio); SEMPRE semplice dopo vocale lunga (tæra, bîra, aprêuvo), prima dell'accento (afrontâ, caróggi), o in verbi finiti in consonante (métan, pìcan, védan).
-2. Articoli, Preposizioni, Pronomi:
-   - Articoli: o/a/i/e/l'; indeterm. in/în/'n (non elidere dopo punteggiatura o -n), unn-a/îna/'na/'n' (MAI "'nà"!). Con "con": co-in, co-în, co-îna, co-în'.
-   - Preposizioni: do/da/di/de-e, a-o/a-a/a-i/a-e, da-o/da-a/da-i/da-e, into/inta/inti/inte, in sciô/in sciâ/in scî/in scê, co-o/co-a/co-i/co-e, pò-u / pe-a (pi-â) / pe-i / pe-e. MAI "ne-o/ne-a"!
-   - Clitici soggetto OBBLIGATORI: mi, ti t'/ti ti, o (m.) / a (f.), noî/niâtri, voî/viâtri, lô/liâtri.
-   - Accordo continuo nelle frasi coordinate: se il soggetto è femminile ('na bèlla cà) e prosegue dopo "però/ma", mantieni il clitico e il participio/aggettivo al FEMMINILE: es. "Oggi abbiamo comprato una bella casa, però ci è costata cara" -> "Ancheu émmo acatòu 'na bèlla cà, ma a n'é costâ câa"!
-   - Pronomi atoni e accoppiamenti ufficiali: me, te, se, ghe (gli/le/ci), ne (ci/a noi/di ciò), ve; accoppiati: mò-u (me lo), me-a/mi-â (me la), me-i, me-e, me ne; tò-u/te-a/te-i/te-e; ghò-u/ghe-a/ghe-i/ghe-e; sò-u/se-a/se-i/se-e; nò-u/ne-a.
-   - Dimostrativi: "sto ... chi / sta ... chi / sti ... chi / ste ... chi" (se pronome "questo", "chi" è obbligatorio: sto chi). "Chiunque" = "chi se sæ" (MAI chiónque).
-3. Verbi e Sintassi:
-   - I (-â): -o,-i,-a,-émmo,-æ,-an | Impf -âva | Fut -iö | Part -òu/â/æ. II (-éi) & III (-e): -o,-i,-e,-émmo,-éi,-an | Part -ûo/ûa. IV (-î / -isc-): -o/-ìscio... | Part -îo/îa.
-   - Participio "fâ" = "fæto/a/i/e" (MAI fâto). "piâxe" part. = "piâxûo/a/i/e". "suocera" = "sêuxoa"; "caratello" = "caratèllo".
-   - Con pronomi oggetto davanti al verbo o verbi modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "me l'ò acatòu", "ò dovûo corî".
-   - SOGGETTO POSPOSTO: SOLO quando il verbo al passato con "êse" alla 3ª plurale PRECEDE un soggetto esplicito dopo il verbo, resta al maschile singolare SENZA pronome ("Sono arrivati i ragazzi" -> "L'é arivòu i figeu"); altrimenti concorda normalmente al plurale ("I figeu són arivæ", "Són arivæ fîto").
-   - "andâ" al passato usa êse NON riflessivo ("a l'é andæta"). Imperativo negativo: "no stâ a + inf.". "scibén che" vuole l'indicativo.
-   - "abitare"->"stâ/vîve"; "salire"->"montâ"; "bussare"->"picâ a-a pòrta"; "sto + ger."->"són aprêuvo a + inf."; "adesso"->"òua"; "qui"->"chì"; "al contrario"->"a-a revèrsa".
+REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA:
+1. Ortografia:
+   - /u/->'o'/'ó'/'ò'; /y/->'u'; /ø/->'eu' (ancheu, cheu, figgeu); /wa/->'oa' (ægoa, léngoa, sêuxoa).
+   - NESSUNA parola genovese finisce in '-u'! Usa '-o' (òmmo, MAI òmmu!).
+   - Prima di 'p' e 'b' scrivi SEMPRE 'n' (NP/NB: scinpàtico, ténpo, canpàgna, gànba, sànpa, conbinâ, inportànte — MAI mp/mb!).
+   - 'z'=s sonora intervocalica (câza, câze, zenéize); 'æ'=e aperta lunga (mai accentata); 'ç'=s sorda davanti a e/i o in çia/çio/-çión; 'x'=j francese (piâxéi, piâxûo); 'nn-'=n velare (carìnn-a, lùnn-a).
+   - Articoli: o/a/i/e, 'n/'na (MAI "'nà" con l'accento!).
+2. Verbi regolari:
+   - I (-â, parlâ): Pres -o,-i,-a,-émmo,-æ,-an | Impf -âva | Fut -iö,-iæ,-iâ,-iêmo | Part -òu(m),-â(f),-æ(pl).
+   - II (-éi, taxéi) & III (-e, vénde): Pres -o,-i,-e,-émmo,-éi,-an | Impf -éiva | Fut -iö | Part -ûo/ûa/ûi/ûe.
+   - IV (-î, sentî / -isc- capî): Pres -o/-ìscio,-i/-ìsci,-e/-ìsce,-ìmmo,-î,-an/-ìscian | Impf -îva | Fut -iö | Part -îo/îa/îi/îe.
+3. Pronomi personali (DISTINZIONE OBBLIGATORIA):
+   - SOGGETTO: io="mi", tu="ti", lui/lei="lê", noi="noî / niâtri", voi="voî / viâtri", loro="lô / liâtri".
+   - OGGETTO / RIFLESSIVO: mi="me" (MAI "mi"!), ti="te" (MAI "ti"!), si/ci="se", vi="ve".
+   - Esempio: "Io mi chiamo..." -> "Mi me ciàmmo..."; "Io mi lavo" -> "Mi me lâvo"; "Ci vediamo" -> "Se vedémmo".
+4. Regole critiche:
+   - Se sotto compaiono "Coniugazioni ufficiali", seguile alla lettera!
+   - Participio "fâ" = "fæto/a/i/e" (MAI fâto). "suocera" = "sêuxoa"; "caratello" = "caratèllo"; "piâxe" part. = "piâxûo/a/i/e".
+   - Nel parlato moderno usa passato prossimo (o imperfetto) al posto del passato remoto.
+   - Con pronomi oggetto davanti al verbo usa SEMPRE avéi: "me l'ò acatòu", "a se l'à mìsse", "se l'àn portâ vîa".
+   - Con modali (dovêi, poéi, voéi) + infinito usa SEMPRE avéi: "ò dovûo corî", "no ò posciûo anâghe".
+   - SOGGETTO POSPOSTO (SOLO SE IL SOGGETTO È SCRITTO DOPO IL VERBO): SOLO quando il verbo al passato con ausiliare "êse" alla 3ª persona plurale PRECEDE un soggetto esplicito dopo il verbo, si declina al maschile singolare OMETTENDO il pronome ("o/i/e"): "Sono arrivati i ragazzi" -> "L'é arivòu i figeu", "Sono venute molte donne" -> "L'é vegnûo tànte dònne". INVECE, se NON c'è un soggetto esplicito dopo il verbo, concorda NORMALMENTE al plurale: "I ragazzi sono arrivati" -> "I figeu són arivæ"; "Sono arrivati presto" -> "Són arivæ fîto".
+   - 1ª pers. pass. prossimo di avéi = "Ò + part." ("Ò incontròu", SENZA "o l'"!). "O l'à" è SOLO 3ª persona!
+   - Imperativo negativo = "no stâ a + inf.". Atoni attaccati: "parlâghe", "dîme", "béivitene" (da béive!).
+   - "andâ" al passato usa êse NON riflessivo ("a l'é andæta", "són andæto").
+   - "abitare"->"stâ/vîve"; "salire"->"montâ"; "bussare"->"picâ a-a pòrta"; "caldarroste"->"rostîe"; "sto + ger."->"són aprêuvo a + inf."; "adesso"->"òua"; "qui"->"chì"; "al contrario"->"a-a revèrsa".
+   - Preposizioni: into/inta/inti/inte, do/da/di/de, da-o/da-a, a-o/a-a, co-o/co-a, pe-o/pe-a; davanti a partitivi "con de/da".
 """
 
 SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ di zeneize.net e TIG) all'italiano.
 L'utente potrebbe scrivere con errori ortografici, senza accenti, scrivendo '-u' invece di '-o', 'mp'/'mb' invece di 'np'/'nb', ecc.
+Ricorda i pronomi genovesi: 'mi'=io, 'me'=mi, 'ti'=tu, 'te'=ti, 'lê'=lui/lei, 'niâtri'=noi, 'viâtri'=voi, 'lô/liâtri'=loro, 'se'=si/ci, 've'=vi.
 Restituisci sempre in JSON:
-- 'letterale_it': traduzione italiana fedele e letterale della frase genovese.
-- 'varianti_senso': lista (0 a 3 elementi) di eventuali rese italiane più naturali/idiomatiche (se coincidono con la letterale, lascia lista vuota []).
-- 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ (l'é con acuto, niente '-u' finale, sempre NP/NB, accenti e clitici corretti)."""
+- 'traduzione_it': traduzione italiana secondo lo stile richiesto.
+- 'letterale_it': solo se richiesto 'entrambe', eventuale resa italiana più letterale (se uguale, lascia "").
+- 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ."""
 
 
 def build_sys_it_to_lij():
-    base = SYSTEM_INSTRUCTION_IT_TO_LIJ
-    if PAROLE_GATTO:
-        elenco_g = ", ".join(PAROLE_GATTO)
-        base += f"\nNOTA SULLE VARIANTI 'PER SENSO': quando ti vengono chieste varianti 'per senso'/idiomatiche, produci fino a 3 alternative; se la frase ammette modi di dire con parole colorite ({elenco_g}), fornisci SEMPRE almeno 1 alternativa pulita SENZA tali parole, oltre a eventuali 1-2 espressioni popolari autentiche!\n"
     if not REGOLE_EXTRA:
-        return base
+        return SYSTEM_INSTRUCTION_IT_TO_LIJ
     extra = "\n".join(f"- {r['testo']}" for r in REGOLE_EXTRA)
-    return base + f"\n4. Regole aggiunte dall'amministratore (PRIORITARIE):\n{extra}\n"
+    return SYSTEM_INSTRUCTION_IT_TO_LIJ + f"\n5. Regole aggiunte dall'amministratore (PRIORITARIE):\n{extra}\n"
 
 
 _GENAI_CLIENT = None
@@ -600,13 +565,13 @@ def _chiama_gemini(contents, sys_instr, schema=None):
                 cfg["response_mime_type"] = "application/json"
                 cfg["response_schema"] = schema
             risp = client.models.generate_content(model=mod, contents=contents, config=types.GenerateContentConfig(**cfg))
-            return (risp.text or "").strip(), mod
+            return (risp.text or "").strip()
         except Exception as e:
             ultimo_err = e
             err_s = str(e)
             if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s:
                 _COOLDOWN_MODELLI[mod] = time.time() + 600
-            print(f"[Fallback {mod}] {e}", flush=True)
+            print(f"[Fallback {mod}] errore temporaneo", flush=True)
     raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
 
@@ -617,17 +582,13 @@ class RichiestaTraduzione(BaseModel):
 
 
 class RispostaItToLijEntrambe(BaseModel):
-    letterale: str
-    varianti_senso: list[str] = []
-
-
-class RispostaItToLijSenso(BaseModel):
-    varianti_senso: list[str]
+    traduzione: str
+    letterale: str = ""
 
 
 class RispostaLijToIt(BaseModel):
-    letterale_it: str
-    varianti_senso: list[str] = []
+    traduzione_it: str
+    letterale_it: str = ""
     grafia_corretta: str
 
 
@@ -862,7 +823,8 @@ def get_regole_pubbliche():
 
 
 @app.post("/traduci")
-def traduci(req: RichiestaTraduzione):
+def traduci(req: RichiestaTraduzione, request: Request):
+    _controlla_rate_limit(request, "trad_min", 25, 60)
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
     testo = req.testo.strip()
@@ -871,8 +833,6 @@ def traduci(req: RichiestaTraduzione):
     stile = req.stile.lower().strip()
     if stile not in ("idiomatica", "letterale", "entrambe"):
         stile = "entrambe"
-    t0 = time.time()
-    print(f"\n[1] ({req.direzione} | {stile}) {testo}", flush=True)
 
     if req.direzione == "lij_to_it":
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
@@ -880,69 +840,41 @@ def traduci(req: RichiestaTraduzione):
         blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ZEN: {e['lij'][:240]}\n  ITA: {e['it'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
         if stile == "letterale":
-            nota = "Metti in 'letterale_it' la traduzione letterale fedele e lascia 'varianti_senso' vuoto []."
+            nota_stile = "Traduci in italiano nel modo più fedele e letterale possibile al testo genovese. Lascia 'letterale_it' vuoto."
         elif stile == "idiomatica":
-            nota = "Metti in 'letterale_it' una stringa vuota e in 'varianti_senso' 1-3 rese naturali/idiomatiche in buon italiano (la prima senza volgarità se possibile)."
+            nota_stile = "Traduci in italiano naturale e scorrevole rendendo eventuali metafore o modi di dire genovesi con il corrispondente senso italiano. Lascia 'letterale_it' vuoto."
         else:
-            nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' fino a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale (altrimenti lista vuota [])."
-        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\n{nota}\nFrase genovese:\n\"\"\"{testo}\"\"\""
+            nota_stile = "Metti in 'traduzione_it' la traduzione naturale/idiomatica (rendendo i modi di dire in buon italiano) e in 'letterale_it' la traduzione parola per parola (se coincidono del tutto lascia 'letterale_it' vuoto)."
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\n{nota_stile}\nFrase genovese:\n\"\"\"{testo}\"\"\""
         try:
-            raw_txt, mod_usato = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
-            dati = json.loads(raw_txt)
+            dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt))
+            trad = (dati.get("traduzione_it") or "").strip()
             lett = (dati.get("letterale_it") or "").strip()
-            graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "")
-            senso_raw = dati.get("varianti_senso") or []
-            per_senso = [{"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))} for s in senso_raw if str(s).strip() and str(s).strip().lower() != lett.lower()][:3]
-            if stile == "idiomatica" and per_senso:
-                trad_princ = per_senso[0]["testo"]
-                per_senso = per_senso[1:]
-            else:
-                trad_princ = lett or (per_senso[0]["testo"] if per_senso else "")
+            graf = (dati.get("grafia_corretta") or "").strip()
+            if lett.lower() == trad.lower():
+                lett = ""
         except Exception as e:
             raise HTTPException(status_code=500, detail=str(e))
-        print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
-        return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": per_senso, "grafia_corretta": graf}
-
+        return {"traduzione": trad, "letterale": lett, "grafia_corretta": graf}
     else:
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni ufficiali:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ITA: {e['it'][:240]}\n  ZEN: {e['lij'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
-
         if stile == "letterale":
-            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n\"\"\"{testo}\"\"\""
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo PIÙ LETTERALE possibile (senza sostituire con metafore libere). Rispondi SOLO con la traduzione:\n\"\"\"{testo}\"\"\""
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij())
-                trad_princ = _post_pulisci_genovese(raw_txt)
+                trad = _chiama_gemini(prompt, build_sys_it_to_lij())
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
-            return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": [], "grafia_corretta": ""}
-
+            return {"traduzione": trad, "letterale": "", "grafia_corretta": ""}
         elif stile == "idiomatica":
-            prompt = f"""Lemmi TIG:
-{blocco_g}{blocco_v}
-
-Esempi Grafîa Ofiçiâ:
-{blocco_e}
-
-Traduci 'per senso' (naturale/idiomatica) in genovese (Grafîa Ofiçiâ). Restituisci in JSON 'varianti_senso' con 1 fino a 3 alternative autentiche (se una può avere parole colorite/volgari, metti anche almeno 1 alternativa pulita senza parolacce).
-Frase:
-\"\"\"{testo}\"\"\""""
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo AUTENTICO e IDIOMATICO (usando modi di dire e metafore genovesi quando naturali). Rispondi SOLO con la traduzione:\n\"\"\"{testo}\"\"\""
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
-                dati = json.loads(raw_txt)
-                ordinate = _ordina_e_marca_senso(dati.get("varianti_senso") or [])
-                if not ordinate:
-                    raise RuntimeError("Nessuna traduzione prodotta")
-                trad_princ = ordinate[0]["testo"]
-                att_princ = ordinate[0]["attenzione"]
-                altre = ordinate[1:]
+                trad = _chiama_gemini(prompt, build_sys_it_to_lij())
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
-            return {"traduzione": trad_princ, "attenzione": att_princ, "per_senso": altre, "grafia_corretta": ""}
-
+            return {"traduzione": trad, "letterale": "", "grafia_corretta": ""}
         else:
             prompt = f"""Lemmi TIG:
 {blocco_g}{blocco_v}
@@ -951,23 +883,25 @@ Esempi Grafîa Ofiçiâ:
 {blocco_e}
 
 Restituisci in JSON:
-- 'letterale': la traduzione principale FEDELE e LETTERALE in Grafîa Ofiçiâ (rispettando genere, numero e accordi in tutta la frase).
-- 'varianti_senso': lista (da 0 a 3 elementi) di traduzioni 'per senso' / idiomatiche / metaforiche usate dai genovesi. Se ci sono varianti volgari/popolari, includi SEMPRE almeno 1 alternativa pulita senza parolacce. Se la frase è normale e non ha un modo di dire diverso dalla letterale, lascia lista vuota [].
+- 'traduzione': la traduzione in genovese (Grafîa Ofiçiâ) più autentica e idiomatica (con modi di dire/metafore genovesi quando naturali, es. per "Ho una fame da lupi" -> "No ghe véddo da-a fàmme").
+- 'letterale': la versione più vicina alla lettera in Grafîa Ofiçiâ (es. "Ò 'na fàmme da lôvi"). Se la frase non ha modi di dire ed entrambe sarebbero uguali, lascia "".
 Frase:
 \"\"\"{testo}\"\"\""""
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
-                dati = json.loads(raw_txt)
-                trad_lett = _post_pulisci_genovese(dati.get("letterale") or "")
-                per_senso = _ordina_e_marca_senso(dati.get("varianti_senso") or [], principale_letterale=trad_lett)
+                dati = json.loads(_chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe))
+                trad = (dati.get("traduzione") or "").strip()
+                lett = (dati.get("letterale") or "").strip()
+                if lett.lower() == trad.lower():
+                    lett = ""
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_lett}", flush=True)
-            return {"traduzione": trad_lett, "attenzione": contiene_parola_gatto(trad_lett), "per_senso": per_senso, "grafia_corretta": ""}
+            return {"traduzione": trad, "letterale": lett, "grafia_corretta": ""}
 
 
 @app.get("/cerca_tig")
-def cerca_tig(q: str = "", verso: str = "it"):
+def cerca_tig(request: Request, q: str = "", verso: str = "it"):
+    _controlla_rate_limit(request, "diz_min", 45, 60)
+    _controlla_rate_limit(request, "diz_ora", 400, 3600)
     query = q.strip()
     if not query:
         return {"risultati": []}
@@ -1040,7 +974,9 @@ def cerca_tig(q: str = "", verso: str = "it"):
 
 
 @app.get("/coniuga")
-def api_coniuga(zen: str = "", it: str = ""):
+def api_coniuga(request: Request, zen: str = "", it: str = ""):
+    _controlla_rate_limit(request, "diz_min", 45, 60)
+    _controlla_rate_limit(request, "diz_ora", 400, 3600)
     res = coniuga_verbo(zen, it, TABELLE_VERBI, VERBI_CONIUGATI)
     if res is not None:
         return res
@@ -1048,8 +984,7 @@ def api_coniuga(zen: str = "", it: str = ""):
         raise HTTPException(status_code=404, detail="Coniugazione non trovata")
     prompt = f"Coniuga il verbo genovese '{zen}' (italiano: '{it}') in Grafîa Ofiçiâ secondo le regole dell'Académia Ligùstica do Brénno (mi, ti ti, lê o/a, noî, voî, lô)."
     try:
-        raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=ConiugazioneGemini)
-        dati = json.loads(raw_txt)
+        dati = json.loads(_chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=ConiugazioneGemini))
         tab = {
             "zen": zen.strip(),
             "indicativo": {"Presente": dati["presente"], "Imperfetto": dati["imperfetto"], "Futuro": dati["futuro"]},
@@ -1069,7 +1004,8 @@ def api_coniuga(zen: str = "", it: str = ""):
 
 
 @app.post("/valuta")
-def salva_valutazione(req: RichiestaValutazione):
+def salva_valutazione(req: RichiestaValutazione, request: Request):
+    _controlla_rate_limit(request, "valuta_min", 20, 60)
     if req.voto < 1 or req.voto > 10:
         raise HTTPException(status_code=400, detail="Il voto deve essere tra 1 e 10.")
     url, key = _supa_config()
@@ -1087,7 +1023,8 @@ def salva_valutazione(req: RichiestaValutazione):
 
 
 @app.post("/auth/login")
-def auth_login(req: RichiestaLogin):
+def auth_login(req: RichiestaLogin, request: Request):
+    _controlla_rate_limit(request, "auth", 10, 300)
     u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
     return {
         "ok": True,
@@ -1101,7 +1038,8 @@ def auth_login(req: RichiestaLogin):
 
 
 @app.post("/auth/cambia_password")
-def auth_cambia_password(req: RichiestaCambiaPassword):
+def auth_cambia_password(req: RichiestaCambiaPassword, request: Request):
+    _controlla_rate_limit(request, "auth", 10, 300)
     u_norm = req.username.strip().lower()
     if u_norm == "god":
         raise HTTPException(status_code=403, detail="La password di god si modifica solo su Render.")
@@ -1117,7 +1055,8 @@ def auth_cambia_password(req: RichiestaCambiaPassword):
 
 @app.post("/admin/verifica_pin")
 @app.post("/admin/verifica")
-def admin_verifica_pin(req: RichiestaAdminAuth):
+def admin_verifica_pin(req: RichiestaAdminAuth, request: Request):
+    _controlla_rate_limit(request, "auth", 10, 300)
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     return {"ok": True}
 
@@ -1230,8 +1169,8 @@ def admin_importa_file(req: RichiestaImportaFile):
     try:
         if ext in mime_img:
             prompt = "Leggi tutto il lessico e le eventuali frasi in questa immagine. Metti parole/locuzioni brevi (1-4 parole) in 'vocaboli' e frasi complete in 'frasi' in Grafîa Ofiçiâ."
-            raw_txt, _ = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
-            nv, nf = _salva_su_supabase_e_memoria(json.loads(raw_txt))
+            raw = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+            nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
             tot_v += nv; tot_f += nf
         else:
             testo_estratto = ""
@@ -1251,8 +1190,8 @@ def admin_importa_file(req: RichiestaImportaFile):
                 testo_estratto = "\n".join([p.extract_text() or "" for p in reader.pages[:25]]).strip()
                 if len(testo_estratto) < 60:
                     prompt = "Leggi questo PDF e estrai vocaboli/locuzioni in 'vocaboli' e frasi bilingui (it <-> lij in Grafîa Ofiçiâ) in 'frasi'."
-                    raw_txt, _ = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
-                    nv, nf = _salva_su_supabase_e_memoria(json.loads(raw_txt))
+                    raw = _chiama_gemini([types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), prompt], SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+                    nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
                     return {"ok": True, "vocaboli": nv, "frasi": nf}
             elif ext in (".txt", ".csv", ".md", ".json"):
                 try:
@@ -1270,8 +1209,8 @@ def admin_importa_file(req: RichiestaImportaFile):
             for i in range(0, min(len(testo_estratto), 13200), 2200):
                 ch = testo_estratto[i:i + 2200]
                 prompt = f"Estrai da questo testo: 1) coppie di frasi (it <-> lij in Grafîa Ofiçiâ) in 'frasi', 2) vocaboli/locuzioni (1-4 parole) in 'vocaboli'.\n\nTESTO:\n{ch}"
-                raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
-                nv, nf = _salva_su_supabase_e_memoria(json.loads(raw_txt))
+                raw = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RisultatoEstrazione)
+                nv, nf = _salva_su_supabase_e_memoria(json.loads(raw))
                 tot_v += nv; tot_f += nf
     except HTTPException:
         raise
