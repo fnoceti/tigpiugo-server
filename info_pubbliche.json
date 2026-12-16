@@ -41,4 +41,10 @@
     "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
     "logo": "assets/logo_amici.png"
   }
+  ,{
+    "nome": "Sostieni tIG+",
+    "descrizione": "Contributo volontario per mantenere attivo il server e l'IA",
+    "logo": "INCOLLA_QUI_URL_IMMAGINE_SUPABASE",
+    "sito": "INCOLLA_QUI_IL_TUO_LINK_PAYPAL_O_KOFI"
+  }
 ]
