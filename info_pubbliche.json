@@ -6,6 +6,7 @@
   },
   {
     "nome": "Académia Ligùstica do Brénno",
+    "nome_breve": "Académia do Brénno",
     "descrizione": "",
     "logo": "assets/logo_academia.png",
     "sito": "https://www.zeneize.net/index.html"
@@ -39,12 +40,18 @@
   {
     "nome": "Sostieni tIG+",
     "descrizione": "",
-    "logo": "https://evzmwrflvjjuuowocpib.supabase.co/storage/v1/object/public/loghi_pubblici/logo_dona.png",
+    "logo": "assets/logo_dona.png",
     "sito": "https://ko-fi.com/tigpiu"
   },
   {
     "nome": "Ringraziamenti",
     "descrizione": "Franco Bampi - Enrico Carlini\nLorenzo Lentini - Filippo Noceti\nGiorgio Oddone",
-    "logo": "assets/logo_amici.png"
+    "segreto": true
+  },
+  {
+    "nome": "Contattaci",
+    "descrizione": "",
+    "logo": "assets/logo_posta.png",
+    "email": "auto"
   }
 ]

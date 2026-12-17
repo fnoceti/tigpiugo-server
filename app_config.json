@@ -1,0 +1,72 @@
+{
+  "tema": {
+    "colore_primario": "#BA0A30",
+    "colore_testo": "#454545",
+    "colore_sfondo": "#F7F5F4",
+    "colore_accento_chiaro": "#FCE8EC",
+    "raggio_card": 12
+  },
+  "generale": {
+    "email_contatto": "tigpiu@outlook.com",
+    "email_oggetto_default": "[tIG+] Messaggio",
+    "email_corpo_default": "Ciao,\n",
+    "logo_url": "",
+    "sottotitolo_app": "VERSIONE BETA",
+    "avviso_app": "",
+    "tocchi_segreti": 3
+  },
+  "tab_etichette": {
+    "traduci": "Traduci",
+    "dizionario": "Dizionario",
+    "regole": "Regole",
+    "salvate": "Salvate",
+    "info": "Info"
+  },
+  "traduttore": {
+    "nome_it": "Italiano",
+    "nome_zen": "Zenéize",
+    "hint_it": "Es: Oggi sono andato a Genova...",
+    "hint_zen": "Es: Ancheu són andæto a Zêna...",
+    "etichetta_entrambe": "Entrambe",
+    "etichetta_idiomatica": "Per senso",
+    "etichetta_letterale": "Letterale",
+    "soglia_voto_email": 6,
+    "testo_bottone_email": "Suggerisci una correzione",
+    "nota_attenzione": ""
+  },
+  "tastiera_zen": {
+    "etichetta_apri": "Tastiera lettere zenéixi",
+    "etichetta_chiudi": "Chiudi tastiera zenéize",
+    "righe": [
+      ["æ", "ç", "é", "è", "ê", "ô"],
+      ["ö", "û", "ü", "à", "ì", "î"]
+    ]
+  },
+  "dizionario": {
+    "debounce_ms": 280,
+    "placeholder_vuoto": "Scrivi una parola per cercare subito nei dizionari."
+  },
+  "regole_ui": {
+    "titolo": "[C:rosso][B][S:22]GRAFIA[/S][/B][/C]",
+    "sottotitolo": "e altre regole",
+    "intro_paragrafi": [],
+    "footer_paragrafi": [],
+    "link_guida_url": "https://www.zeneize.net/grafia/index.htm",
+    "link_guida_testo": "Apri guida completa su zeneize.net"
+  },
+  "info_ui": {
+    "spaziatura_esterna": 12,
+    "spaziatura_tra_card": 6,
+    "padding_card_x": 10,
+    "padding_card_y": 7,
+    "dimensione_icona": 28,
+    "colori_social": true,
+    "intestazione_paragrafi": [
+      "[C:rosso][B][S:15]tIG+ — Traduttore Italiano ↔ Zenéize basato su IA[/S][/B][/C]",
+      "[B]PROGETTO REALIZZATO GRAZIE A[/B]"
+    ],
+    "sezioni_prima": [],
+    "sezioni_extra": [],
+    "footer_paragrafi": []
+  }
+}
