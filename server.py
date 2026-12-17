@@ -1,14 +1,16 @@
 import base64
+from collections import defaultdict, deque
 import io
 import json
 import os
 import re
+import threading
 import time
 import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -17,7 +19,7 @@ from morfologia import analizza_voce, coniuga_verbo
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-app = FastAPI(title="tIG+ API")
+app = FastAPI(title="tIG+ API", docs_url=None, redoc_url=None, openapi_url=None)
 
 app.add_middleware(
     CORSMiddleware,
@@ -25,6 +27,38 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+_RATE_BUCKETS = defaultdict(deque)
+_RATE_LOCK = threading.Lock()
+
+
+def _client_ip(request: Request) -> str:
+    xff = request.headers.get("x-forwarded-for", "")
+    if xff:
+        return xff.split(",")[0].strip()
+    return request.client.host if request.client else "unknown"
+
+
+def _controlla_rate_limit(request: Request, gruppo: str, max_req: int, finestra_sec: int):
+    ip = _client_ip(request)
+    chiave = f"{gruppo}:{ip}"
+    ora = time.time()
+    limite_inf = ora - finestra_sec
+    with _RATE_LOCK:
+        if len(_RATE_BUCKETS) > 1000:
+            scadute = [k for k, dq in _RATE_BUCKETS.items() if not dq or dq[-1] < ora - 3600]
+            for k in scadute:
+                del _RATE_BUCKETS[k]
+        dq = _RATE_BUCKETS[chiave]
+        while dq and dq[0] < limite_inf:
+            dq.popleft()
+        if len(dq) >= max_req:
+            raise HTTPException(
+                status_code=429,
+                detail="Troppe richieste ravvicinate. Attendi qualche secondo e riprova.",
+            )
+        dq.append(ora)
+
 
 if not os.path.exists("esempi_wiki.json"):
     raise RuntimeError("Manca esempi_wiki.json! Esegui prima: python prepara_dati.py")
@@ -258,7 +292,7 @@ def _post_pulisci_genovese(t: str) -> str:
         return ""
     s = re.sub(r"\b(l|gh|n|s|t)['’]è\b", lambda m: f"{m.group(1)}'é", t, flags=re.IGNORECASE)
     s = re.sub(r"\b(ch['’][oa]|ti\s+ti|lê\s+[oa])\s+mi\b", r"\1 me", s, flags=re.IGNORECASE)
-    s = re.sub(r"\b['’]nà\b", "'na", s)
+    s = re.sub(r"(?<!\w)['’]nà\b", "'na", s)
     s = re.sub(r"\bchiónque\b", "chi se sæ", s, flags=re.IGNORECASE)
     return s.strip()
 
@@ -272,6 +306,25 @@ def _ordina_e_marca_senso(lista_frasi: list, principale_letterale: str = ""):
             continue
         low = s.lower()
         if low in viste or (lett_norm and low == lett_norm):
+            continue
+        viste.add(low)
+        if contiene_parola_gatto(s):
+            colorite.append({"testo": s, "attenzione": True})
+        else:
+            pulite.append({"testo": s, "attenzione": False})
+    return (pulite + colorite)[:3]
+
+
+def _ordina_e_marca_senso_it(lista_frasi: list, principale_letterale: str = "", esatte_bocciate: list = None):
+    pulite, colorite, viste = [], [], set()
+    lett_norm = principale_letterale.strip().lower()
+    esatte_bocciate = esatte_bocciate or []
+    for raw in lista_frasi:
+        s = str(raw).strip()
+        if not s or len(s) < 2:
+            continue
+        low = s.lower()
+        if low in viste or (lett_norm and low == lett_norm) or _e_bocciata(s, esatte_bocciate):
             continue
         viste.add(low)
         if contiene_parola_gatto(s):
@@ -674,7 +727,7 @@ _GENAI_CLIENT = None
 def get_client():
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
-        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=18000))
+        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=28000))
     return _GENAI_CLIENT
 
 
@@ -706,7 +759,12 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 
 def _chiama_gemini(contents, sys_instr, schema=None):
-    modelli = [("gemini-3.6-flash", "low"), ("gemini-3.8-flash", "low"), ("gemini-3.5-flash-lite", None), ("gemini-3.1-flash-lite", None)]
+    modelli = [
+        ("gemini-3.6-flash", "minimal"),
+        ("gemini-3.8-flash", "low"),
+        ("gemini-3.5-flash-lite", "minimal"),
+        ("gemini-3.1-flash-lite", "minimal"),
+    ]
     ora = time.time()
     attivi = [(m, t) for m, t in modelli if _COOLDOWN_MODELLI.get(m, 0) <= ora]
     if not attivi:
@@ -728,7 +786,7 @@ def _chiama_gemini(contents, sys_instr, schema=None):
             err_s = str(e)
             if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s:
                 _COOLDOWN_MODELLI[mod] = time.time() + 600
-            print(f"[Fallback {mod}] {e}", flush=True)
+            print(f"[Fallback {mod}] {type(e).__name__}", flush=True)
     raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
 
@@ -997,17 +1055,19 @@ def get_regole_pubbliche():
 
 
 @app.post("/traduci")
-def traduci(req: RichiestaTraduzione):
+def traduci(request: Request, req: RichiestaTraduzione):
+    _controlla_rate_limit(request, "traduci_min", 20, 60)
+    _controlla_rate_limit(request, "traduci_ora", 150, 3600)
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
     testo = req.testo.strip()
     if not testo:
         raise HTTPException(status_code=400, detail="Testo vuoto")
+    if len(testo) > 1500:
+        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri per volta).")
     stile = req.stile.lower().strip()
     if stile not in ("idiomatica", "letterale", "entrambe"):
         stile = "entrambe"
-    t0 = time.time()
-    print(f"\n[1] ({req.direzione} | {stile}) {testo}", flush=True)
 
     if req.direzione == "lij_to_it":
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
@@ -1024,31 +1084,23 @@ def traduci(req: RichiestaTraduzione):
             nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' fino a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale (altrimenti lista vuota [])."
         prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
         try:
-            raw_txt, mod_usato = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+            raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
             dati = json.loads(raw_txt)
             lett = (dati.get("letterale_it") or "").strip()
             graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "")
             senso_raw = dati.get("varianti_senso") or []
-            per_senso = [
-                {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
-                for s in senso_raw
-                if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
-            ][:3]
+            per_senso = _ordina_e_marca_senso_it(senso_raw, principale_letterale=lett, esatte_bocciate=b_esatte)
 
             divieti = [b["trad"] for b in b_esatte]
             if stile == "idiomatica":
                 if not per_senso and b_esatte:
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: hai proposto solo traduzioni bocciate ({'; '.join(divieti[:4])}). Generane altre completamente diverse!"
-                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+                    raw_txt, _ = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
                     dati = json.loads(raw_txt)
                     lett = (dati.get("letterale_it") or "").strip()
                     graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "") or graf
                     senso_raw = dati.get("varianti_senso") or []
-                    per_senso = [
-                        {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
-                        for s in senso_raw
-                        if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
-                    ][:3]
+                    per_senso = _ordina_e_marca_senso_it(senso_raw, principale_letterale=lett, esatte_bocciate=b_esatte)
                 if per_senso:
                     trad_princ = per_senso[0]["testo"]
                     per_senso = per_senso[1:]
@@ -1057,22 +1109,17 @@ def traduci(req: RichiestaTraduzione):
             else:
                 if _e_bocciata(lett, b_esatte):
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON restituire \"{lett}\" perché è stata bocciata dagli utenti ({'; '.join(divieti[:4])}). Riformula una traduzione italiana diversa e corretta."
-                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+                    raw_txt, _ = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
                     dati = json.loads(raw_txt)
                     lett_2 = (dati.get("letterale_it") or "").strip()
                     if lett_2 and not _e_bocciata(lett_2, b_esatte):
                         lett = lett_2
                     graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "") or graf
                     senso_2 = dati.get("varianti_senso") or []
-                    per_senso = [
-                        {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
-                        for s in senso_2
-                        if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
-                    ][:3]
+                    per_senso = _ordina_e_marca_senso_it(senso_2, principale_letterale=lett, esatte_bocciate=b_esatte)
                 trad_princ = lett or (per_senso[0]["testo"] if per_senso else "")
         except Exception as e:
             raise HTTPException(status_code=500, detail=str(e))
-        print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
         return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": per_senso, "grafia_corretta": graf}
 
     else:
@@ -1086,17 +1133,16 @@ def traduci(req: RichiestaTraduzione):
         if stile == "letterale":
             prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}{blocco_b}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n---\n{testo}\n---"
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij())
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij())
                 trad_princ = _post_pulisci_genovese(raw_txt)
                 if _e_bocciata(trad_princ, b_esatte):
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON restituire \"{trad_princ}\" perché è stata bocciata dagli utenti. Riformula da zero una traduzione diversa e corretta in Grafîa Ofiçiâ."
-                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij())
+                    raw_txt, _ = _chiama_gemini(prompt_retry, build_sys_it_to_lij())
                     cand_2 = _post_pulisci_genovese(raw_txt)
                     if cand_2:
                         trad_princ = cand_2
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
             return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": [], "grafia_corretta": ""}
 
         elif stile == "idiomatica":
@@ -1112,7 +1158,7 @@ Frase:
 {testo}
 ---"""
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
                 dati = json.loads(raw_txt)
                 raw_vars = dati.get("varianti_senso") or []
                 filtrate = [v for v in raw_vars if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
@@ -1120,7 +1166,7 @@ Frase:
                 if not ordinate and b_esatte:
                     divieti = "; ".join(b["trad"] for b in b_esatte[:4])
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: hai proposto solo traduzioni bocciate ({divieti}). Proponi 1-3 alternative diverse e corrette."
-                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
+                    raw_txt, _ = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
                     dati = json.loads(raw_txt)
                     raw_vars = dati.get("varianti_senso") or []
                     filtrate = [v for v in raw_vars if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
@@ -1134,7 +1180,6 @@ Frase:
                 altre = ordinate[1:]
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
             return {"traduzione": trad_princ, "attenzione": att_princ, "per_senso": altre, "grafia_corretta": ""}
 
         else:
@@ -1152,14 +1197,14 @@ Frase:
 {testo}
 ---"""
             try:
-                raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
                 dati = json.loads(raw_txt)
                 trad_lett = _post_pulisci_genovese(dati.get("letterale") or "")
                 vars_raw = [v for v in (dati.get("varianti_senso") or []) if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
                 if _e_bocciata(trad_lett, b_esatte):
                     divieti = "; ".join(b["trad"] for b in b_esatte[:4])
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON usare \"{trad_lett}\" né nessuna delle versioni bocciate ({divieti}). Riformula una traduzione corretta e diversa in Grafîa Ofiçiâ."
-                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
+                    raw_txt, _ = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
                     dati = json.loads(raw_txt)
                     cand_lett = _post_pulisci_genovese(dati.get("letterale") or "")
                     if cand_lett and not _e_bocciata(cand_lett, b_esatte):
@@ -1168,15 +1213,18 @@ Frase:
                 per_senso = _ordina_e_marca_senso(vars_raw, principale_letterale=trad_lett)
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_lett}", flush=True)
             return {"traduzione": trad_lett, "attenzione": contiene_parola_gatto(trad_lett), "per_senso": per_senso, "grafia_corretta": ""}
 
 
 @app.get("/cerca_tig")
-def cerca_tig(q: str = "", verso: str = "it"):
+def cerca_tig(request: Request, q: str = "", verso: str = "it"):
+    _controlla_rate_limit(request, "diz_min", 60, 60)
+    _controlla_rate_limit(request, "diz_ora", 500, 3600)
     query = q.strip()
     if not query:
         return {"risultati": []}
+    if len(query) > 120:
+        raise HTTPException(status_code=400, detail="Ricerca troppo lunga.")
 
     candidati = []
     if verso == "lij":
@@ -1246,7 +1294,9 @@ def cerca_tig(q: str = "", verso: str = "it"):
 
 
 @app.get("/coniuga")
-def api_coniuga(zen: str = "", it: str = ""):
+def api_coniuga(request: Request, zen: str = "", it: str = ""):
+    _controlla_rate_limit(request, "coniuga_min", 40, 60)
+    _controlla_rate_limit(request, "coniuga_ora", 300, 3600)
     res = coniuga_verbo(zen, it, TABELLE_VERBI, VERBI_CONIUGATI)
     if res is not None:
         return res
@@ -1275,7 +1325,8 @@ def api_coniuga(zen: str = "", it: str = ""):
 
 
 @app.post("/valuta")
-def salva_valutazione(req: RichiestaValutazione):
+def salva_valutazione(request: Request, req: RichiestaValutazione):
+    _controlla_rate_limit(request, "valuta_min", 30, 60)
     if req.voto < 1 or req.voto > 10:
         raise HTTPException(status_code=400, detail="Il voto deve essere tra 1 e 10.")
     record = {
@@ -1300,7 +1351,8 @@ def salva_valutazione(req: RichiestaValutazione):
 
 
 @app.post("/auth/login")
-def auth_login(req: RichiestaLogin):
+def auth_login(request: Request, req: RichiestaLogin):
+    _controlla_rate_limit(request, "auth_min", 10, 60)
     u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
     return {
         "ok": True,
@@ -1314,7 +1366,8 @@ def auth_login(req: RichiestaLogin):
 
 
 @app.post("/auth/cambia_password")
-def auth_cambia_password(req: RichiestaCambiaPassword):
+def auth_cambia_password(request: Request, req: RichiestaCambiaPassword):
+    _controlla_rate_limit(request, "auth_min", 10, 60)
     u_norm = req.username.strip().lower()
     if u_norm == "god":
         raise HTTPException(status_code=403, detail="La password di god si modifica solo su Render.")
@@ -1330,7 +1383,8 @@ def auth_cambia_password(req: RichiestaCambiaPassword):
 
 @app.post("/admin/verifica_pin")
 @app.post("/admin/verifica")
-def admin_verifica_pin(req: RichiestaAdminAuth):
+def admin_verifica_pin(request: Request, req: RichiestaAdminAuth):
+    _controlla_rate_limit(request, "auth_min", 10, 60)
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     return {"ok": True}
 
