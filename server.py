@@ -158,88 +158,122 @@ _COOLDOWN_MODELLI = {}
 STOPWORDS_IT = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "a", "da", "in", "con", "su",
     "per", "tra", "fra", "e", "o", "ma", "che", "è", "sono", "ha", "hanno", "si", "del", "della",
-    "dei", "delle", "al", "alla", "nel", "nella", "dal", "dalla", "col", "sul", "sulla", "non", "più", "come", "dove"
+    "dei", "delle", "al", "alla", "nel", "nella", "dal", "dalla", "col", "sul", "sulla", "non", "più", "come", "dove",
+    "l", "c", "d", "n", "s", "t", "m", "v", "all", "dell", "nell", "sull", "dall", "quest", "quell",
+    "mi", "ti", "ci", "vi", "me", "te", "se", "ne", "li"
 }
 STOPWORDS_LIJ = {
     "o", "a", "i", "e", "un", "n", "na", "de", "da", "in", "con",
-    "pe", "into", "inta", "inte", "do", "di", "che", "l", "gh", "no", "ma"
+    "pe", "into", "inta", "inte", "do", "di", "che", "l", "gh", "ch", "d", "s", "t", "no", "ma"
 }
 
 IRREGOLARI_IT = {
     "sono": ["essere"], "sei": ["essere"], "e": ["essere"], "siamo": ["essere"], "siete": ["essere"],
-    "ero": ["essere"], "eri": ["essere"], "era": ["essere"], "eravamo": ["essere"], "erano": ["essere"],
-    "saro": ["essere"], "sarai": ["essere"], "sara": ["essere"], "saremo": ["essere"], "saranno": ["essere"], "sarei": ["essere"], "sarebbe": ["essere"],
+    "ero": ["essere"], "eri": ["essere"], "era": ["essere"], "eravamo": ["essere"], "eravate": ["essere"], "erano": ["essere"],
+    "fui": ["essere"], "fosti": ["essere"], "fu": ["essere"], "fummo": ["essere"], "foste": ["essere"], "furono": ["essere"],
+    "saro": ["essere"], "sarai": ["essere"], "sara": ["essere"], "saremo": ["essere"], "sarete": ["essere"], "saranno": ["essere"],
+    "sarei": ["essere"], "saresti": ["essere"], "sarebbe": ["essere"], "saremmo": ["essere"], "sareste": ["essere"], "sarebbero": ["essere"],
+    "sia": ["essere"], "siamo_cong": ["essere"], "siate": ["essere"], "siano": ["essere"], "fossi": ["essere"], "fosse": ["essere"], "fossimo": ["essere"], "fossero": ["essere"],
     "stato": ["essere", "stare"], "stata": ["essere", "stare"], "stati": ["essere", "stare"], "state": ["essere", "stare"],
-    "sto": ["stare"], "stai": ["stare"], "sta": ["stare"], "stiamo": ["stare"], "stanno": ["stare"], "sia": ["essere"], "siano": ["essere"], "fosse": ["essere"],
+    "sto": ["stare"], "stai": ["stare"], "sta": ["stare"], "stiamo": ["stare"], "state_v": ["stare"], "stanno": ["stare"],
+    "stia": ["stare"], "stiano": ["stare"], "stavo": ["stare"], "stava": ["stare"], "stavano": ["stare"],
+    "stetti": ["stare"], "stette": ["stare"], "stettero": ["stare"], "staro": ["stare"], "starai": ["stare"], "stara": ["stare"], "starei": ["stare"], "starebbe": ["stare"],
     "ho": ["avere"], "hai": ["avere"], "ha": ["avere"], "abbiamo": ["avere"], "avete": ["avere"], "hanno": ["avere"],
     "avevo": ["avere"], "avevi": ["avere"], "aveva": ["avere"], "avevamo": ["avere"], "avevano": ["avere"], "avuto": ["avere"],
-    "avro": ["avere"], "avrai": ["avere"], "avra": ["avere"], "avremo": ["avere"], "avranno": ["avere"],
+    "ebbi": ["avere"], "avesti": ["avere"], "ebbe": ["avere"], "avemmo": ["avere"], "ebbero": ["avere"],
+    "abbia": ["avere"], "abbiate": ["avere"], "abbiano": ["avere"], "avessi": ["avere"], "avesse": ["avere"], "avessero": ["avere"],
+    "avro": ["avere"], "avrai": ["avere"], "avra": ["avere"], "avremo": ["avere"], "avrete": ["avere"], "avranno": ["avere"],
+    "avrei": ["avere"], "avresti": ["avere"], "avrebbe": ["avere"], "avremmo": ["avere"], "avrebbero": ["avere"],
     "so": ["sapere"], "sai": ["sapere"], "sa": ["sapere"], "sappiamo": ["sapere"], "sapete": ["sapere"], "sanno": ["sapere"],
-    "sapevo": ["sapere"], "sapevi": ["sapere"], "sapeva": ["sapere"], "sapevamo": ["sapere"], "sapevano": ["sapere"], "saputo": ["sapere"],
+    "sappia": ["sapere"], "sappiano": ["sapere"], "sapevo": ["sapere"], "sapevi": ["sapere"], "sapeva": ["sapere"], "sapevamo": ["sapere"], "sapevano": ["sapere"], "saputo": ["sapere"],
+    "seppi": ["sapere"], "seppe": ["sapere"], "seppero": ["sapere"], "sapro": ["sapere"], "saprai": ["sapere"], "sapra": ["sapere"], "saprei": ["sapere"], "saprebbe": ["sapere"],
     "vado": ["andare"], "vai": ["andare"], "va": ["andare"], "andiamo": ["andare"], "andate": ["andare"], "vanno": ["andare"],
-    "andro": ["andare"], "andrai": ["andare"], "andra": ["andare"], "andremo": ["andare"], "andranno": ["andare"], "andrei": ["andare"], "andrebbe": ["andare"],
-    "faccio": ["fare"], "fai": ["fare"], "fa": ["fare"], "facciamo": ["fare"], "fanno": ["fare"], "fatto": ["fare"], "fatta": ["fare"], "faceva": ["fare"], "faro": ["fare"], "farei": ["fare"],
-    "voglio": ["volere"], "vuoi": ["volere"], "vuole": ["volere"], "vogliamo": ["volere"], "vogliono": ["volere"], "voluto": ["volere"], "vorrei": ["volere"],
-    "posso": ["potere"], "puoi": ["potere"], "puo": ["potere"], "possiamo": ["potere"], "possono": ["potere"], "potuto": ["potere"], "potrei": ["potere"],
-    "devo": ["dovere"], "devi": ["dovere"], "deve": ["dovere"], "dobbiamo": ["dovere"], "devono": ["dovere"], "dovuto": ["dovere"], "dovrei": ["dovere"],
-    "dico": ["dire"], "dici": ["dire"], "dice": ["dire"], "diciamo": ["dire"], "dicono": ["dire"], "detto": ["dire"], "diceva": ["dire"],
-    "vengo": ["venire"], "vieni": ["venire"], "viene": ["venire"], "veniamo": ["venire"], "vengono": ["venire"], "venuto": ["venire"], "venuta": ["venire"],
-    "vedo": ["vedere"], "vedi": ["vedere"], "vede": ["vedere"], "vediamo": ["vedere"], "vedono": ["vedere"], "visto": ["vedere"], "veduto": ["vedere"],
-    "do": ["dare"], "dai": ["dare"], "da": ["dare"], "danno": ["dare"], "dato": ["dare"],
-    "bevo": ["bere"], "bevi": ["bere"], "beve": ["bere"], "beviamo": ["bere"], "bevono": ["bere"], "bevuto": ["bere"],
-    "piace": ["piacere"], "piacciono": ["piacere"], "piaceva": ["piacere"], "piaciuto": ["piacere"], "piaciute": ["piacere"], "piaciuti": ["piacere"],
-    "preso": ["prendere"], "prendo": ["prendere"], "prendi": ["prendere"], "prende": ["prendere"], "prendiamo": ["prendere"],
-    "scritto": ["scrivere"], "scritta": ["scrivere"], "scrivo": ["scrivere"], "scrivi": ["scrivere"], "scrive": ["scrivere"],
-    "letto": ["leggere"], "letta": ["leggere"], "leggo": ["leggere"], "leggi": ["leggere"], "legge": ["leggere"],
-    "sembrano": ["sembrare"], "sembra": ["sembrare"], "tradotto": ["tradurre", "tradotto"], "tradotta": ["tradurre"], "tradotti": ["tradurre"], "tradotte": ["tradurre"],
+    "vada": ["andare"], "vadano": ["andare"], "andato": ["andare"], "andata": ["andare"], "andati": ["andare"], "andate": ["andare"],
+    "andro": ["andare"], "andrai": ["andare"], "andra": ["andare"], "andremo": ["andare"], "andrete": ["andare"], "andranno": ["andare"],
+    "andrei": ["andare"], "andresti": ["andare"], "andrebbe": ["andare"], "andremmo": ["andare"], "andrebbero": ["andare"], "vacci": ["andare"],
+    "faccio": ["fare"], "fai": ["fare"], "fa": ["fare"], "facciamo": ["fare"], "fate": ["fare"], "fanno": ["fare"],
+    "faccia": ["fare"], "facciano": ["fare"], "fatto": ["fare"], "fatta": ["fare"], "fatti": ["fare"], "fatte": ["fare"],
+    "facevo": ["fare"], "faceva": ["fare"], "facevano": ["fare"], "feci": ["fare"], "fece": ["fare"], "fecero": ["fare"],
+    "faro": ["fare"], "farai": ["fare"], "fara": ["fare"], "faremo": ["fare"], "faranno": ["fare"], "farei": ["fare"], "farebbe": ["fare"],
+    "fammi": ["fare"], "fallo": ["fare"], "falla": ["fare"], "fatelo": ["fare"],
+    "voglio": ["volere"], "vuoi": ["volere"], "vuole": ["volere"], "vogliamo": ["volere"], "volete": ["volere"], "vogliono": ["volere"],
+    "voglia": ["volere"], "vogliano": ["volere"], "voluto": ["volere"], "volli": ["volere"], "volle": ["volere"], "vollero": ["volere"],
+    "vorro": ["volere"], "vorrai": ["volere"], "vorra": ["volere"], "vorrei": ["volere"], "vorresti": ["volere"], "vorrebbe": ["volere"], "vorremmo": ["volere"], "vorrebbero": ["volere"],
+    "posso": ["potere"], "puoi": ["potere"], "puo": ["potere"], "possiamo": ["potere"], "potete": ["potere"], "possono": ["potere"],
+    "possa": ["potere"], "possano": ["potere"], "potuto": ["potere"], "potro": ["potere"], "potrai": ["potere"], "potra": ["potere"],
+    "potrei": ["potere"], "potresti": ["potere"], "potrebbe": ["potere"], "potremmo": ["potere"], "potrebbero": ["potere"],
+    "devo": ["dovere"], "debbo": ["dovere"], "devi": ["dovere"], "deve": ["dovere"], "dobbiamo": ["dovere"], "dovete": ["dovere"], "devono": ["dovere"], "debbono": ["dovere"],
+    "debba": ["dovere"], "debbano": ["dovere"], "dovuto": ["dovere"], "dovro": ["dovere"], "dovrai": ["dovere"], "dovra": ["dovere"],
+    "dovrei": ["dovere"], "dovresti": ["dovere"], "dovrebbe": ["dovere"], "dovremmo": ["dovere"], "dovrebbero": ["dovere"],
+    "dico": ["dire"], "dici": ["dire"], "dice": ["dire"], "diciamo": ["dire"], "dite": ["dire"], "dicono": ["dire"],
+    "dica": ["dire"], "dicano": ["dire"], "detto": ["dire"], "detta": ["dire"], "dicevo": ["dire"], "diceva": ["dire"],
+    "dissi": ["dire"], "disse": ["dire"], "dissero": ["dire"], "diro": ["dire"], "dirai": ["dire"], "dira": ["dire"], "direi": ["dire"], "direbbe": ["dire"],
+    "dimmi": ["dire"], "dillo": ["dire"], "dilla": ["dire"], "ditelo": ["dire"],
+    "vengo": ["venire"], "vieni": ["venire"], "viene": ["venire"], "veniamo": ["venire"], "venite": ["venire"], "vengono": ["venire"],
+    "venga": ["venire"], "vengano": ["venire"], "venuto": ["venire"], "venuta": ["venire"], "venuti": ["venire"], "venute": ["venire"],
+    "venni": ["venire"], "venne": ["venire"], "vennero": ["venire"], "verro": ["venire"], "verrai": ["venire"], "verra": ["venire"], "verrei": ["venire"], "verrebbe": ["venire"],
+    "vedo": ["vedere"], "vedi": ["vedere"], "vede": ["vedere"], "vediamo": ["vedere"], "vedete": ["vedere"], "vedono": ["vedere"],
+    "visto": ["vedere"], "veduto": ["vedere"], "vidi": ["vedere"], "vide": ["vedere"], "videro": ["vedere"],
+    "vedro": ["vedere"], "vedrai": ["vedere"], "vedra": ["vedere"], "vedrei": ["vedere"], "vedrebbe": ["vedere"],
+    "do": ["dare"], "dai": ["dare"], "da": ["dare"], "diamo": ["dare"], "date": ["dare"], "danno": ["dare"], "dia": ["dare"], "diano": ["dare"],
+    "dato": ["dare"], "data": ["dare"], "diedi": ["dare"], "diede": ["dare"], "diedero": ["dare"], "daro": ["dare"], "dara": ["dare"], "darei": ["dare"], "darebbe": ["dare"],
+    "dammi": ["dare"], "dallo": ["dare"], "dacci": ["dare"],
+    "bevo": ["bere"], "bevi": ["bere"], "beve": ["bere"], "beviamo": ["bere"], "bevete": ["bere"], "bevono": ["bere"], "bevuto": ["bere"],
+    "bevvi": ["bere"], "bevve": ["bere"], "berro": ["bere"], "berra": ["bere"], "berrei": ["bere"],
+    "piace": ["piacere"], "piacciono": ["piacere"], "piaceva": ["piacere"], "piaciuto": ["piacere"], "piaciute": ["piacere"], "piaciuti": ["piacere"], "piacque": ["piacere"],
+    "preso": ["prendere"], "presa": ["prendere"], "presi": ["prendere"], "prese": ["prendere"], "presero": ["prendere"],
+    "prendo": ["prendere"], "prendi": ["prendere"], "prende": ["prendere"], "prendiamo": ["prendere"], "prendono": ["prendere"],
+    "scritto": ["scrivere"], "scritta": ["scrivere"], "scrivo": ["scrivere"], "scrivi": ["scrivere"], "scrive": ["scrivere"], "scrissi": ["scrivere"], "scrisse": ["scrivere"],
+    "letto": ["leggere"], "letta": ["leggere"], "leggo": ["leggere"], "leggi": ["leggere"], "legge": ["leggere"], "lessi": ["leggere"], "lesse": ["leggere"],
+    "sembrano": ["sembrare"], "sembra": ["sembrare"], "tradotto": ["tradurre"], "tradotta": ["tradurre"], "tradotti": ["tradurre"], "tradotte": ["tradurre"],
     "usato": ["usare", "adoperare"], "usata": ["usare", "adoperare"], "usati": ["usare", "adoperare"], "usate": ["usare", "adoperare"],
     "ottengo": ["ottenere"], "ottieni": ["ottenere"], "ottiene": ["ottenere"], "ottenuto": ["ottenere"],
     "rimetto": ["rimettere"], "rimetti": ["rimettere"], "rimette": ["rimettere"], "rimesso": ["rimettere"],
     "incontrato": ["incontrare"], "incontrata": ["incontrare"], "mangiato": ["mangiare"], "mangiata": ["mangiare"],
-    "messo": ["mettere"], "messa": ["mettere"], "messi": ["mettere"], "messe": ["mettere"],
+    "messo": ["mettere"], "messa": ["mettere"], "messi": ["mettere"], "messe": ["mettere"], "misi": ["mettere"], "mise": ["mettere"], "misero": ["mettere"],
     "cambiare": ["cangiâ", "cambiare"], "cambiato": ["cambiare"], "comprato": ["comprare"], "comprata": ["comprare"],
     "capito": ["capire"], "sentito": ["sentire"], "parlato": ["parlare"],
-    "tengo": ["tenere"], "tieni": ["tenere"], "tiene": ["tenere"], "teniamo": ["tenere"], "tengono": ["tenere"], "tenuto": ["tenere"],
-    "rimango": ["rimanere"], "rimani": ["rimanere"], "rimane": ["rimanere"], "rimaniamo": ["rimanere"], "rimangono": ["rimanere"], "rimasto": ["rimanere"], "rimasta": ["rimanere"],
-    "esco": ["uscire"], "esci": ["uscire"], "esce": ["uscire"], "usciamo": ["uscire"], "escono": ["uscire"], "uscito": ["uscire"], "uscita": ["uscire"],
-    "cado": ["cadere"], "cadi": ["cadere"], "cade": ["cadere"], "cadono": ["cadere"], "caduto": ["cadere"], "caduta": ["cadere"],
-    "muoio": ["morire"], "muori": ["morire"], "muore": ["morire"], "muoiono": ["morire"], "morto": ["morire"], "morta": ["morire"],
-    "nasco": ["nascere"], "nasci": ["nascere"], "nasce": ["nascere"], "nato": ["nascere"], "nata": ["nascere"], "nati": ["nascere"], "nate": ["nascere"],
+    "tengo": ["tenere"], "tieni": ["tenere"], "tiene": ["tenere"], "teniamo": ["tenere"], "tengono": ["tenere"], "tenga": ["tenere"], "tenuto": ["tenere"], "terro": ["tenere"], "terrei": ["tenere"],
+    "rimango": ["rimanere"], "rimani": ["rimanere"], "rimane": ["rimanere"], "rimaniamo": ["rimanere"], "rimangono": ["rimanere"], "rimanga": ["rimanere"], "rimasto": ["rimanere"], "rimasta": ["rimanere"], "rimarro": ["rimanere"],
+    "esco": ["uscire"], "esci": ["uscire"], "esce": ["uscire"], "usciamo": ["uscire"], "escono": ["uscire"], "esca": ["uscire"], "uscito": ["uscire"], "uscita": ["uscire"],
+    "cado": ["cadere"], "cadi": ["cadere"], "cade": ["cadere"], "cadono": ["cadere"], "caduto": ["cadere"], "caduta": ["cadere"], "caddi": ["cadere"], "cadde": ["cadere"],
+    "muoio": ["morire"], "muori": ["morire"], "muore": ["morire"], "muoiono": ["morire"], "muoia": ["morire"], "morto": ["morire"], "morta": ["morire"], "mori": ["morire"],
+    "nasco": ["nascere"], "nasci": ["nascere"], "nasce": ["nascere"], "nato": ["nascere"], "nata": ["nascere"], "nati": ["nascere"], "nate": ["nascere"], "nacque": ["nascere"],
     "apro": ["aprire"], "apri": ["aprire"], "apre": ["aprire"], "aperto": ["aprire"], "aperta": ["aprire"],
     "chiudo": ["chiudere"], "chiudi": ["chiudere"], "chiude": ["chiudere"], "chiuso": ["chiudere"], "chiusa": ["chiudere"],
-    "corro": ["correre"], "corri": ["correre"], "corre": ["correre"], "corso": ["correre"], "corsa": ["correre"],
-    "rido": ["ridere"], "ridi": ["ridere"], "ride": ["ridere"], "riso": ["ridere"],
-    "conosco": ["conoscere"], "conosci": ["conoscere"], "conosce": ["conoscere"], "conosciuto": ["conoscere"],
-    "rispondo": ["rispondere"], "rispondi": ["rispondere"], "risponde": ["rispondere"], "risposto": ["rispondere"],
-    "chiesto": ["chiedere"], "chiedo": ["chiedere"], "chiedi": ["chiedere"], "chiede": ["chiedere"],
-    "vivo": ["vivere"], "vivi": ["vivere"], "vive": ["vivere"], "vivono": ["vivere"], "vissuto": ["vivere"], "vissuta": ["vivere"],
+    "corro": ["correre"], "corri": ["correre"], "corre": ["correre"], "corso": ["correre"], "corsa": ["correre"], "corsi": ["correre"], "corse": ["correre"],
+    "rido": ["ridere"], "ridi": ["ridere"], "ride": ["ridere"], "riso": ["ridere"], "risi": ["ridere"], "rise": ["ridere"],
+    "conosco": ["conoscere"], "conosci": ["conoscere"], "conosce": ["conoscere"], "conosciuto": ["conoscere"], "conobbi": ["conoscere"], "conobbe": ["conoscere"],
+    "rispondo": ["rispondere"], "rispondi": ["rispondere"], "risponde": ["rispondere"], "risposto": ["rispondere"], "risposi": ["rispondere"], "rispose": ["rispondere"],
+    "chiesto": ["chiedere"], "chiedo": ["chiedere"], "chiedi": ["chiedere"], "chiede": ["chiedere"], "chiesi": ["chiedere"], "chiese": ["chiedere"],
+    "vivo": ["vivere"], "vivi": ["vivere"], "vive": ["vivere"], "vivono": ["vivere"], "vissuto": ["vivere"], "vissuta": ["vivere"], "vissi": ["vivere"], "visse": ["vivere"],
     "divertito": ["divertirsi"], "divertita": ["divertirsi"], "diverto": ["divertirsi"],
     "ricordo": ["ricordarsi"], "ricordi": ["ricordarsi"], "ricorda": ["ricordarsi"], "ricordato": ["ricordarsi"],
     "dimentico": ["dimenticarsi"], "dimentica": ["dimenticarsi"], "dimenticato": ["dimenticarsi"],
     "finito": ["finire"], "finita": ["finire"], "finisco": ["finire"], "finisce": ["finire"],
     "inizio": ["cominciare"], "iniziato": ["cominciare"], "comincio": ["cominciare"], "cominciato": ["cominciare"],
     "piango": ["piangere"], "piangi": ["piangere"], "piange": ["piangere"], "pianto": ["piangere"],
-    "rompo": ["rompere"], "rompe": ["rompere"], "rotto": ["rompere"], "rotta": ["rompere"], "rotti": ["rompere"], "rotte": ["rompere"],
+    "rompo": ["rompere"], "rompe": ["rompere"], "rotto": ["rompere"], "rotta": ["rompere"], "rotti": ["rompere"], "rotte": ["rompere"], "ruppi": ["rompere"], "ruppe": ["rompere"],
     "cuocio": ["cuocere"], "cuoce": ["cuocere"], "cotto": ["cuocere"], "cotta": ["cuocere"],
     "credo": ["credere"], "credi": ["credere"], "crede": ["credere"], "creduto": ["credere"],
-    "cresco": ["crescere"], "cresce": ["crescere"], "cresciuto": ["crescere"], "cresciuta": ["crescere"],
-    "valgo": ["valere"], "vale": ["valere"], "valgono": ["valere"], "valso": ["valere"],
-    "piove": ["piovere"], "pioveva": ["piovere"], "piovera": ["piovere"], "piovuto": ["piovere"],
+    "cresco": ["crescere"], "cresce": ["crescere"], "cresciuto": ["crescere"], "cresciuta": ["crescere"], "crebbe": ["crescere"],
+    "valgo": ["valere"], "vale": ["valere"], "valgono": ["valere"], "valga": ["valere"], "valso": ["valere"],
+    "piove": ["piovere"], "pioveva": ["piovere"], "piovera": ["piovere"], "piovuto": ["piovere"], "piovve": ["piovere"],
     "raccolgo": ["raccogliere"], "raccoglie": ["raccogliere"], "raccolto": ["raccogliere"], "raccolta": ["raccogliere"],
     "nascondo": ["nascondere"], "nasconde": ["nascondere"], "nascosto": ["nascondere"], "nascosta": ["nascondere"],
-    "vinco": ["vincere"], "vince": ["vincere"], "vinto": ["vincere"], "vinta": ["vincere"],
-    "succede": ["succedere"], "successo": ["succedere"], "successa": ["succedere"],
-    "perdo": ["perdere"], "perde": ["perdere"], "perso": ["perdere"], "persa": ["perdere"], "perduto": ["perdere"],
+    "vinco": ["vincere"], "vince": ["vincere"], "vinto": ["vincere"], "vinta": ["vincere"], "vinsi": ["vincere"], "vinse": ["vincere"],
+    "succede": ["succedere"], "successo": ["succedere"], "successa": ["succedere"], "successe": ["succedere"],
+    "perdo": ["perdere"], "perde": ["perdere"], "perso": ["perdere"], "persa": ["perdere"], "perduto": ["perdere"], "persi": ["perdere"], "perse": ["perdere"],
     "prometto": ["promettere"], "promette": ["promettere"], "promesso": ["promettere"],
-    "scendo": ["scendere"], "scende": ["scendere"], "sceso": ["scendere"], "scesa": ["scendere"],
-    "salgo": ["salire"], "sale": ["salire"], "salito": ["salire"], "salita": ["salire"],
+    "scendo": ["scendere"], "scende": ["scendere"], "sceso": ["scendere"], "scesa": ["scendere"], "scesi": ["scendere"], "scese": ["scendere"],
+    "salgo": ["salire"], "sale": ["salire"], "salga": ["salire"], "salito": ["salire"], "salita": ["salire"],
     "muovo": ["muovere"], "muove": ["muovere"], "mosso": ["muovere"], "mossa": ["muovere"],
     "scopro": ["scoprire"], "scopre": ["scoprire"], "scoperto": ["scoprire"], "scoperta": ["scoprire"],
     "dipingo": ["dipingere"], "dipinge": ["dipingere"], "dipinto": ["dipingere"],
     "addormentato": ["addormentarsi"], "addormentata": ["addormentarsi"],
     "siedo": ["sedersi"], "siede": ["sedersi"], "seduto": ["sedersi"], "seduta": ["sedersi"], "seduti": ["sedersi"],
-    "tolgo": ["togliere"], "toglie": ["togliere"], "tolto": ["togliere"], "tolta": ["togliere"],
-    "scelgo": ["scegliere"], "sceglie": ["scegliere"], "scelto": ["scegliere"], "scelta": ["scegliere"], "scelti": ["scegliere"],
+    "tolgo": ["togliere"], "toglie": ["togliere"], "tolga": ["togliere"], "tolto": ["togliere"], "tolta": ["togliere"],
+    "scelgo": ["scegliere"], "sceglie": ["scegliere"], "scelga": ["scegliere"], "scelto": ["scegliere"], "scelta": ["scegliere"], "scelti": ["scegliere"],
     "decido": ["decidere"], "decide": ["decidere"], "deciso": ["decidere"], "decisa": ["decidere"],
     "spingo": ["spingere"], "spinge": ["spingere"], "spinto": ["spingere"],
     "accendo": ["accendere"], "accende": ["accendere"], "acceso": ["accendere"], "accesa": ["accendere"],
@@ -290,7 +324,9 @@ def contiene_parola_gatto(testo: str) -> bool:
 def _post_pulisci_genovese(t: str) -> str:
     if not t:
         return ""
-    s = re.sub(r"\b(l|gh|n|s|t)['’]è\b", lambda m: f"{m.group(1)}'é", t, flags=re.IGNORECASE)
+    s = re.sub(r"\b(l|gh|n|s)['’]è\b", lambda m: f"{m.group(1)}'é", t, flags=re.IGNORECASE)
+    s = re.sub(r"\b(ti\s+)(t)['’][èé]\b", r"\1\2'ê", s, flags=re.IGNORECASE)
+    s = re.sub(r"\b(t)['’]è\b", r"\1'é", s, flags=re.IGNORECASE)
     s = re.sub(r"\b(ch['’][oa]|ti\s+ti|lê\s+[oa])\s+mi\b", r"\1 me", s, flags=re.IGNORECASE)
     s = re.sub(r"(?<!\w)['’]nà\b", "'na", s)
     s = re.sub(r"\bchiónque\b", "chi se sæ", s, flags=re.IGNORECASE)
@@ -335,13 +371,15 @@ def _ordina_e_marca_senso_it(lista_frasi: list, principale_letterale: str = "", 
 
 
 def normalizza_it(testo: str) -> str:
-    t = unicodedata.normalize("NFKD", testo.lower())
-    return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
+    t = unicodedata.normalize("NFKD", (testo or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^\w\s]", " ", t)
 
 
 def normalizza_zen(testo: str) -> str:
-    t = unicodedata.normalize("NFKD", testo.lower().replace("æ", "ae").replace("ç", "c"))
-    return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
+    t = unicodedata.normalize("NFKD", (testo or "").lower().replace("æ", "ae").replace("ç", "c"))
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^\w\s]", " ", t)
 
 
 def _norm_testo_confronto(testo: str) -> str:
@@ -456,7 +494,16 @@ def espandi_zen_fuzzy(tok: str):
     return list(dict.fromkeys(varianti))
 
 
-def espandi_candidati(tok: str):
+_CLITICI_IT = (
+    "glielo", "gliela", "glieli", "gliele", "gliene",
+    "melo", "mela", "meli", "mele", "telo", "tela", "teli", "tele",
+    "celo", "cela", "celi", "cele", "selo", "sela", "seli", "sele",
+    "velo", "vela", "veli", "vele", "mene", "tene", "cene", "sene", "vene",
+    "gli", "mi", "ti", "ci", "si", "vi", "lo", "la", "li", "le", "ne",
+)
+
+
+def _espandi_singolo_it(tok: str):
     cands = [tok]
     if tok in IRREGOLARI_IT:
         cands.extend(IRREGOLARI_IT[tok])
@@ -471,18 +518,53 @@ def espandi_candidati(tok: str):
             ("ito", ["ire", "irsi"]), ("ita", ["ire", "irsi"]), ("iti", ["ire", "irsi"]), ("ite", ["ire", "irsi"]),
             ("uto", ["ere", "ersi"]), ("uta", ["ere", "ersi"]), ("uti", ["ere", "ersi"]), ("ute", ["ere", "ersi"]),
             ("ando", ["are", "arsi"]), ("endo", ["ere", "ire", "ersi", "irsi"]),
-            ("avo", ["are", "arsi"]), ("avi", ["are", "arsi"]), ("ava", ["are", "arsi"]), ("avano", ["are", "arsi"]),
-            ("evo", ["ere", "ersi"]), ("evi", ["ere", "ersi"]), ("eva", ["ere", "ersi"]), ("evano", ["ere", "ersi"]),
-            ("ivo", ["ire", "irsi"]), ("ivi", ["ire", "irsi"]), ("iva", ["ire", "irsi"]), ("ivano", ["ire", "irsi"]),
-            ("ano", ["are", "arsi"]), ("ono", ["ere", "ire", "ersi", "irsi"]),
-            ("iamo", ["are", "ere", "ire"]), ("isco", ["ire"]), ("isci", ["ire"]), ("isce", ["ire"]), ("iscono", ["ire"]),
+            ("avo", ["are", "arsi"]), ("avi", ["are", "arsi"]), ("ava", ["are", "arsi"]), ("avamo", ["are", "arsi"]), ("avate", ["are", "arsi"]), ("avano", ["are", "arsi"]),
+            ("evo", ["ere", "ersi"]), ("evi", ["ere", "ersi"]), ("eva", ["ere", "ersi"]), ("evamo", ["ere", "ersi"]), ("evate", ["ere", "ersi"]), ("evano", ["ere", "ersi"]),
+            ("ivo", ["ire", "irsi"]), ("ivi", ["ire", "irsi"]), ("iva", ["ire", "irsi"]), ("ivamo", ["ire", "irsi"]), ("ivate", ["ire", "irsi"]), ("ivano", ["ire", "irsi"]),
+            ("ero", ["are", "ere", "arsi", "ersi"]), ("erai", ["are", "ere", "arsi", "ersi"]), ("era", ["are", "ere", "arsi", "ersi"]),
+            ("eremo", ["are", "ere", "arsi", "ersi"]), ("erete", ["are", "ere", "arsi", "ersi"]), ("eranno", ["are", "ere", "arsi", "ersi"]),
+            ("erei", ["are", "ere", "arsi", "ersi"]), ("eresti", ["are", "ere", "arsi", "ersi"]), ("erebbe", ["are", "ere", "arsi", "ersi"]),
+            ("eremmo", ["are", "ere", "arsi", "ersi"]), ("ereste", ["are", "ere", "arsi", "ersi"]), ("erebbero", ["are", "ere", "arsi", "ersi"]),
+            ("iro", ["ire", "irsi"]), ("irai", ["ire", "irsi"]), ("ira", ["ire", "irsi"]),
+            ("iremo", ["ire", "irsi"]), ("irete", ["ire", "irsi"]), ("iranno", ["ire", "irsi"]),
+            ("irei", ["ire", "irsi"]), ("iresti", ["ire", "irsi"]), ("irebbe", ["ire", "irsi"]),
+            ("iremmo", ["ire", "irsi"]), ("ireste", ["ire", "irsi"]), ("irebbero", ["ire", "irsi"]),
+            ("assi", ["are", "arsi"]), ("asse", ["are", "arsi"]), ("assimo", ["are", "arsi"]), ("aste", ["are", "arsi"]), ("assero", ["are", "arsi"]),
+            ("essi", ["ere", "ersi"]), ("esse", ["ere", "ersi"]), ("essimo", ["ere", "ersi"]), ("este", ["ere", "ersi"]), ("essero", ["ere", "ersi"]),
+            ("issi", ["ire", "irsi"]), ("isse", ["ire", "irsi"]), ("issimo", ["ire", "irsi"]), ("iste", ["ire", "irsi"]), ("issero", ["ire", "irsi"]),
+            ("ai", ["are", "arsi"]), ("asti", ["are", "arsi"]), ("ammo", ["are", "arsi"]), ("arono", ["are", "arsi"]),
+            ("etti", ["ere", "ersi"]), ("ette", ["ere", "ersi"]), ("ettero", ["ere", "ersi"]), ("emmo", ["ere", "ersi"]), ("erono", ["ere", "ersi"]),
+            ("ii", ["ire", "irsi"]), ("isti", ["ire", "irsi"]), ("immo", ["ire", "irsi"]), ("irono", ["ire", "irsi"]),
+            ("ano", ["are", "arsi"]), ("ono", ["ere", "ire", "ersi", "irsi"]), ("ino", ["are", "arsi"]),
+            ("iamo", ["are", "ere", "ire", "arsi", "ersi", "irsi"]), ("iate", ["are", "ere", "ire"]),
+            ("isco", ["ire"]), ("isci", ["ire"]), ("isce", ["ire"]), ("iscono", ["ire"]), ("isca", ["ire"]), ("iscano", ["ire"]),
         ]:
             if tok.endswith(suf) and len(tok) > len(suf) + 1:
                 rad = tok[:-len(suf)]
                 cands.extend(rad + r for r in rep)
-        if tok.endswith(("o", "i", "a", "e")) and len(tok) >= 5:
+                if suf.startswith(("er", "i")) and rad.endswith(("ch", "gh")):
+                    cands.extend(rad[:-1] + r for r in ("are", "arsi"))
+        if tok.endswith(("o", "i", "a", "e")):
             rad = tok[:-1]
             cands.extend([rad + s for s in ("are", "ere", "ire", "arsi", "ersi", "irsi")])
+            if tok.endswith(("i", "e")) and rad.endswith(("ch", "gh")):
+                cands.extend([rad[:-1] + s for s in ("are", "arsi")])
+    return cands
+
+
+def espandi_candidati(tok: str):
+    cands = _espandi_singolo_it(tok)
+    if len(tok) >= 5:
+        for cl in _CLITICI_IT:
+            if tok.endswith(cl) and len(tok) > len(cl) + 2:
+                base = tok[:-len(cl)]
+                if base.endswith("r"):
+                    cands.extend([base + "e", base + "si", base + "re"])
+                    if len(base) >= 4 and base.endswith(("ar", "er", "ir")):
+                        cands.append(base[:-1] + "rsi")
+                elif base.endswith(("ando", "endo", "a", "i", "e", "o")):
+                    cands.extend(_espandi_singolo_it(base))
+                break
     return list(dict.fromkeys(cands))
 
 
@@ -702,12 +784,19 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA DELL'ACADÉMIA:
    - "abitare"->"stâ/vîve"; "salire"->"montâ"; "bussare"->"picâ a-a pòrta"; "sto + ger."->"són aprêuvo a + inf."; "adesso"->"òua"; "qui"->"chì"; "al contrario"->"a-a revèrsa".
 """
 
-SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ di zeneize.net e TIG) all'italiano.
-L'utente potrebbe scrivere con errori ortografici, senza accenti, scrivendo '-u' invece di '-o', 'mp'/'mb' invece di 'np'/'nb', ecc.
+SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e TIG) all'italiano.
+L'utente potrebbe scrivere con grafia imprecisa, senza accenti, scrivendo '-u' al posto di '-o', 'mp'/'mb' al posto di 'np'/'nb' o omettendo i clitici.
+
+ATTENZIONE AI FALSI AMICI E ALLE FORME CHIAVE GENOVESI:
+- avéi (avere): ò = ho | t'æ = hai | l'à = ha | émmo = abbiamo | æi = avete | àn = hanno.
+- êse (essere): són = sono | t'ê = sei | l'é / gh'é / n'é / s'é = è / c'è / ne è / si è | sémmo = siamo | sæi = siete | són = sono.
+- Pronomi: mi = io | me = mi | ti = tu | te = ti | ne = ci / ne | se = si / ci riflessivo ("se vedémmo" = ci vediamo).
+- Lessico tipico: cà/cæ = casa/case | figgeu/figeu = ragazzo/ragazzi | òmmu/òmmo/òmmi = uomo/uomini | seu = sorella/sorelle | fræ = fratello/fratelli | moæ = madre | poæ = padre | sêuxoa = suocera | chì = qui | là = lì | òua = adesso | ancheu = oggi | dômàn = domani | vêi = ieri | ciù = più | aprêuvo a = dietro a / stare + gerundio | acatâ = comprare | cangiâ = cambiare | demoâse = divertirsi | scibén che = sebbene.
+
 Restituisci sempre in JSON:
-- 'letterale_it': traduzione italiana fedele e letterale della frase genovese.
-- 'varianti_senso': lista (0 a 3 elementi) di eventuali rese italiane più naturali/idiomatiche (se coincidono con la letterale, lascia lista vuota []).
-- 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ (l'é con acuto, niente '-u' finale, sempre NP/NB, accenti e clitici corretti)."""
+- 'letterale_it': traduzione italiana fedele, precisa e naturale del significato letterale della frase genovese (rispettando tempi verbali, genere, numero e pronomi).
+- 'varianti_senso': lista (0 a 3 elementi) di eventuali rese italiane più idiomatiche/colloquiali se la frase contiene modi di dire o metafore (se coincide con la letterale, lascia lista vuota []).
+- 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ (l'é/gh'é/s'é/n'é con acuto, ti t'ê con circonflesso, mi ò/t'æ/l'à/àn senza h, clitici obbligatori o/a/ti/ch'o/ch'a, mai '-u' finale nei nomi, sempre np/nb, mai 'gl', nn- intervocalica, doppie solo dove previsto)."""
 
 
 def build_sys_it_to_lij():
@@ -759,11 +848,14 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 
 def _chiama_gemini(contents, sys_instr, schema=None):
+    think_h = os.environ.get("GEMINI_THINKING", "low").strip().lower()
+    if think_h not in ("low", "medium", "high", "xhigh"):
+        think_h = "low"
     modelli = [
-        ("gemini-3.6-flash", "minimal"),
+        ("gemini-4-hydrogen", think_h),
         ("gemini-3.8-flash", "low"),
+        ("gemini-3.6-flash", "minimal"),
         ("gemini-3.5-flash-lite", "minimal"),
-        ("gemini-3.1-flash-lite", "minimal"),
     ]
     ora = time.time()
     attivi = [(m, t) for m, t in modelli if _COOLDOWN_MODELLI.get(m, 0) <= ora]
@@ -772,6 +864,7 @@ def _chiama_gemini(contents, sys_instr, schema=None):
     ultimo_err = None
     client = get_client()
     for mod, think in attivi:
+        t_mod = time.time()
         try:
             cfg = {"system_instruction": sys_instr}
             if think:
@@ -780,6 +873,7 @@ def _chiama_gemini(contents, sys_instr, schema=None):
                 cfg["response_mime_type"] = "application/json"
                 cfg["response_schema"] = schema
             risp = client.models.generate_content(model=mod, contents=contents, config=types.GenerateContentConfig(**cfg))
+            print(f"[Modello] {mod} | {round(time.time() - t_mod, 2)}s", flush=True)
             return (risp.text or "").strip(), mod
         except Exception as e:
             ultimo_err = e
@@ -939,6 +1033,14 @@ class ConiugazioneGemini(BaseModel):
     gerundio: str
 
 
+def _taglia_esempio(txt: str, max_len: int = 280) -> str:
+    s = re.sub(r"\s+", " ", (txt or "")).strip()
+    if len(s) <= max_len:
+        return s
+    taglio = s[:max_len].rsplit(" ", 1)[0].rstrip(" ,;:")
+    return (taglio or s[:max_len]) + "..."
+
+
 def cerca_aiuti_it_to_lij(frase_it: str):
     tokens = re.sub(r"\s+", " ", normalizza_it(frase_it)).strip().split()
     voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
@@ -964,15 +1066,18 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
-                break
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
-    punteggi = [
-        (sum(len(w) for w in (parole_chiave & ex["parole_it_norm"])) * ex.get("peso", 1), ex)
-        for ex in ESEMPI_WIKI
-        if (parole_chiave & ex["parole_it_norm"]) and not _esempio_e_bocciato("it_to_lij", ex)
-    ]
+    punteggi = []
+    for ex in ESEMPI_WIKI:
+        comuni = parole_chiave & ex["parole_it_norm"]
+        if not comuni or _esempio_e_bocciato("it_to_lij", ex):
+            continue
+        score = (sum(len(w) for w in comuni) * ex.get("peso", 1)) / (1.0 + len(ex["parole_it_norm"]) / 14.0)
+        if len(ex["it"]) > 280 or len(ex["lij"]) > 280:
+            score *= 0.55
+        punteggi.append((score, ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
+    return voci_trovate[:28], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
@@ -1002,20 +1107,23 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
                     if chiave not in viste:
                         voci_trovate.append(f"- {zen_v} = {it_k}")
                         viste.add(chiave)
-                break
     parole_chiave = set()
     for t in tokens:
         if t not in STOPWORDS_LIJ:
             parole_chiave.update(espandi_zen_fuzzy(t))
     if not parole_chiave:
         parole_chiave = set(tokens)
-    punteggi = [
-        (sum(len(w) for w in (parole_chiave & ex["parole_lij_norm"])) * ex.get("peso", 1), ex)
-        for ex in ESEMPI_WIKI
-        if (parole_chiave & ex["parole_lij_norm"]) and not _esempio_e_bocciato("lij_to_it", ex)
-    ]
+    punteggi = []
+    for ex in ESEMPI_WIKI:
+        comuni = parole_chiave & ex["parole_lij_norm"]
+        if not comuni or _esempio_e_bocciato("lij_to_it", ex):
+            continue
+        score = (sum(len(w) for w in comuni) * ex.get("peso", 1)) / (1.0 + len(ex["parole_lij_norm"]) / 14.0)
+        if len(ex["it"]) > 280 or len(ex["lij"]) > 280:
+            score *= 0.55
+        punteggi.append((score, ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
+    return voci_trovate[:28], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
 
 def _leggi_json_locale(nome_file: str, default=None):
@@ -1075,7 +1183,7 @@ def traduci(request: Request, req: RichiestaTraduzione):
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
-        blocco_e = "\n".join([f"- ZEN: {e['lij'][:240]}\n  ITA: {e['it'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
+        blocco_e = "\n".join([f"- ZEN: {_taglia_esempio(e['lij'])}\n  ITA: {_taglia_esempio(e['it'])}" for e in ex_w]) if ex_w else "Nessuno."
         if stile == "letterale":
             nota = "Metti in 'letterale_it' la traduzione letterale fedele e lascia 'varianti_senso' vuoto []."
         elif stile == "idiomatica":
@@ -1128,7 +1236,7 @@ def traduci(request: Request, req: RichiestaTraduzione):
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni ufficiali:\n" + "\n".join(verbi_c)) if verbi_c else ""
-        blocco_e = "\n".join([f"- ITA: {e['it'][:240]}\n  ZEN: {e['lij'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
+        blocco_e = "\n".join([f"- ITA: {_taglia_esempio(e['it'])}\n  ZEN: {_taglia_esempio(e['lij'])}" for e in ex_w]) if ex_w else "Nessuno."
 
         if stile == "letterale":
             prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}{blocco_b}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n---\n{testo}\n---"
