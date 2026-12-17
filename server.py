@@ -114,7 +114,9 @@ if os.path.exists("mio_glossario.json"):
     except Exception as e:
         print(f">>> Avviso mio_glossario.json: {e}", flush=True)
 
+SOGLIA_VOTO_BASSO = int(os.environ.get("SOGLIA_VOTO_BASSO", "6"))
 REGOLE_EXTRA = []
+TRADUZIONI_BOCCIATE = []
 FRASI_SEGNALATE_IDS = set()
 PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
 _COOLDOWN_MODELLI = {}
@@ -287,6 +289,97 @@ def normalizza_it(testo: str) -> str:
 def normalizza_zen(testo: str) -> str:
     t = unicodedata.normalize("NFKD", testo.lower().replace("æ", "ae").replace("ç", "c"))
     return re.sub(r"[^\w\s']", " ", "".join(c for c in t if not unicodedata.combining(c)))
+
+
+def _norm_testo_confronto(testo: str) -> str:
+    return re.sub(r"\s+", " ", (testo or "").replace("’", "'")).strip().lower()
+
+
+def _norm_chiave_orig(dir_base: str, testo: str) -> str:
+    fn = normalizza_it if dir_base == "it_to_lij" else normalizza_zen
+    return re.sub(r"\s+", " ", fn(testo or "")).strip()
+
+
+def _registra_traduzione_bocciata(rid, dir_raw: str, orig_txt: str, trad_txt: str, voto: int):
+    dir_base = re.sub(r"_senso$", "", (dir_raw or "it_to_lij").strip().lower())
+    if dir_base not in ("it_to_lij", "lij_to_it"):
+        dir_base = "it_to_lij"
+    orig_norm = _norm_chiave_orig(dir_base, orig_txt)
+    trad_norm = _norm_testo_confronto(trad_txt)
+    if not orig_norm or not trad_norm:
+        return
+    if rid is not None and any(b["id"] == rid for b in TRADUZIONI_BOCCIATE):
+        return
+    if any(b["dir"] == dir_base and b["orig_norm"] == orig_norm and b["trad_norm"] == trad_norm for b in TRADUZIONI_BOCCIATE):
+        return
+    stop = STOPWORDS_IT if dir_base == "it_to_lij" else STOPWORDS_LIJ
+    TRADUZIONI_BOCCIATE.append({
+        "id": rid,
+        "dir": dir_base,
+        "orig": orig_txt.strip(),
+        "orig_norm": orig_norm,
+        "trad": trad_txt.strip(),
+        "trad_norm": trad_norm,
+        "voto": voto,
+        "parole_orig": set(orig_norm.split()) - stop,
+    })
+
+
+def _rimuovi_bocciata_per_id(rid: int):
+    TRADUZIONI_BOCCIATE[:] = [b for b in TRADUZIONI_BOCCIATE if b.get("id") != rid]
+
+
+def _cerca_bocciate(dir_base: str, testo_input: str):
+    inp_norm = _norm_chiave_orig(dir_base, testo_input)
+    if not inp_norm:
+        return [], []
+    stop = STOPWORDS_IT if dir_base == "it_to_lij" else STOPWORDS_LIJ
+    parole_inp = (set(inp_norm.split()) - stop) or set(inp_norm.split())
+    esatte, simili_scored = [], []
+    for b in TRADUZIONI_BOCCIATE:
+        if b["dir"] != dir_base:
+            continue
+        if b["orig_norm"] == inp_norm or (len(b["orig_norm"]) >= 220 and inp_norm.startswith(b["orig_norm"])):
+            esatte.append(b)
+        else:
+            comuni = parole_inp & b["parole_orig"]
+            if len(comuni) >= 2:
+                simili_scored.append((sum(len(w) for w in comuni), b))
+    simili_scored.sort(key=lambda x: x[0], reverse=True)
+    return esatte, [x[1] for x in simili_scored[:4]]
+
+
+def _e_bocciata(traduzione: str, esatte: list) -> bool:
+    if not traduzione or not esatte:
+        return False
+    t_norm = _norm_testo_confronto(traduzione)
+    if not t_norm:
+        return False
+    return any(
+        t_norm == b["trad_norm"] or (len(b["trad_norm"]) >= 270 and t_norm.startswith(b["trad_norm"]))
+        for b in esatte
+    )
+
+
+def _formatta_blocco_bocciate(esatte: list, simili: list) -> str:
+    righe = []
+    for b in esatte[:6]:
+        righe.append(f"- VIETATA per questa frase (voto {b['voto']}/10): NON scrivere \"{b['trad']}\"")
+    for b in simili[:4]:
+        righe.append(f"- Evita traduzione bocciata per \"{b['orig']}\" (voto {b['voto']}/10): \"{b['trad']}\"")
+    if not righe:
+        return ""
+    return "\n\nTRADUZIONI BOCCIATE DAGLI UTENTI (NON ripeterle, proponi una resa migliore e diversa):\n" + "\n".join(righe)
+
+
+def _esempio_e_bocciato(dir_base: str, ex: dict) -> bool:
+    if not TRADUZIONI_BOCCIATE:
+        return False
+    orig = ex.get("it", "") if dir_base == "it_to_lij" else ex.get("lij", "")
+    trad = ex.get("lij", "") if dir_base == "it_to_lij" else ex.get("it", "")
+    o_norm = _norm_chiave_orig(dir_base, orig)
+    t_norm = _norm_testo_confronto(trad)
+    return any(b["dir"] == dir_base and b["orig_norm"] == o_norm and b["trad_norm"] == t_norm for b in TRADUZIONI_BOCCIATE)
 
 
 def _slug_nome(testo: str) -> str:
@@ -462,6 +555,15 @@ def _applica_record_in_memoria(r: dict):
         if m:
             FRASI_SEGNALATE_IDS.add(int(m.group(1)))
         return
+    if tipo == "valutazione":
+        m = re.match(r"^\[VOTO:(\d+)\](?:\[([^\]]+)\])?\s*(.*)$", it_t, re.DOTALL)
+        if m and lij_t:
+            voto = int(m.group(1))
+            dir_raw = (m.group(2) or "it_to_lij").strip().lower()
+            orig_txt = (m.group(3) or "").strip()
+            if voto < SOGLIA_VOTO_BASSO and orig_txt:
+                _registra_traduzione_bocciata(rid, dir_raw, orig_txt, lij_t, voto)
+        return
     if not r.get("approvato", True):
         return
     if tipo == "regola" and (it_t or lij_t):
@@ -489,7 +591,7 @@ def carica_da_supabase():
         rows = _supa_req("GET", "?select=*&order=id.asc")
         for r in rows:
             _applica_record_in_memoria(r)
-        print(f">>> Caricate {len(rows)} voci permanenti da Supabase!", flush=True)
+        print(f">>> Caricate {len(rows)} voci permanenti da Supabase ({len(TRADUZIONI_BOCCIATE)} traduzioni bocciate filtrate)!", flush=True)
     except Exception as e:
         print(f">>> Avviso lettura Supabase: {e}", flush=True)
 
@@ -806,7 +908,11 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                         viste.add(chiave)
                 break
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
-    punteggi = [(sum(len(w) for w in (parole_chiave & ex["parole_it_norm"])) * ex.get("peso", 1), ex) for ex in ESEMPI_WIKI if parole_chiave & ex["parole_it_norm"]]
+    punteggi = [
+        (sum(len(w) for w in (parole_chiave & ex["parole_it_norm"])) * ex.get("peso", 1), ex)
+        for ex in ESEMPI_WIKI
+        if (parole_chiave & ex["parole_it_norm"]) and not _esempio_e_bocciato("it_to_lij", ex)
+    ]
     punteggi.sort(key=lambda x: x[0], reverse=True)
     return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
@@ -845,7 +951,11 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
             parole_chiave.update(espandi_zen_fuzzy(t))
     if not parole_chiave:
         parole_chiave = set(tokens)
-    punteggi = [(sum(len(w) for w in (parole_chiave & ex["parole_lij_norm"])) * ex.get("peso", 1), ex) for ex in ESEMPI_WIKI if parole_chiave & ex["parole_lij_norm"]]
+    punteggi = [
+        (sum(len(w) for w in (parole_chiave & ex["parole_lij_norm"])) * ex.get("peso", 1), ex)
+        for ex in ESEMPI_WIKI
+        if (parole_chiave & ex["parole_lij_norm"]) and not _esempio_e_bocciato("lij_to_it", ex)
+    ]
     punteggi.sort(key=lambda x: x[0], reverse=True)
     return voci_trovate[:22], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
 
@@ -901,6 +1011,8 @@ def traduci(req: RichiestaTraduzione):
 
     if req.direzione == "lij_to_it":
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
+        b_esatte, b_simili = _cerca_bocciate("lij_to_it", testo)
+        blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ZEN: {e['lij'][:240]}\n  ITA: {e['it'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
@@ -910,18 +1022,53 @@ def traduci(req: RichiestaTraduzione):
             nota = "Metti in 'letterale_it' una stringa vuota e in 'varianti_senso' 1-3 rese naturali/idiomatiche in buon italiano (la prima senza volgarità se possibile)."
         else:
             nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' fino a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale (altrimenti lista vuota [])."
-        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
         try:
             raw_txt, mod_usato = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
             dati = json.loads(raw_txt)
             lett = (dati.get("letterale_it") or "").strip()
             graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "")
             senso_raw = dati.get("varianti_senso") or []
-            per_senso = [{"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))} for s in senso_raw if str(s).strip() and str(s).strip().lower() != lett.lower()][:3]
-            if stile == "idiomatica" and per_senso:
-                trad_princ = per_senso[0]["testo"]
-                per_senso = per_senso[1:]
+            per_senso = [
+                {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
+                for s in senso_raw
+                if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
+            ][:3]
+
+            divieti = [b["trad"] for b in b_esatte]
+            if stile == "idiomatica":
+                if not per_senso and b_esatte:
+                    prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: hai proposto solo traduzioni bocciate ({'; '.join(divieti[:4])}). Generane altre completamente diverse!"
+                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+                    dati = json.loads(raw_txt)
+                    lett = (dati.get("letterale_it") or "").strip()
+                    graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "") or graf
+                    senso_raw = dati.get("varianti_senso") or []
+                    per_senso = [
+                        {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
+                        for s in senso_raw
+                        if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
+                    ][:3]
+                if per_senso:
+                    trad_princ = per_senso[0]["testo"]
+                    per_senso = per_senso[1:]
+                else:
+                    trad_princ = lett if not _e_bocciata(lett, b_esatte) else (str(senso_raw[0]).strip() if senso_raw else lett)
             else:
+                if _e_bocciata(lett, b_esatte):
+                    prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON restituire \"{lett}\" perché è stata bocciata dagli utenti ({'; '.join(divieti[:4])}). Riformula una traduzione italiana diversa e corretta."
+                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+                    dati = json.loads(raw_txt)
+                    lett_2 = (dati.get("letterale_it") or "").strip()
+                    if lett_2 and not _e_bocciata(lett_2, b_esatte):
+                        lett = lett_2
+                    graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "") or graf
+                    senso_2 = dati.get("varianti_senso") or []
+                    per_senso = [
+                        {"testo": str(s).strip(), "attenzione": contiene_parola_gatto(str(s))}
+                        for s in senso_2
+                        if str(s).strip() and str(s).strip().lower() != lett.lower() and not _e_bocciata(str(s), b_esatte)
+                    ][:3]
                 trad_princ = lett or (per_senso[0]["testo"] if per_senso else "")
         except Exception as e:
             raise HTTPException(status_code=500, detail=str(e))
@@ -930,15 +1077,23 @@ def traduci(req: RichiestaTraduzione):
 
     else:
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
+        b_esatte, b_simili = _cerca_bocciate("it_to_lij", testo)
+        blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
         blocco_v = ("\nConiugazioni ufficiali:\n" + "\n".join(verbi_c)) if verbi_c else ""
         blocco_e = "\n".join([f"- ITA: {e['it'][:240]}\n  ZEN: {e['lij'][:240]}" for e in ex_w]) if ex_w else "Nessuno."
 
         if stile == "letterale":
-            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n---\n{testo}\n---"
+            prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}{blocco_b}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n---\n{testo}\n---"
             try:
                 raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij())
                 trad_princ = _post_pulisci_genovese(raw_txt)
+                if _e_bocciata(trad_princ, b_esatte):
+                    prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON restituire \"{trad_princ}\" perché è stata bocciata dagli utenti. Riformula da zero una traduzione diversa e corretta in Grafîa Ofiçiâ."
+                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij())
+                    cand_2 = _post_pulisci_genovese(raw_txt)
+                    if cand_2:
+                        trad_princ = cand_2
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
             print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_princ}", flush=True)
@@ -949,7 +1104,7 @@ def traduci(req: RichiestaTraduzione):
 {blocco_g}{blocco_v}
 
 Esempi Grafîa Ofiçiâ:
-{blocco_e}
+{blocco_e}{blocco_b}
 
 Traduci 'per senso' (naturale/idiomatica) in genovese (Grafîa Ofiçiâ). Restituisci in JSON 'varianti_senso' con 1 fino a 3 alternative autentiche (se una può avere parole colorite/volgari, metti anche almeno 1 alternativa pulita senza parolacce).
 Frase:
@@ -959,7 +1114,19 @@ Frase:
             try:
                 raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
                 dati = json.loads(raw_txt)
-                ordinate = _ordina_e_marca_senso(dati.get("varianti_senso") or [])
+                raw_vars = dati.get("varianti_senso") or []
+                filtrate = [v for v in raw_vars if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
+                ordinate = _ordina_e_marca_senso(filtrate)
+                if not ordinate and b_esatte:
+                    divieti = "; ".join(b["trad"] for b in b_esatte[:4])
+                    prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: hai proposto solo traduzioni bocciate ({divieti}). Proponi 1-3 alternative diverse e corrette."
+                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
+                    dati = json.loads(raw_txt)
+                    raw_vars = dati.get("varianti_senso") or []
+                    filtrate = [v for v in raw_vars if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
+                    ordinate = _ordina_e_marca_senso(filtrate)
+                if not ordinate:
+                    ordinate = _ordina_e_marca_senso(raw_vars)
                 if not ordinate:
                     raise RuntimeError("Nessuna traduzione prodotta")
                 trad_princ = ordinate[0]["testo"]
@@ -975,7 +1142,7 @@ Frase:
 {blocco_g}{blocco_v}
 
 Esempi Grafîa Ofiçiâ:
-{blocco_e}
+{blocco_e}{blocco_b}
 
 Restituisci in JSON:
 - 'letterale': la traduzione principale FEDELE e LETTERALE in Grafîa Ofiçiâ (rispettando genere, numero e accordi in tutta la frase).
@@ -988,7 +1155,17 @@ Frase:
                 raw_txt, mod_usato = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
                 dati = json.loads(raw_txt)
                 trad_lett = _post_pulisci_genovese(dati.get("letterale") or "")
-                per_senso = _ordina_e_marca_senso(dati.get("varianti_senso") or [], principale_letterale=trad_lett)
+                vars_raw = [v for v in (dati.get("varianti_senso") or []) if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
+                if _e_bocciata(trad_lett, b_esatte):
+                    divieti = "; ".join(b["trad"] for b in b_esatte[:4])
+                    prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON usare \"{trad_lett}\" né nessuna delle versioni bocciate ({divieti}). Riformula una traduzione corretta e diversa in Grafîa Ofiçiâ."
+                    raw_txt, mod_usato = _chiama_gemini(prompt_retry, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
+                    dati = json.loads(raw_txt)
+                    cand_lett = _post_pulisci_genovese(dati.get("letterale") or "")
+                    if cand_lett and not _e_bocciata(cand_lett, b_esatte):
+                        trad_lett = cand_lett
+                    vars_raw = [v for v in (dati.get("varianti_senso") or []) if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
+                per_senso = _ordina_e_marca_senso(vars_raw, principale_letterale=trad_lett)
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
             print(f"[2] ({mod_usato}) {round(time.time() - t0, 2)}s -> {trad_lett}", flush=True)
@@ -1101,17 +1278,24 @@ def api_coniuga(zen: str = "", it: str = ""):
 def salva_valutazione(req: RichiestaValutazione):
     if req.voto < 1 or req.voto > 10:
         raise HTTPException(status_code=400, detail="Il voto deve essere tra 1 e 10.")
+    record = {
+        "tipo": "valutazione",
+        "testo_it": f"[VOTO:{req.voto}][{req.direzione}] {req.originale.strip()[:230]}",
+        "testo_lij": req.traduzione_app.strip()[:280],
+        "approvato": False,
+    }
     url, key = _supa_config()
+    salvato = False
     if url and key:
         try:
-            _supa_req("POST", "", {
-                "tipo": "valutazione",
-                "testo_it": f"[VOTO:{req.voto}][{req.direzione}] {req.originale.strip()[:230]}",
-                "testo_lij": req.traduzione_app.strip()[:280],
-                "approvato": False,
-            })
+            res = _supa_req("POST", "", record, extra_headers={"Prefer": "return=representation"})
+            for r in res:
+                _applica_record_in_memoria(r)
+                salvato = True
         except Exception as e:
             print(f"[Avviso valutazione Supabase] {e}", flush=True)
+    if not salvato and req.voto < SOGLIA_VOTO_BASSO:
+        _registra_traduzione_bocciata(None, req.direzione, req.originale.strip(), req.traduzione_app.strip(), req.voto)
     return {"ok": True}
 
 
@@ -1209,6 +1393,7 @@ def admin_approva(req: RichiestaAdminId):
     corr = req.testo_corretto.strip() or r.get("testo_lij", "").strip()
     it_t, lij_t = (corr, orig) if "[lij_to_it]" in raw_it else (orig, corr)
     upd = _supa_req("PATCH", f"?id=eq.{req.id}", {"tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True}, extra_headers={"Prefer": "return=representation"})
+    _rimuovi_bocciata_per_id(req.id)
     for u in upd:
         _applica_record_in_memoria(u)
     return {"ok": True}
@@ -1220,6 +1405,7 @@ def admin_elimina(req: RichiestaAdminId):
     _supa_req("DELETE", f"?id=eq.{req.id}")
     REGOLE_EXTRA[:] = [x for x in REGOLE_EXTRA if x["id"] != req.id]
     ESEMPI_WIKI[:] = [x for x in ESEMPI_WIKI if x.get("supa_id") != req.id]
+    _rimuovi_bocciata_per_id(req.id)
     return {"ok": True}
 
 
