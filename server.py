@@ -1,9 +1,12 @@
 import base64
 from collections import defaultdict, deque
+import hashlib
+import hmac
 import io
 import json
 import os
 import re
+import secrets
 import threading
 import time
 import unicodedata
@@ -58,6 +61,25 @@ def _controlla_rate_limit(request: Request, gruppo: str, max_req: int, finestra_
                 detail="Troppe richieste ravvicinate. Attendi qualche secondo e riprova.",
             )
         dq.append(ora)
+
+
+def _hash_password(pwd: str) -> str:
+    salt = secrets.token_hex(16)
+    dk = hashlib.pbkdf2_hmac("sha256", pwd.encode("utf-8"), salt.encode("utf-8"), 120000)
+    return f"pbkdf2_sha256$120000${salt}${dk.hex()}"
+
+
+def _verifica_password(pwd_inserita: str, valore_db: str):
+    if not valore_db:
+        return False, False
+    if valore_db.startswith("pbkdf2_sha256$"):
+        try:
+            _, iters_s, salt, hex_hash = valore_db.split("$", 3)
+            dk = hashlib.pbkdf2_hmac("sha256", pwd_inserita.encode("utf-8"), salt.encode("utf-8"), int(iters_s))
+            return hmac.compare_digest(dk.hex(), hex_hash), False
+        except (ValueError, TypeError):
+            return False, False
+    return hmac.compare_digest(valore_db, pwd_inserita), True
 
 
 if not os.path.exists("esempi_wiki.json"):
@@ -795,7 +817,7 @@ ATTENZIONE AI FALSI AMICI E ALLE FORME CHIAVE GENOVESI:
 
 Restituisci sempre in JSON:
 - 'letterale_it': traduzione italiana fedele, precisa e naturale del significato letterale della frase genovese (rispettando tempi verbali, genere, numero e pronomi).
-- 'varianti_senso': lista (0 a 3 elementi) di eventuali rese italiane più idiomatiche/colloquiali se la frase contiene modi di dire o metafore (se coincide con la letterale, lascia lista vuota []).
+- 'varianti_senso': lista (0 a 3 elementi) di eventuali rese italiane più idiomatiche/colloquiali solo se esistono davvero e differiscono dalla letterale (altrimenti lista vuota []).
 - 'grafia_corretta': la stessa frase scritta in perfetta Grafîa Ofiçiâ (l'é/gh'é/s'é/n'é con acuto, ti t'ê con circonflesso, mi ò/t'æ/l'à/àn senza h, clitici obbligatori o/a/ti/ch'o/ch'a, mai '-u' finale nei nomi, sempre np/nb, mai 'gl', nn- intervocalica, doppie solo dove previsto)."""
 
 
@@ -803,7 +825,14 @@ def build_sys_it_to_lij():
     base = SYSTEM_INSTRUCTION_IT_TO_LIJ
     if PAROLE_GATTO:
         elenco_g = ", ".join(PAROLE_GATTO)
-        base += f"\nNOTA SULLE VARIANTI 'PER SENSO': quando ti vengono chieste varianti 'per senso'/idiomatiche, produci fino a 3 alternative; se la frase ammette modi di dire con parole colorite ({elenco_g}), fornisci SEMPRE almeno 1 alternativa pulita SENZA tali parole, oltre a eventuali 1-2 espressioni popolari autentiche!\n"
+        base += (
+            f"\nNOTA RIGOROSA SULLE VARIANTI 'PER SENSO': quando ti vengono chieste varianti 'per senso'/idiomatiche, "
+            f"inserisci SOLO modi di dire genovesi REALMENTE ESISTENTI e di cui sei sicuro al 100% (mai inventare parole inesistenti, "
+            f"né usare termini fuori significato come 'zazùn' = digiuno o 'inçervelâse' = scervellarsi). "
+            f"NON riempire per forza 3 caselle: meglio 0 o 1 sola variante autentica che inventarne 3 forzate! "
+            f"Se la frase ammette espressioni popolari autentiche con parole colorite ({elenco_g}) e ne proponi una, "
+            f"metti prima almeno 1 alternativa pulita autentica (se esiste davvero); altrimenti lascia lista vuota [].\n"
+        )
     if not REGOLE_EXTRA:
         return base
     extra = "\n".join(f"- {r['testo']}" for r in REGOLE_EXTRA)
@@ -828,9 +857,9 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
     god_pin = os.environ.get("GOD_PIN", "").strip()
     admin_pin = os.environ.get("ADMIN_PIN", "").strip()
     if u_norm == "god":
-        if (god_pin and p_clean == god_pin) or (not god_pin and admin_pin and p_clean == admin_pin):
-            if "god" in ruoli_permessi:
-                return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
+        ok_god = (god_pin and hmac.compare_digest(p_clean, god_pin)) or (not god_pin and admin_pin and hmac.compare_digest(p_clean, admin_pin))
+        if ok_god and "god" in ruoli_permessi:
+            return {"username": "god", "nome": "Super", "cognome": "God", "sesso": "xy", "ruolo": "god"}
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
     if not u_norm:
         raise HTTPException(status_code=403, detail="Inserisci nome utente (cognome.nome)")
@@ -840,8 +869,14 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
     u = rows[0]
     if not u.get("attivo", True):
         raise HTTPException(status_code=403, detail="Utente disattivato dall'amministratore")
-    if (u.get("password") or "") != p_clean:
+    ok_pwd, da_migrare = _verifica_password(p_clean, u.get("password") or "")
+    if not ok_pwd:
         raise HTTPException(status_code=403, detail="Nome utente o password errati")
+    if da_migrare and u.get("id") is not None:
+        try:
+            _supa_req("PATCH", f"?id=eq.{u['id']}", {"password": _hash_password(p_clean)}, tabella="utenti_tig")
+        except Exception:
+            pass
     if u.get("ruolo", "lettore") not in ruoli_permessi:
         raise HTTPException(status_code=403, detail="Permessi insufficienti per questa sezione")
     return u
@@ -1187,9 +1222,9 @@ def traduci(request: Request, req: RichiestaTraduzione):
         if stile == "letterale":
             nota = "Metti in 'letterale_it' la traduzione letterale fedele e lascia 'varianti_senso' vuoto []."
         elif stile == "idiomatica":
-            nota = "Metti in 'letterale_it' una stringa vuota e in 'varianti_senso' 1-3 rese naturali/idiomatiche in buon italiano (la prima senza volgarità se possibile)."
+            nota = "Metti in 'letterale_it' una stringa vuota e in 'varianti_senso' 1-3 rese naturali/idiomatiche in buon italiano (solo se autentiche, la prima senza volgarità se possibile)."
         else:
-            nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' fino a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale (altrimenti lista vuota [])."
+            nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' da 0 a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale e sono naturali (altrimenti lista vuota [])."
         prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
         try:
             raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
@@ -1260,7 +1295,7 @@ def traduci(request: Request, req: RichiestaTraduzione):
 Esempi Grafîa Ofiçiâ:
 {blocco_e}{blocco_b}
 
-Traduci 'per senso' (naturale/idiomatica) in genovese (Grafîa Ofiçiâ). Restituisci in JSON 'varianti_senso' con 1 fino a 3 alternative autentiche (se una può avere parole colorite/volgari, metti anche almeno 1 alternativa pulita senza parolacce).
+Traduci 'per senso' (naturale/idiomatica) in genovese (Grafîa Ofiçiâ). Restituisci in JSON 'varianti_senso' con 1 fino a 3 alternative genovesi REALMENTE ESISTENTI e autentiche: NON inventare parole né forzare espressioni di cui non sei certo al 100% (se ne conosci solo 1 vera, mettine solo 1; se una ha parole colorite/volgari, metti prima almeno 1 alternativa pulita autentica se esiste).
 Frase:
 ---
 {testo}
@@ -1299,7 +1334,7 @@ Esempi Grafîa Ofiçiâ:
 
 Restituisci in JSON:
 - 'letterale': la traduzione principale FEDELE e LETTERALE in Grafîa Ofiçiâ (rispettando genere, numero e accordi in tutta la frase).
-- 'varianti_senso': lista (da 0 a 3 elementi) di traduzioni 'per senso' / idiomatiche / metaforiche usate dai genovesi. Se ci sono varianti volgari/popolari, includi SEMPRE almeno 1 alternativa pulita senza parolacce. Se la frase è normale e non ha un modo di dire diverso dalla letterale, lascia lista vuota [].
+- 'varianti_senso': lista (da 0 a 3 elementi) di traduzioni 'per senso' / idiomatiche / metaforiche REALMENTE USATE dai genovesi. NON inventare parole né forzare 3 opzioni: se conosci solo 1 modo di dire vero, mettine solo 1; se non sei sicuro al 100% o la frase non ha un vero modo di dire diverso dalla letterale, lascia lista vuota []. Se ci sono varianti volgari autentiche, metti prima almeno 1 alternativa pulita autentica.
 Frase:
 ---
 {testo}
@@ -1485,7 +1520,7 @@ def auth_cambia_password(request: Request, req: RichiestaCambiaPassword):
         raise HTTPException(status_code=400, detail="La nuova password deve avere almeno 6 caratteri.")
     if nuova == req.vecchia_password.strip():
         raise HTTPException(status_code=400, detail="La nuova password deve essere diversa dalla precedente.")
-    _supa_req("PATCH", f"?username=eq.{urllib.parse.quote(u_norm)}", {"password": nuova, "primo_accesso": False}, tabella="utenti_tig")
+    _supa_req("PATCH", f"?username=eq.{urllib.parse.quote(u_norm)}", {"password": _hash_password(nuova), "primo_accesso": False}, tabella="utenti_tig")
     return {"ok": True}
 
 
@@ -1659,11 +1694,10 @@ def admin_importa_file(req: RichiestaImportaFile):
 
 @app.post("/admin/utenti/lista")
 def admin_utenti_lista(req: RichiestaAdminAuth):
-    chiamante = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     rows = _supa_req("GET", "?select=*&order=id.desc", tabella="utenti_tig")
-    if chiamante.get("ruolo") != "god":
-        for r in rows:
-            r.pop("password", None)
+    for r in rows:
+        r.pop("password", None)
     return {"utenti": rows}
 
 
@@ -1682,9 +1716,11 @@ def admin_utenti_crea(req: RichiestaCreaUtente):
     try:
         res = _supa_req("POST", "", {
             "nome": nome, "cognome": cognome, "username": uname,
-            "password": pwd, "sesso": sesso, "ruolo": ruolo, "attivo": True, "primo_accesso": True,
+            "password": _hash_password(pwd), "sesso": sesso, "ruolo": ruolo, "attivo": True, "primo_accesso": True,
         }, extra_headers={"Prefer": "return=representation"}, tabella="utenti_tig")
-        return {"ok": True, "utente": res[0] if res else {"username": uname}}
+        utente_out = dict(res[0]) if res else {"username": uname}
+        utente_out.pop("password", None)
+        return {"ok": True, "utente": utente_out}
     except RuntimeError as e:
         if "409" in str(e) or "duplicate" in str(e).lower():
             raise HTTPException(status_code=409, detail=f"L'utente '{uname}' esiste già.")
