@@ -34,19 +34,19 @@
   },
   {
     "nome": "Sostieni tIG+",
-    "descrizione": "",
+    "descrizione": "Contributo volontario per mantenere attivo il server e l'IA.",
     "logo": "assets/logo_dona.png",
-    "sito": "https://ko-fi.com/tigpiu"
-  },
-  {
-    "nome": "Ringraziamenti",
-    "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
-    "segreto": true
+    "dona": "https://ko-fi.com/tigpiu"
   },
   {
     "nome": "Contattaci",
     "descrizione": "",
     "logo": "assets/logo_posta.png",
     "email": "auto"
+  },
+  {
+    "nome": "Ringraziamenti",
+    "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
+    "segreto": true
   }
 ]
