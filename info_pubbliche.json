@@ -36,9 +36,15 @@
     "logo": "assets/logo_feipin.png",
     "fb": "https://www.facebook.com/ofeipinzena"
   },
+{
+    "nome": "Sostieni tIG+",
+    "descrizione": "Contributo volontario per mantenere attivo il server e l'IA.\nTocca qui sotto per aprire la pagina Ko-fi:",
+    "logo": "assets/logo_dona.png",
+    "sito": "https://ko-fi.com/tigpiu"
+  },
   {
     "nome": "Ringraziamenti",
     "descrizione": "Franco Bampi - Enrico Carlini\nLorenzo Lentini - Filippo Noceti\nGiorgio Oddone",
-    "logo": "assets/logo_amici.png"
   }
+
 ]
