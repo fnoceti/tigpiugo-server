@@ -6,7 +6,7 @@
   },
   {
     "nome": "Académia Ligùstica do Brénno",
-    "descrizione": "",
+    "descrizione": "Grafîa Ofiçiâ e Gramàtica Zenéize",
     "logo": "assets/logo_academia.png",
     "sito": "https://www.zeneize.net/index.html"
   },
@@ -36,15 +36,15 @@
     "logo": "assets/logo_feipin.png",
     "fb": "https://www.facebook.com/ofeipinzena"
   },
-{
+  {
     "nome": "Sostieni tIG+",
     "descrizione": "",
-    "logo": "assets/logo_dona.png",
+    "logo": "https://evzmwrflvjjuuowocpib.supabase.co/storage/v1/object/public/loghi_pubblici/logo_dona.png",
     "sito": "https://ko-fi.com/tigpiu"
   },
   {
     "nome": "Ringraziamenti",
     "descrizione": "Franco Bampi - Enrico Carlini\nLorenzo Lentini - Filippo Noceti\nGiorgio Oddone",
+    "logo": "assets/logo_amici.png"
   }
-
 ]
