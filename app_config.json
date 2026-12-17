@@ -121,8 +121,8 @@
       "dona": "sito"
     },
     "intestazione_paragrafi": [
-      "[C:rosso][B][S:15]tIG+ — Traduttore Italiano ↔ Zenéize basato su IA[/S][/B][/C]",
-      "[B]PROGETTO REALIZZATO GRAZIE A[/B]"
+      "[C:rosso][B][S:15]tIG+ — Traduttore Italiano ↔ Zenéize IA[/S][/B][/C]",
+      "realizzato grazie a:"
     ],
     "sezioni_prima": [],
     "sezioni_extra": [],
