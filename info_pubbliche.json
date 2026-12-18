@@ -1,52 +1,77 @@
-[
-  {
-    "nome": "Académia Ligùstica do Brénno",
-    "nome_breve": "Académia do Brénno",
-    "descrizione": "",
-    "logo": "assets/logo_academia.png",
-    "sito": "https://www.zeneize.net/index.html"
-  },
-  {
-    "nome": "A Compagna",
-    "descrizione": "",
-    "logo": "assets/logo_compagna.png",
-    "sito": "https://www.acompagna.org/",
-    "fb": "https://www.facebook.com/ACompagna"
-  },
-  {
-    "nome": "Consulta Ligure",
-    "descrizione": "",
-    "logo": "assets/logo_consulta.png",
-    "sito": "https://www.consultaligure.org/",
-    "fb": "https://www.facebook.com/ConsultaLigure"
-  },
-  {
-    "nome": "Wikipedia Ligure",
-    "descrizione": "",
-    "logo": "assets/logo_wiki.png",
-    "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2"
-  },
-  {
-    "nome": "O Feipìn Zêna",
-    "descrizione": "",
-    "logo": "assets/logo_feipin.png",
-    "fb": "https://www.facebook.com/ofeipinzena"
-  },
-  {
-    "nome": "Sostieni tIG+",
-    "descrizione": "",
-    "logo": "assets/logo_dona.png",
-    "dona": "https://ko-fi.com/tigpiu"
-  },
-  {
-    "nome": "Contattaci",
-    "descrizione": "",
-    "logo": "assets/logo_posta.png",
-    "email": "auto"
-  },
-  {
-    "nome": "Ringraziamenti",
-    "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
-    "segreto": true
-  }
-]
+{
+  "voci": [
+    {
+      "nome": "TIG",
+      "descrizione": "",
+      "logo": "assets/logo_dizionario.png"
+    },
+    {
+      "nome": "Académia Ligùstica do Brénno",
+      "nome_breve": "Académia do Brénno",
+      "descrizione": "",
+      "logo": "assets/logo_academia.png",
+      "sito": "https://www.zeneize.net/index.html"
+    },
+    {
+      "nome": "A Compagna",
+      "descrizione": "",
+      "logo": "assets/logo_compagna.png",
+      "sito": "https://www.acompagna.org/",
+      "fb": "https://www.facebook.com/ACompagna"
+    },
+    {
+      "nome": "Consulta Ligure",
+      "descrizione": "",
+      "logo": "assets/logo_consulta.png",
+      "sito": "https://www.consultaligure.org/",
+      "fb": "https://www.facebook.com/ConsultaLigure"
+    },
+    {
+      "nome": "Wikipedia Ligure",
+      "descrizione": "",
+      "logo": "assets/logo_wiki.png",
+      "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2"
+    },
+    {
+      "nome": "O Feipìn Zêna",
+      "descrizione": "",
+      "logo": "assets/logo_feipin.png",
+      "fb": "https://www.facebook.com/ofeipinzena"
+    },
+    {
+      "nome": "Sostieni tIG+",
+      "descrizione": "Contributo volontario per mantenere attivo il server e l'IA.",
+      "logo": "assets/logo_dona.png",
+      "dona": "https://ko-fi.com/tigpiu"
+    },
+    {
+      "nome": "Contattaci",
+      "descrizione": "",
+      "logo": "assets/logo_posta.png",
+      "email": "auto"
+    },
+    {
+      "nome": "Ringraziamenti",
+      "descrizione": "Franco Bampi - Enrico Carlini\nLorenzo Lentini - Filippo Noceti\nGiorgio Oddone",
+      "segreto": true
+    }
+  ],
+  "sezioni": [
+    {
+      "espandibile": true,
+      "aperto": false,
+      "titolo": "Informativa sulla Privacy",
+      "sottotitolo": "Trattamento dei dati, sicurezza e diritti (18+)",
+      "punti": [
+        "[B]1. Destinatari (18+) e Contatti:[/B] tIG+ è rivolta a utenti maggiorenni (18+). Non contiene pubblicità né tracciamento commerciale. Per informazioni o richieste sui dati scrivi a tigpiu@outlook.com.",
+        "[B]2. Traduttore e Ricerche:[/B] i testi inseriti viaggiano cifrati (HTTPS) verso il server dell'app (Render) e Google Gemini API (piano a pagamento nello SEE, senza uso dei testi per addestramento). Il server di tIG+ non registra né conserva nei log le frasi inviate.",
+        "[B]3. Dettatura e Memoria locale:[/B] la dettatura vocale usa il servizio del tuo dispositivo e non viene registrata da tIG+. Cronologia e preferiti restano solo sul tuo telefono e puoi cancellarli in qualsiasi momento.",
+        "[B]4. Valutazioni (voti 1–10) e Sicurezza:[/B] i voti facoltativi sono salvati su Supabase in forma anonima per migliorare le traduzioni. Evita di inserire dati personali o riservati nel traduttore. L'IP resta solo in RAM al massimo 60 minuti per protezione anti-abuso.",
+        "[B]5. Sezione Riservata (Lettori e Admin):[/B] non esiste registrazione pubblica; gli account sono creati solo su invito con password cifrata (PBKDF2). Gli audio della Stanza Lettura sono raccolti su consenso volontario per tutelare la pronuncia genovese.",
+        "[B]6. Cancellazione account e audio (GDPR):[/B] chi ha un account riservato può chiederne in ogni momento la cancellazione definitiva insieme ai propri file audio scrivendo a tigpiu@outlook.com (oggetto: 'Richiesta cancellazione account/dati tIG+')."
+      ],
+      "link": "https://TUO-NOME-UTENTE.github.io/tigpiu-privacy/",
+      "link_testo": "Apri informativa completa (5 lingue)"
+    }
+  ]
+}
