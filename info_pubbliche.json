@@ -58,127 +58,14 @@
   ],
   "sezioni": [
     {
+      "espandibile": true,
       "aperto": false,
-      "lingua_default": "it",
       "titolo": "Informativa sulla Privacy",
       "sottotitolo": "Italiano • Zenéize • Français • Español • English",
-      "lingue": [
-        {
-          "code": "it",
-          "nome": "Italiano",
-          "titolo_card": "Informativa sulla Privacy",
-          "sottotitolo_card": "Trattamento dei dati, sicurezza e diritti (18+)",
-          "titolo": "Informativa sulla Privacy — tIG+",
-          "punti": [
-            "[B]Applicazione:[/B] tIG+ (Traduttore Italiano ↔ Zenéize, Dizionario, Coniugatore, Regole e Stanza Lettura)[BR][B]Titolare del trattamento:[/B] Responsabile del progetto tIG+[BR][B]Email di contatto:[/B] tigpiu@outlook.com[BR][B]Ultimo aggiornamento:[/B] 18/12/2026",
-            "La presente Informativa descrive come vengono trattati i dati personali degli utenti che utilizzano l'applicazione mobile e web [B]tIG+[/B], in conformità al Regolamento (UE) 2016/679 ([B]GDPR[/B]) e alla normativa italiana vigente.",
-            "[C:rosso][B]1. Titolare del trattamento e contatti[/B][/C][BR]Il Titolare del trattamento dei dati è il Responsabile del progetto tIG+, contattabile in qualsiasi momento all'indirizzo email tigpiu@outlook.com.",
-            "[C:rosso][B]2. Destinatari del servizio (Età minima 18+)[/B][/C][BR][B]tIG+[/B] è destinata a un pubblico adulto ([B]18 anni o più[/B]) e non è rivolta a minori di 18 anni. L'accesso ai servizi di traduzione basati su intelligenza artificiale avviene nel rispetto dei termini previsti per lo Spazio Economico Europeo.",
-            "[C:rosso][B]3. Dati trattati (Uso pubblico)[/B][/C][BR][B]tIG+[/B] non contiene pubblicità, non fa profilazione commerciale e non vende dati a terzi:[BR]• [B]Testi per la traduzione:[/B] inviati cifrati (HTTPS) al server dell'app e a [B]Google Gemini API (piano a pagamento)[/B] solo per generare la traduzione. Il server di tIG+ non registra né conserva nei log le frasi inviate, e nel piano a pagamento Google non usa i testi per addestrare i propri modelli.[BR]• [B]Dettatura vocale:[/B] gestita dal servizio di sistema del tuo dispositivo; tIG+ non registra né salva file audio della dettatura.[BR]• [B]Cronologia e Preferiti:[/B] salvati [B]solo nella memoria locale del tuo dispositivo[/B], mai inviati al server. Puoi cancellarli in ogni momento dall'app o disinstallandola.[BR]• [B]Valutazioni (voti 1–10):[/B] se voti una traduzione, testo originale, traduzione e voto sono salvati su [B]Supabase[/B] in [B]forma anonima[/B] (senza nome, email, account o IP) al solo scopo di migliorare le traduzioni.[BR]• [B]Sicurezza anti-abuso (IP):[/B] l'indirizzo IP resta temporaneamente nella sola memoria volatile (RAM) del server per al massimo 60 minuti (rate limiting), senza essere salvato su disco o database.",
-            "[BG:giallo][B]Avvertenza importante:[/B] evita di inserire dati personali, sensibili, sanitari o riservati nei campi del traduttore, soprattutto se invii una valutazione.[/BG]",
-            "[C:rosso][B]4. Sezione Riservata (Lettori e Amministratori)[/B][/C][BR]L'app [B]non consente la registrazione autonoma di account[/B] da parte del pubblico. Gli account riservati sono creati esclusivamente su invito e accordo diretto:[BR]• [B]Dati dell'account:[/B] nome, cognome, username (cognome.nome), sesso dichiarato (xx/xy per classificare le voci del dataset), ruolo e password cifrata ([B]PBKDF2-HMAC-SHA256[/B], illeggibile anche agli amministratori).[BR]• [B]Registrazioni vocali (Stanza Lettura):[/B] i file audio volontari (.m4a/.webm) sono conservati in un archivio privato su [B]Supabase Storage[/B] associati a username, sesso, numero progressivo e frase letta, per tutelare e studiare la pronuncia genovese.",
-            "[C:rosso][B]5. Basi giuridiche e fornitori[/B][/C][BR]Trattamento fondato su esecuzione del servizio richiesto (art. 6.1.b GDPR), legittimo interesse alla sicurezza anti-abuso e miglioramento qualitativo (art. 6.1.f) e partecipazione volontaria dei Lettori (art. 6.1.a). Fornitori tecnici: [B]Render Services[/B] (server API), [B]Google Gemini API — Paid Services[/B] (elaborazione IA) e [B]Supabase[/B] (database e archivio privato audio).",
-            "[C:rosso][B]6. Conservazione e link esterni[/B][/C][BR]Le frasi tradotte non sono conservate sul server; gli IP restano max 60 minuti in RAM; cronologia/preferiti fino a cancellazione dell'utente; i voti anonimi per il tempo utile al miglioramento; account e audio dei Lettori fino a richiesta di cancellazione o chiusura del progetto. I link esterni in Info e Regole (es. zeneize.net, social, Ko-fi) aprono il browser esterno con le rispettive privacy policy.",
-            "[C:rosso][B]7. Diritti GDPR e cancellazione account/audio[/B][/C][BR]Puoi esercitare i diritti degli artt. 15–22 GDPR (accesso, rettifica, cancellazione, opposizione, revoca del consenso) e proporre reclamo al Garante Privacy ([LINK:https://www.garanteprivacy.it]www.garanteprivacy.it[/LINK]). I possessori di account riservato possono chiedere in ogni momento la cancellazione definitiva dell'account e dei propri file audio scrivendo a tigpiu@outlook.com (oggetto: 'Richiesta cancellazione account/dati tIG+', indicando cognome.nome). Risposta entro 30 giorni."
-          ],
-          "email": "auto",
-          "email_testo": "Scrivi al Titolare (tigpiu@outlook.com)",
-          "email_oggetto": "Richiesta Privacy / Cancellazione dati tIG+",
-          "email_corpo": "Salve,\nscrivo in merito alla Privacy Policy di tIG+:\n\nNome utente (se account riservato): \nRichiesta:\n"
-        },
-        {
-          "code": "lij",
-          "nome": "Zenéize",
-          "titolo_card": "Informatîva in sciâ Segretéssa",
-          "sottotitolo_card": "Trataménto di dâti, seguéssa e dirìtti (18+)",
-          "titolo": "Informatîva in sciâ Segretéssa (Privacy) — tIG+",
-          "punti": [
-            "[B]Aplicaçión:[/B] tIG+ (Tradutô Italiàn ↔ Zenéize, Vocabolâio, Coniugaçión di vèrbi, Régole e Stànsa de Letûa)[BR][B]Titolâ do trataménto:[/B] Responsàbile do progètto tIG+[BR][B]Contàtto email:[/B] tigpiu@outlook.com[BR][B]Ùrtimo agiornaménto:[/B] 18/12/2026",
-            "Quésta Informatîva in sciâ Segretéssa a spiêga cómme vénan tratæ i dâti personâli di uténti che dêuvian l'aplicaçión pe teléfono e Ræ [B]tIG+[/B], segóndo o Regolaménto (UE) 2016/679 ([B]GDPR[/B]) e a lézze italiànn-a ch'a l'é in vigô.",
-            "[C:rosso][B]1. Titolâ do trataménto e contàtti[/B][/C][BR]O Titolâ do trataménto di dâti o l'é o Responsàbile do progètto tIG+, e se ghe peu scrîve in ògni moménto a l'indirìsso email tigpiu@outlook.com.",
-            "[C:rosso][B]2. A chi o l'é rivòlto o servìçio (Etæ mìnima 18+)[/B][/C][BR][B]tIG+[/B] a l'é pensâ pe persónn-e grànde ([B]18 ànni ò de ciù[/B]) e a no l'é rivòlta a figgeu sotta i 18 ànni. L'ûzo di servìççi de traduçión bazæ in sce l'inteligénsa artifiçiâle o ségue e régole stabilîe pe-o Spàçio Econòmico Eoropêo.",
-            "[C:rosso][B]3. Dâti tratæ (Ûzo pùblico)[/B][/C][BR][B]tIG+[/B] a no gh'à publicitæ, a no fa contròlli comerciâli e a no vénde nisciùn dâto a âtri:[BR]• [B]Tèsti scrîti pe tradûe:[/B] mandæ con conesción cifrâ (HTTPS) a-o server de l'aplicaçión e a [B]Google Gemini API (servìçio a pagaménto)[/B] sôlo pe fâ a traduçión domandâ. O server de tIG+ o no scrîve inti regìstri e frâze mandæ, e into servìçio a pagaménto Google o no dêuvia i tèsti pe adestrâ i seu modélli.[BR]• [B]Detatûa co-a vôxe:[/B] gestîa da-o servìçio do teu teléfono; tIG+ a no regìstra e a no sàrva file àodio da detatûa.[BR]• [B]Stöia e Preferîi:[/B] salvæ [B]sôlo inta memöia do teu teléfono[/B], mâi mandæ a-o server. Ti pêu scancelâli quànde ti veu da l'aplicaçión ò levàndo l'aplicaçión.[BR]• [B]Valutaçioìn (vôti 1–10):[/B] se ti dài 'n vôto a 'na traduçión, tèsto òriginâle, traduçión e vôto són salvæ in sce [B]Supabase[/B] in [B]fórma anònima[/B] (sénsa nómme, email, account ò IP) sôlo pe amegioâ e traduçioìn.[BR]• [B]Seguéssa cóntra i abûxi (IP):[/B] l'indirìsso IP o l'arèsta tenporaneaménte sôlo inta memöia volàtile (RAM) do server a-o màscimo pe 60 menûti, sénsa êse scrîto in sciô dìsco ò into database.",
-            "[BG:giallo][B]Avertiménto inportànte:[/B] evîta de métte dâti personâli, delicæ, de salûte ò riservæ into tradutô, mascimaménte se ti màndi 'na valutaçión.[/BG]",
-            "[C:rosso][B]4. Seçión Riservâ (Letoî e Aministratoî)[/B][/C][BR]L'aplicaçión [B]a no consénte a-o pùblico de registrâse da sôli[/B]. I account riservæ són creæ sôlo in sce invîto e acòrdio dirètto:[BR]• [B]Dâti de l'account:[/B] nómme, cognómme, nómme uténte (cognome.nome), sèsso diciaròu (xx/xy pe clasificâ e vôxe inte l'archìvio), ròllo e paròlla segétta cifrâ ([B]PBKDF2-HMAC-SHA256[/B], inlegìbile da-i aministratoî ascì).[BR]• [B]Registraçioìn de vôxe (Stànsa de Letûa):[/B] i file àodio volontâi (.m4a/.webm) són conservæ inte 'n archìvio privòu in sce [B]Supabase Storage[/B] ligæ a nómme uténte, sèsso, nùmero progresîvo e frâze lêtia, pe tutelâ e studiâ a pronónçia zenéize.",
-            "[C:rosso][B]5. Bâze giurìdiche e fornitoî[/B][/C][BR]Trataménto bazòu in sce l'ezecuçión do servìçio domandòu (art. 6.1.b GDPR), interèsse legìtimo pe-a seguéssa e o migioaménto (art. 6.1.f) e consénso volontâio di Letoî (art. 6.1.a). Fornitoî técnici: [B]Render Services[/B] (server API), [B]Google Gemini API — Paid Services[/B] (elaboraçión IA) e [B]Supabase[/B] (database e archìvio privòu àodio).",
-            "[C:rosso][B]6. Conservaçión e colegaménti estèrni[/B][/C][BR]E frâze tradûte no són conservæ in sciô server; i IP arèstan a-o màscimo 60 menûti in RAM; stöia/preferîi fìn quànde l'uténte o no i scancèlla; i vôti anònimi pe-o ténpo ch'o sèrve a amegioâ; account e àodio di Letoî fìn a-a domànda de cancelaçión ò fìn do progètto. I colegaménti estèrni in Info e Regole (zeneize.net, social, Ko-fi) àrvan o browser estèrno co-e seu régole.",
-            "[C:rosso][B]7. Dirìtti GDPR e cancelaçión account/àodio[/B][/C][BR]Ti ti pêu ezercitâ i dirìtti di artt. 15–22 GDPR e prezentâ reclàmmo a-o Garante Privacy ([LINK:https://www.garanteprivacy.it]www.garanteprivacy.it[/LINK]). Chi o gh'à 'n account riservòu o peu domandâ in ògni moménto che l'account e tùtti i file àodio ségian scancelæ pe senpre scrivéndo a tigpiu@outlook.com (ogètto: 'Richiesta cancellazione account/dati tIG+', indicàndo cognome.nome). Rispòsta drénto 30 giórni."
-          ],
-          "email": "auto",
-          "email_testo": "Scrîvi a-o Titolâ (tigpiu@outlook.com)",
-          "email_oggetto": "Richiesta Privacy / Cancellazione dati tIG+",
-          "email_corpo": "Salûi,\nscrîvo pe l'Informatîva in sciâ Segretéssa de tIG+:\n\nNómme uténte (se account riservòu): \nDomànda:\n"
-        },
-        {
-          "code": "fr",
-          "nome": "Français",
-          "titolo_card": "Politique de confidentialité",
-          "sottotitolo_card": "Traitement des données, sécurité et droits (18+)",
-          "titolo": "Politique de confidentialité — tIG+",
-          "punti": [
-            "[B]Application :[/B] tIG+ (Traducteur Italien ↔ Génois, Dictionnaire, Conjugueur, Règles et Salle de lecture)[BR][B]Responsable du traitement :[/B] Responsable du projet tIG+[BR][B]Email de contact :[/B] tigpiu@outlook.com[BR][B]Dernière mise à jour :[/B] 18/12/2026",
-            "La présente Politique de confidentialité décrit le traitement des données personnelles des utilisateurs de l'application mobile et web [B]tIG+[/B], conformément au Règlement (UE) 2016/679 ([B]RGPD[/B]) et à la législation italienne applicable.",
-            "[C:rosso][B]1. Responsable du traitement et contact[/B][/C][BR]Le Responsable du traitement est le Responsable du projet tIG+, joignable à tout moment à l'adresse tigpiu@outlook.com.",
-            "[C:rosso][B]2. Public concerné (18 ans et plus)[/B][/C][BR][B]tIG+[/B] s'adresse à un public adulte ([B]18 ans ou plus[/B]) et n'est pas destinée aux mineurs de moins de 18 ans. Les services de traduction par IA respectent les conditions applicables dans l'Espace économique européen.",
-            "[C:rosso][B]3. Données traitées (Usage public)[/B][/C][BR][B]tIG+[/B] ne contient aucune publicité, ne fait aucun profilage commercial et ne vend aucune donnée :[BR]• [B]Textes à traduire :[/B] envoyés via HTTPS au serveur de l'app et à [B]Google Gemini API (service payant)[/B] uniquement pour produire la traduction. Le serveur de tIG+ ne conserve aucun journal des phrases saisies, et dans le plan payant Google n'utilise pas ces textes pour entraîner ses modèles.[BR]• [B]Dictée vocale :[/B] gérée par le service système de votre appareil ; tIG+ n'enregistre ni ne stocke aucun fichier audio de dictée.[BR]• [B]Historique et Favoris :[/B] stockés [B]exclusivement dans la mémoire locale de votre appareil[/B], jamais envoyés au serveur. Vous pouvez les effacer à tout moment dans l'app ou en la désinstallant.[BR]• [B]Évaluations (notes 1–10) :[/B] si vous notez une traduction, le texte original, la traduction et la note sont enregistrés sur [B]Supabase[/B] [B]de manière anonyme[/B] (sans nom, email, compte ni IP) afin d'améliorer la qualité des traductions.[BR]• [B]Protection anti-abus (IP) :[/B] l'adresse IP est conservée uniquement en mémoire vive (RAM) pendant 60 minutes maximum (rate limiting), sans écriture sur disque ni en base de données.",
-            "[BG:giallo][B]Avertissement important :[/B] évitez de saisir des données personnelles, sensibles, médicales ou confidentielles dans le traducteur, notamment si vous envoyez une évaluation.[/BG]",
-            "[C:rosso][B]4. Espace Réservé (Lecteurs et Administrateurs)[/B][/C][BR]L'application [B]ne permet pas la création autonome de compte[/B] par le public. Les comptes réservés sont créés uniquement sur invitation :[BR]• [B]Données du compte :[/B] prénom, nom, nom d'utilisateur (nom.prenom), sexe déclaré (xx/xy pour classer les voix), rôle et mot de passe chiffré ([B]PBKDF2-HMAC-SHA256[/B], illisible même pour les administrateurs).[BR]• [B]Enregistrements vocaux (Salle de lecture) :[/B] les fichiers audio volontaires (.m4a/.webm) sont stockés dans un espace privé sur [B]Supabase Storage[/B] associés au nom d'utilisateur, au sexe, au numéro séquentiel et à la phrase lue, pour préserver et étudier la prononciation génoise.",
-            "[C:rosso][B]5. Bases légales et prestataires[/B][/C][BR]Traitement fondé sur l'exécution du service demandé (art. 6.1.b RGPD), l'intérêt légitime de sécurité et d'amélioration (art. 6.1.f) et le consentement volontaire des Lecteurs (art. 6.1.a). Prestataires : [B]Render Services[/B] (serveur API), [B]Google Gemini API — Paid Services[/B] (traitement IA) et [B]Supabase[/B] (base de données et stockage audio privé).",
-            "[C:rosso][B]6. Conservation et liens externes[/B][/C][BR]Les phrases traduites ne sont pas conservées sur le serveur ; les IP restent 60 min max en RAM ; l'historique local jusqu'à suppression par l'utilisateur ; les notes anonymes le temps d'améliorer le traducteur ; comptes et audios des Lecteurs jusqu'à demande de suppression ou clôture du projet. Les liens externes (zeneize.net, réseaux sociaux, Ko-fi) ouvrent votre navigateur externe sous leurs propres politiques.",
-            "[C:rosso][B]7. Droits RGPD et suppression de compte/audio[/B][/C][BR]Vous pouvez exercer vos droits prévus aux articles 15–22 du RGPD et saisir l'autorité compétente ([LINK:https://www.garanteprivacy.it]www.garanteprivacy.it[/LINK]). Tout titulaire d'un compte réservé peut demander la suppression définitive de son compte et de ses fichiers audio en écrivant à tigpiu@outlook.com (objet : 'Richiesta cancellazione account/dati tIG+', en précisant nom.prenom). Réponse sous 30 jours."
-          ],
-          "email": "auto",
-          "email_testo": "Contacter le Responsable (tigpiu@outlook.com)",
-          "email_oggetto": "Demande Confidentialité / Suppression tIG+",
-          "email_corpo": "Bonjour,\nje vous contacte concernant la Politique de confidentialité de tIG+ :\n\nNom d'utilisateur (si compte réservé) : \nDemande :\n"
-        },
-        {
-          "code": "es",
-          "nome": "Español",
-          "titolo_card": "Política de Privacidad",
-          "sottotitolo_card": "Tratamiento de datos, seguridad y derechos (18+)",
-          "titolo": "Política de Privacidad — tIG+",
-          "punti": [
-            "[B]Aplicación:[/B] tIG+ (Traductor Italiano ↔ Genovés, Diccionario, Conjugador, Reglas y Sala de Lectura)[BR][B]Responsable del tratamiento:[/B] Responsable del proyecto tIG+[BR][B]Correo de contacto:[/B] tigpiu@outlook.com[BR][B]Última actualización:[/B] 18/12/2026",
-            "Esta Política de Privacidad describe cómo se tratan los datos personales al utilizar la aplicación móvil y web [B]tIG+[/B], conforme al Reglamento (UE) 2016/679 ([B]RGPD[/B]) y la normativa italiana vigente.",
-            "[C:rosso][B]1. Responsable del tratamiento y contacto[/B][/C][BR]El Responsable del tratamiento es el Responsable del proyecto tIG+, con quien puedes contactar en cualquier momento en tigpiu@outlook.com.",
-            "[C:rosso][B]2. Destinatarios del servicio (Edad mínima 18+)[/B][/C][BR][B]tIG+[/B] está dirigida a un público adulto ([B]18 años o más[/B]) y no a menores de 18 años. El uso de traducción mediante IA cumple las condiciones aplicables en el Espacio Económico Europeo.",
-            "[C:rosso][B]3. Datos tratados (Uso público)[/B][/C][BR][B]tIG+[/B] no incluye publicidad, no realiza perfiles comerciales ni vende datos a terceros:[BR]• [B]Textos para traducir:[/B] enviados cifrados (HTTPS) al servidor de la app y a [B]Google Gemini API (servicio de pago)[/B] solo para generar la traducción. El servidor de tIG+ no guarda registros de las frases enviadas y en el plan de pago Google no usa los textos para entrenar sus modelos.[BR]• [B]Dictado por voz:[/B] gestionado por el servicio del sistema de tu dispositivo; tIG+ no graba ni guarda archivos de audio del dictado.[BR]• [B]Historial y Favoritos:[/B] guardados [B]exclusivamente en la memoria local de tu dispositivo[/B], nunca enviados al servidor. Puedes borrarlos en cualquier momento desde la app o desinstalándola.[BR]• [B]Valoraciones (1–10):[/B] si puntuas una traducción, el texto original, la traducción y la nota se guardan en [B]Supabase[/B] [B]de forma anónima[/B] (sin nombre, correo, cuenta ni IP) para mejorar las traducciones.[BR]• [B]Seguridad anti-abuso (IP):[/B] la dirección IP se mantiene solo en memoria volátil (RAM) durante un máximo de 60 minutos (rate limiting), sin guardarse en disco ni en bases de datos.",
-            "[BG:giallo][B]Advertencia importante:[/B] evita introducir datos personales, sensibles, médicos o confidenciales en el traductor, especialmente si envías una valoración.[/BG]",
-            "[C:rosso][B]4. Sección Reservada (Lectores y Administradores)[/B][/C][BR]La aplicación [B]no permite el registro autónomo de cuentas[/B] por parte del público. Las cuentas reservadas se crean únicamente por invitación:[BR]• [B]Datos de la cuenta:[/B] nombre, apellidos, usuario (apellido.nombre), sexo declarado (xx/xy para clasificar las voces), rol y contraseña cifrada ([B]PBKDF2-HMAC-SHA256[/B], ilegible incluso para administradores).[BR]• [B]Grabaciones de voz (Sala de Lectura):[/B] los audios voluntarios (.m4a/.webm) se guardan en un repositorio privado en [B]Supabase Storage[/B] asociados a usuario, sexo, número secuencial y frase leída, para documentar y estudiar la pronunciación genovesa.",
-            "[C:rosso][B]5. Bases jurídicas y proveedores[/B][/C][BR]Tratamiento basado en la ejecución del servicio solicitado (art. 6.1.b RGPD), interés legítimo de seguridad y mejora (art. 6.1.f) y consentimiento voluntario de los Lectores (art. 6.1.a). Proveedores: [B]Render Services[/B] (servidor API), [B]Google Gemini API — Paid Services[/B] (procesamiento IA) y [B]Supabase[/B] (base de datos y almacenamiento privado de audio).",
-            "[C:rosso][B]6. Conservación y enlaces externos[/B][/C][BR]Las frases traducidas no se conservan en el servidor; las IP duran máx. 60 min en RAM; historial local hasta que el usuario lo borre; valoraciones anónimas el tiempo necesario para mejorar el traductor; cuentas y audios de Lectores hasta que soliciten su eliminación o cierre el proyecto. Los enlaces externos (zeneize.net, redes sociales, Ko-fi) abren el navegador externo con sus propias políticas.",
-            "[C:rosso][B]7. Derechos RGPD y eliminación de cuenta/audio[/B][/C][BR]Puedes ejercer tus derechos de los arts. 15–22 RGPD y reclamar ante la autoridad competente ([LINK:https://www.garanteprivacy.it]www.garanteprivacy.it[/LINK]). Quienes tengan una cuenta reservada pueden pedir en cualquier momento la eliminación definitiva de su cuenta y sus audios escribiendo a tigpiu@outlook.com (asunto: 'Richiesta cancellazione account/dati tIG+', indicando apellido.nombre). Respuesta en un máximo de 30 días."
-          ],
-          "email": "auto",
-          "email_testo": "Escribir al Responsable (tigpiu@outlook.com)",
-          "email_oggetto": "Solicitud Privacidad / Eliminación datos tIG+",
-          "email_corpo": "Hola,\nescribo respecto a la Política de Privacidad de tIG+:\n\nUsuario (si tienes cuenta reservada): \nSolicitud:\n"
-        },
-        {
-          "code": "en",
-          "nome": "English",
-          "titolo_card": "Privacy Policy",
-          "sottotitolo_card": "Data processing, security & rights (18+)",
-          "titolo": "Privacy Policy — tIG+",
-          "punti": [
-            "[B]Application:[/B] tIG+ (Italian ↔ Genoese Translator, Dictionary, Verb Conjugator, Rules & Reading Room)[BR][B]Data Controller:[/B] tIG+ Project Maintainer[BR][B]Contact Email:[/B] tigpiu@outlook.com[BR][B]Last updated:[/B] 18/12/2026",
-            "This Privacy Policy explains how personal data is processed when using the mobile and web application [B]tIG+[/B], in accordance with Regulation (EU) 2016/679 ([B]GDPR[/B]) and applicable Italian law.",
-            "[C:rosso][B]1. Data Controller and Contact[/B][/C][BR]The Data Controller is the tIG+ Project Maintainer, reachable at any time at tigpiu@outlook.com.",
-            "[C:rosso][B]2. Intended Audience (18+ Only)[/B][/C][BR][B]tIG+[/B] is intended for adult users ([B]aged 18 or older[/B]) and is not directed at minors under 18. AI-powered translation features comply with the terms applicable within the European Economic Area.",
-            "[C:rosso][B]3. Data Processed (Public Use)[/B][/C][BR][B]tIG+[/B] has no ads, performs no commercial profiling, and sells no data to third parties:[BR]• [B]Texts entered for translation:[/B] sent via encrypted HTTPS to the app server and [B]Google Gemini API (Paid Services)[/B] solely to produce the requested translation. The tIG+ server does not log submitted phrases, and under Paid Services Google does not use prompts to train its models.[BR]• [B]Voice dictation:[/B] handled by your device's system speech service; tIG+ does not record or store dictation audio.[BR]• [B]History & Favorites:[/B] stored [B]exclusively in your device's local storage[/B] and never sent to any server. You can delete them at any time in the app or by uninstalling.[BR]• [B]Ratings (1–10):[/B] if you rate a translation, the original text, translation, and score are stored in [B]Supabase[/B] [B]anonymously[/B] (with no name, email, account, or IP) solely to improve translation quality.[BR]• [B]Anti-abuse security (IP):[/B] your IP address is held only temporarily in volatile server memory (RAM) for up to 60 minutes (rate limiting), never written to disk or databases.",
-            "[BG:giallo][B]Important notice:[/B] please avoid entering personal, sensitive, medical, or confidential data into the translator, especially if submitting a rating.[/BG]",
-            "[C:rosso][B]4. Reserved Area (Readers & Administrators)[/B][/C][BR]The app [B]does not allow public self-registration[/B]. Reserved accounts are created strictly by invitation:[BR]• [B]Account data:[/B] first name, last name, username (lastname.firstname), declared gender (xx/xy for voice dataset classification), role, and hashed password ([B]PBKDF2-HMAC-SHA256[/B], unreadable even by admins).[BR]• [B]Voice recordings (Reading Room):[/B] voluntary audio files (.m4a/.webm) are stored in a private [B]Supabase Storage[/B] bucket linked to username, gender, sequence number, and phrase ID to preserve and study Genoese pronunciation.",
-            "[C:rosso][B]5. Legal Bases & Service Providers[/B][/C][BR]Processing is based on service performance (Art. 6(1)(b) GDPR), legitimate interest in security and quality improvement (Art. 6(1)(f)), and voluntary Reader consent (Art. 6(1)(a)). Providers: [B]Render Services[/B] (API server), [B]Google Gemini API — Paid Services[/B] (AI processing), and [B]Supabase[/B] (database and private audio storage).",
-            "[C:rosso][B]6. Retention & External Links[/B][/C][BR]Translated phrases are not stored on the server; IPs stay max 60 min in RAM; local history remains until deleted by the user; anonymous ratings are kept while useful for quality; Reader accounts and audio until deletion request or project end. External links (zeneize.net, social pages, Ko-fi) open in your external browser under their own policies.",
-            "[C:rosso][B]7. GDPR Rights & Account/Audio Deletion[/B][/C][BR]You may exercise your rights under Articles 15–22 GDPR and file a complaint with the supervisory authority ([LINK:https://www.garanteprivacy.it]www.garanteprivacy.it[/LINK]). Reserved account holders may request permanent deletion of their account and audio files at any time by emailing tigpiu@outlook.com (subject: 'Richiesta cancellazione account/dati tIG+', specifying lastname.firstname). Requests are handled within 30 days."
-          ],
-          "email": "auto",
-          "email_testo": "Contact Controller (tigpiu@outlook.com)",
-          "email_oggetto": "Privacy / Data Deletion Request tIG+",
-          "email_corpo": "Hello,\nI am writing regarding the tIG+ Privacy Policy:\n\nUsername (if reserved account): \nRequest:\n"
-        }
-      ]
+      "webview": "https://fnoceti.github.io/tigpiu-privacy/",
+      "webview_altezza": 480,
+      "link": "https://fnoceti.github.io/tigpiu-privacy/",
+      "link_testo": "Apri nel browser"
     }
   ]
 }

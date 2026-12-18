@@ -925,6 +925,13 @@ class RichiestaTraduzione(BaseModel):
     stile: str = "entrambe"
 
 
+class RichiestaTraduciFile(BaseModel):
+    nome_file: str
+    contenuto_base64: str
+    direzione: str = "it_to_lij"
+    stile: str = "entrambe"
+
+
 class RispostaItToLijEntrambe(BaseModel):
     letterale: str
     varianti_senso: list[str] = []
@@ -1197,22 +1204,19 @@ def get_regole_pubbliche():
     return {"regole": _leggi_json_locale("regole_pubbliche.json", default=[])}
 
 
-@app.post("/traduci")
-def traduci(request: Request, req: RichiestaTraduzione):
-    _controlla_rate_limit(request, "traduci_min", 20, 60)
-    _controlla_rate_limit(request, "traduci_ora", 150, 3600)
+def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
-    testo = req.testo.strip()
+    testo = (testo or "").strip()
     if not testo:
         raise HTTPException(status_code=400, detail="Testo vuoto")
     if len(testo) > 1500:
         raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri per volta).")
-    stile = req.stile.lower().strip()
+    stile = (stile or "entrambe").lower().strip()
     if stile not in ("idiomatica", "letterale", "entrambe"):
         stile = "entrambe"
 
-    if req.direzione == "lij_to_it":
+    if direzione == "lij_to_it":
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
         b_esatte, b_simili = _cerca_bocciate("lij_to_it", testo)
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
@@ -1357,6 +1361,104 @@ Frase:
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
             return {"traduzione": trad_lett, "attenzione": contiene_parola_gatto(trad_lett), "per_senso": per_senso, "grafia_corretta": ""}
+
+
+@app.post("/traduci")
+def traduci(request: Request, req: RichiestaTraduzione):
+    _controlla_rate_limit(request, "traduci_min", 20, 60)
+    _controlla_rate_limit(request, "traduci_ora", 150, 3600)
+    return _esegui_traduzione(req.testo, req.direzione, req.stile)
+
+
+def _prompt_ocr(direzione: str) -> str:
+    if direzione == "lij_to_it":
+        return (
+            "Trascrivi fedelmente tutto il testo leggibile presente in questo file/immagine. "
+            "Il testo potrebbe essere in lingua genovese/ligure (anche con grafia popolare o caratteri come æ, ç, ê, ô, û, ò, ö, à, ì, î, ù): "
+            "NON tradurre e NON italianizzare o correggere le parole, trascrivile esattamente come sono scritte mantenendo la punteggiatura naturale. "
+            "Rispondi SOLO con il testo trascritto, senza commenti né virgolette attorno. "
+            "Se non c'è alcun testo leggibile, rispondi esattamente: NESSUN_TESTO"
+        )
+    return (
+        "Trascrivi fedelmente tutto il testo leggibile presente in questo file/immagine, mantenendo la punteggiatura naturale. "
+        "NON tradurre e NON aggiungere commenti né virgolette attorno. "
+        "Se non c'è alcun testo leggibile, rispondi esattamente: NESSUN_TESTO"
+    )
+
+
+@app.post("/traduci_file")
+def traduci_file(request: Request, req: RichiestaTraduciFile):
+    _controlla_rate_limit(request, "traduci_file_min", 10, 60)
+    _controlla_rate_limit(request, "traduci_file_ora", 50, 3600)
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
+    try:
+        raw_bytes = base64.b64decode(req.contenuto_base64)
+    except Exception:
+        raise HTTPException(status_code=400, detail="File non valido")
+    if len(raw_bytes) > 6 * 1024 * 1024:
+        raise HTTPException(status_code=400, detail="File troppo grande (massimo 6 MB).")
+    if len(raw_bytes) < 10:
+        raise HTTPException(status_code=400, detail="File vuoto.")
+
+    ext = os.path.splitext((req.nome_file or "").lower())[1]
+    mime_img = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
+    testo_estratto = ""
+
+    try:
+        if ext in mime_img:
+            raw_ocr, _ = _chiama_gemini(
+                [types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), _prompt_ocr(req.direzione)],
+                "Sei un sistema OCR preciso e fedele. Trascrivi esattamente il testo visibile senza tradurlo né modificarlo.",
+            )
+            testo_estratto = "" if raw_ocr.strip() == "NESSUN_TESTO" else raw_ocr.strip()
+        elif ext == ".docx":
+            from docx import Document
+            doc = Document(io.BytesIO(raw_bytes))
+            righe = [p.text.strip() for p in doc.paragraphs if p.text.strip()]
+            for tab in doc.tables:
+                for riga in tab.rows:
+                    c = [x.text.strip() for x in riga.cells if x.text.strip()]
+                    if c:
+                        righe.append(" | ".join(c))
+            testo_estratto = "\n".join(righe)
+        elif ext == ".pdf":
+            from pypdf import PdfReader
+            reader = PdfReader(io.BytesIO(raw_bytes))
+            testo_estratto = "\n".join([(p.extract_text() or "").strip() for p in reader.pages[:15] if (p.extract_text() or "").strip()]).strip()
+            if len(testo_estratto) < 25:
+                raw_ocr, _ = _chiama_gemini(
+                    [types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), _prompt_ocr(req.direzione)],
+                    "Sei un sistema OCR preciso e fedele. Trascrivi esattamente il testo visibile senza tradurlo né modificarlo.",
+                )
+                testo_estratto = "" if raw_ocr.strip() == "NESSUN_TESTO" else raw_ocr.strip()
+        elif ext in (".txt", ".csv", ".md"):
+            try:
+                testo_estratto = raw_bytes.decode("utf-8")
+            except UnicodeDecodeError:
+                testo_estratto = raw_bytes.decode("cp1252", errors="replace")
+        elif ext == ".doc":
+            raise HTTPException(status_code=400, detail="Formato .doc troppo vecchio: salvalo prima in .docx o .pdf.")
+        else:
+            raise HTTPException(status_code=400, detail=f"Formato {ext or 'sconosciuto'} non supportato (usa foto, .jpg, .png, .pdf, .docx o .txt).")
+    except HTTPException:
+        raise
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Errore lettura file: {e}")
+
+    testo_estratto = re.sub(r"[ \t]+", " ", testo_estratto)
+    testo_estratto = re.sub(r"\n{3,}", "\n\n", testo_estratto).strip()
+    if not testo_estratto:
+        raise HTTPException(status_code=400, detail="Nessun testo leggibile trovato nell'immagine o nel documento.")
+
+    troncato = False
+    if len(testo_estratto) > 1500:
+        troncato = True
+        taglio = testo_estratto[:1500].rsplit(" ", 1)[0].strip()
+        testo_estratto = taglio if len(taglio) >= 200 else testo_estratto[:1500].strip()
+
+    ris = _esegui_traduzione(testo_estratto, req.direzione, req.stile)
+    return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
 
 @app.get("/cerca_tig")
