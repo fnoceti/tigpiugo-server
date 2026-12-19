@@ -20,7 +20,7 @@
   {
     "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "2. Alfabeto fonetico (IPA)",
-    "sottotitolo": "I suoni nell'afabeto fonetico internazionale",
+    "sottotitolo": "I suoni nell'alfabeto fonetico internazionale",
     "punti": [
       "*Nota: in questa guida le trascrizioni fonetiche IPA sono racchiuse tra barre oblique /.../.*",
       "[R]Accenti e durata nell'IPA[/R]",
@@ -74,6 +74,7 @@
     "titolo": "3. Le Vocali",
     "sottotitolo": "",
     "punti": [
+      "[R]A[/R]",
       "• **a** – breve, senza accento: **a**mîgo, b**a**stón",
       "• **à** – breve, tonica: c**à**ssa */ˈkassa/*",
       "• **â** – lunga, tonica o atona: an**â**, c**â**za, m**â**",
@@ -120,9 +121,9 @@
       "• Nessuna parola genovese finisce in «-u» (sempre **-o**): **òmmo** *(mai òmmu)*."
     ]
   },
-{
+  {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "5. Accenti: regole, obblighi e contesti",
+    "titolo": "4. Accenti: regole, obblighi e contesti",
     "sottotitolo": "I 4 accenti, durata vocalica, obbligatori e modello Lusito",
     "punti": [
       "[R]I quattro accenti della grafîa ofiçiâ[/R]",
@@ -154,14 +155,14 @@
       "• Accento sulle parole che finiscono per vocale lunga (**mangiâ, inzegnê, fô, corî, mû, ti t'ê**) o polisillabi in vocale breve (**cafè, ronfò, coscì**).",
       "• Accento su tutte le **ò/ö** toniche o atone, sui dittonghi **òu** tonici (non sugli atoni **selou, furgou, oudô**) e sulle vocali lunghe fuori dall'accento tonico (**aspêtâ, sâtieiva, pötronn-a, mâpró**).",
       "• Accento sempre su **ciù, sciù, rè, é, ò, à**; raddoppio nei verbi piani in n velare (**cazzan, mettan, seunnan, caminn-an**).",
-      "[R]Parole composte (Parole composte)[/R]",
+      "[R]Parole composte[/R]",
       "• Per l'accento secondario si può scegliere tra la regola base (**lapasùppe, Bocadâze**) oppure segnare l'accento secondario e raddoppiare (**làppasùppe, Bóccadâze**; l'Académia usa **làppasùppe, Bocadâze, Picaprîa**).",
       "• I composti con **pòrta / pòrto** mantengono il suono /ɔ/: **pòrtaféuggio** */pɔrtaˈføːd͡ʒu/* *(errato /purta.../)*, **Pòrtofìn** */pɔrtuˈfiŋ/* *(errato /purtu.../)*."
     ]
   },
-{
+  {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "5. Dittongazione rapita e iotacismo della U",
+    "titolo": "5. Dittongazione rapida e iotacismo della U",
     "sottotitolo": "Evoluzioni spontanee della parlata genovese",
     "punti": [
       "[R]Ditongaçión ràpida (Padre Gazzo)[/R]",
@@ -225,7 +226,7 @@
       "[R]X[/R]",
       "• Vale **/ʒ/** («j» francese di «bonjour»): **xàtta** */ˈʒatta/*, **vìxita** */ˈviʒita/*, **raxón** */raˈʒuŋ/*. Non è mai doppia e non vuole la «i», salvo al futuro indicativo: **lê o taxiâ** */ˈleː u taˈʒjaː/*.",
       "[R]Z[/R]",
-      "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*.",
+      "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*"
     ]
   },
   {
@@ -283,7 +284,7 @@
       "• **z** – /z/ sonora (come **smangiaxón** prima di consonante e **câza** prima di vocale)"
     ]
   },
-    {
+  {
     "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "9. Numeri",
     "sottotitolo": "Come si scrivono numeri, età e ore con elisioni",
