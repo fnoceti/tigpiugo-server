@@ -1,26 +1,26 @@
 [
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "1. Prinçìppi generâli",
+    "titolo": "1. Principi generali",
     "sottotitolo": "I criteri guida dell'Académia Ligùstica do Brénno",
     "punti": [
       "[R]Criteri fondamentali (in ordine di importanza)[/R]",
-      "*1. Corrispondenza univoca suono ↔ lettera*",
+      "*[B]1.[/B] Corrispondenza univoca suono ↔ lettera*",
       "• Se due parole si pronunciano uguali, si scrivono uguali.",
       "• È più importante riprodurre fedelmente il suono che rispettare l'etimologia.",
       "• Non si segue il paradigma rigido tema–desinenza.",
-      "*2. Vicinanza alla tradizione*",
+      "*[B]2.[/B] Vicinanza alla tradizione*",
       "• La grafîa ofiçiâ resta il più possibile vicina alla scrittura classica usata da Piaggio, Casaccia e dai poeti genovesi.",
-      "*3. Regola certa per gli accenti*",
+      "*[B]3.[/B] Regola certa per gli accenti*",
       "• Di ogni parola si deve sapere con esattezza come mettere tutti gli accenti; poi ciascuno sceglie quanti segnarne in base al contesto.",
-      "*4. Semplicità informatica*",
+      "*[B]4.[/B] Semplicità informatica*",
       "• Tutte le parole, con tutti gli accenti, devono potersi scrivere al computer senza difficoltà."
     ]
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "2. Arfabêto fonético (IPA)",
-    "sottotitolo": "Tutti i suoni del genovese in trascrizione IPA",
+    "titolo": "2. Alfabeto fonetico (IPA)",
+    "sottotitolo": "I suoni nell'afabeto fonetico internazionale",
     "punti": [
       "*Nota: in questa guida le trascrizioni fonetiche IPA sono racchiuse tra barre oblique /.../.*",
       "[R]Accenti e durata nell'IPA[/R]",
@@ -71,12 +71,9 @@
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "3. L'alfabeto e le Vocali",
-    "sottotitolo": "Simboli ufficiali e lettura di A, Æ, E, EU, I, O, ÒU/OU, U",
+    "titolo": "3. Le Vocali",
+    "sottotitolo": "",
     "punti": [
-      "[R]Simboli dell'alfabeto genovese[/R]",
-      "• **A, Æ, B, C, Ç, CS, D, E, EU, F, G, H, I, J, L, M, N, O, P, Q, R, S, T, U, V, X, Z**",
-      "[R]A[/R]",
       "• **a** – breve, senza accento: **a**mîgo, b**a**stón",
       "• **à** – breve, tonica: c**à**ssa */ˈkassa/*",
       "• **â** – lunga, tonica o atona: an**â**, c**â**za, m**â**",
@@ -118,13 +115,79 @@
       "• **u** senza accento – /y/ breve: **ruménta** */ryˈmenta/*",
       "• **ù** – /y/ breve, solo tonica: **copùsso** */kuˈpyssu/*, **rùstego** */ˈrysteɡu/*",
       "• **û** – /yː/ lunga, tonica o atona: **drûo** */ˈdryːu/*",
-      "• *3 eccezioni* in cui «u» si legge **/w/** («u» semivocale italiana): gruppo **qu** (**quande** */ˈkwaŋde/*), dittongo tonico **òu** (**zugòu** */zyˈɡɔw/*), dittongo atono **ou** (**sélou** */ˈselɔw/*)"
+      "• *3 eccezioni* in cui «u» si legge **/w/** («u» semivocale italiana): gruppo **qu** (**quande** */ˈkwaŋde/*), dittongo tonico **òu** (**zugòu** */zyˈɡɔw/*), dittongo atono **ou** (**sélou** */ˈselɔw/*)",
+      "[R]Fine parola in -o[/R]",
+      "• Nessuna parola genovese finisce in «-u» (sempre **-o**): **òmmo** *(mai òmmu)*."
+    ]
+  },
+{
+    "sezione": "GRAFÎA OFIÇIÂ",
+    "titolo": "5. Accenti: regole, obblighi e contesti",
+    "sottotitolo": "I 4 accenti, durata vocalica, obbligatori e modello Lusito",
+    "punti": [
+      "[R]I quattro accenti della grafîa ofiçiâ[/R]",
+      "• **Acuto ( ´ )** su **e, o** per suoni brevi e chiusi, sempre tonico: **é** /e/, **ó** /u/.",
+      "• **Grave ( ` )** su tutte le vocali per suoni brevi e aperti (**à, è** /ɛ/, **ì, ò** /ɔ/, **ù**); sempre tonico tranne su **ò** dove può essere atono per indicare /ɔ/.",
+      "• **Circonflesso ( ^ )** su tutte le vocali per suoni lunghi (tranne /ɔː/), tonico o atono: **â, ê** /eː/, **î, ô** /uː/, **û** /yː/.",
+      "• **Dieresi ( ¨ )** solo su **ö** per il suono /ɔː/ lungo, tonico o atono.",
+      "[R]Casi speciali di æ, eu e durata[/R]",
+      "• Su **æ** non si mette mai l'accento (/ɛː/ lungo, ma /ɛ/ breve in **ænn-** e **æn**).",
+      "• Su **eu** (/ø/): **éu** = breve tonico; **êu** = lungo tonico o atono.",
+      "• Prima di una consonante semplice o di digramma/trigramma (**ch, ci, gh, gi, sc, gn, sci**) la vocale può essere breve o lunga (vale la regola delle doppie). *Eccezioni lunghe davanti a sc/sci:* **câsci, dôsci, diêsci, ariêsce**; *davanti a gn:* **inzêgno, âgno, têgno** e composti, **vêgne** e composti.",
+      "• Prima di due consonanti raddoppiabili (**dr, tr**...) la vocale può essere breve o lunga; prima di due consonanti non raddoppiabili (**nc, st**...) è sempre breve.",
+      "• *Accento disambiguante* (separa vocale da semivocale): **foìn** */ˈfwiŋ/* vs **cóìn** */kuˈiŋ/*; **sóieu** */suˈjøː/*, **Cóieu** */kuˈjøː/*, **Rìeu** */riˈøː/* (o **Róieu** */ruˈjøː/*).",
+      "[R]Accenti obbligatori[/R]",
+      "• Parole tronche di 2 o più sillabe che finiscono per vocale tonica: **camê, perché, finiâ, cafè** *(facoltativi invece su **trovou, piaxei**)*.",
+      "• Monosillabi con due vocali accentati sulla seconda: **ciù, sciù, nuâ** */ˈnɥaː/*, **loî** */ˈlwiː/*.",
+      "• Le 4 voci verbali: **ê** (**ti t'ê**) vs **é** (**lê o/a l'é**); **ò** (**mi ò**) vs **à** (**lê o/a l'à**).",
+      "[R]I 3 contesti di accentazione[/R]",
+      "*Contesto didattico (tutti gli accenti):* per insegnare pronuncia e lettura corretta anche a distanza.",
+      "*Contesto formale (accenti «utili», es. poesie/libri):*",
+      "• Tutti gli accenti obbligatori + monosillabi in vocale tonica lunga (**fô, mâ, lê, mû**).",
+      "• Tutte le **ò** e **ö** toniche o atone (**gòtto, pöso, ò, òrmezzo, òtegnî**).",
+      "• I dittonghi **òu** solo se tonici (**òua, mòula, mangiòu**); atoni senza accento (**selou, furgou, oudô**).",
+      "• Tutte le vocali lunghe atone (non sotto accento principale): **aspêtâ, sâtieiva, pötronn-a, mâpró**.",
+      "• *Deroga verbale formale:* si raddoppia la consonante dopo tonica breve nei verbi piani in n velare (**cazzan, mettan, seunnan, caminn-an**) e con enclitiche (**mettili, piggila, piggighela**; cfr. **digghelo** /i/ breve vs **dighelo** /iː/ lunga).",
+      "*Contesto confidenziale (solo obbligatori + aiuto lettura):*",
+      "• Consigliato segnare **ò/ö** (e la tonica se atone: **òrmézzo, Pòrtofìn**), monosillabi lunghi (**mâ, çê, mû**), lunghe atone (**câsìnn-a, öxéllo**), tonica lunga seguita da vocale (**amîa, côa, dûo, scâe, vêi, voentêa**) e parole ambigue (**càrega** vs **carêga**).",
+      "[R]Una via di mezzo (proposta Stefano Lusito)[/R]",
+      "• Accento sulle parole che finiscono per vocale lunga (**mangiâ, inzegnê, fô, corî, mû, ti t'ê**) o polisillabi in vocale breve (**cafè, ronfò, coscì**).",
+      "• Accento su tutte le **ò/ö** toniche o atone, sui dittonghi **òu** tonici (non sugli atoni **selou, furgou, oudô**) e sulle vocali lunghe fuori dall'accento tonico (**aspêtâ, sâtieiva, pötronn-a, mâpró**).",
+      "• Accento sempre su **ciù, sciù, rè, é, ò, à**; raddoppio nei verbi piani in n velare (**cazzan, mettan, seunnan, caminn-an**).",
+      "[R]Parole composte (Parole composte)[/R]",
+      "• Per l'accento secondario si può scegliere tra la regola base (**lapasùppe, Bocadâze**) oppure segnare l'accento secondario e raddoppiare (**làppasùppe, Bóccadâze**; l'Académia usa **làppasùppe, Bocadâze, Picaprîa**).",
+      "• I composti con **pòrta / pòrto** mantengono il suono /ɔ/: **pòrtaféuggio** */pɔrtaˈføːd͡ʒu/* *(errato /purta.../)*, **Pòrtofìn** */pɔrtuˈfiŋ/* *(errato /purtu.../)*."
+    ]
+  },
+{
+    "sezione": "GRAFÎA OFIÇIÂ",
+    "titolo": "5. Dittongazione rapita e iotacismo della U",
+    "sottotitolo": "Evoluzioni spontanee della parlata genovese",
+    "punti": [
+      "[R]Ditongaçión ràpida (Padre Gazzo)[/R]",
+      "*Nel parlato genovese, vocali lunghe, dittonghi e iati tendono a trasformarsi in dittonghi più rapidi (soprattutto **òu**). Poiché la grafia segue il suono, si scrive esattamente come si pronuncia (es. **töa** o **tòua**, **Margàita** o **Marghéita**).*",
+      "• **ao → òu / ou / ö:** àoa → **òua**, sùcao → **sùcou**, aotùnno → **ötùnno**",
+      "• **eo → òu / io:** àngeo → **àngiou** *(diverso da angiòu)*; câdeón → **câdión**, çeòtàia → **çiötàia**, recôveo → **recôvio**",
+      "• *Forme multiple:* pöveo → **pövio / pövou**; téneo → **ténio / tégno**; zéneo → **zénio / zégno / zénne**",
+      "• **eò → iò:** despeòu → **despiòu**, geòmetra → **giòmetra** */ˈd͡ʒɔmetra/* *(la «i» è muta)*",
+      "• **ea → ia:** veâxo → **viâxo**",
+      "• **ai → ei:** çéixai → **çéixei**, baxaicò → **baxeicò**",
+      "• **ö → òu / ou:** föa → **fòua**, ödô → **oudô**",
+      "• **ê → ei:** mêxìnn-a → **meixìnn-a**, prêxo → **préixo**",
+      "[R]Iotacìsmo da u pretònica[/R]",
+      "*La «u» /y/ che precede l'accento tonico spesso passa a «i» /i/ (e /ɥ/ passa a /j/):*",
+      "• pugnàtta */pyˈɲatta/* → **pignàtta** */piˈɲatta/*",
+      "• butîro */byˈtiːru/* → **bitîro** */biˈtiːru/*",
+      "• muâgia */ˈmɥaːd͡ʒa/* → **miâgia** */ˈmjaːd͡ʒa/*",
+      "• aseguâ */aseˈɡɥaː/* → **aseghiâ** */aseˈɡjaː/*",
+      "• *Eccezioni a Genova:* **fugàssa** e **ruménta** non cambiano mai.",
+      "• *Articoli vs Pronomi:* gli articoli **un / unn-a** sono sempre pretonici e diventano spesso **in / ina** (**ghe mòll'in câso**, **màngilo co-in cugiâ** */ˈkwiŋ kyˈd͡ʒaː/*). I pronomi **un / unn-a** invece non hanno un nome dopo e **non cambiano mai**: **dàmene un**, **pìgine unn-a**."
     ]
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "4. Consonanti e gruppi speciali",
-    "sottotitolo": "Ç, CS, H, J, M/N, NN-, S, SCC, X, Z e fine in -o",
+    "titolo": "6. Consonanti e gruppi speciali",
+    "sottotitolo": "",
     "punti": [
       "[R]Ç[/R]",
       "*Si pronuncia sempre /s/ (mai «z» o «ci»)*",
@@ -163,49 +226,11 @@
       "• Vale **/ʒ/** («j» francese di «bonjour»): **xàtta** */ˈʒatta/*, **vìxita** */ˈviʒita/*, **raxón** */raˈʒuŋ/*. Non è mai doppia e non vuole la «i», salvo al futuro indicativo: **lê o taxiâ** */ˈleː u taˈʒjaː/*.",
       "[R]Z[/R]",
       "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*.",
-      "[R]Fine parola in -o[/R]",
-      "• Nessuna parola genovese finisce in «-u» (sempre **-o**): **òmmo** *(mai òmmu)*."
     ]
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "5. Accenti: regole, obblighi e contesti",
-    "sottotitolo": "I 4 accenti, durata vocalica, obbligatori e modello Lusito",
-    "punti": [
-      "[R]I quattro accenti della grafîa ofiçiâ[/R]",
-      "• **Acuto ( ´ )** su **e, o** per suoni brevi e chiusi, sempre tonico: **é** /e/, **ó** /u/.",
-      "• **Grave ( ` )** su tutte le vocali per suoni brevi e aperti (**à, è** /ɛ/, **ì, ò** /ɔ/, **ù**); sempre tonico tranne su **ò** dove può essere atono per indicare /ɔ/.",
-      "• **Circonflesso ( ^ )** su tutte le vocali per suoni lunghi (tranne /ɔː/), tonico o atono: **â, ê** /eː/, **î, ô** /uː/, **û** /yː/.",
-      "• **Dieresi ( ¨ )** solo su **ö** per il suono /ɔː/ lungo, tonico o atono.",
-      "[R]Casi speciali di æ, eu e durata[/R]",
-      "• Su **æ** non si mette mai l'accento (/ɛː/ lungo, ma /ɛ/ breve in **ænn-** e **æn**).",
-      "• Su **eu** (/ø/): **éu** = breve tonico; **êu** = lungo tonico o atono.",
-      "• Prima di una consonante semplice o di digramma/trigramma (**ch, ci, gh, gi, sc, gn, sci**) la vocale può essere breve o lunga (vale la regola delle doppie). *Eccezioni lunghe davanti a sc/sci:* **câsci, dôsci, diêsci, ariêsce**; *davanti a gn:* **inzêgno, âgno, têgno** e composti, **vêgne** e composti.",
-      "• Prima di due consonanti raddoppiabili (**dr, tr**...) la vocale può essere breve o lunga; prima di due consonanti non raddoppiabili (**nc, st**...) è sempre breve.",
-      "• *Accento disambiguante* (separa vocale da semivocale): **foìn** */ˈfwiŋ/* vs **cóìn** */kuˈiŋ/*; **sóieu** */suˈjøː/*, **Cóieu** */kuˈjøː/*, **Rìeu** */riˈøː/* (o **Róieu** */ruˈjøː/*).",
-      "[R]Accenti obbligatori[/R]",
-      "• Parole tronche di 2 o più sillabe che finiscono per vocale tonica: **camê, perché, finiâ, cafè** *(facoltativi invece su **trovou, piaxei**)*.",
-      "• Monosillabi con due vocali accentati sulla seconda: **ciù, sciù, nuâ** */ˈnɥaː/*, **loî** */ˈlwiː/*.",
-      "• Le 4 voci verbali: **ê** (**ti t'ê**) vs **é** (**lê o/a l'é**); **ò** (**mi ò**) vs **à** (**lê o/a l'à**).",
-      "[R]I 3 contesti di accentazione[/R]",
-      "*Contesto didattico (tutti gli accenti):* per insegnare pronuncia e lettura corretta anche a distanza.",
-      "*Contesto formale (accenti «utili», es. poesie/libri):*",
-      "• Tutti gli accenti obbligatori + monosillabi in vocale tonica lunga (**fô, mâ, lê, mû**).",
-      "• Tutte le **ò** e **ö** toniche o atone (**gòtto, pöso, ò, òrmezzo, òtegnî**).",
-      "• I dittonghi **òu** solo se tonici (**òua, mòula, mangiòu**); atoni senza accento (**selou, furgou, oudô**).",
-      "• Tutte le vocali lunghe atone (non sotto accento principale): **aspêtâ, sâtieiva, pötronn-a, mâpró**.",
-      "• *Deroga verbale formale:* si raddoppia la consonante dopo tonica breve nei verbi piani in n velare (**cazzan, mettan, seunnan, caminn-an**) e con enclitiche (**mettili, piggila, piggighela**; cfr. **digghelo** /i/ breve vs **dighelo** /iː/ lunga).",
-      "*Contesto confidenziale (solo obbligatori + aiuto lettura):*",
-      "• Consigliato segnare **ò/ö** (e la tonica se atone: **òrmézzo, Pòrtofìn**), monosillabi lunghi (**mâ, çê, mû**), lunghe atone (**câsìnn-a, öxéllo**), tonica lunga seguita da vocale (**amîa, côa, dûo, scâe, vêi, voentêa**) e parole ambigue (**càrega** vs **carêga**).",
-      "[R]'N'âtra vîa de mêzo (proposta Stefano Lusito)[/R]",
-      "• Accento sulle parole che finiscono per vocale lunga (**mangiâ, inzegnê, fô, corî, mû, ti t'ê**) o polisillabi in vocale breve (**cafè, ronfò, coscì**).",
-      "• Accento su tutte le **ò/ö** toniche o atone, sui dittonghi **òu** tonici (non sugli atoni **selou, furgou, oudô**) e sulle vocali lunghe fuori dall'accento tonico (**aspêtâ, sâtieiva, pötronn-a, mâpró**).",
-      "• Accento sempre su **ciù, sciù, rè, é, ò, à**; raddoppio nei verbi piani in n velare (**cazzan, mettan, seunnan, caminn-an**)."
-    ]
-  },
-  {
-    "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "6. Consonànte dógge (Consonanti doppie)",
+    "titolo": "7. Consonanti doppie",
     "sottotitolo": "Regola generale, digrammi, deroga e parole composte",
     "punti": [
       "[R]La regola fondamentale[/R]",
@@ -221,15 +246,12 @@
       "• *Parola non piana (sdrucciola) → scempia:* **fràvego, lépego, vìxita, stéumago, zóveno, lùvego**.",
       "• *Alterati (cambiano consonante spostando l'accento):* **lìbbro → librétto**, **òmmo → òmétto → òmetìn**, ma **prezépio → prezéppi**, **vìçio → vìççi**.",
       "[R]Déroga (enfasi del parlato)[/R]",
-      "• Solo se si vuole sottolineare l'enfasi espressiva nelle parole piane con 2 vocali finali, finali in consonante o non piane, è consentito raddoppiare dopo tonica breve: **léppego, càmmoa, sùccido, véddan, çénn-an**.",
-      "[R]Paròlle conpòste (Parole composte)[/R]",
-      "• Per l'accento secondario si può scegliere tra la regola base (**lapasùppe, Bocadâze**) oppure segnare l'accento secondario e raddoppiare (**làppasùppe, Bóccadâze**; l'Académia usa **làppasùppe, Bocadâze, Picaprîa**).",
-      "• I composti con **pòrta / pòrto** mantengono il suono /ɔ/: **pòrtaféuggio** */pɔrtaˈføːd͡ʒu/* *(errato /purta.../)*, **Pòrtofìn** */pɔrtuˈfiŋ/* *(errato /purtu.../)*."
+      "• Solo se si vuole sottolineare l'enfasi espressiva nelle parole piane con 2 vocali finali, finali in consonante o non piane, è consentito raddoppiare dopo tonica breve: **léppego, càmmoa, sùccido, véddan, çénn-an**."
     ]
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "7. Tùtto e a-a spedîa (Prontuario rapido)",
+    "titolo": "8. PRONTUARIO RAPIDO",
     "sottotitolo": "Indice alfabetico completo lettera ↔ suono IPA",
     "punti": [
       "[R]Dalla A alla L[/R]",
@@ -261,34 +283,9 @@
       "• **z** – /z/ sonora (come **smangiaxón** prima di consonante e **câza** prima di vocale)"
     ]
   },
-  {
+    {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "8. Ditongaçión ràpida e Iotacìsmo da u",
-    "sottotitolo": "Evoluzioni spontanee della parlata genovese",
-    "punti": [
-      "[R]Ditongaçión ràpida (Padre Gazzo)[/R]",
-      "*Nel parlato genovese, vocali lunghe, dittonghi e iati tendono a trasformarsi in dittonghi più rapidi (soprattutto **òu**). Poiché la grafia segue il suono, si scrive esattamente come si pronuncia (es. **töa** o **tòua**, **Margàita** o **Marghéita**).*",
-      "• **ao → òu / ou / ö:** àoa → **òua**, sùcao → **sùcou**, aotùnno → **ötùnno**",
-      "• **eo → òu / io:** àngeo → **àngiou** *(diverso da angiòu)*; câdeón → **câdión**, çeòtàia → **çiötàia**, recôveo → **recôvio**",
-      "• *Forme multiple:* pöveo → **pövio / pövou**; téneo → **ténio / tégno**; zéneo → **zénio / zégno / zénne**",
-      "• **eò → iò:** despeòu → **despiòu**, geòmetra → **giòmetra** */ˈd͡ʒɔmetra/* *(la «i» è muta)*",
-      "• **ea → ia:** veâxo → **viâxo**",
-      "• **ai → ei:** çéixai → **çéixei**, baxaicò → **baxeicò**",
-      "• **ö → òu / ou:** föa → **fòua**, ödô → **oudô**",
-      "• **ê → ei:** mêxìnn-a → **meixìnn-a**, prêxo → **préixo**",
-      "[R]Iotacìsmo da u pretònica[/R]",
-      "*La «u» /y/ che precede l'accento tonico spesso passa a «i» /i/ (e /ɥ/ passa a /j/):*",
-      "• pugnàtta */pyˈɲatta/* → **pignàtta** */piˈɲatta/*",
-      "• butîro */byˈtiːru/* → **bitîro** */biˈtiːru/*",
-      "• muâgia */ˈmɥaːd͡ʒa/* → **miâgia** */ˈmjaːd͡ʒa/*",
-      "• aseguâ */aseˈɡɥaː/* → **aseghiâ** */aseˈɡjaː/*",
-      "• *Eccezioni a Genova:* **fugàssa** e **ruménta** non cambiano mai.",
-      "• *Articoli vs Pronomi:* gli articoli **un / unn-a** sono sempre pretonici e diventano spesso **in / ina** (**ghe mòll'in câso**, **màngilo co-in cugiâ** */ˈkwiŋ kyˈd͡ʒaː/*). I pronomi **un / unn-a** invece non hanno un nome dopo e **non cambiano mai**: **dàmene un**, **pìgine unn-a**."
-    ]
-  },
-  {
-    "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "9. I Nùmeri",
+    "titolo": "9. Numeri",
     "sottotitolo": "Come si scrivono numeri, età e ore con elisioni",
     "punti": [
       "[R]Da 1 a 20 e da 20 a 100[/R]",
@@ -307,7 +304,7 @@
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "10. Câxi particolâri",
+    "titolo": "10. Casi particolari",
     "sottotitolo": "Parole dalla grafia fissata da tradizione ed etimologia",
     "punti": [
       "[R]Elenco ufficiale[/R]",
