@@ -322,22 +322,22 @@
     ]
   },
   {
-    "sezione": "FONOLOGÎA",
-    "titolo": "1. Chéita de létie (Elixón, Aférexi, Apòcope)",
+    "sezione": "FONOLOGIA",
+    "titolo": "1. Caduta delle lettere (Elisione, Aferesi, Troncamento)",
     "sottotitolo": "Caduta di vocali e sillabe nel parlato",
     "punti": [
-      "[R]Elixón (Elisione)[/R]",
+      "[R]Elisione[/R]",
       "*Caduta della vocale finale atona davanti a parola che inizia per vocale; si segna con l'apostrofo:*",
       "• L'é sucèsso i marionétti → **L'é sucèss'i marionétti** */l e syˈsɛss‿i mariuˈnetti/*",
       "• No me ricòrdo d'avéi vìsto in spozalìçio pægio → **...vìst'in spozalìçio...** */...ˈvist iŋ spuzaliˈsju.../*",
       "• Vêgno mi a métive a pòsto → **Vêgno mi a métiv'a pòsto** */ˈveːɲu mi a ˈmetiv a ˈpɔstu/*",
-      "[R]Aférexi (Aferesi)[/R]",
+      "[R]Aferesi[/R]",
       "*Caduta di vocale o sillaba all'inizio di parola (con apostrofo); frequente negli articoli **un → 'n**, **unn-a → 'na** e in genere prima di n velare preceduta da altra parola:*",
       "• **O l'é 'n figeu** */u l e ŋ fiˈd͡ʒø/* *(davanti a consonante `'n` è velare /ŋ/)*",
       "• **O l'é 'n òmmo** */u l e n ˈɔmmu/* *(davanti a vocale `'n` è dentale /n/)*",
       "• **L'é 'nposcìbile** */l e ŋpuˈʃibile/*",
       "• *Importante:* i dimostrativi **sto, sta, sti, ste** si scrivono **senza apostrofo** (sono forme autonome, non aferesi di *questo/questa*).",
-      "[R]Apòcope (Troncamento)[/R]",
+      "[R]Troncamento[/R]",
       "*Caduta di vocale o sillaba a fine parola:*",
       "• **gràn** per *grànde* si scrive senza apostrofo: **gh'é 'n gràn bordèllo** */ɡ e ŋ ˈɡraŋ burˈdɛllu/*.",
       "• Vero troncamento con apostrofo quasi solo in: **Cöse ti veu? → Cös' ti veu?** */ˈkɔːs ti ˈvø/*",
@@ -346,11 +346,11 @@
     ]
   },
   {
-    "sezione": "FONOLOGÎA",
-    "titolo": "2. Crâxi (Fusione di vocali tra parole)",
+    "sezione": "FONOLOGIA",
+    "titolo": "2. Crasi (Fusione di vocali tra parole)",
     "sottotitolo": "Incontro e fusione di vocali fra parole vicine",
     "punti": [
-      "[R]Che cos'è la crâxi[/R]",
+      "[R]Che cos'è la crasi[/R]",
       "• Quando una parola che finisce per vocale incontra una parola che inizia per vocale, le due vocali possono fondersi in **una sola vocale lunga** o in **un dittongo** *(se succede dentro la stessa parola si chiama invece ditongaçión ràpida)*.",
       "• Segnarla è facoltativo; chi vuole segnarla usa il **trattino** e preferibilmente scrive le vocali modificate (es. **ti-â li** invece di *te-a li*).",
       "[R]Vocali uguali → vocale lunga[/R]",
@@ -370,8 +370,8 @@
     ]
   },
   {
-    "sezione": "FONOLOGÎA",
-    "titolo": "3. N velâre nella frase",
+    "sezione": "FONOLOGIA",
+    "titolo": "3. N velare nella frase",
     "sottotitolo": "Accorciamento di vocali lunghe e dittonghi davanti a n velare",
     "punti": [
       "[R]Proprietà della n velare (n + consonante)[/R]",
@@ -385,8 +385,8 @@
     ]
   },
   {
-    "sezione": "FONOLOGÎA",
-    "titolo": "4. Prozodîa",
+    "sezione": "FONOLOGIA",
+    "titolo": "4. Prosodia",
     "sottotitolo": "Cambiamenti di ritmo, doppie, accenti e durata nella frase",
     "punti": [
       "[R]Cosa succede nella parlata reale[/R]",
@@ -397,8 +397,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "L'articolo",
+    "sezione": "MORFOLOGIA",
+    "titolo": "1. L'articolo",
     "sottotitolo": "Determinativi e indeterminativi (un, 'n, in, 'na, co-in)",
     "punti": [
       "[R]Articoli determinativi[/R]",
@@ -416,8 +416,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Nomi e formazione del femminile",
+    "sezione": "MORFOLOGIA",
+    "titolo": "2. Nomi e formazione del femminile",
     "sottotitolo": "Desinenze regolari, irregolari e cambi di genere",
     "punti": [
       "[R]Genere e cambi di significato[/R]",
@@ -438,8 +438,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Nomi e plurali",
+    "sezione": "MORFOLOGIA",
+    "titolo": "3. Nomi e plurali",
     "sottotitolo": "Dal singolare al plurale",
     "punti": [
       "[R]Plurali regolari[/R]",
@@ -468,8 +468,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Preposizioni semplici, articolate e usi tipici",
+    "sezione": "MORFOLOGIA",
+    "titolo": "4. Preposizioni semplici, articolate e usi tipici",
     "sottotitolo": "Tutte le preposizioni con IPA, forme prosodiche e pleonasmi",
     "punti": [
       "[R]Preposizioni semplici[/R]",
@@ -497,8 +497,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Pronomi personali e possessivi",
+    "sezione": "MORFOLOGIA",
+    "titolo": "5. Pronomi personali e possessivi",
     "sottotitolo": "Pronomi davanti al verbo e possessivi",
     "punti": [
       "[R]Pronomi soggetto obbligatori[/R]",
@@ -522,8 +522,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Verbi ausiliari",
+    "sezione": "MORFOLOGIA",
+    "titolo": "6. Verbi ausiliari",
     "sottotitolo": "Essere (êse) e avere (avéi)",
     "punti": [
       "[R]Êse (essere)[/R]",
@@ -545,8 +545,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "I verbi regolari",
+    "sezione": "MORFOLOGIA",
+    "titolo": "7. I verbi regolari",
     "sottotitolo": "Le 4 coniugazioni genovesi",
     "punti": [
       "[R]1ª coniugazione in -â (es. parlâ = parlare)[/R]",
@@ -570,8 +570,8 @@
     ]
   },
   {
-    "sezione": "MORFOLOGÎA",
-    "titolo": "Coixitæ: o pasòu remöto (Passato remoto)",
+    "sezione": "MORFOLOGIA",
+    "titolo": "8. Curiosità: il passato remoto",
     "sottotitolo": "Forme storiche attestate nei poeti classici (Gismondi e Toso)",
     "punti": [
       "[R]Nota storica[/R]",
@@ -593,7 +593,7 @@
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "Tempi passati, pronomi e ordini",
+    "titolo": "1. Tempi passati, pronomi e ordini",
     "sottotitolo": "Costruzioni tipiche delle frasi quotidiane",
     "punti": [
       "[R]Passato con pronomi davanti al verbo[/R]",
@@ -619,7 +619,7 @@
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "Il verbo prima del soggetto",
+    "titolo": "2. Il verbo prima del soggetto",
     "sottotitolo": "Accordo al singolare quando chi fa l'azione sta dopo",
     "punti": [
       "[R]Soggetto scritto DOPO il verbo[/R]",
@@ -637,7 +637,7 @@
   },
   {
     "sezione": "SINTASSI",
-    "titolo": "Date e stagioni",
+    "titolo": "3. Date e stagioni",
     "sottotitolo": "Come si dicono i giorni del mese e le stagioni",
     "punti": [
       "[R]Le date[/R]",
@@ -655,7 +655,7 @@
   },
   {
     "sezione": "LESSICO E FALSI AMICI",
-    "titolo": "Parole ed espressioni ingannevoli",
+    "titolo": "1. Parole ed espressioni ingannevoli",
     "sottotitolo": "Le differenze più frequenti dall'italiano",
     "punti": [
       "[R]Verbi e parole comuni[/R]",
