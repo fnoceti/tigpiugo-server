@@ -973,9 +973,9 @@ def _chiama_gemini(contents, sys_instr, schema=None):
     if think_h not in ("low", "medium", "high", "xhigh"):
         think_h = "low"
     modelli = [
+        ("gemini-3-flash-preview", "minimal"),
+        ("gemini-4-helium", "low"),
         ("gemini-4-hydrogen", think_h),
-        ("gemini-3.8-flash", "low"),
-        ("gemini-3.6-flash", "minimal"),
         ("gemini-3.5-flash-lite", "minimal"),
     ]
     ora = time.time()
@@ -999,8 +999,10 @@ def _chiama_gemini(contents, sys_instr, schema=None):
         except Exception as e:
             ultimo_err = e
             err_s = str(e)
-            if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s:
+            if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s or "404" in err_s or "NOT_FOUND" in err_s:
                 _COOLDOWN_MODELLI[mod] = time.time() + 600
+            elif "timeout" in err_s.lower() or "timed out" in err_s.lower():
+                _COOLDOWN_MODELLI[mod] = time.time() + 180
             print(f"[Fallback {mod}] {type(e).__name__}", flush=True)
     raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
