@@ -6,6 +6,7 @@ import io
 import json
 import os
 import re
+import random
 import difflib
 import secrets
 import threading
@@ -15,6 +16,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import HTMLResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -1359,6 +1361,35 @@ def _ponte_straniero_a_italiano(testo: str) -> str:
         return ""
 
 
+_LINGUE_USCITA_MAP = {
+    "EN": "inglese",
+    "FR": "francese",
+    "ES": "spagnolo",
+    "DE": "tedesco",
+    "PT": "portoghese",
+}
+
+
+def _estrai_prefisso_uscita(testo: str):
+    m = re.match(r"^\s*(EN|FR|ES|DE|PT)\s*:\s*(.+)$", testo or "", re.IGNORECASE | re.DOTALL)
+    if not m:
+        return None, testo
+    cod = m.group(1).upper()
+    corpo = m.group(2).strip()
+    return (_LINGUE_USCITA_MAP.get(cod), corpo) if corpo else (None, testo)
+
+
+def _traduci_uscita_straniera(testo_it: str, lingua_nome: str) -> str:
+    if not testo_it or not lingua_nome:
+        return testo_it
+    try:
+        prompt = f"Traduci fedelmente in {lingua_nome} naturale il seguente testo italiano. Rispondi SOLO con la traduzione, senza note:\n{testo_it}"
+        txt, _ = _chiama_gemini(prompt, f"Sei un traduttore preciso dall'italiano al {lingua_nome}.")
+        return (txt or "").strip() or testo_it
+    except Exception:
+        return testo_it
+
+
 def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
@@ -1372,6 +1403,9 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
         stile = "entrambe"
 
     if direzione == "lij_to_it":
+        lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
+        if lingua_out:
+            testo = testo_pulito_out
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
         b_esatte, b_simili = _cerca_bocciate("lij_to_it", testo)
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
@@ -1422,6 +1456,11 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
                 trad_princ = lett or (per_senso[0]["testo"] if per_senso else "")
         except Exception as e:
             raise HTTPException(status_code=500, detail=str(e))
+        if lingua_out:
+            trad_princ = _traduci_uscita_straniera(trad_princ, lingua_out)
+            for ps in per_senso:
+                if ps.get("testo"):
+                    ps["testo"] = _traduci_uscita_straniera(ps["testo"], lingua_out)
         return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": per_senso, "grafia_corretta": graf}
 
     else:
@@ -2086,6 +2125,290 @@ def admin_audio_elimina(req: RichiestaAudioFile):
         pass
     _supa_req("DELETE", f"?id=eq.{req.id}", tabella="audio_raccolti")
     return {"ok": True}
+
+
+
+_AUDIO_ARCHIVIO_CACHE = {"ts": 0.0, "items": []}
+_CARTELLE_AUDIO_PUB = (
+    ("archivio_papagallo", "O Papagàllo (lettura poetica)"),
+    ("archivio_belin", "Modi di dire & Belìn"),
+    ("archivio_wiki", "Wikipedia Zenéize"),
+)
+
+
+@app.get("/api/scopri/metafore")
+def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    lista = METAFORE if "METAFORE" in globals() and METAFORE else []
+    offset = max(0, offset)
+    limit = max(1, min(50, limit))
+    giorno = None
+    if lista:
+        idx_g = datetime.date.today().toordinal() % len(lista)
+        g = lista[idx_g]
+        giorno = {"lij": g.get("lij", ""), "it": g.get("it", ""), "titolo": g.get("titolo", "")}
+    q_clean = (q or "").strip()
+    if q_clean:
+        qn_it = normalizza_it(q_clean)
+        qn_zen = normalizza_zen(q_clean)
+        filtrati = [
+            m for m in lista
+            if (qn_it and qn_it in normalizza_it(m.get("it", "")))
+            or (qn_zen and qn_zen in normalizza_zen(m.get("lij", "")))
+            or q_clean.lower() in (m.get("titolo", "") or "").lower()
+        ]
+    else:
+        filtrati = lista
+    tot = len(filtrati)
+    slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
+    return {"totale": tot, "giorno": giorno, "items": slice_m}
+
+
+@app.get("/api/scopri/quiz")
+def api_scopri_quiz(request: Request):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    pool = []
+    if "METAFORE" in globals() and METAFORE:
+        for m in METAFORE:
+            lij = (m.get("lij") or "").strip()
+            it = (m.get("it") or "").strip()
+            if 10 <= len(lij) <= 130 and 10 <= len(it) <= 150:
+                pool.append((lij, it))
+    if len(pool) < 20:
+        for k, v in (GLOSSARIO_TIG or {}).items():
+            it_p = re.sub(r"/\d+\b|\([^)]*\)", "", k).strip()
+            lij_p = re.sub(r"\([^)]*\)", "", v.split("|")[0].split(",")[0]).strip()
+            if 3 <= len(it_p) <= 40 and 3 <= len(lij_p) <= 40:
+                pool.append((lij_p, it_p))
+    if len(pool) < 10:
+        return {"domande": []}
+    scelte = random.sample(pool, min(5, len(pool)))
+    domande = []
+    for lij_ok, it_ok in scelte:
+        altri = [p[1] for p in random.sample(pool, min(15, len(pool))) if p[1].lower() != it_ok.lower()]
+        distr = []
+        visti = {it_ok.lower()}
+        for a in altri:
+            if a.lower() not in visti:
+                visti.add(a.lower())
+                distr.append(a)
+            if len(distr) == 3:
+                break
+        opzioni = [it_ok] + distr
+        random.shuffle(opzioni)
+        domande.append({
+            "domanda": lij_ok,
+            "opzioni": opzioni,
+            "corretta": opzioni.index(it_ok),
+        })
+    return {"domande": domande}
+
+
+@app.get("/api/scopri/audio_lista")
+def api_scopri_audio_lista(request: Request):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    ora = time.time()
+    if _AUDIO_ARCHIVIO_CACHE["items"] and (ora - _AUDIO_ARCHIVIO_CACHE["ts"]) < 600:
+        return {"audio": _AUDIO_ARCHIVIO_CACHE["items"]}
+    items = []
+    for folder, cat in _CARTELLE_AUDIO_PUB:
+        try:
+            body = json.dumps({"prefix": folder, "limit": 100, "sortBy": {"column": "name", "order": "asc"}}).encode("utf-8")
+            rows = _supa_storage("POST", "object/list/audio_tig", body_bytes=body)
+            if isinstance(rows, list):
+                for r in rows:
+                    nome = (r.get("name") or "").strip()
+                    if not nome or nome.startswith(".") or not nome.lower().endswith((".mp3", ".m4a", ".ogg", ".wav")):
+                        continue
+                    titolo = os.path.splitext(nome)[0].replace("_", " ").strip()
+                    items.append({"categoria": cat, "titolo": titolo, "path": f"{folder}/{nome}"})
+        except Exception:
+            continue
+    _AUDIO_ARCHIVIO_CACHE["ts"] = ora
+    _AUDIO_ARCHIVIO_CACHE["items"] = items
+    return {"audio": items}
+
+
+@app.get("/api/scopri/audio_url")
+def api_scopri_audio_url(request: Request, path: str = ""):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    p = (path or "").strip().lstrip("/")
+    if not p or ".." in p or not p.startswith(("archivio_papagallo/", "archivio_belin/", "archivio_wiki/")):
+        raise HTTPException(status_code=403, detail="Percorso audio non consentito.")
+    url, _ = _supa_config()
+    ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(p, safe='/')}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
+    signed = ris.get("signedURL") or ""
+    if not signed:
+        raise HTTPException(status_code=500, detail="Impossibile aprire audio.")
+    return {"url": f"{url}/storage/v1{signed}"}
+
+
+@app.get("/scopri", response_class=HTMLResponse)
+def pagina_scopri():
+    return """<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Scopri Zenéize — tIG+</title>
+<style>
+  :root{--red:#BA0A30;--bg:#F7F5F4;--card:#FFFFFF;--txt:#333;--muted:#666;--bd:#E6E0DE;--acc:#FCE8EC}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);padding:12px 12px 32px;line-height:1.45}
+  .tabs{display:flex;gap:6px;margin-bottom:12px;position:sticky;top:0;background:var(--bg);padding:4px 0 8px;z-index:5}
+  .tab{flex:1;border:1px solid var(--bd);background:var(--card);color:var(--txt);padding:10px 6px;border-radius:12px;font-weight:700;font-size:13px;cursor:pointer;text-align:center}
+  .tab.active{background:var(--red);color:#fff;border-color:var(--red)}
+  .panel{display:none}.panel.active{display:block}
+  .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:13px 14px;margin-bottom:10px}
+  .day{background:linear-gradient(135deg,#FFF6F7,#FFFFFF);border:1.5px solid #F3C4CE}
+  .badge{display:inline-block;background:var(--acc);color:var(--red);font-size:11px;font-weight:800;padding:2px 8px;border-radius:99px;margin-bottom:6px;text-transform:uppercase}
+  .lij{font-size:16px;font-weight:700;color:var(--red);margin-bottom:4px}
+  .it{font-size:14px;color:var(--txt)}
+  .meta{font-size:11px;color:var(--muted);margin-top:5px}
+  input[type=search]{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--bd);font-size:15px;margin-bottom:10px;background:#fff}
+  .btn{background:var(--red);color:#fff;border:none;padding:9px 14px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer}
+  .btn.sec{background:#eee;color:#333}
+  .opt{display:block;width:100%;text-align:left;padding:10px 12px;margin-top:7px;border:1px solid var(--bd);border-radius:10px;background:#FAF8F7;font-size:14px;cursor:pointer}
+  .opt.ok{background:#E8F5E9;border-color:#2E7D32;color:#1B5E20;font-weight:700}
+  .opt.ko{background:#FFEBEE;border-color:#C62828;color:#B71C1C}
+  audio{width:100%;margin-top:8px;height:38px}
+  .muted{color:var(--muted);font-size:13px;text-align:center;padding:14px}
+</style>
+</head>
+<body>
+  <div class="tabs">
+    <button class="tab active" onclick="apriTab('modi', this)">📜 Modi di dire</button>
+    <button class="tab" onclick="apriTab('audio', this)">🎧 Ascolta</button>
+    <button class="tab" onclick="apriTab('quiz', this)">🎯 Quiz</button>
+  </div>
+
+  <div id="p-modi" class="panel active">
+    <div id="giorno-box" class="card day" style="display:none"></div>
+    <input id="q-modi" type="search" placeholder="Cerca tra 4.720 modi di dire (es. gatto, belìn, mare...)" oninput="cercaModiConRitardo()">
+    <div id="lista-modi"><div class="muted">Caricamento modi di dire...</div></div>
+    <div style="text-align:center;margin-top:8px"><button id="btn-altri" class="btn sec" style="display:none" onclick="caricaModi(true)">Mostra altri</button></div>
+  </div>
+
+  <div id="p-audio" class="panel">
+    <div class="card"><div style="font-weight:700;font-size:14px;margin-bottom:4px">Voci e letture d'archivio</div><div style="font-size:12px;color:#666">Premi su una registrazione per ascoltare il genovese parlato reale.</div></div>
+    <div id="lista-audio"><div class="muted">Caricamento archivio audio...</div></div>
+  </div>
+
+  <div id="p-quiz" class="panel">
+    <div id="quiz-box"><div class="muted">Preparazione quiz...</div></div>
+  </div>
+
+<script>
+let offModi = 0, timerModi = null, audioLoaded = false, quizLoaded = false;
+
+function esc(s){return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function apriTab(id, el){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('p-'+id).classList.add('active');
+  if(id==='audio' && !audioLoaded) caricaAudio();
+  if(id==='quiz' && !quizLoaded) caricaQuiz();
+}
+
+function cercaModiConRitardo(){
+  clearTimeout(timerModi);
+  timerModi = setTimeout(()=>caricaModi(false), 300);
+}
+
+async function caricaModi(append){
+  if(!append) offModi = 0;
+  const q = document.getElementById('q-modi').value.trim();
+  try{
+    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=${offModi}&limit=25`);
+    const d = await r.json();
+    if(d.giorno && !q && !append){
+      const gb = document.getElementById('giorno-box');
+      gb.style.display = 'block';
+      gb.innerHTML = `<span class="badge">Modo di dire del giorno</span><div class="lij">${esc(d.giorno.lij)}</div><div class="it">${esc(d.giorno.it)}</div>`;
+    } else if(q){
+      document.getElementById('giorno-box').style.display = 'none';
+    }
+    const html = d.items.map(x=>`<div class="card"><div class="lij">${esc(x.lij)}</div><div class="it">${esc(x.it)}</div>${x.titolo?`<div class="meta">${esc(x.titolo)}</div>`:''}</div>`).join('');
+    const box = document.getElementById('lista-modi');
+    if(append) box.insertAdjacentHTML('beforeend', html);
+    else box.innerHTML = html || '<div class="muted">Nessun modo di dire trovato.</div>';
+    offModi += d.items.length;
+    document.getElementById('btn-altri').style.display = (offModi < d.totale) ? 'inline-block' : 'none';
+  }catch(e){
+    document.getElementById('lista-modi').innerHTML = '<div class="muted">Errore di connessione al server.</div>';
+  }
+}
+
+async function caricaAudio(){
+  audioLoaded = true;
+  try{
+    const r = await fetch('/api/scopri/audio_lista');
+    const d = await r.json();
+    if(!d.audio || !d.audio.length){
+      document.getElementById('lista-audio').innerHTML = '<div class="muted">Nessun audio disponibile.</div>';
+      return;
+    }
+    document.getElementById('lista-audio').innerHTML = d.audio.map((a, idx)=>`
+      <div class="card">
+        <span class="badge">${esc(a.categoria)}</span>
+        <div style="font-weight:700;font-size:14px;margin-bottom:6px">${esc(a.titolo)}</div>
+        <div id="ap-${idx}"><button class="btn" onclick="suona(${idx}, '${esc(a.path)}')">▶ Ascolta</button></div>
+      </div>`).join('');
+  }catch(e){
+    document.getElementById('lista-audio').innerHTML = '<div class="muted">Impossibile caricare elenco audio.</div>';
+  }
+}
+
+async function suona(idx, path){
+  const wrap = document.getElementById('ap-'+idx);
+  wrap.innerHTML = '<span style="font-size:12px;color:#666">Apertura audio...</span>';
+  try{
+    const r = await fetch(`/api/scopri/audio_url?path=${encodeURIComponent(path)}`);
+    const d = await r.json();
+    wrap.innerHTML = `<audio controls autoplay src="${esc(d.url)}"></audio>`;
+  }catch(e){
+    wrap.innerHTML = '<span style="font-size:12px;color:#BA0A30">Errore caricamento audio.</span>';
+  }
+}
+
+let qData = [], qScore = 0, qDone = 0;
+async function caricaQuiz(){
+  quizLoaded = true; qScore = 0; qDone = 0;
+  document.getElementById('quiz-box').innerHTML = '<div class="muted">Caricamento nuove domande...</div>';
+  try{
+    const r = await fetch('/api/scopri/quiz');
+    const d = await r.json();
+    qData = d.domande || [];
+    renderQuiz();
+  }catch(e){
+    document.getElementById('quiz-box').innerHTML = '<div class="muted">Errore caricamento quiz.</div>';
+  }
+}
+
+function renderQuiz(){
+  const box = document.getElementById('quiz-box');
+  if(!qData.length){ box.innerHTML = '<div class="muted">Nessuna domanda disponibile.</div>'; return; }
+  box.innerHTML = `<div class="card" style="display:flex;justify-content:space-between;align-items:center"><b>Punteggio: <span id="q-score">0</span> / ${qData.length}</b><button class="btn sec" onclick="caricaQuiz()">🔄 Nuovo quiz</button></div>`
+    + qData.map((q, qi)=>`<div class="card" id="qc-${qi}"><div class="badge">Domanda ${qi+1}</div><div class="lij">${esc(q.domanda)}</div>${q.opzioni.map((op, oi)=>`<button class="opt" onclick="rispondi(${qi},${oi},this)">${esc(op)}</button>`).join('')}</div>`).join('');
+}
+
+function rispondi(qi, oi, btn){
+  const card = document.getElementById('qc-'+qi);
+  if(card.dataset.done) return;
+  card.dataset.done = '1';
+  const okIdx = qData[qi].corretta;
+  const btns = card.querySelectorAll('.opt');
+  btns[okIdx].classList.add('ok');
+  if(oi === okIdx){ qScore++; } else { btn.classList.add('ko'); }
+  document.getElementById('q-score').textContent = qScore;
+}
+
+caricaModi(false);
+</script>
+</body>
+</html>"""
 
 
 if __name__ == "__main__":

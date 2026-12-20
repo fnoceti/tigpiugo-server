@@ -68,8 +68,22 @@
     "altezza_tasto": 38,
     "font_size_tasto": 16,
     "righe": [
-      ["æ", "ç", "é", "è", "ê", "ô"],
-      ["ö", "û", "ü", "à", "ì", "î"]
+      [
+        "æ",
+        "ç",
+        "é",
+        "è",
+        "ê",
+        "ô"
+      ],
+      [
+        "ö",
+        "û",
+        "ü",
+        "à",
+        "ì",
+        "î"
+      ]
     ]
   },
   "dizionario": {
@@ -115,7 +129,14 @@
     "slot_fissi": true,
     "slot_larghezza": 25,
     "slot_icona_size": 18,
-    "slot_ordine": ["twitter", "x", "tiktok", "ig", "fb", "sito"],
+    "slot_ordine": [
+      "twitter",
+      "x",
+      "tiktok",
+      "ig",
+      "fb",
+      "sito"
+    ],
     "slot_alias": {
       "email": "sito",
       "dona": "sito"
@@ -127,5 +148,13 @@
     "sezioni_prima": [],
     "sezioni_extra": [],
     "footer_paragrafi": []
-  }
+  },
+  "tabs_extra": [
+    {
+      "attivo": true,
+      "titolo": "Scopri",
+      "icona": "star",
+      "webview": "https://tigpiugo-server.onrender.com/scopri"
+    }
+  ]
 }
