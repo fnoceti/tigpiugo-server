@@ -2243,20 +2243,84 @@ def api_scopri_audio_url(request: Request, path: str = ""):
     return {"url": f"{url}/storage/v1{signed}"}
 
 
+class RichiestaControlloGrafia(BaseModel):
+    testo: str
+
+
+class CorrezioneGrafia(BaseModel):
+    errata: str
+    corretta: str
+    motivo: str
+
+
+class RispostaControlloGrafia(BaseModel):
+    testo_corretto: str
+    correzioni: list[CorrezioneGrafia] = []
+    giudizio: str
+
+
+@app.post("/api/scopri/controlla_grafia")
+def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia):
+    _controlla_rate_limit(request, "grafia_min", 15, 60)
+    _controlla_rate_limit(request, "grafia_ora", 100, 3600)
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
+    testo = (req.testo or "").strip()
+    if not testo:
+        raise HTTPException(status_code=400, detail="Inserisci un testo in genovese da controllare.")
+    if len(testo) > 1500:
+        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri per volta).")
+
+    voci_g, verbi_c, _ = cerca_aiuti_lij_to_it(testo)
+    blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
+    blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
+
+    prompt = f"""Lemmi ufficiali TIG di riferimento:
+{blocco_g}{blocco_v}
+
+Revisiona il seguente testo scritto in genovese affinché rispetti al 100% la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno.
+NON tradurlo in italiano e NON cambiare il senso o lo stile dell'autore: correggi SOLO l'ortografia, gli accenti (es. l'é/gh'é/s'é con acuto, ti t'ê, no-u/chò-u, 'na), np/nb al posto di mp/mb, -o al posto di -u finale, æ/ç/x/z e doppie secondo le regole ufficiali.
+Restituisci in JSON:
+- 'testo_corretto': l'intero testo revisionato in perfetta Grafîa Ofiçiâ.
+- 'correzioni': elenco delle parole/forme modificate con 'errata', 'corretta' e breve 'motivo' chiaro (es. "np/nb invece di mp/mb", "accento tonico obbligatorio", "-o finale invece di -u"). Se il testo è già perfetto, lascia lista vuota [].
+- 'giudizio': breve commento sintetico (1 frase).
+
+Testo da controllare:
+---
+{testo}
+---"""
+    try:
+        raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RispostaControlloGrafia)
+        dati = json.loads(raw_txt)
+        corretto = _post_pulisci_genovese(dati.get("testo_corretto") or testo)
+        correzioni = []
+        for c in (dati.get("correzioni") or []):
+            if isinstance(c, dict):
+                e = str(c.get("errata") or "").strip()
+                k = _post_pulisci_genovese(str(c.get("corretta") or "").strip())
+                m = str(c.get("motivo") or "").strip()
+                if e and k and e != k:
+                    correzioni.append({"errata": e, "corretta": k, "motivo": m})
+        giudizio = str(dati.get("giudizio") or "").strip() or ("Ottimo! Testo già conforme alla Grafîa Ofiçiâ." if not correzioni else f"Applicate {len(correzioni)} correzioni in Grafîa Ofiçiâ.")
+        return {"testo_corretto": corretto, "correzioni": correzioni, "giudizio": giudizio}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+
+
 @app.get("/scopri", response_class=HTMLResponse)
 def pagina_scopri():
-    return """<!DOCTYPE html>
+    return r"""<!DOCTYPE html>
 <html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Scopri Zenéize — tIG+</title>
 <style>
-  :root{--red:#BA0A30;--bg:#F7F5F4;--card:#FFFFFF;--txt:#333;--muted:#666;--bd:#E6E0DE;--acc:#FCE8EC}
+  :root{--red:#BA0A30;--navy:#0F2942;--bg:#F7F5F4;--card:#FFFFFF;--txt:#333;--muted:#666;--bd:#E6E0DE;--acc:#FCE8EC}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);padding:12px 12px 32px;line-height:1.45}
-  .tabs{display:flex;gap:6px;margin-bottom:12px;position:sticky;top:0;background:var(--bg);padding:4px 0 8px;z-index:5}
-  .tab{flex:1;border:1px solid var(--bd);background:var(--card);color:var(--txt);padding:10px 6px;border-radius:12px;font-weight:700;font-size:13px;cursor:pointer;text-align:center}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt);padding:10px 11px 32px;line-height:1.45}
+  .tabs{display:flex;gap:5px;margin-bottom:11px;position:sticky;top:0;background:var(--bg);padding:4px 0 8px;z-index:5}
+  .tab{flex:1;border:1px solid var(--bd);background:var(--card);color:var(--txt);padding:9px 4px;border-radius:11px;font-weight:700;font-size:12px;cursor:pointer;text-align:center;white-space:nowrap}
   .tab.active{background:var(--red);color:#fff;border-color:var(--red)}
   .panel{display:none}.panel.active{display:block}
   .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:13px 14px;margin-bottom:10px}
@@ -2265,23 +2329,33 @@ def pagina_scopri():
   .lij{font-size:16px;font-weight:700;color:var(--red);margin-bottom:4px}
   .it{font-size:14px;color:var(--txt)}
   .meta{font-size:11px;color:var(--muted);margin-top:5px}
-  input[type=search]{width:100%;padding:11px 13px;border-radius:12px;border:1px solid var(--bd);font-size:15px;margin-bottom:10px;background:#fff}
-  .btn{background:var(--red);color:#fff;border:none;padding:9px 14px;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer}
-  .btn.sec{background:#eee;color:#333}
+  .row-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
+  input[type=search],textarea{width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--bd);font-size:14.5px;margin-bottom:10px;background:#fff;font-family:inherit}
+  textarea{min-height:115px;resize:vertical}
+  .btn{background:var(--red);color:#fff;border:none;padding:8px 13px;border-radius:9px;font-weight:700;font-size:12.5px;cursor:pointer}
+  .btn.sec{background:#EFECEB;color:#333}
+  .btn.mini{padding:6px 10px;font-size:12px;border-radius:8px}
   .opt{display:block;width:100%;text-align:left;padding:10px 12px;margin-top:7px;border:1px solid var(--bd);border-radius:10px;background:#FAF8F7;font-size:14px;cursor:pointer}
   .opt.ok{background:#E8F5E9;border-color:#2E7D32;color:#1B5E20;font-weight:700}
   .opt.ko{background:#FFEBEE;border-color:#C62828;color:#B71C1C}
   audio{width:100%;margin-top:8px;height:38px}
   .muted{color:var(--muted);font-size:13px;text-align:center;padding:14px}
+  .corr-item{border-left:3px solid var(--red);background:#FAF8F7;padding:8px 10px;border-radius:8px;margin-top:7px;font-size:13px}
+  .modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.62);z-index:50;align-items:center;justify-content:center;padding:14px}
+  .modal-bg.open{display:flex}
+  .modal-box{background:#fff;border-radius:16px;padding:14px;max-width:420px;width:100%;max-height:92vh;overflow:auto;text-align:center}
+  .modal-box img{width:100%;border-radius:10px;border:1px solid var(--bd);display:block;margin:8px 0}
 </style>
 </head>
 <body>
   <div class="tabs">
-    <button class="tab active" onclick="apriTab('modi', this)">📜 Modi di dire</button>
+    <button class="tab active" onclick="apriTab('modi', this)">📜 Modi</button>
+    <button class="tab" onclick="apriTab('grafia', this)">✍️ Grafîa</button>
     <button class="tab" onclick="apriTab('audio', this)">🎧 Ascolta</button>
     <button class="tab" onclick="apriTab('quiz', this)">🎯 Quiz</button>
   </div>
 
+  <!-- MODI DI DIRE -->
   <div id="p-modi" class="panel active">
     <div id="giorno-box" class="card day" style="display:none"></div>
     <input id="q-modi" type="search" placeholder="Cerca tra 4.720 modi di dire (es. gatto, belìn, mare...)" oninput="cercaModiConRitardo()">
@@ -2289,17 +2363,50 @@ def pagina_scopri():
     <div style="text-align:center;margin-top:8px"><button id="btn-altri" class="btn sec" style="display:none" onclick="caricaModi(true)">Mostra altri</button></div>
   </div>
 
+  <!-- CONTROLLORE GRAFIA -->
+  <div id="p-grafia" class="panel">
+    <div class="card">
+      <div style="font-weight:700;font-size:15px;color:var(--red);margin-bottom:4px">Controllore Grafîa Ofiçiâ</div>
+      <div style="font-size:12.5px;color:#555;margin-bottom:10px">Incolla un testo, una frase o una poesia in genovese (max 1500 caratteri): controlliamo accenti, <code>np/nb</code>, <code>-o</code> finale, doppie e lessico ufficiale.</div>
+      <textarea id="txt-grafia" maxlength="1500" placeholder="Es: Ancheu son andetu a Zena con me bambin..."></textarea>
+      <div style="display:flex;gap:8px">
+        <button id="btn-ctrl" class="btn" onclick="controllaGrafia()">🔍 Controlla Grafîa</button>
+        <button class="btn sec" onclick="document.getElementById('txt-grafia').value='';document.getElementById('res-grafia').innerHTML=''">Pulisci</button>
+      </div>
+    </div>
+    <div id="res-grafia"></div>
+  </div>
+
+  <!-- ASCOLTA AUDIO -->
   <div id="p-audio" class="panel">
     <div class="card"><div style="font-weight:700;font-size:14px;margin-bottom:4px">Voci e letture d'archivio</div><div style="font-size:12px;color:#666">Premi su una registrazione per ascoltare il genovese parlato reale.</div></div>
     <div id="lista-audio"><div class="muted">Caricamento archivio audio...</div></div>
   </div>
 
+  <!-- QUIZ -->
   <div id="p-quiz" class="panel">
     <div id="quiz-box"><div class="muted">Preparazione quiz...</div></div>
   </div>
 
+  <!-- MODALE CARTOLINA -->
+  <div id="modal-cart" class="modal-bg" onclick="if(event.target===this)chiudiCartolina()">
+    <div class="modal-box">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b style="color:var(--navy);font-size:15px">Cartolina tIG+</b>
+        <button class="btn sec mini" onclick="chiudiCartolina()">✕</button>
+      </div>
+      <img id="img-cart" alt="Cartolina genovese">
+      <div style="font-size:11.5px;color:#666;margin-bottom:8px">Suggerimento: sul telefono puoi anche tenere premuto sull'immagine per salvarla!</div>
+      <div class="row-act" style="justify-content:center">
+        <button class="btn" onclick="condividiCartolina()">📤 Condividi</button>
+        <a id="dl-cart" class="btn sec" style="text-decoration:none" download="cartolina_tigpiu.png">💾 Scarica PNG</a>
+      </div>
+    </div>
+  </div>
+
 <script>
 let offModi = 0, timerModi = null, audioLoaded = false, quizLoaded = false;
+let listaModiCache = [], giornoCache = null, cartDataUrl = "", cartText = "";
 
 function esc(s){return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 
@@ -2317,20 +2424,41 @@ function cercaModiConRitardo(){
   timerModi = setTimeout(()=>caricaModi(false), 300);
 }
 
+function cardModoHtml(x, idxRef){
+  return `<div class="card">
+    <div class="lij">${esc(x.lij)}</div>
+    <div class="it">${esc(x.it)}</div>
+    ${x.titolo?`<div class="meta">${esc(x.titolo)}</div>`:''}
+    <div class="row-act">
+      <button class="btn mini" onclick="apriCartolinaIdx(${idxRef})">🃏 Cartolina</button>
+      <button class="btn sec mini" onclick="copiaFraseIdx(${idxRef}, this)">📋 Copia</button>
+    </div>
+  </div>`;
+}
+
 async function caricaModi(append){
-  if(!append) offModi = 0;
+  if(!append){ offModi = 0; listaModiCache = []; }
   const q = document.getElementById('q-modi').value.trim();
   try{
     const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=${offModi}&limit=25`);
     const d = await r.json();
     if(d.giorno && !q && !append){
+      giornoCache = d.giorno;
       const gb = document.getElementById('giorno-box');
       gb.style.display = 'block';
-      gb.innerHTML = `<span class="badge">Modo di dire del giorno</span><div class="lij">${esc(d.giorno.lij)}</div><div class="it">${esc(d.giorno.it)}</div>`;
+      gb.innerHTML = `<span class="badge">Modo di dire del giorno</span>
+        <div class="lij">${esc(d.giorno.lij)}</div>
+        <div class="it">${esc(d.giorno.it)}</div>
+        <div class="row-act">
+          <button class="btn mini" onclick="apriCartolinaIdx(-1)">🃏 Cartolina</button>
+          <button class="btn sec mini" onclick="copiaFraseIdx(-1, this)">📋 Copia</button>
+        </div>`;
     } else if(q){
       document.getElementById('giorno-box').style.display = 'none';
     }
-    const html = d.items.map(x=>`<div class="card"><div class="lij">${esc(x.lij)}</div><div class="it">${esc(x.it)}</div>${x.titolo?`<div class="meta">${esc(x.titolo)}</div>`:''}</div>`).join('');
+    const baseIdx = listaModiCache.length;
+    listaModiCache.push(...d.items);
+    const html = d.items.map((x, i)=>cardModoHtml(x, baseIdx + i)).join('');
     const box = document.getElementById('lista-modi');
     if(append) box.insertAdjacentHTML('beforeend', html);
     else box.innerHTML = html || '<div class="muted">Nessun modo di dire trovato.</div>';
@@ -2338,6 +2466,167 @@ async function caricaModi(append){
     document.getElementById('btn-altri').style.display = (offModi < d.totale) ? 'inline-block' : 'none';
   }catch(e){
     document.getElementById('lista-modi').innerHTML = '<div class="muted">Errore di connessione al server.</div>';
+  }
+}
+
+function getItemModo(idx){ return idx === -1 ? giornoCache : listaModiCache[idx]; }
+
+function copiaTestoSemplice(txt, btn){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>{
+      const old = btn.textContent; btn.textContent = "✓ Copiato!"; setTimeout(()=>btn.textContent=old, 1400);
+    }).catch(()=>prompt("Copia il testo:", txt));
+  } else {
+    prompt("Copia il testo:", txt);
+  }
+}
+
+function copiaFraseIdx(idx, btn){
+  const item = getItemModo(idx);
+  if(!item) return;
+  copiaTestoSemplice(`«${item.lij}» — ${item.it} (tIG+)`, btn);
+}
+
+function wrapLines(ctx, text, maxW){
+  const words = (text || '').split(/\s+/);
+  const lines = [];
+  let line = '';
+  for(const w of words){
+    const test = line ? line + ' ' + w : w;
+    if(ctx.measureText(test).width > maxW && line){ lines.push(line); line = w; }
+    else line = test;
+  }
+  if(line) lines.push(line);
+  return lines;
+}
+
+function apriCartolinaIdx(idx){
+  const item = getItemModo(idx);
+  if(!item) return;
+  const cv = document.createElement('canvas');
+  cv.width = 1080; cv.height = 1080;
+  const ctx = cv.getContext('2d');
+
+  // Sfondo caldo e cornice
+  ctx.fillStyle = '#F7F5F4';
+  ctx.fillRect(0, 0, 1080, 1080);
+
+  // Banda superiore
+  ctx.fillStyle = '#0F2942';
+  ctx.fillRect(0, 0, 1080, 150);
+  ctx.fillStyle = '#BA0A30';
+  ctx.fillRect(0, 150, 1080, 12);
+
+  ctx.fillStyle = '#FFFFFF';
+  ctx.font = '800 50px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.textAlign = 'center';
+  ctx.fillText('tIG+  ·  ZENÉIZE', 540, 82);
+  ctx.fillStyle = '#CBD5E1';
+  ctx.font = '600 24px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.fillText('MODO DE DÎ IN GRAFÎA OFIÇIÂ', 540, 122);
+
+  // Card interna bianca
+  ctx.fillStyle = '#FFFFFF';
+  ctx.strokeStyle = '#E6E0DE';
+  ctx.lineWidth = 4;
+  ctx.beginPath();
+  ctx.roundRect(68, 210, 944, 750, 32);
+  ctx.fill();
+  ctx.stroke();
+
+  // Calcolo testo dinamico
+  const lijSize = item.lij.length > 90 ? 42 : (item.lij.length > 45 ? 50 : 58);
+  const itSize = item.it.length > 110 ? 34 : 40;
+  ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  const lijLines = wrapLines(ctx, `«${item.lij}»`, 840);
+  ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  const itLines = wrapLines(ctx, item.it, 840);
+
+  const hTot = lijLines.length * (lijSize * 1.28) + 60 + itLines.length * (itSize * 1.32);
+  let y = 210 + Math.max(95, (750 - hTot) / 2) + lijSize * 0.7;
+
+  ctx.fillStyle = '#BA0A30';
+  ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  for(const ln of lijLines){
+    ctx.fillText(ln, 540, y);
+    y += lijSize * 1.28;
+  }
+
+  // Divisore
+  ctx.fillStyle = '#E2E8F0';
+  ctx.fillRect(420, y + 6, 240, 4);
+  y += 58;
+
+  ctx.fillStyle = '#1E293B';
+  ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  for(const ln of itLines){
+    ctx.fillText(ln, 540, y);
+    y += itSize * 1.32;
+  }
+
+  // Footer
+  ctx.fillStyle = '#64748B';
+  ctx.font = '600 24px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.fillText('tIG+ · Traduttore Italiano ↔ Genovese', 540, 1025);
+
+  cartDataUrl = cv.toDataURL('image/png');
+  cartText = `«${item.lij}» — ${item.it} (tIG+)`;
+  document.getElementById('img-cart').src = cartDataUrl;
+  document.getElementById('dl-cart').href = cartDataUrl;
+  document.getElementById('modal-cart').classList.add('open');
+}
+
+function chiudiCartolina(){
+  document.getElementById('modal-cart').classList.remove('open');
+}
+
+async function condividiCartolina(){
+  try{
+    if(navigator.share){
+      const blob = await (await fetch(cartDataUrl)).blob();
+      const file = new File([blob], 'cartolina_tigpiu.png', {type: 'image/png'});
+      if(navigator.canShare && navigator.canShare({files: [file]})){
+        await navigator.share({files: [file], title: 'tIG+ Zenéize', text: cartText});
+        return;
+      }
+      await navigator.share({title: 'tIG+ Zenéize', text: cartText});
+      return;
+    }
+  }catch(e){}
+  alert("Tieni premuto sopra l'immagine per salvarla o condividerla, oppure usa Scarica PNG!");
+}
+
+async function controllaGrafia(){
+  const txt = document.getElementById('txt-grafia').value.trim();
+  if(!txt){ alert("Inserisci prima un testo in genovese."); return; }
+  const btn = document.getElementById('btn-ctrl');
+  const resBox = document.getElementById('res-grafia');
+  btn.disabled = true; btn.textContent = "Controllo in corso...";
+  resBox.innerHTML = '<div class="muted">Analisi in Grafîa Ofiçiâ...</div>';
+  try{
+    const r = await fetch('/api/scopri/controlla_grafia', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({testo: txt})
+    });
+    const d = await r.json();
+    if(!r.ok) throw new Error(d.detail || "Errore controllo");
+    let html = `<div class="card day">
+      <span class="badge">Testo in Grafîa Ofiçiâ</span>
+      <div class="lij" id="txt-ok-out" style="color:#1E293B;font-size:15.5px">${esc(d.testo_corretto).replace(/\n/g,'<br>')}</div>
+      <div class="meta">${esc(d.giudizio)}</div>
+      <div class="row-act"><button class="btn mini" onclick="copiaTestoSemplice(document.getElementById('txt-ok-out').innerText, this)">📋 Copia testo corretto</button></div>
+    </div>`;
+    if(d.correzioni && d.correzioni.length){
+      html += `<div class="card"><b style="font-size:14px;color:var(--navy)">Dettaglio correzioni (${d.correzioni.length})</b>`
+        + d.correzioni.map(c=>`<div class="corr-item"><span style="text-decoration:line-through;color:#888">${esc(c.errata)}</span> → <b style="color:var(--red)">${esc(c.corretta)}</b><div style="color:#555;font-size:12px;margin-top:2px">${esc(c.motivo)}</div></div>`).join('')
+        + `</div>`;
+    }
+    resBox.innerHTML = html;
+  }catch(e){
+    resBox.innerHTML = `<div class="card" style="color:var(--red)">${esc(e.message || 'Errore durante il controllo.')}</div>`;
+  }finally{
+    btn.disabled = false; btn.textContent = "🔍 Controlla Grafîa";
   }
 }
 
@@ -2373,9 +2662,9 @@ async function suona(idx, path){
   }
 }
 
-let qData = [], qScore = 0, qDone = 0;
+let qData = [], qScore = 0;
 async function caricaQuiz(){
-  quizLoaded = true; qScore = 0; qDone = 0;
+  quizLoaded = true; qScore = 0;
   document.getElementById('quiz-box').innerHTML = '<div class="muted">Caricamento nuove domande...</div>';
   try{
     const r = await fetch('/api/scopri/quiz');
