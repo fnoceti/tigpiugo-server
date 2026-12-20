@@ -423,9 +423,11 @@
       "• *Maschile davanti a consonante* (n velare /ŋ/): si scrive **in** (per iotacismo, senza aferesi) **all'inizio di frase**, **dopo punteggiatura** o **quando la parola prima finisce per n velare** (**in matìn in figeu o corîva** */iŋ maˈtiŋ iŋ fiˈd͡ʒø u kuˈriːva/*); in tutti gli altri casi si scrive **'n** (**ò vìsto 'n zìn** */ɔ ˈvistu ŋ ˈziŋ/*).",
       "• *Dopo la preposizione «con»:* crasi obbligatoria in **co-in / co-îna**: **co-în amîgo** */ˈkwiːn aˈmiːɡu/* *(n dentale → i lunga)*, **co-in zoênòtto** */ˈkwiŋ zweːˈnɔttu/* *(n velare → i breve)*, **co-îna coæ** */ˈkwiːna ˈkwɛː/*, **co-în'eugiâ** */ˈkwiːn øˈd͡ʒaː/*."
     ],
-    "colore_sfondo": "#FDF3F4",
-    "colore_bordo": "#BA0A30",
-    "colore_titolo": "#BA0A30"
+    "colore_sfondo": "#FFE8EA",
+    "colore_bordo": "#E07A84",
+    "colore_titolo": "#9E1F2E",
+    "colore_sottotitolo": "#5C2A30",
+    "colore_freccia": "#9E1F2E"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -448,9 +450,11 @@
       "• *Forme indipendenti:* **fræ / seu**, **bàrba / làlla**.",
       "• *Invariabili (spesso animali):* **balénn-a**, **vórpe**."
     ],
-    "colore_sfondo": "#FFF9F2",
-    "colore_bordo": "#C25E00",
-    "colore_titolo": "#C25E00"
+    "colore_sfondo": "#E6FFEC",
+    "colore_bordo": "#6CC484",
+    "colore_titolo": "#1E6B38",
+    "colore_sottotitolo": "#2E523A",
+    "colore_freccia": "#1E6B38"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -481,9 +485,11 @@
       "• **ûn péi / e péie** *(una pera / le pere)*",
       "• **cà / cæ** e **câza / câze** *(casa / case)*"
     ],
-    "colore_sfondo": "#FFF9F2",
-    "colore_bordo": "#C25E00",
-    "colore_titolo": "#C25E00"
+    "colore_sfondo": "#E6FFEC",
+    "colore_bordo": "#6CC484",
+    "colore_titolo": "#1E6B38",
+    "colore_sottotitolo": "#2E523A",
+    "colore_freccia": "#1E6B38"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -513,9 +519,11 @@
       "• **De da-o barcón** *(dalla finestra)*, **de pe-a stràdda** *(per la strada)*, **de tra e féugge** *(tra le foglie)*",
       "• **a pe fónzi** *(per funghi)*, **da pe mi** *(da solo)*, **tra de niâtri** *(tra noi)*, **Ghe n'é de bezéugno** *(Ce n'è bisogno)*"
     ],
-    "colore_sfondo": "#F3F8F4",
-    "colore_bordo": "#3A6B4C",
-    "colore_titolo": "#3A6B4C"
+    "colore_sfondo": "#FFF1E0",
+    "colore_bordo": "#E0A463",
+    "colore_titolo": "#9C5208",
+    "colore_sottotitolo": "#5E3E1E",
+    "colore_freccia": "#9C5208"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -541,9 +549,11 @@
       "• **sò / seu** *(suo, sua, suoi, sue e loro)* – i **seu** amîxi",
       "• **nòstro / vòstro** *(nostro / vostro)* – a **nòstra** çitæ"
     ],
-    "colore_sfondo": "#F4F8FD",
-    "colore_bordo": "#155799",
-    "colore_titolo": "#155799"
+    "colore_sfondo": "#E5F3FF",
+    "colore_bordo": "#6CB0E6",
+    "colore_titolo": "#12548A",
+    "colore_sottotitolo": "#2A4863",
+    "colore_freccia": "#12548A"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -567,9 +577,11 @@
       "• essi hanno – **lô àn**",
       "• participio – **avûo / avûa**"
     ],
-    "colore_sfondo": "#F8F4FC",
-    "colore_bordo": "#6A3D9A",
-    "colore_titolo": "#6A3D9A"
+    "colore_sfondo": "#FFFFE0",
+    "colore_bordo": "#D4BA3B",
+    "colore_titolo": "#785E00",
+    "colore_sottotitolo": "#574B1A",
+    "colore_freccia": "#785E00"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -595,9 +607,11 @@
       "• imperfetto – **sentîva**",
       "• participio – **sentîo / sentîa**"
     ],
-    "colore_sfondo": "#F8F4FC",
-    "colore_bordo": "#6A3D9A",
-    "colore_titolo": "#6A3D9A"
+    "colore_sfondo": "#FFFFE0",
+    "colore_bordo": "#D4BA3B",
+    "colore_titolo": "#785E00",
+    "colore_sottotitolo": "#574B1A",
+    "colore_freccia": "#785E00"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -620,9 +634,11 @@
       "• **dî:** mi ghe dìsci, ti ti ghe dìsci, lê o ghe dìsse, noî ghe dìscimo, voî ghe dìsci, lô ghe dìn / dìsan",
       "• *Altre forme:* **voéi** (o no vòsse, no vòsan), **poéi** (o no pòsse, no pòsan), **métte** (o se mìsse, se mìsan), **védde** (mi vì / vìddi, o vìdde), **vegnî** (ghe vìgne in cheu); **decìdde / ascónde / rispónde** (o decîze/decidé, l'ascôze/ascondé, rispôze/rispondé; pl. decidén, ascondén, rispondén)."
     ],
-    "colore_sfondo": "#F8F4FC",
-    "colore_bordo": "#6A3D9A",
-    "colore_titolo": "#6A3D9A"
+    "colore_sfondo": "#FFFFE0",
+    "colore_bordo": "#D4BA3B",
+    "colore_titolo": "#785E00",
+    "colore_sottotitolo": "#574B1A",
+    "colore_freccia": "#785E00"
   },
   {
     "sezione": "SINTASSI",

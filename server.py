@@ -2186,10 +2186,69 @@ def api_scopri_cartolina_png(tok: str):
     )
 
 
+_FRASI_SCOPRI_CACHE = None
+
+
+def _get_frasi_scopri_pool():
+    global _FRASI_SCOPRI_CACHE
+    if _FRASI_SCOPRI_CACHE is not None:
+        return _FRASI_SCOPRI_CACHE
+    pool = []
+    visti = set()
+
+    def _aggiungi(lij, it, titolo):
+        lij_s = (lij or "").strip()
+        it_s = (it or "").strip()
+        if not lij_s or not it_s:
+            return
+        k = normalizza_zen(lij_s)
+        if not k or k in visti:
+            return
+        visti.add(k)
+        pool.append({"lij": lij_s, "it": it_s, "titolo": (titolo or "").strip()})
+
+    for m in (METAFORE if "METAFORE" in globals() and METAFORE else []):
+        _aggiungi(m.get("lij"), m.get("it"), m.get("titolo") or "Modi e frasi")
+
+    for fr in (FRASI_LETTURA if "FRASI_LETTURA" in globals() and FRASI_LETTURA else []):
+        lij_s = (fr.get("lij") or "").strip()
+        it_s = (fr.get("it") or "").strip()
+        if 14 <= len(lij_s) <= 135 and 14 <= len(it_s) <= 155 and not lij_s.startswith("("):
+            _aggiungi(lij_s, it_s, fr.get("fonte") or "Letture")
+
+    extra_agg = 0
+    for e in (MIEI_ESEMPI if "MIEI_ESEMPI" in globals() and MIEI_ESEMPI else []):
+        lij_s = (e.get("lij") or "").strip()
+        it_s = (e.get("it") or "").strip()
+        if 16 <= len(lij_s) <= 130 and 16 <= len(it_s) <= 150:
+            if "===" in lij_s or "PAGINA" in lij_s or lij_s.startswith("(") or lij_s.isupper():
+                continue
+            prima = len(visti)
+            _aggiungi(lij_s, it_s, e.get("titolo") or "Frasi ed esempi")
+            if len(visti) > prima:
+                extra_agg += 1
+                if extra_agg >= 8000:
+                    break
+
+    _FRASI_SCOPRI_CACHE = pool
+    return pool
+
+
+@app.get("/favicon.ico")
+def favicon_empty():
+    return Response(status_code=204)
+
+
+@app.get("/api/pronuncia")
+def api_pronuncia(request: Request, q: str = ""):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    return {"attiva": False, "url": "", "messaggio": "Pronuncia guidata non ancora attiva."}
+
+
 @app.get("/api/scopri/metafore")
 def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
-    lista = METAFORE if "METAFORE" in globals() and METAFORE else []
+    lista = _get_frasi_scopri_pool()
     offset = max(0, offset)
     limit = max(1, min(50, limit))
     giorno = None
