@@ -17,7 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -2724,6 +2724,205 @@ caricaModi(false);
 </script>
 </body>
 </html>"""
+
+
+
+
+_WEB_PROVA_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "web_prova"))
+_MIME_WEB_PROVA = {
+    ".html": "text/html; charset=utf-8",
+    ".js": "application/javascript; charset=utf-8",
+    ".mjs": "application/javascript; charset=utf-8",
+    ".css": "text/css; charset=utf-8",
+    ".json": "application/json; charset=utf-8",
+    ".wasm": "application/wasm",
+    ".png": "image/png",
+    ".jpg": "image/jpeg",
+    ".jpeg": "image/jpeg",
+    ".webp": "image/webp",
+    ".svg": "image/svg+xml",
+    ".ico": "image/x-icon",
+    ".ttf": "font/ttf",
+    ".otf": "font/otf",
+    ".woff": "font/woff",
+    ".woff2": "font/woff2",
+}
+
+
+class RichiestaSbloccaProva(BaseModel):
+    password: str
+
+
+def _prova_secret() -> str:
+    return (os.environ.get("PROVA_PASS") or "").strip()
+
+
+def _prova_firma(exp_ts: int, pwd: str) -> str:
+    key = ("tig_prova_2026:" + pwd).encode("utf-8")
+    return hmac.new(key, str(exp_ts).encode("utf-8"), hashlib.sha256).hexdigest()
+
+
+def _prova_autorizzato(request: Request) -> bool:
+    pwd = _prova_secret()
+    if not pwd:
+        return False
+    tok = (request.cookies.get("tig_prova") or "").strip()
+    if "." not in tok:
+        return False
+    exp_s, sig = tok.split(".", 1)
+    try:
+        exp_ts = int(exp_s)
+    except ValueError:
+        return False
+    if exp_ts < int(time.time()):
+        return False
+    return hmac.compare_digest(sig, _prova_firma(exp_ts, pwd))
+
+
+_PAGINA_BIANCA_HTML = """<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<title>&nbsp;</title>
+<style>
+  html,body{margin:0;padding:0;width:100%;height:100%;background:#ffffff;overflow:hidden;touch-action:manipulation;-webkit-tap-highlight-color:transparent;user-select:none;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+  #gate{position:fixed;inset:0;background:#ffffff}
+  #box{display:none;position:fixed;inset:0;background:rgba(255,255,255,0.96);align-items:center;justify-content:center;padding:20px}
+  #box.open{display:flex}
+  .card{width:100%;max-width:300px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px;box-shadow:0 8px 28px rgba(0,0,0,0.08)}
+  input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #cbd5e1;border-radius:9px;font-size:16px;outline:none}
+  button{width:100%;margin-top:10px;padding:11px;border:none;border-radius:9px;background:#BA0A30;color:#fff;font-size:15px;font-weight:700;cursor:pointer}
+  #err{margin-top:8px;font-size:13px;color:#BA0A30;min-height:18px;text-align:center}
+</style>
+</head>
+<body>
+<div id="gate"></div>
+<div id="box">
+  <form class="card" id="frm">
+    <input type="password" id="pwd" placeholder="Password" autocomplete="off" autocapitalize="off">
+    <button type="submit" id="btn">Entra</button>
+    <div id="err"></div>
+  </form>
+</div>
+<script>
+(function(){
+  var taps = 0, lastT = 0, unlocked = false;
+  var gate = document.getElementById("gate");
+  var box = document.getElementById("box");
+  var pwd = document.getElementById("pwd");
+  var err = document.getElementById("err");
+  var btn = document.getElementById("btn");
+
+  function apriBox(){
+    if(unlocked) return;
+    unlocked = true;
+    box.classList.add("open");
+    setTimeout(function(){ pwd.focus(); }, 60);
+  }
+
+  function registraTocco(){
+    if(unlocked) return;
+    var now = Date.now();
+    if(now - lastT > 1800) taps = 0;
+    lastT = now;
+    taps++;
+    if(taps >= 3){ taps = 0; apriBox(); }
+  }
+
+  gate.addEventListener("pointerup", function(e){
+    if(e.button !== undefined && e.button !== 0) return;
+    registraTocco();
+  });
+  document.addEventListener("keydown", function(e){
+    if(unlocked) return;
+    if(["Shift","Control","Alt","Meta"].indexOf(e.key) >= 0) return;
+    registraTocco();
+  });
+
+  document.getElementById("frm").addEventListener("submit", async function(e){
+    e.preventDefault();
+    err.textContent = "";
+    btn.disabled = true;
+    try{
+      var r = await fetch("/api/prova/sblocca", {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({password: pwd.value})
+      });
+      var d = await r.json();
+      if(r.ok && d.ok){
+        window.location.replace("/prova/");
+      }else{
+        err.textContent = d.errore || "Accesso negato";
+      }
+    }catch(_){
+      err.textContent = "Errore di rete, riprova";
+    }finally{
+      btn.disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>"""
+
+
+@app.post("/api/prova/sblocca")
+def api_prova_sblocca(request: Request, req: RichiestaSbloccaProva):
+    _controlla_rate_limit(request, "prova_sblocca", 10, 60)
+    pwd_conf = _prova_secret()
+    if not pwd_conf:
+        return JSONResponse({"ok": False, "errore": "Accesso non ancora configurato sul server."}, status_code=503)
+    if not hmac.compare_digest((req.password or "").strip(), pwd_conf):
+        return JSONResponse({"ok": False, "errore": "Password errata."}, status_code=403)
+    exp_ts = int(time.time()) + 7 * 86400
+    tok = f"{exp_ts}.{_prova_firma(exp_ts, pwd_conf)}"
+    is_https = (request.headers.get("x-forwarded-proto", "").lower() == "https" or request.url.scheme == "https")
+    resp = JSONResponse({"ok": True})
+    resp.set_cookie(
+        key="tig_prova",
+        value=tok,
+        max_age=7 * 86400,
+        httponly=True,
+        samesite="lax",
+        secure=is_https,
+        path="/",
+    )
+    return resp
+
+
+@app.get("/prova")
+def prova_root_redirect(request: Request):
+    if not _prova_autorizzato(request):
+        return HTMLResponse(_PAGINA_BIANCA_HTML, headers={"X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store"})
+    return RedirectResponse("/prova/", status_code=302)
+
+
+@app.get("/prova/")
+@app.get("/prova/{file_path:path}")
+def servi_web_prova(request: Request, file_path: str = ""):
+    rel = (file_path or "").lstrip("/")
+    if not _prova_autorizzato(request):
+        if rel in ("", "index.html"):
+            return HTMLResponse(_PAGINA_BIANCA_HTML, headers={"X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store"})
+        raise HTTPException(status_code=404, detail="Not found")
+    if not os.path.isdir(_WEB_PROVA_DIR):
+        raise HTTPException(status_code=404, detail="Anteprima non disponibile")
+    target = rel or "index.html"
+    full = os.path.realpath(os.path.join(_WEB_PROVA_DIR, target))
+    if not (full == _WEB_PROVA_DIR or full.startswith(_WEB_PROVA_DIR + os.sep)):
+        raise HTTPException(status_code=404, detail="Not found")
+    if os.path.isdir(full):
+        full = os.path.join(full, "index.html")
+    if not os.path.isfile(full):
+        if "." in os.path.basename(target):
+            raise HTTPException(status_code=404, detail="Not found")
+        full = os.path.join(_WEB_PROVA_DIR, "index.html")
+    ext = os.path.splitext(full)[1].lower()
+    mime = _MIME_WEB_PROVA.get(ext)
+    return FileResponse(full, media_type=mime, headers={"X-Robots-Tag": "noindex, nofollow"})
 
 
 if __name__ == "__main__":

@@ -1,0 +1,66 @@
+{
+  "voci": [
+    {
+      "nome": "Académia Ligùstica do Brénno",
+      "nome_breve": "Académia do Brénno",
+      "descrizione": "",
+      "logo": "assets/logo_academia.png",
+      "sito": "https://www.zeneize.net/index.html"
+    },
+    {
+      "nome": "A Compagna",
+      "descrizione": "",
+      "logo": "assets/logo_compagna.png",
+      "sito": "https://www.acompagna.org/",
+      "fb": "https://www.facebook.com/ACompagna"
+    },
+    {
+      "nome": "Consulta Ligure",
+      "descrizione": "",
+      "logo": "assets/logo_consulta.png",
+      "sito": "https://www.consultaligure.org/",
+      "fb": "https://www.facebook.com/ConsultaLigure"
+    },
+    {
+      "nome": "Wikipedia Ligure",
+      "descrizione": "",
+      "logo": "assets/logo_wiki.png",
+      "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2"
+    },
+    {
+      "nome": "O Feipìn Zêna",
+      "descrizione": "",
+      "logo": "assets/logo_feipin.png",
+      "fb": "https://www.facebook.com/ofeipinzena"
+    },
+    {
+      "nome": "Sostieni tIG+",
+      "descrizione": "",
+      "logo": "assets/logo_dona.png",
+      "dona": "https://ko-fi.com/tigpiu"
+    },
+    {
+      "nome": "Contattaci",
+      "descrizione": "",
+      "logo": "assets/logo_posta.png",
+      "email": "auto"
+    },
+    {
+      "nome": "Ringraziamenti",
+      "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
+      "segreto": true
+    }
+  ],
+  "sezioni": [
+    {
+      "espandibile": true,
+      "aperto": false,
+      "titolo": "Informativa sulla Privacy",
+      "sottotitolo": "Italiano • Zenéize • Français • Español • English",
+      "webview": "https://fnoceti.github.io/tigpiu-privacy/",
+      "webview_altezza": 480,
+      "link": "https://fnoceti.github.io/tigpiu-privacy/",
+      "link_testo": "Apri nel browser"
+    }
+  ]
+}

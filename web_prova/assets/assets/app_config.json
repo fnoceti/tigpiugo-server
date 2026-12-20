@@ -1,0 +1,160 @@
+{
+  "tema": {
+    "colore_primario": "#BA0A30",
+    "colore_testo": "#454545",
+    "colore_sfondo": "#F7F5F4",
+    "colore_accento_chiaro": "#FCE8EC",
+    "colore_card": "#FFFFFF",
+    "colore_bordo_card": "#E6E0DE",
+    "spessore_bordo_card": 1.0,
+    "elevazione_card": 0.5,
+    "raggio_card": 12,
+    "colore_avviso_sfondo": "#FFF8E1",
+    "colore_avviso_bordo": "#FFE082",
+    "colore_voto_basso": "#BA0A30",
+    "colore_voto_medio": "#FF8F00",
+    "colore_voto_alto": "#2E7D32"
+  },
+  "header": {
+    "logo_altezza": 50,
+    "padding_top": 10,
+    "padding_bottom": 8,
+    "colore_sfondo": "#FFFFFF",
+    "mostra_divisore": true
+  },
+  "generale": {
+    "email_contatto": "tigpiu@outlook.com",
+    "email_oggetto_default": "[tIG+] Messaggio",
+    "email_corpo_default": "Ciao,\n",
+    "logo_url": "",
+    "sottotitolo_app": "VERSIONE BETA",
+    "avviso_app": "",
+    "tocchi_segreti": 3
+  },
+  "tab_etichette": {
+    "traduci": "Traduci",
+    "dizionario": "Dizionario",
+    "regole": "Regole",
+    "salvate": "Salvate",
+    "info": "Info",
+    "mostra_etichette": true
+  },
+  "traduttore": {
+    "nome_it": "Italiano",
+    "nome_zen": "Zenéize",
+    "label_it": "Scrivi in italiano",
+    "label_zen": "Scrîvi in zenéize (grafîa ofiçiâ)",
+    "hint_it": "Es: Oggi sono andato a Genova...",
+    "hint_zen": "Es: Ancheu són andæto a Zêna...",
+    "max_lines_input": 4,
+    "font_size_input": 16,
+    "font_size_risultato": 20,
+    "font_size_senso": 15,
+    "stile_default": "entrambe",
+    "etichetta_entrambe": "Entrambe",
+    "etichetta_idiomatica": "Per senso",
+    "etichetta_letterale": "Letterale",
+    "testo_bottone_traduci": "Traduci in {lingua}",
+    "titolo_voto": "Valuta la traduzione",
+    "soglia_voto_email": 6,
+    "testo_bottone_email": "Suggerisci una correzione",
+    "nota_attenzione": "",
+    "avviso_sotto_lingue": false
+  },
+  "tastiera_zen": {
+    "etichetta_apri": "Tastiera lettere zenéixi",
+    "etichetta_chiudi": "Chiudi tastiera zenéize",
+    "mostra_sempre": false,
+    "altezza_tasto": 38,
+    "font_size_tasto": 16,
+    "righe": [
+      [
+        "æ",
+        "ç",
+        "é",
+        "è",
+        "ê",
+        "ô"
+      ],
+      [
+        "ö",
+        "û",
+        "ü",
+        "à",
+        "ì",
+        "î"
+      ]
+    ]
+  },
+  "dizionario": {
+    "etichetta_it": "Cerca in Italiano",
+    "etichetta_lij": "Cerca in Zenéize",
+    "verso_default": "it",
+    "hint_it": "Parola italiana nel dizionario...",
+    "hint_lij": "Paròlla zenéize...",
+    "debounce_ms": 280,
+    "placeholder_vuoto": "Scrivi una parola per cercare subito nei dizionari.",
+    "etichetta_coniugazione": "coniugazione",
+    "font_size_lemma": 15,
+    "font_size_traduzione": 16
+  },
+  "regole_ui": {
+    "titolo": "[C:rosso][B][S:22]GRAFIA[/S][/B][/C]",
+    "sottotitolo": "e altre regole",
+    "spaziatura_esterna": 16,
+    "spaziatura_tra_card": 12,
+    "aperto_default": false,
+    "intro_paragrafi": [],
+    "footer_paragrafi": [],
+    "link_guida_url": "https://www.zeneize.net/grafia/index.htm",
+    "link_guida_testo": "Apri guida completa su zeneize.net"
+  },
+  "salvate_ui": {
+    "etichetta_cronologia": "Cronologia",
+    "etichetta_preferiti": "Preferiti ⭐",
+    "vuoto_cronologia": "Nessuna traduzione nella cronologia.",
+    "vuoto_preferiti": "Nessun preferito salvato.\nPremi la stellina ⭐ su una traduzione.",
+    "max_cronologia": 50
+  },
+  "info_ui": {
+    "spaziatura_esterna": 10,
+    "spaziatura_tra_card": 5,
+    "padding_card_x": 10,
+    "padding_card_y": 6,
+    "dimensione_icona": 26,
+    "icona_cornice": false,
+    "font_size_nome": 14,
+    "font_size_descrizione": 12.5,
+    "colori_social": true,
+    "slot_fissi": true,
+    "slot_larghezza": 25,
+    "slot_icona_size": 18,
+    "slot_ordine": [
+      "twitter",
+      "x",
+      "tiktok",
+      "ig",
+      "fb",
+      "sito"
+    ],
+    "slot_alias": {
+      "email": "sito",
+      "dona": "sito"
+    },
+    "intestazione_paragrafi": [
+      "[C:rosso][B][S:15]tIG+ — Traduttore IA Italiano ↔ Zenéize[/S][/B][/C]",
+      "realizzato grazie a:"
+    ],
+    "sezioni_prima": [],
+    "sezioni_extra": [],
+    "footer_paragrafi": []
+  },
+  "tabs_extra": [
+    {
+      "attivo": true,
+      "titolo": "Scopri",
+      "icona": "help",
+      "webview": "https://tigpiugo-server.onrender.com/scopri"
+    }
+  ]
+}
