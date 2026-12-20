@@ -104401,13 +104401,43 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "L'ospedale di San Rocco a Porto di Ripetta, detto anche delle Celate, era stato costruito dall'Arciconfraternita degli osti e dei barcaioli che aveva in dotazione anche l'adiacente chiesa di San Rocco all'Augusteo. Ricostruito sullo stesso luogo alla fine del Settecento, funzionò come ospedale fino al 1892. L'edificio fu abbattuto negli anni trenta per far posto all'attuale piazza Augusto Imperatore.",
-    "lij": "L’Uspiâ de Sàn Ròcco a Porto de Ripetta, dîto ascì de Ascôze, o l’êa stæto tiòu sciù da l’Arçiconfratèrnita di òsti e di barcaieu ch’a l’àiva in dotaçión ascì a vixìnn-a Gêxa de Sàn Ròcco a l’Aogustêo. Rifæto in sciô mæximo pòsto a-a fìn do Setecénto, o l’à fonçionòu cómme Uspiâ scìnn-a l’ànno 1892. O cazaménto o l’é stæto tiòu zu inti ànni trénta pe fâ pòsto a quélla ch’ancheu a l’é a Ciàssa Aogùsto Inperatô."
+    "it": "L'ospedale di San Rocco a Porto di Ripetta, detto anche delle Celate, era stato costruito dall'Arciconfraternita degli osti e dei barcaioli che aveva in dotazione anche l'adiacente chiesa di San Rocco all'Augusteo.",
+    "lij": "L’Uspiâ de Sàn Ròcco a Porto de Ripetta, dîto ascì de Ascôze, o l’êa stæto tiòu sciù da l’Arçiconfratèrnita di òsti e di barcaieu ch’a l’àiva in dotaçión ascì a vixìnn-a Gêxa de Sàn Ròcco a l’Aogustêo."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Con la bolla Cogitantes humanae conditionis il 1 giugno 1499 Alessandro VI riconobbe all'Arciconfraternita di san Rocco degli osti e dei barcaioli, a Ripetta, la facoltà di costruire una chiesa, un oratorio e un ospedale, su un terreno vicino al mausoleo di Augusto, dedicandoli al santo protettore san Rocco. Il fabbricato dell'ospedale fu edificato accanto alla chiesa. L'edificio sorgeva in una zona popolare, densamente abitata. Alle mura del Mausoleo di Augusto era abbarbicato un gruppo di casette sovrapposte, dove vivevano famiglie il cui sostentamento derivava dalle attività del porto fluviale. L'ospedale maschile, funzionante già nel 1524, venne ampliato utilizzando un terreno sub montis augustalis e completato nel 1528.",
-    "lij": "Co-a bólla Cogitantes humanæ conditionis a-o 1° de zùgno do 1499 o Lisciàndro VI o l’à riconosciûo a l’Arçiconfratèrnita de Sàn Ròcco di òsti e di barcaieu, a Ripetta, a facoltæ de tiâ sciù ’na gêxa, in òtöio e ’n uspiâ, in sciô terén da-arénte a-a Tónba monumentâle de l’Aogùsto, dedicæ a-o sànto protetô Sàn Ròcco. O cazaménto de l’uspiâ o l’é stæto tiòu sciù da-arénte a-a gêxa. O cazaménto o l’êa inte ’na zöna popolâre, pìnn-a de génte. A-e miâge da Tónba monumentâle de l’Aogùsto gh’êa atacòu ’n grùppo de cazétte unn-a in sce l’âtra, dónde vivéivan famìgge che scanpâvan co-ê ativitæ do pòrto in sciô sciùmme. L’uspiâ pe-i òmmi, ch’o fonçionâva za into 1524, o l’é stæto alargòu con l’utilìzzo de ’n terén sub montis augustalis e finîo into 1528."
+    "it": "Ricostruito sullo stesso luogo alla fine del Settecento, funzionò come ospedale fino al 1892.",
+    "lij": "Rifæto in sciô mæximo pòsto a-a fìn do Setecénto, o l’à fonçionòu cómme Uspiâ scìnn-a l’ànno 1892."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "L'edificio fu abbattuto negli anni trenta per far posto all'attuale piazza Augusto Imperatore.",
+    "lij": "O cazaménto o l’é stæto tiòu zu inti ànni trénta pe fâ pòsto a quélla ch’ancheu a l’é a Ciàssa Aogùsto Inperatô."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Con la bolla Cogitantes humanae conditionis il 1 giugno 1499 Alessandro VI riconobbe all'Arciconfraternita di san Rocco degli osti e dei barcaioli, a Ripetta, la facoltà di costruire una chiesa, un oratorio e un ospedale, su un terreno vicino al mausoleo di Augusto, dedicandoli al santo protettore san Rocco.",
+    "lij": "Co-a bólla Cogitantes humanæ conditionis a-o 1° de zùgno do 1499 o Lisciàndro VI o l’à riconosciûo a l’Arçiconfratèrnita de Sàn Ròcco di òsti e di barcaieu, a Ripetta, a facoltæ de tiâ sciù ’na gêxa, in òtöio e ’n uspiâ, in sciô terén da-arénte a-a Tónba monumentâle de l’Aogùsto, dedicæ a-o sànto protetô Sàn Ròcco."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Il fabbricato dell'ospedale fu edificato accanto alla chiesa.",
+    "lij": "O cazaménto de l’uspiâ o l’é stæto tiòu sciù da-arénte a-a gêxa."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "L'edificio sorgeva in una zona popolare, densamente abitata.",
+    "lij": "O cazaménto o l’êa inte ’na zöna popolâre, pìnn-a de génte."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Alle mura del Mausoleo di Augusto era abbarbicato un gruppo di casette sovrapposte, dove vivevano famiglie il cui sostentamento derivava dalle attività del porto fluviale.",
+    "lij": "A-e miâge da Tónba monumentâle de l’Aogùsto gh’êa atacòu ’n grùppo de cazétte unn-a in sce l’âtra, dónde vivéivan famìgge che scanpâvan co-ê ativitæ do pòrto in sciô sciùmme."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "L'ospedale maschile, funzionante già nel 1524, venne ampliato utilizzando un terreno sub montis augustalis e completato nel 1528.",
+    "lij": "L’uspiâ pe-i òmmi, ch’o fonçionâva za into 1524, o l’é stæto alargòu con l’utilìzzo de ’n terén sub montis augustalis e finîo into 1528."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
@@ -104431,8 +104461,18 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Il cardinale Anton Maria Salviati protettore dell'Arciconfraternita, destinò per testamento al San Rocco la sua tenuta di Acquasona presso Galeria, nella zona a nord di Roma, i cui proventi dovevano essere utilizzati per eliminare la sezione maschile e destinare l'intero nosocomio alle donne, in particolare alle partorienti, sia palesi, sia celate. L'ospedale fu quindi ricostruito tra il 1605 e il 1612, con una spesa di 5.659 scudi, abbattendo due casette che erano addossate alla Mole Augustea. Carlo Maderno fu progettista e direttore dei lavori.[1]",
-    "lij": "O cardinâle Tögno Màia Salviâti protetô de l’Arçiconfratèrnita, o l’à destinòu pe testaménto a-o Sàn Ròcco a sò tegnûa d’Ægoasónn-a (d’Acquasona) vixìn a Galéria inta zöna a nòrd de Rómma, e quæ réndie dovéivan êse dêuviæ p’eliminâ a seçión mascolìnn-a e destinâ tùtto l’uspiâ a-e dònne, in particolâre a-e pagioæ, ségge conosciûe ch’ascôze. Coscì l’uspiâ o l’é stæto rifæto tra o 1605 e o 1612, co-îna spéiza de 5.659 scûi, co-o tiâ zu dôe cazétte ch’êan arenbæ a-a Tónba monumentâle Aogustêa. O Càrlo Madèrno o l’é stæto o progetìsta e o diretô di travàggi.(1)"
+    "it": "Il cardinale Anton Maria Salviati protettore dell'Arciconfraternita, destinò per testamento al San Rocco la sua tenuta di Acquasona presso Galeria, nella zona a nord di Roma, i cui proventi dovevano essere utilizzati per eliminare la sezione maschile e destinare l'intero nosocomio alle donne, in particolare alle partorienti, sia palesi, sia celate.",
+    "lij": "O cardinâle Tögno Màia Salviâti protetô de l’Arçiconfratèrnita, o l’à destinòu pe testaménto a-o Sàn Ròcco a sò tegnûa d’Ægoasónn-a (d’Acquasona) vixìn a Galéria inta zöna a nòrd de Rómma, e quæ réndie dovéivan êse dêuviæ p’eliminâ a seçión mascolìnn-a e destinâ tùtto l’uspiâ a-e dònne, in particolâre a-e pagioæ, ségge conosciûe ch’ascôze."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "L'ospedale fu quindi ricostruito tra il 1605 e il 1612, con una spesa di 5.659 scudi, abbattendo due casette che erano addossate alla Mole Augustea.",
+    "lij": "Coscì l’uspiâ o l’é stæto rifæto tra o 1605 e o 1612, co-îna spéiza de 5.659 scûi, co-o tiâ zu dôe cazétte ch’êan arenbæ a-a Tónba monumentâle Aogustêa."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Carlo Maderno fu progettista e direttore dei lavori.[1]",
+    "lij": "O Càrlo Madèrno o l’é stæto o progetìsta e o diretô di travàggi.(1)"
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
@@ -104446,13 +104486,48 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Si decise di vendere la proprietà di Acquasona e con il ricavato ricostruire ex novo l'ospedale di San Rocco, nello stesso posto e con identica forma esteriore. Il progetto fu affidato all'architetto Nicola Forti. I lavori iniziarono nel 1772 e si conclusero nel 1776. Saltò fuori anche un obelisco, rotto in tre pezzi, gemello di quello ritrovato molto tempo prima e innalzato all'Esquilino. Pio VI ne pretese la consegna e lo innalzò sulla piazza del Quirinale.",
-    "lij": "L’é stæto decîzo de vénde a proprietæ d’Ægoasónn-a e co-o ricavòu rifâ ex novo l’uspiâ de Sàn Ròcco, into mæximo pòsto e de fêua co-a mæxima fórma. O progètto l’àn dæto a l’architétto Nicòlla Fòrti. I travàggi són comensæ into 1772 e són finîi into 1776. L’é vegnûo fêua ’n öbelìsco, rótto in tréi tòcchi, binéllo de quéllo trovòu bén bén de ténpo prìmma e mìsso sciù a l’Esquilìn. O Pîo VI o n’à pretéizo a conségna e o l’à mìsso sciù in sciâ Ciàssa do Quirinâle."
+    "it": "Si decise di vendere la proprietà di Acquasona e con il ricavato ricostruire ex novo l'ospedale di San Rocco, nello stesso posto e con identica forma esteriore.",
+    "lij": "L’é stæto decîzo de vénde a proprietæ d’Ægoasónn-a e co-o ricavòu rifâ ex novo l’uspiâ de Sàn Ròcco, into mæximo pòsto e de fêua co-a mæxima fórma."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Il nuovo ospedale San Rocco aveva al primo piano una corsia di 34 metri per 9, con dieci finestroni. Al secondo piano, una sala della stessa ampiezza, ma con soffitto più basso, era riservata al passeggio delle partorienti. Le stanze delle celate erano a parte. L'ospedale aveva in questo periodo 20 posti letto e ogni anno assisteva 300 partorienti",
-    "lij": "O nêuvo uspiâ Sàn Ròcco o gh’àiva a-o prìmmo ciàn ’n’andània de 34 mêtri pe 9, con dêxe barconêe. A-o segóndo ciàn, ’na sâla grànde pægia, ma co-a sofîta ciù bàssa, a l’êa riservâ a-o paséggio de pagioæ. E stànsie de ascôze êan a pàrte. L’uspiâ o gh’àiva inte sto perîodo chi 20 pòsti létto e ògni ànno o l’ascistéiva 300 pagioæ."
+    "it": "Il progetto fu affidato all'architetto Nicola Forti.",
+    "lij": "O progètto l’àn dæto a l’architétto Nicòlla Fòrti."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "I lavori iniziarono nel 1772 e si conclusero nel 1776.",
+    "lij": "I travàggi són comensæ into 1772 e són finîi into 1776."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Saltò fuori anche un obelisco, rotto in tre pezzi, gemello di quello ritrovato molto tempo prima e innalzato all'Esquilino.",
+    "lij": "L’é vegnûo fêua ’n öbelìsco, rótto in tréi tòcchi, binéllo de quéllo trovòu bén bén de ténpo prìmma e mìsso sciù a l’Esquilìn."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Pio VI ne pretese la consegna e lo innalzò sulla piazza del Quirinale.",
+    "lij": "O Pîo VI o n’à pretéizo a conségna e o l’à mìsso sciù in sciâ Ciàssa do Quirinâle."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Il nuovo ospedale San Rocco aveva al primo piano una corsia di 34 metri per 9, con dieci finestroni.",
+    "lij": "O nêuvo uspiâ Sàn Ròcco o gh’àiva a-o prìmmo ciàn ’n’andània de 34 mêtri pe 9, con dêxe barconêe."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Al secondo piano, una sala della stessa ampiezza, ma con soffitto più basso, era riservata al passeggio delle partorienti.",
+    "lij": "A-o segóndo ciàn, ’na sâla grànde pægia, ma co-a sofîta ciù bàssa, a l’êa riservâ a-o paséggio de pagioæ."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Le stanze delle celate erano a parte.",
+    "lij": "E stànsie de ascôze êan a pàrte."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "L'ospedale aveva in questo periodo 20 posti letto e ogni anno assisteva 300 partorienti",
+    "lij": "L’uspiâ o gh’àiva inte sto perîodo chi 20 pòsti létto e ògni ànno o l’ascistéiva 300 pagioæ."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
@@ -104461,8 +104536,13 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Nel 1786 il cardinale Carlo Rezzonico, Camerlengo e Arcicancelliere degli Studi, emise l'editto concernente le modalità di studio dell'Ostetricia all'Università di Roma. Destinò una stanza sopra la sacrestia della chiesa di San Rocco ai corsi teorici di Ostetricia, tenuti dal titolare della neonata cattedra di Ostetricia dell'Università La Sapienza.",
-    "lij": "Into 1786 o cardinâle Càrlo Rezònico, Camerléngo e Arçicançelê di Stùddi, o l’à emìsso ’n’ordinànsa ch’a rigoardâva i mòddi de stùdio de l’Òstetrìçia a l’Universcitæ de Rómma. O l’à destinòu ’na stànsia sórva a sagrestîa da gêxa de Sàn Ròcco a-i córsci teòrichi d’Òstetrìçia, tegnûi da-o titolâre de l’apénn-a nasciûa càtedra d’Òstetrìçia de l’Universcitæ La Sapienza."
+    "it": "Nel 1786 il cardinale Carlo Rezzonico, Camerlengo e Arcicancelliere degli Studi, emise l'editto concernente le modalità di studio dell'Ostetricia all'Università di Roma.",
+    "lij": "Into 1786 o cardinâle Càrlo Rezònico, Camerléngo e Arçicançelê di Stùddi, o l’à emìsso ’n’ordinànsa ch’a rigoardâva i mòddi de stùdio de l’Òstetrìçia a l’Universcitæ de Rómma."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Destinò una stanza sopra la sacrestia della chiesa di San Rocco ai corsi teorici di Ostetricia, tenuti dal titolare della neonata cattedra di Ostetricia dell'Università La Sapienza.",
+    "lij": "O l’à destinòu ’na stànsia sórva a sagrestîa da gêxa de Sàn Ròcco a-i córsci teòrichi d’Òstetrìçia, tegnûi da-o titolâre de l’apénn-a nasciûa càtedra d’Òstetrìçia de l’Universcitæ La Sapienza."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
@@ -104471,18 +104551,38 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Nel 1855 titolare della cattedra di Ostetricia e primario dell'ospedale San Rocco era Antonio Panunzi. Egli chiese ufficialmente di prolungare il calendario delle lezioni accademiche e di allungare i giorni di degenza delle puerpere «per tutto il tempo che l'ostetrico ritenesse necessario».",
-    "lij": "Into 1865 titolâre da càtedra in Òstetrìçia e primâio de l’uspiâ Sàn Ròcco l’êa o Tögno Panónsi. Lê o l’à domandòu ofiçialménte d’alonghî o lunâio de leçioìn académiche e d’alonghî i giórni de ricòvero de dònne frésche de pàrto «pe tùtto o ténpo che l’òstétrico o ritêgne necesâio»."
+    "it": "Nel 1855 titolare della cattedra di Ostetricia e primario dell'ospedale San Rocco era Antonio Panunzi.",
+    "lij": "Into 1865 titolâre da càtedra in Òstetrìçia e primâio de l’uspiâ Sàn Ròcco l’êa o Tögno Panónsi."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Per potenziare l'assistenza notturna Antonio Panunzi chiedeva un convitto per le studentesse levatrici, la cui istruzione doveva essere prolungata a 18 mesi. I corsi di Ostetricia, per Panunzi dovevano essere riservati a medici laureati con almeno un anno di esperienza ospedaliera.",
-    "lij": "Pe rinforsâ l’ascisténsa de néutte o Tögno Panónsi o domandâva ’n colêgio pe-e fìgge che studiâvan pe deventâ bónn-e dònne, a quæ instruçión a dovéiva êse de 18 méixi ciù lónga. I córsci d’Òstetrìçia, pò-u Panónsi dovéivan êse riservæ a mêghi laoreæ con a-o mànco ’n ànno d’esperiénsa d’uspiâ."
+    "it": "Egli chiese ufficialmente di prolungare il calendario delle lezioni accademiche e di allungare i giorni di degenza delle puerpere «per tutto il tempo che l'ostetrico ritenesse necessario».",
+    "lij": "Lê o l’à domandòu ofiçialménte d’alonghî o lunâio de leçioìn académiche e d’alonghî i giórni de ricòvero de dònne frésche de pàrto «pe tùtto o ténpo che l’òstétrico o ritêgne necesâio»."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Le richieste ufficiali di Antonio Panunzi non furono prese in considerazione, anche perché il cardinal Morichini fu allontanato da Roma. Panunzi rinnovò le sue proposte nel 1858 e nel 1865 fu inaugurato finalmente il reparto di Ostetricia all'ospedale di San Giovanni. Nel 1876 il San Giovanni divenne l'unica sede romana di corsi universitari di Ostetricia.[5]",
-    "lij": "E domànde ofiçiâli do Tögno Panónsi no són stæte mànco conscideræ, ànche perché o cardinâle Morochîni o l’é stæto alontanòu da Rómma. O Panónsi o l’à tórna fæto e sò propòste into 1858 e into 1865 l’é stæto inaoguròu in sciâ fìn o repàrto d’Òstetrìçia a l’uspiâ de Sàn Gioâne. Into 1876 o Sàn Gioâne o l’é deventòu l’ùnica sêde româna di córsci universcitâi d’Òstetrìçia.(5)"
+    "it": "Per potenziare l'assistenza notturna Antonio Panunzi chiedeva un convitto per le studentesse levatrici, la cui istruzione doveva essere prolungata a 18 mesi.",
+    "lij": "Pe rinforsâ l’ascisténsa de néutte o Tögno Panónsi o domandâva ’n colêgio pe-e fìgge che studiâvan pe deventâ bónn-e dònne, a quæ instruçión a dovéiva êse de 18 méixi ciù lónga."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "I corsi di Ostetricia, per Panunzi dovevano essere riservati a medici laureati con almeno un anno di esperienza ospedaliera.",
+    "lij": "I córsci d’Òstetrìçia, pò-u Panónsi dovéivan êse riservæ a mêghi laoreæ con a-o mànco ’n ànno d’esperiénsa d’uspiâ."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Le richieste ufficiali di Antonio Panunzi non furono prese in considerazione, anche perché il cardinal Morichini fu allontanato da Roma.",
+    "lij": "E domànde ofiçiâli do Tögno Panónsi no són stæte mànco conscideræ, ànche perché o cardinâle Morochîni o l’é stæto alontanòu da Rómma."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Panunzi rinnovò le sue proposte nel 1858 e nel 1865 fu inaugurato finalmente il reparto di Ostetricia all'ospedale di San Giovanni.",
+    "lij": "O Panónsi o l’à tórna fæto e sò propòste into 1858 e into 1865 l’é stæto inaoguròu in sciâ fìn o repàrto d’Òstetrìçia a l’uspiâ de Sàn Gioâne."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Nel 1876 il San Giovanni divenne l'unica sede romana di corsi universitari di Ostetricia.[5]",
+    "lij": "Into 1876 o Sàn Gioâne o l’é deventòu l’ùnica sêde româna di córsci universcitâi d’Òstetrìçia.(5)"
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
@@ -104491,13 +104591,28 @@
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Nel 1870 i posti letto per le palesi erano sedici e esistevano finalmente camerette separate per il parto. Al secondo piano c'erano altri 16 posti letto per le celate e il sottotetto serviva da stenditoio. Il medico Diomede Pantaleoni, commissario degli Ospedali Riuniti, ordinò di restaurare il sottotetto, aggiungendovi bagni e acqua corrente, per trasformarlo in sala parto.",
-    "lij": "Into 1870 i pòsti létto pe-e dònne incìnte êan sézze e existéiva in sciâ fìn de stansiête separæ pò-u pàrto. A-o segóndo ciàn gh’êa âtri dêxe pòsti létto pe-e ascôze e o sototéito o servîva pe desténde. O mêgo Diomêde Pantalioìn, comisâio di Uspiæ Rionîi, o l’à ordinòu de restaorâ o sototéito, con l’azónzighe i bàgni e l’ægoa corénte, pe fâlo deventâ ’na sâla pàrto."
+    "it": "Nel 1870 i posti letto per le palesi erano sedici e esistevano finalmente camerette separate per il parto.",
+    "lij": "Into 1870 i pòsti létto pe-e dònne incìnte êan sézze e existéiva in sciâ fìn de stansiête separæ pò-u pàrto."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
-    "it": "Nel 1892 fu soppresso l'ospedale di San Rocco, o delle Celate e i locali al piano terreno furono trasformati nella Sala Sgambati e utilizzati per i concerti dell'Accademia di Santa Cecilia. Tutte le partorienti furono trasferite all'ospedale di San Giovanni, dove un'ala a parte, dentro un torrino, con 8 posti letto, fu destinata alle celate e rimase operante fino alla fine degli anni quaranta del Novecento.",
-    "lij": "Into 1892 l’uspiâ de Sàn Ròcco, ò de Ascôze o l’é stæto soprèsso e i locâli a-o ciàn terén són stæti cangiæ inta Sâla Sganbâti e dêuviæ pe-i concèrti de l’Académia de Sànta Çeçilia. Tùtte e pagioæ són stæte portæ a l’uspiâ de Sàn Gioâne, dónde ’n’estremitæ a pàrte, drénto a ’na torétta, con 8 pòsti létto, a l’é stæta destinâ a-e ascôze e a l’é stæta operànte scinn’a-a fìn di ànni quarànta do Neuveçénto."
+    "it": "Al secondo piano c'erano altri 16 posti letto per le celate e il sottotetto serviva da stenditoio.",
+    "lij": "A-o segóndo ciàn gh’êa âtri dêxe pòsti létto pe-e ascôze e o sototéito o servîva pe desténde."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Il medico Diomede Pantaleoni, commissario degli Ospedali Riuniti, ordinò di restaurare il sottotetto, aggiungendovi bagni e acqua corrente, per trasformarlo in sala parto.",
+    "lij": "O mêgo Diomêde Pantalioìn, comisâio di Uspiæ Rionîi, o l’à ordinòu de restaorâ o sototéito, con l’azónzighe i bàgni e l’ægoa corénte, pe fâlo deventâ ’na sâla pàrto."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Nel 1892 fu soppresso l'ospedale di San Rocco, o delle Celate e i locali al piano terreno furono trasformati nella Sala Sgambati e utilizzati per i concerti dell'Accademia di Santa Cecilia.",
+    "lij": "Into 1892 l’uspiâ de Sàn Ròcco, ò de Ascôze o l’é stæto soprèsso e i locâli a-o ciàn terén són stæti cangiæ inta Sâla Sganbâti e dêuviæ pe-i concèrti de l’Académia de Sànta Çeçilia."
+  },
+  {
+    "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
+    "it": "Tutte le partorienti furono trasferite all'ospedale di San Giovanni, dove un'ala a parte, dentro un torrino, con 8 posti letto, fu destinata alle celate e rimase operante fino alla fine degli anni quaranta del Novecento.",
+    "lij": "Tùtte e pagioæ són stæte portæ a l’uspiâ de Sàn Gioâne, dónde ’n’estremitæ a pàrte, drénto a ’na torétta, con 8 pòsti létto, a l’é stæta destinâ a-e ascôze e a l’é stæta operànte scinn’a-a fìn di ànni quarànta do Neuveçénto."
   },
   {
     "titolo": "Ospiâ de Sàn Ròcco (Faustina)",
