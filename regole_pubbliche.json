@@ -15,12 +15,10 @@
       "• Di ogni parola si deve sapere con esattezza come mettere tutti gli accenti; poi ciascuno sceglie quanti segnarne in base al contesto.",
       "*[B]4.[/B] Semplicità informatica*",
       "• Tutte le parole, con tutti gli accenti, devono potersi scrivere al computer senza difficoltà."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "sezione_aperta": true,
     "titolo": "2. La trascrizione fonetica (IPA)",
     "sottotitolo": "Cos'è, come si legge e perché la usiamo",
     "punti": [
@@ -32,7 +30,13 @@
     ]
   },
   {
-    "sezione": "[C:rosso]VOCALI[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
+    "titolo": "[CENTRO][C:rosso][B][S:12]──  VOCALI  ──[/S][/B][/C][/CENTRO]",
+    "sottotitolo": "",
+    "punti": []
+  },
+  {
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "3. Le Vocali",
     "sottotitolo": "",
     "punti": [
@@ -81,11 +85,10 @@
       "• *3 eccezioni* in cui «u» si legge **/w/** («u» semivocale italiana): gruppo **qu** (**quande** */ˈkwaŋde/*), dittongo tonico **òu** (**zugòu** */zyˈɡɔw/*), dittongo atono **ou** (**sélou** */ˈselɔw/*)",
       "[R]Fine parola in -o[/R]",
       "• Nessuna parola genovese finisce in «-u» (sempre **-o**): **òmmo** *(mai òmmu)*."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]VOCALI[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "4. Accenti: regole, obblighi e contesti",
     "sottotitolo": "I 4 accenti, durata vocalica, obbligatori e modello Lusito",
     "punti": [
@@ -121,11 +124,10 @@
       "[R]Parole composte[/R]",
       "• Per l'accento secondario si può scegliere tra la regola base (**lapasùppe, Bocadâze**) oppure segnare l'accento secondario e raddoppiare (**làppasùppe, Bóccadâze**; l'Académia usa **làppasùppe, Bocadâze, Picaprîa**).",
       "• I composti con **pòrta / pòrto** mantengono il suono /ɔ/: **pòrtaféuggio** */pɔrtaˈføːd͡ʒu/* *(errato /purta.../)*, **Pòrtofìn** */pɔrtuˈfiŋ/* *(errato /purtu.../)*."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]VOCALI[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "5. Dittongazione rapida e iotacismo della U",
     "sottotitolo": "Evoluzioni spontanee della parlata genovese",
     "punti": [
@@ -147,11 +149,16 @@
       "• aseguâ */aseˈɡɥaː/* → **aseghiâ** */aseˈɡjaː/*",
       "• *Eccezioni a Genova:* **fugàssa** e **ruménta** non cambiano mai.",
       "• *Articoli vs Pronomi:* gli articoli **un / unn-a** sono sempre pretonici e diventano spesso **in / ina** (**ghe mòll'in câso**, **màngilo co-in cugiâ** */ˈkwiŋ kyˈd͡ʒaː/*). I pronomi **un / unn-a** invece non hanno un nome dopo e **non cambiano mai**: **dàmene un**, **pìgine unn-a**."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]CONSONANTI[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
+    "titolo": "[CENTRO][C:rosso][B][S:12]──  CONSONANTI  ──[/S][/B][/C][/CENTRO]",
+    "sottotitolo": "",
+    "punti": []
+  },
+  {
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "6. Consonanti e gruppi speciali",
     "sottotitolo": "",
     "punti": [
@@ -192,11 +199,10 @@
       "• Vale **/ʒ/** («j» francese di «bonjour»): **xàtta** */ˈʒatta/*, **vìxita** */ˈviʒita/*, **raxón** */raˈʒuŋ/*. Non è mai doppia e non vuole la «i», salvo al futuro indicativo: **lê o taxiâ** */ˈleː u taˈʒjaː/*.",
       "[R]Z[/R]",
       "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*"
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]CONSONANTI[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "7. Consonanti doppie",
     "sottotitolo": "Regola generale, digrammi, deroga e parole composte",
     "punti": [
@@ -214,11 +220,16 @@
       "• *Alterati (cambiano consonante spostando l'accento):* **lìbbro → librétto**, **òmmo → òmétto → òmetìn**, ma **prezépio → prezéppi**, **vìçio → vìççi**.",
       "[R]Déroga (enfasi del parlato)[/R]",
       "• Solo se si vuole sottolineare l'enfasi espressiva nelle parole piane con 2 vocali finali, finali in consonante o non piane, è consentito raddoppiare dopo tonica breve: **léppego, càmmoa, sùccido, véddan, çénn-an**."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]ALTRO[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
+    "titolo": "[CENTRO][C:rosso][B][S:12]──  ALTRO  ──[/S][/B][/C][/CENTRO]",
+    "sottotitolo": "",
+    "punti": []
+  },
+  {
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "8. PRONTUARIO RAPIDO",
     "sottotitolo": "Indice alfabetico completo lettera ↔ suono IPA",
     "punti": [
@@ -249,11 +260,10 @@
       "• **v** – /v/",
       "• **x** – /ʒ/ («j» fr. di **xanbón**)",
       "• **z** – /z/ sonora (come **smangiaxón** prima di consonante e **câza** prima di vocale)"
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]ALTRO[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "9. Numeri",
     "sottotitolo": "Come si scrivono numeri, età e ore con elisioni",
     "punti": [
@@ -269,11 +279,10 @@
       "[R]Anni (età) e Ore[/R]",
       "• Davanti ad **ànni**, la vocale finale del numero si elide *tranne* se finisce in **un, doî (dôe), tréi (træ), sêi**: **òtantequàttr'ànni** */ɔtaŋteˈkwatr ˈanni/*, **çentomìll'ànni** */seŋtuˈmil ˈanni/*, ma **vintisêi ànni** */viŋtiˈseːjj ˈanni/*.",
       "• Lo stesso vale davanti a **ôe** (ore): **ùnz'ôe** */yŋz ˈuːe/*, ma **træ ôe** */ˈtrɛː ˈuːe/*."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
-    "sezione": "[C:rosso]ALTRO[/C]",
+    "sezione": "GRAFÎA OFIÇIÂ",
     "titolo": "10. Casi particolari",
     "sottotitolo": "Parole dalla grafia fissata da tradizione ed etimologia",
     "punti": [
@@ -289,8 +298,7 @@
       "• **màii** */ˈmaji/* – plurale di **màio** */ˈmajju/* *(marito)*.",
       "• **méuii** */ˈmøji/* – plurale di **méuio** */ˈmøjju/* *(moggio, mucchio)*.",
       "• **péu-n** */ˈpøŋ/* – crasi di «pe un» in frasi come **doî péu-n** *(due per uno)*."
-    ],
-    "sezione_aperta": true
+    ]
   },
   {
     "sezione": "FONOLOGIA",
