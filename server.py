@@ -2139,8 +2139,55 @@ _CARTELLE_AUDIO_PUB = (
 )
 
 
+_CART_TMP = {}
+
+
+class RichiestaCartolinaTmp(BaseModel):
+    png_base64: str
+
+
+@app.post("/api/scopri/cartolina_tmp")
+def api_scopri_cartolina_tmp(request: Request, req: RichiestaCartolinaTmp):
+    _controlla_rate_limit(request, "scopri_min", 40, 60)
+    b64 = (req.png_base64 or "").strip()
+    if "," in b64:
+        b64 = b64.split(",", 1)[1]
+    try:
+        raw = base64.b64decode(b64, validate=True)
+    except Exception:
+        raise HTTPException(status_code=400, detail="Immagine non valida")
+    if len(raw) > 2_500_000 or not raw.startswith(b"\x89PNG\r\n\x1a\n"):
+        raise HTTPException(status_code=400, detail="Formato PNG non valido")
+    ora = time.time()
+    scad = [k for k, v in _CART_TMP.items() if v["ts"] < ora - 300]
+    for k in scad:
+        del _CART_TMP[k]
+    if len(_CART_TMP) > 35:
+        piu_vecchi = sorted(_CART_TMP.keys(), key=lambda k: _CART_TMP[k]["ts"])[:10]
+        for k in piu_vecchi:
+            del _CART_TMP[k]
+    tok = secrets.token_urlsafe(12)
+    _CART_TMP[tok] = {"ts": ora, "data": raw}
+    return {"url": f"/api/scopri/cartolina_png/{tok}.png"}
+
+
+@app.get("/api/scopri/cartolina_png/{tok}.png")
+def api_scopri_cartolina_png(tok: str):
+    item = _CART_TMP.get(tok)
+    if not item or item["ts"] < time.time() - 300:
+        raise HTTPException(status_code=404, detail="Immagine scaduta, rigenerala.")
+    return Response(
+        content=item["data"],
+        media_type="image/png",
+        headers={
+            "Content-Disposition": 'attachment; filename="cartolina_tigpiu.png"',
+            "Cache-Control": "no-store",
+        },
+    )
+
+
 @app.get("/api/scopri/metafore")
-def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30):
+def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     lista = METAFORE if "METAFORE" in globals() and METAFORE else []
     offset = max(0, offset)
@@ -2163,7 +2210,11 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
     else:
         filtrati = lista
     tot = len(filtrati)
-    slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
+    if rnd == 1 and filtrati:
+        sc = random.choice(filtrati)
+        slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "titolo": sc.get("titolo", "")}]
+    else:
+        slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
     return {"totale": tot, "giorno": giorno, "items": slice_m}
 
 
@@ -2350,38 +2401,62 @@ def pagina_scopri():
   .lij{font-size:16px;font-weight:700;color:var(--red);margin-bottom:4px}
   .it{font-size:14px;color:var(--txt)}
   .meta{font-size:11px;color:var(--muted);margin-top:5px}
-  .row-act{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}
-  input[type=search],textarea{width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--bd);font-size:14.5px;margin-bottom:10px;background:#fff;font-family:inherit}
+  .row-act{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px;justify-content:center}
+  input[type=search],textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);font-size:14.5px;margin-bottom:9px;background:#fff;font-family:inherit}
   textarea{min-height:115px;resize:vertical}
-  .btn{background:var(--red);color:#fff;border:none;padding:8px 13px;border-radius:9px;font-weight:700;font-size:12.5px;cursor:pointer}
+  .btn{background:var(--red);color:#fff;border:none;padding:9px 13px;border-radius:10px;font-weight:700;font-size:12.5px;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
+  .btn.navy{background:var(--navy);color:#fff}
   .btn.sec{background:#EFECEB;color:#333}
-  .btn.mini{padding:6px 10px;font-size:12px;border-radius:8px}
+  .btn.mini{padding:7px 11px;font-size:12px;border-radius:9px}
+  .btn:disabled{opacity:0.55;cursor:default}
   .opt{display:block;width:100%;text-align:left;padding:10px 12px;margin-top:7px;border:1px solid var(--bd);border-radius:10px;background:#FAF8F7;font-size:14px;cursor:pointer}
   .opt.ok{background:#E8F5E9;border-color:#2E7D32;color:#1B5E20;font-weight:700}
   .opt.ko{background:#FFEBEE;border-color:#C62828;color:#B71C1C}
   audio{width:100%;margin-top:8px;height:38px}
   .muted{color:var(--muted);font-size:13px;text-align:center;padding:14px}
   .corr-item{border-left:3px solid var(--red);background:#FAF8F7;padding:8px 10px;border-radius:8px;margin-top:7px;font-size:13px}
-  .modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.62);z-index:50;align-items:center;justify-content:center;padding:14px}
+  .cart-wrap{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:10px;text-align:center;margin-bottom:10px}
+  .cart-img{width:100%;max-width:460px;border-radius:12px;border:1px solid var(--bd);display:block;margin:0 auto;cursor:pointer;-webkit-touch-callout:default}
+  .stili-bar{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;margin-top:6px;-webkit-overflow-scrolling:touch}
+  .stile-chip{flex:0 0 auto;border:1.5px solid var(--bd);background:#FAF8F7;color:#333;padding:5px 10px;border-radius:99px;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .stile-chip.active{border-color:var(--red);background:var(--acc);color:var(--red)}
+  .pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;background:#fff;border:1px solid var(--bd);border-radius:11px;padding:7px 10px;font-size:12.5px;font-weight:700;color:var(--navy)}
+  .modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.58);z-index:50;align-items:flex-end;justify-content:center;padding:12px}
   .modal-bg.open{display:flex}
-  .modal-box{background:#fff;border-radius:16px;padding:14px;max-width:420px;width:100%;max-height:92vh;overflow:auto;text-align:center}
-  .modal-box img{width:100%;border-radius:10px;border:1px solid var(--bd);display:block;margin:8px 0}
+  .sheet{background:#fff;border-radius:16px;padding:14px;max-width:420px;width:100%;box-shadow:0 12px 30px rgba(0,0,0,0.2)}
+  .sheet-title{font-weight:800;font-size:14.5px;color:var(--navy);margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+  .sheet-btn{width:100%;text-align:left;padding:11px 12px;border:1px solid var(--bd);background:#FAF8F7;border-radius:10px;font-size:13.5px;font-weight:700;margin-bottom:7px;cursor:pointer;display:flex;align-items:center;gap:9px;color:#222;text-decoration:none}
+  .sheet-btn:hover{background:#FCE8EC;border-color:#F3C4CE}
 </style>
 </head>
 <body>
   <div class="tabs">
-    <button class="tab active" onclick="apriTab('modi', this)">📜 Modi</button>
+    <button class="tab active" onclick="apriTab('frasi', this)">💬 Frasi</button>
     <button class="tab" onclick="apriTab('grafia', this)">✍️ Grafîa</button>
     <button class="tab" onclick="apriTab('audio', this)">🎧 Ascolta</button>
     <button class="tab" onclick="apriTab('quiz', this)">🎯 Quiz</button>
   </div>
 
-  <!-- MODI DI DIRE -->
-  <div id="p-modi" class="panel active">
-    <div id="giorno-box" class="card day" style="display:none"></div>
-    <input id="q-modi" type="search" placeholder="Cerca tra 4.720 modi di dire (es. gatto, belìn, mare...)" oninput="cercaModiConRitardo()">
-    <div id="lista-modi"><div class="muted">Caricamento modi di dire...</div></div>
-    <div style="text-align:center;margin-top:8px"><button id="btn-altri" class="btn sec" style="display:none" onclick="caricaModi(true)">Mostra altri</button></div>
+  <!-- FRASI (1 sola alla volta direttamente come immagine) -->
+  <div id="p-frasi" class="panel active">
+    <input id="q-frasi" type="search" placeholder="Cerca una frase (es. gatto, belìn, mare...)" oninput="cercaFrasiConRitardo()">
+    <div id="pager-frasi" class="pager" style="display:none">
+      <button class="btn sec mini" onclick="sfogliaFrase(-1)">◀ Prec</button>
+      <span id="pager-lbl">1 / 1</span>
+      <button class="btn sec mini" onclick="sfogliaFrase(1)">Succ ▶</button>
+    </div>
+    <div id="frase-wrap" class="cart-wrap">
+      <div class="muted" id="frase-loading">Preparazione frase...</div>
+      <img id="img-frase" class="cart-img" style="display:none" alt="Cartolina genovese" onclick="apriMenuAzioni()" oncontextmenu="event.preventDefault();apriMenuAzioni();return false;">
+      <div id="frase-meta" class="meta" style="margin-top:6px"></div>
+      <div class="stili-bar" id="stili-bar"></div>
+      <div class="row-act">
+        <button class="btn mini" onclick="fraseCasuale()">🎲 Altra frase</button>
+        <button class="btn navy mini" onclick="cambiaStileCasuale()">🎨 Cambia stile</button>
+        <button class="btn sec mini" onclick="scaricaCartolina()">💾 Scarica PNG</button>
+        <button class="btn sec mini" onclick="apriMenuAzioni()">📤 Condividi</button>
+      </div>
+    </div>
   </div>
 
   <!-- CONTROLLORE GRAFIA -->
@@ -2413,27 +2488,45 @@ def pagina_scopri():
     <div id="quiz-box"><div class="muted">Preparazione quiz...</div></div>
   </div>
 
-  <!-- MODALE CARTOLINA -->
-  <div id="modal-cart" class="modal-bg" onclick="if(event.target===this)chiudiCartolina()">
-    <div class="modal-box">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <b style="color:var(--navy);font-size:15px">Cartolina tIG+</b>
-        <button class="btn sec mini" onclick="chiudiCartolina()">✕</button>
+  <!-- SHEET CONDIVISIONE / DOWNLOAD -->
+  <div id="modal-azioni" class="modal-bg" onclick="if(event.target===this)chiudiMenuAzioni()">
+    <div class="sheet">
+      <div class="sheet-title">
+        <span>Cartolina tIG+</span>
+        <button class="btn sec mini" onclick="chiudiMenuAzioni()">✕</button>
       </div>
-      <img id="img-cart" alt="Cartolina genovese">
-      <div style="font-size:11.5px;color:#666;margin-bottom:8px">Suggerimento: sul telefono puoi anche tenere premuto sull'immagine per salvarla!</div>
-      <div class="row-act" style="justify-content:center">
-        <button class="btn" onclick="condividiCartolina()">📤 Condividi</button>
-        <a id="dl-cart" class="btn sec" style="text-decoration:none" download="cartolina_tigpiu.png">💾 Scarica PNG</a>
-      </div>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();condividiSistema()">📤 Condividi immagine (WhatsApp, Facebook, Mail, ecc.)</button>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();scaricaCartolina()">💾 Scarica immagine PNG</button>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();apriWhatsApp()">💬 Invia frase su WhatsApp</button>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();apriFacebook()">📘 Condividi su Facebook</button>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();apriEmail()">✉️ Invia per Email</button>
+      <button class="sheet-btn" onclick="chiudiMenuAzioni();copiaFraseCorrente()">📋 Copia testo della frase</button>
     </div>
   </div>
 
 <script>
-let offModi = 0, timerModi = null, audioLoaded = false, quizLoaded = false;
-let listaModiCache = [], giornoCache = null, cartDataUrl = "", cartText = "";
+let timerFrasi = null, audioLoaded = false, quizLoaded = false;
+let fraseCorrente = null, risultatiRicerca = [], idxRicerca = 0;
+let cartDataUrl = "", cartText = "", stileIdx = 0;
+
+const STILI = [
+  { id:'zena', nome:'Classico Zêna', bg1:'#F7F5F4', bg2:'#EFEAE8', top:'#0F2942', band:'#BA0A30', card:'#FFFFFF', border:'#E6E0DE', lij:'#BA0A30', it:'#1E293B', head:'#FFFFFF', sub:'#CBD5E1', foot:'#64748B', motif:'none' },
+  { id:'lanterna', nome:'Lanterna & Mä', bg1:'#0C2D48', bg2:'#145DA0', top:'#081E30', band:'#F4A261', card:'rgba(255,255,255,0.94)', border:'#B1D4E0', lij:'#0C2D48', it:'#1E293B', head:'#FFFFFF', sub:'#B1D4E0', foot:'#E2E8F0', motif:'mare' },
+  { id:'bandea', nome:'Bandêa de Zêna', bg1:'#FFFFFF', bg2:'#FBF8F7', top:'#BA0A30', band:'#0F2942', card:'rgba(255,255,255,0.93)', border:'#BA0A30', lij:'#BA0A30', it:'#222222', head:'#FFFFFF', sub:'#FCE8EC', foot:'#475569', motif:'croce' },
+  { id:'ardesia', nome:'Ardesia & Oro', bg1:'#1F262A', bg2:'#2D363B', top:'#14191C', band:'#D4AF37', card:'#262E33', border:'#D4AF37', lij:'#F5D76E', it:'#F1F5F9', head:'#F5D76E', sub:'#CBD5E1', foot:'#94A3B8', motif:'cornice' },
+  { id:'pergamena', nome:'Pergamena', bg1:'#F8F0DF', bg2:'#EBDCBE', top:'#6B2D26', band:'#B5894C', card:'#FCF8EE', border:'#C4A46B', lij:'#7A1C24', it:'#3B2F2F', head:'#FFF8EB', sub:'#F2DFC1', foot:'#6E5A4F', motif:'cornice' },
+  { id:'pesto', nome:'Pesto & Salvia', bg1:'#244C35', bg2:'#3A6B4C', top:'#1A3827', band:'#E9C46A', card:'#F8FBF8', border:'#A7C9B2', lij:'#244C35', it:'#1E293B', head:'#FFFFFF', sub:'#D8EFE0', foot:'#E2EFE7', motif:'foglie' },
+  { id:'tramonto', nome:'Boccadasse', bg1:'#FF9A76', bg2:'#BA0A30', top:'#5E1742', band:'#FFD166', card:'rgba(255,255,255,0.93)', border:'#FFD166', lij:'#8B0A30', it:'#1E293B', head:'#FFFFFF', sub:'#FFE5D9', foot:'#FFF1EC', motif:'mare' },
+  { id:'notturno', nome:'Notturno Oro', bg1:'#0D0F14', bg2:'#1A1E29', top:'#11141B', band:'#E5C158', card:'#151922', border:'#E5C158', lij:'#F3D27A', it:'#E2E8F0', head:'#F3D27A', sub:'#94A3B8', foot:'#94A3B8', motif:'cornice' }
+];
 
 function esc(s){return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+
+function capFirst(s){
+  s = (s || '').trim();
+  if(!s) return '';
+  return s.replace(/^([«"'(\s]*)([a-zàèéìòóùîâêôûæ])/, (_, p, c) => p + c.toUpperCase());
+}
 
 function apriTab(id, el){
   document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
@@ -2444,72 +2537,103 @@ function apriTab(id, el){
   if(id==='quiz' && !quizLoaded) caricaQuiz();
 }
 
-function cercaModiConRitardo(){
-  clearTimeout(timerModi);
-  timerModi = setTimeout(()=>caricaModi(false), 300);
+function renderStiliBar(){
+  const bar = document.getElementById('stili-bar');
+  bar.innerHTML = STILI.map((st, i)=>`<button class="stile-chip ${i===stileIdx?'active':''}" onclick="selezionaStile(${i})">${esc(st.nome)}</button>`).join('');
 }
 
-function cardModoHtml(x, idxRef){
-  return `<div class="card">
-    <div class="lij">${esc(x.lij)}</div>
-    <div class="it">${esc(x.it)}</div>
-    ${x.titolo?`<div class="meta">${esc(x.titolo)}</div>`:''}
-    <div class="row-act">
-      <button class="btn mini" onclick="apriCartolinaIdx(${idxRef})">🃏 Cartolina</button>
-      <button class="btn sec mini" onclick="copiaFraseIdx(${idxRef}, this)">📋 Copia</button>
-    </div>
-  </div>`;
+function selezionaStile(i){
+  stileIdx = i;
+  renderStiliBar();
+  disegnaCartolinaCorrente();
 }
 
-async function caricaModi(append){
-  if(!append){ offModi = 0; listaModiCache = []; }
-  const q = document.getElementById('q-modi').value.trim();
+function cambiaStileCasuale(){
+  if(STILI.length > 1){
+    let nxt = stileIdx;
+    while(nxt === stileIdx) nxt = Math.floor(Math.random() * STILI.length);
+    stileIdx = nxt;
+  }
+  renderStiliBar();
+  disegnaCartolinaCorrente();
+}
+
+function cercaFrasiConRitardo(){
+  clearTimeout(timerFrasi);
+  timerFrasi = setTimeout(()=>cercaFrasi(), 320);
+}
+
+async function caricaFraseIniziale(){
+  stileIdx = Math.floor(Math.random() * STILI.length);
+  renderStiliBar();
   try{
-    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=${offModi}&limit=25`);
+    const r = await fetch('/api/scopri/metafore?offset=0&limit=1');
     const d = await r.json();
-    if(d.giorno && !q && !append){
-      giornoCache = d.giorno;
-      const gb = document.getElementById('giorno-box');
-      gb.style.display = 'block';
-      gb.innerHTML = `<span class="badge">Modo di dire del giorno</span>
-        <div class="lij">${esc(d.giorno.lij)}</div>
-        <div class="it">${esc(d.giorno.it)}</div>
-        <div class="row-act">
-          <button class="btn mini" onclick="apriCartolinaIdx(-1)">🃏 Cartolina</button>
-          <button class="btn sec mini" onclick="copiaFraseIdx(-1, this)">📋 Copia</button>
-        </div>`;
-    } else if(q){
-      document.getElementById('giorno-box').style.display = 'none';
-    }
-    const baseIdx = listaModiCache.length;
-    listaModiCache.push(...d.items);
-    const html = d.items.map((x, i)=>cardModoHtml(x, baseIdx + i)).join('');
-    const box = document.getElementById('lista-modi');
-    if(append) box.insertAdjacentHTML('beforeend', html);
-    else box.innerHTML = html || '<div class="muted">Nessun modo di dire trovato.</div>';
-    offModi += d.items.length;
-    document.getElementById('btn-altri').style.display = (offModi < d.totale) ? 'inline-block' : 'none';
+    fraseCorrente = d.giorno || (d.items && d.items[0]) || null;
+    if(fraseCorrente) mostraFraseCorrente('Frase del giorno');
+    else document.getElementById('frase-loading').textContent = 'Nessuna frase disponibile.';
   }catch(e){
-    document.getElementById('lista-modi').innerHTML = '<div class="muted">Errore di connessione al server.</div>';
+    document.getElementById('frase-loading').textContent = 'Errore di connessione al server.';
   }
 }
 
-function getItemModo(idx){ return idx === -1 ? giornoCache : listaModiCache[idx]; }
-
-function copiaTestoSemplice(txt, btn){
-  if(navigator.clipboard && navigator.clipboard.writeText){
-    navigator.clipboard.writeText(txt).then(()=>{
-      const old = btn.textContent; btn.textContent = "✓ Copiato!"; setTimeout(()=>btn.textContent=old, 1400);
-    }).catch(()=>prompt("Copia il testo:", txt));
-  } else {
-    prompt("Copia il testo:", txt);
-  }
+async function fraseCasuale(){
+  const q = document.getElementById('q-frasi').value.trim();
+  try{
+    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&rnd=1&limit=1`);
+    const d = await r.json();
+    if(d.items && d.items.length){
+      fraseCorrente = d.items[0];
+      mostraFraseCorrente(q ? 'Frase casuale trovata' : 'Frase casuale');
+    }
+  }catch(e){}
 }
 
-function copiaFraseIdx(idx, btn){
-  const item = getItemModo(idx);
-  if(!item) return;
-  copiaTestoSemplice(`«${item.lij}» — ${item.it} (tIG+)`, btn);
+async function cercaFrasi(){
+  const q = document.getElementById('q-frasi').value.trim();
+  const pager = document.getElementById('pager-frasi');
+  if(!q){
+    pager.style.display = 'none';
+    risultatiRicerca = [];
+    caricaFraseIniziale();
+    return;
+  }
+  try{
+    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=0&limit=50`);
+    const d = await r.json();
+    risultatiRicerca = d.items || [];
+    idxRicerca = 0;
+    if(!risultatiRicerca.length){
+      pager.style.display = 'none';
+      document.getElementById('img-frase').style.display = 'none';
+      document.getElementById('frase-loading').style.display = 'block';
+      document.getElementById('frase-loading').textContent = 'Nessuna frase trovata.';
+      document.getElementById('frase-meta').textContent = '';
+      return;
+    }
+    pager.style.display = 'flex';
+    document.getElementById('pager-lbl').textContent = `1 / ${risultatiRicerca.length}`;
+    fraseCorrente = risultatiRicerca[0];
+    mostraFraseCorrente('Risultato ricerca');
+  }catch(e){}
+}
+
+function sfogliaFrase(delta){
+  if(!risultatiRicerca.length) return;
+  idxRicerca = (idxRicerca + delta + risultatiRicerca.length) % risultatiRicerca.length;
+  document.getElementById('pager-lbl').textContent = `${idxRicerca + 1} / ${risultatiRicerca.length}`;
+  fraseCorrente = risultatiRicerca[idxRicerca];
+  mostraFraseCorrente('Risultato ricerca');
+}
+
+function mostraFraseCorrente(prefisso){
+  if(!fraseCorrente) return;
+  document.getElementById('frase-loading').style.display = 'none';
+  const img = document.getElementById('img-frase');
+  img.style.display = 'block';
+  const tit = fraseCorrente.titolo ? ` · ${fraseCorrente.titolo}` : '';
+  document.getElementById('frase-meta').textContent = `${prefisso}${tit} · Tocca l'immagine per scaricare o condividere`;
+  disegnaCartolinaCorrente();
 }
 
 function wrapLines(ctx, text, maxW){
@@ -2525,87 +2649,176 @@ function wrapLines(ctx, text, maxW){
   return lines;
 }
 
-function apriCartolinaIdx(idx){
-  const item = getItemModo(idx);
-  if(!item) return;
+function disegnaCartolinaCorrente(){
+  if(!fraseCorrente) return;
+  const st = STILI[stileIdx] || STILI[0];
+  const lijClean = capFirst(fraseCorrente.lij);
+  const itClean = capFirst(fraseCorrente.it);
+
   const cv = document.createElement('canvas');
   cv.width = 1080; cv.height = 1080;
   const ctx = cv.getContext('2d');
 
-  // Sfondo caldo e cornice
-  ctx.fillStyle = '#F7F5F4';
+  // Sfondo gradiente
+  const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+  grad.addColorStop(0, st.bg1);
+  grad.addColorStop(1, st.bg2);
+  ctx.fillStyle = grad;
   ctx.fillRect(0, 0, 1080, 1080);
 
-  // Banda superiore
-  ctx.fillStyle = '#0F2942';
-  ctx.fillRect(0, 0, 1080, 150);
-  ctx.fillStyle = '#BA0A30';
-  ctx.fillRect(0, 150, 1080, 12);
+  // Motivi decorativi leggeri
+  ctx.save();
+  if(st.motif === 'croce'){
+    ctx.fillStyle = 'rgba(186, 10, 48, 0.13)';
+    ctx.fillRect(465, 0, 150, 1080);
+    ctx.fillRect(0, 465, 1080, 150);
+  } else if(st.motif === 'mare'){
+    ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+    ctx.lineWidth = 6;
+    for(let y=830; y<=1030; y+=46){
+      ctx.beginPath();
+      for(let x=0; x<=1080; x+=60){
+        const yy = y + Math.sin(x * 0.015 + y) * 14;
+        if(x===0) ctx.moveTo(x, yy); else ctx.lineTo(x, yy);
+      }
+      ctx.stroke();
+    }
+    // Piccola silhouette stilizzata Lanterna in basso a destra
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
+    ctx.fillRect(920, 770, 38, 170);
+    ctx.fillRect(910, 755, 58, 18);
+    ctx.fillRect(927, 715, 24, 42);
+    ctx.beginPath(); ctx.moveTo(923, 715); ctx.lineTo(955, 715); ctx.lineTo(939, 690); ctx.closePath(); ctx.fill();
+  } else if(st.motif === 'foglie'){
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+    for(let i=0;i<7;i++){
+      ctx.beginPath(); ctx.ellipse(120 + i*150, 995 - (i%2)*24, 46, 20, (i%2?0.4:-0.4), 0, Math.PI*2); ctx.fill();
+    }
+  } else if(st.motif === 'cornice'){
+    ctx.strokeStyle = st.border;
+    ctx.globalAlpha = 0.45;
+    ctx.lineWidth = 4;
+    ctx.strokeRect(28, 28, 1024, 1024);
+  }
+  ctx.restore();
 
-  ctx.fillStyle = '#FFFFFF';
+  // Banda superiore
+  ctx.fillStyle = st.top;
+  ctx.fillRect(0, 0, 1080, 146);
+  ctx.fillStyle = st.band;
+  ctx.fillRect(0, 146, 1080, 12);
+
+  ctx.fillStyle = st.head;
   ctx.font = '800 50px system-ui, -apple-system, Segoe UI, sans-serif';
   ctx.textAlign = 'center';
-  ctx.fillText('tIG+  ·  ZENÉIZE', 540, 82);
-  ctx.fillStyle = '#CBD5E1';
-  ctx.font = '600 24px system-ui, -apple-system, Segoe UI, sans-serif';
-  ctx.fillText('MODO DE DÎ IN GRAFÎA OFIÇIÂ', 540, 122);
+  ctx.fillText('tIG+  ·  ZENÉIZE', 540, 80);
+  ctx.fillStyle = st.sub;
+  ctx.font = '600 23px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.fillText('FRÂZE IN GRAFÎA OFIÇIÂ', 540, 118);
 
-  // Card interna bianca
-  ctx.fillStyle = '#FFFFFF';
-  ctx.strokeStyle = '#E6E0DE';
-  ctx.lineWidth = 4;
+  // Card interna
+  ctx.fillStyle = st.card;
+  ctx.strokeStyle = st.border;
+  ctx.lineWidth = 5;
   ctx.beginPath();
-  ctx.roundRect(68, 210, 944, 750, 32);
+  ctx.roundRect(66, 202, 948, 762, 32);
   ctx.fill();
   ctx.stroke();
 
-  // Calcolo testo dinamico
-  const lijSize = item.lij.length > 90 ? 42 : (item.lij.length > 45 ? 50 : 58);
-  const itSize = item.it.length > 110 ? 34 : 40;
+  // Testi con iniziale maiuscola garantita
+  const lijSize = lijClean.length > 95 ? 40 : (lijClean.length > 48 ? 48 : 56);
+  const itSize = itClean.length > 110 ? 33 : 39;
   ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
-  const lijLines = wrapLines(ctx, `«${item.lij}»`, 840);
+  const lijLines = wrapLines(ctx, `«${lijClean}»`, 830);
   ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
-  const itLines = wrapLines(ctx, item.it, 840);
+  const itLines = wrapLines(ctx, itClean, 830);
 
-  const hTot = lijLines.length * (lijSize * 1.28) + 60 + itLines.length * (itSize * 1.32);
-  let y = 210 + Math.max(95, (750 - hTot) / 2) + lijSize * 0.7;
+  const hTot = lijLines.length * (lijSize * 1.28) + 64 + itLines.length * (itSize * 1.32);
+  let y = 202 + Math.max(92, (762 - hTot) / 2) + lijSize * 0.7;
 
-  ctx.fillStyle = '#BA0A30';
+  ctx.fillStyle = st.lij;
   ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
   for(const ln of lijLines){
     ctx.fillText(ln, 540, y);
     y += lijSize * 1.28;
   }
 
-  // Divisore
-  ctx.fillStyle = '#E2E8F0';
+  ctx.fillStyle = st.band;
+  ctx.globalAlpha = 0.55;
   ctx.fillRect(420, y + 6, 240, 4);
+  ctx.globalAlpha = 1.0;
   y += 58;
 
-  ctx.fillStyle = '#1E293B';
+  ctx.fillStyle = st.it;
   ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
   for(const ln of itLines){
     ctx.fillText(ln, 540, y);
     y += itSize * 1.32;
   }
 
-  // Footer
-  ctx.fillStyle = '#64748B';
-  ctx.font = '600 24px system-ui, -apple-system, Segoe UI, sans-serif';
-  ctx.fillText('tIG+ · Traduttore Italiano ↔ Genovese', 540, 1025);
+  ctx.fillStyle = st.foot;
+  ctx.font = '700 24px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.fillText('tIG+ · Traduttore Italiano ↔ Genovese', 540, 1028);
 
   cartDataUrl = cv.toDataURL('image/png');
-  cartText = `«${item.lij}» — ${item.it} (tIG+)`;
-  document.getElementById('img-cart').src = cartDataUrl;
-  document.getElementById('dl-cart').href = cartDataUrl;
-  document.getElementById('modal-cart').classList.add('open');
+  cartText = `«${lijClean}» — ${itClean} (tIG+)`;
+  document.getElementById('img-frase').src = cartDataUrl;
 }
 
-function chiudiCartolina(){
-  document.getElementById('modal-cart').classList.remove('open');
+function apriMenuAzioni(){
+  if(!cartDataUrl) return;
+  document.getElementById('modal-azioni').classList.add('open');
+}
+function chiudiMenuAzioni(){
+  document.getElementById('modal-azioni').classList.remove('open');
 }
 
-async function condividiCartolina(){
+async function creaUrlPngServer(){
+  const r = await fetch('/api/scopri/cartolina_tmp', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({png_base64: cartDataUrl})
+  });
+  const d = await r.json();
+  if(!r.ok || !d.url) throw new Error('Errore salvataggio');
+  return window.location.origin + d.url;
+}
+
+async function scaricaCartolina(){
+  if(!cartDataUrl) return;
+  if(window.TigBridge && window.TigBridge.postMessage){
+    try{
+      const urlPng = await creaUrlPngServer();
+      window.TigBridge.postMessage(JSON.stringify({azione:'scarica', url:urlPng, testo:cartText}));
+      return;
+    }catch(e){}
+  }
+  try{
+    const blob = await (await fetch(cartDataUrl)).blob();
+    const urlObj = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = urlObj;
+    a.download = 'cartolina_tigpiu.png';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(()=>URL.revokeObjectURL(urlObj), 4000);
+  }catch(e){
+    try{
+      const urlPng = await creaUrlPngServer();
+      window.open(urlPng, '_blank');
+    }catch(_){
+      alert("Impossibile avviare il download su questo dispositivo.");
+    }
+  }
+}
+
+async function condividiSistema(){
+  if(!cartDataUrl) return;
+  if(window.TigBridge && window.TigBridge.postMessage){
+    window.TigBridge.postMessage(JSON.stringify({azione:'condividi_png', b64:cartDataUrl, testo:cartText}));
+    return;
+  }
   try{
     if(navigator.share){
       const blob = await (await fetch(cartDataUrl)).blob();
@@ -2618,7 +2831,40 @@ async function condividiCartolina(){
       return;
     }
   }catch(e){}
-  alert("Tieni premuto sopra l'immagine per salvarla o condividerla, oppure usa Scarica PNG!");
+  apriWhatsApp();
+}
+
+function apriUrlEsterno(u){
+  if(window.TigBridge && window.TigBridge.postMessage){
+    window.TigBridge.postMessage(JSON.stringify({azione:'apri_url', url:u}));
+    return;
+  }
+  window.open(u, '_blank');
+}
+
+function apriWhatsApp(){
+  apriUrlEsterno('https://wa.me/?text=' + encodeURIComponent(cartText));
+}
+function apriFacebook(){
+  apriUrlEsterno('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://tigpiugo-server.onrender.com/scopri') + '&quote=' + encodeURIComponent(cartText));
+}
+function apriEmail(){
+  apriUrlEsterno('mailto:?subject=' + encodeURIComponent('Frase in Zenéize da tIG+') + '&body=' + encodeURIComponent(cartText));
+}
+
+function copiaTestoSemplice(txt, btn){
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(txt).then(()=>{
+      if(btn){ const old = btn.textContent; btn.textContent = "✓ Copiato!"; setTimeout(()=>btn.textContent=old, 1400); }
+    }).catch(()=>prompt("Copia il testo:", txt));
+  } else {
+    prompt("Copia il testo:", txt);
+  }
+}
+
+function copiaFraseCorrente(){
+  if(!cartText) return;
+  copiaTestoSemplice(cartText, null);
 }
 
 async function controllaGrafia(){
@@ -2640,7 +2886,7 @@ async function controllaGrafia(){
       <span class="badge">Testo in Grafîa Ofiçiâ</span>
       <div class="lij" id="txt-ok-out" style="color:#1E293B;font-size:15.5px">${esc(d.testo_corretto).replace(/\n/g,'<br>')}</div>
       <div class="meta">${esc(d.giudizio)}</div>
-      <div class="row-act"><button class="btn mini" onclick="copiaTestoSemplice(document.getElementById('txt-ok-out').innerText, this)">📋 Copia testo corretto</button></div>
+      <div class="row-act" style="justify-content:flex-start"><button class="btn mini" onclick="copiaTestoSemplice(document.getElementById('txt-ok-out').innerText, this)">📋 Copia testo corretto</button></div>
     </div>`;
     if(d.correzioni && d.correzioni.length){
       html += `<div class="card"><b style="font-size:14px;color:var(--navy)">Dettaglio correzioni (${d.correzioni.length})</b>`
@@ -2720,13 +2966,10 @@ function rispondi(qi, oi, btn){
   document.getElementById('q-score').textContent = qScore;
 }
 
-caricaModi(false);
+caricaFraseIniziale();
 </script>
 </body>
 </html>"""
-
-
-
 
 _WEB_PROVA_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "web_prova"))
 _MIME_WEB_PROVA = {
