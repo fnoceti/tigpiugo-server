@@ -1204,6 +1204,78 @@ def get_regole_pubbliche():
     return {"regole": _leggi_json_locale("regole_pubbliche.json", default=[])}
 
 
+
+_IT_SICURE = {
+    "il", "lo", "gli", "un", "una", "uno", "che", "chi", "cui", "per", "con",
+    "tra", "fra", "non", "sono", "siamo", "siete", "è", "ho", "hai", "ha",
+    "abbiamo", "hanno", "questo", "questa", "questi", "queste", "quello", "quella",
+    "dove", "come", "quando", "perché", "cosa", "ciao", "buongiorno", "buonasera",
+    "grazie", "prego", "molto", "tutto", "tutti", "anche", "sempre", "mai", "più",
+    "così", "dopo", "prima", "oggi", "domani", "ieri", "casa", "lavoro", "tempo",
+    "fare", "dire", "andare", "stare", "essere", "avere", "voglio", "posso", "devo",
+    "della", "dello", "degli", "delle", "nella", "nelle", "sulla", "alla", "alle",
+}
+_STRANIERE_SICURE = {
+    # Inglese
+    "the", "and", "you", "your", "are", "is", "was", "were", "have", "has", "had",
+    "will", "would", "could", "should", "this", "that", "these", "those", "with",
+    "from", "for", "not", "but", "what", "where", "when", "why", "how", "who",
+    "which", "they", "their", "them", "our", "she", "his", "her", "hello", "please",
+    "thank", "thanks", "sorry", "good", "morning", "evening", "night", "today", "tomorrow",
+    # Francese
+    "je", "tu", "nous", "vous", "ils", "elles", "est", "sont", "suis", "avez",
+    "avons", "ont", "dans", "avec", "pour", "sur", "pas", "mais", "très", "tout",
+    "tous", "toute", "où", "quoi", "quand", "comment", "pourquoi", "bonjour",
+    "bonsoir", "merci", "oui", "aujourd'hui", "demain", "c'est", "qu'est", "s'il",
+    "les", "des", "aux", "une", "du", "mon", "ton", "notre", "votre",
+    # Spagnolo
+    "el", "los", "las", "pero", "muy", "por", "para", "porque", "dónde", "cuándo",
+    "cómo", "quién", "qué", "hola", "gracias", "buenos", "buenas", "días", "noches",
+    "estoy", "está", "están", "somos", "tengo", "tiene", "tienen", "quiero", "puedo",
+    "todos", "esta", "este", "esto", "mañana", "también", "aquí", "usted", "ustedes",
+    # Tedesco
+    "der", "die", "das", "und", "ich", "ist", "sind", "nicht", "mit", "für",
+    "auf", "ein", "eine", "einen", "einem", "wir", "ihr", "haben", "hat", "war",
+    "werden", "kann", "bitte", "danke", "hallo", "guten", "morgen", "abend", "wie",
+    "wo", "was", "wer", "warum", "wann", "sehr", "auch", "aber", "oder", "heute",
+    # Portoghese
+    "não", "você", "vocês", "obrigado", "obrigada", "olá", "muito", "estão", "tenho",
+}
+_SALUTI_STRANIERI = {
+    "hello", "goodbye", "thanks", "please", "sorry", "bonjour", "bonsoir",
+    "merci", "hola", "gracias", "danke", "bitte", "hallo", "obrigado", "obrigada",
+}
+
+
+def _sembra_lingua_straniera(testo: str, voci_g: list) -> bool:
+    parole = re.findall(r"[a-zàèéìòóùâêîôûäöçæñß]+(?:'[a-zàèéìòóùâêîôûäöçæñß]+)?", (testo or "").lower())
+    if not parole:
+        return False
+    it_hits = sum(1 for w in parole if w in _IT_SICURE)
+    str_hits = sum(1 for w in parole if w in _STRANIERE_SICURE)
+    if it_hits >= 2 and it_hits >= str_hits:
+        return False
+    if len(parole) <= 3 and it_hits == 0 and not voci_g and any(w in _SALUTI_STRANIERI for w in parole):
+        return True
+    return str_hits >= 2 and str_hits > (it_hits * 2)
+
+
+def _ponte_straniero_a_italiano(testo: str) -> str:
+    try:
+        prompt = (
+            "Traduci fedelmente il seguente testo in italiano naturale e chiaro, mantenendo esattamente "
+            "il significato originale. Rispondi SOLO con la traduzione italiana, senza commenti né virgolette:\n"
+            f"{testo}"
+        )
+        txt, _ = _chiama_gemini(
+            prompt,
+            "Sei un traduttore fedele verso l'italiano. Restituisci esclusivamente la traduzione italiana.",
+        )
+        return (txt or "").strip()
+    except Exception:
+        return ""
+
+
 def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
@@ -1271,6 +1343,11 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
 
     else:
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
+        if _sembra_lingua_straniera(testo, voci_g):
+            testo_it = _ponte_straniero_a_italiano(testo)
+            if testo_it:
+                testo = testo_it
+                voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
         b_esatte, b_simili = _cerca_bocciate("it_to_lij", testo)
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
         blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
