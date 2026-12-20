@@ -6,6 +6,7 @@ import io
 import json
 import os
 import re
+import datetime
 import random
 import difflib
 import secrets
@@ -725,9 +726,9 @@ def _cerca_forse_cercavi(q_norm: str, verso: str, max_ris: int = 8):
                     if abs(len(_v) - len(q_norm)) > 3 or not _v:
                         continue
                     sm = difflib.SequenceMatcher(None, q_norm, _v)
-                    if sm.quick_ratio() >= 0.74:
+                    if sm.quick_ratio() >= 0.68:
                         r = sm.ratio()
-                        if r >= 0.74:
+                        if r >= 0.68:
                             trovati.append(((_ntig, -r, _nw, len(_v), _it_k), _ntig, _nw, _it_k, _zen_v))
                             break
     else:
@@ -740,9 +741,9 @@ def _cerca_forse_cercavi(q_norm: str, verso: str, max_ris: int = 8):
                 if _nw > 2 or abs(len(_ib) - len(q_norm)) > 3 or not _ib:
                     continue
                 sm = difflib.SequenceMatcher(None, q_norm, _ib)
-                if sm.quick_ratio() >= 0.76:
+                if sm.quick_ratio() >= 0.68:
                     r = sm.ratio()
-                    if r >= 0.76:
+                    if r >= 0.68:
                         trovati.append(((_ntig, -r, _nw, len(_ib), _it_k), _ntig, _nw, _it_k, _zen_v))
     trovati.sort(key=lambda x: x[0])
     return trovati[: max_ris * 3]
@@ -2204,12 +2205,85 @@ def api_scopri_quiz(request: Request):
     return {"domande": domande}
 
 
-@app.get("/api/scopri/audio_lista")
-def api_scopri_audio_lista(request: Request):
-    _controlla_rate_limit(request, "scopri_min", 60, 60)
+_AUDIO_TESTO_CACHE = {}
+
+
+def _scarica_testo_storage(path_txt: str) -> str:
+    url, key = _supa_config()
+    if not url or not key:
+        return ""
+    endpoint = f"{url}/storage/v1/object/audio_tig/{urllib.parse.quote(path_txt.lstrip('/'), safe='/')}"
+    headers = {"apikey": key}
+    if key.startswith("eyJ"):
+        headers["Authorization"] = f"Bearer {key}"
+    req = urllib.request.Request(endpoint, headers=headers, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            raw = resp.read()
+            try:
+                return raw.decode("utf-8").strip()
+            except UnicodeDecodeError:
+                return raw.decode("cp1252", errors="replace").strip()
+    except Exception:
+        return ""
+
+
+def _pulisci_testo_audio_txt(raw_txt: str, path: str) -> str:
+    if not raw_txt:
+        return ""
+    t = raw_txt.replace("\r\n", "\n").strip()
+    t = re.sub(r"^TITOLO WIKIPEDIA:\s*[^\n]+\n*", "", t, flags=re.IGNORECASE)
+    t = re.sub(r"===\s*PAGINA\s*\d+\s*===\s*", "", t, flags=re.IGNORECASE)
+    t = re.sub(r"^\s*\d+\s+", "", t)
+    t = re.sub(r"\n{3,}", "\n\n", t).strip()
+    if len(t) > 1800:
+        t = t[:1800].rsplit(" ", 1)[0].strip() + "..."
+    return t
+
+
+def _ottieni_testo_audio_bilingue(path: str):
+    if path in _AUDIO_TESTO_CACHE:
+        return _AUDIO_TESTO_CACHE[path]
+
+    lij_txt, it_txt = "", ""
+    if path.startswith("archivio_papagallo/"):
+        strofe = [e for e in ESEMPI_WIKI if "papagàllo" in (e.get("titolo") or "").lower()]
+        if strofe:
+            lij_txt = "\n\n".join((s.get("lij") or "").strip() for s in strofe if s.get("lij"))
+            it_txt = "\n\n".join((s.get("it") or "").strip() for s in strofe if s.get("it"))
+    else:
+        base_no_ext = os.path.splitext(path)[0]
+        raw = _scarica_testo_storage(base_no_ext + ".txt")
+        lij_txt = _pulisci_testo_audio_txt(raw, path)
+        if lij_txt:
+            # Cerca prima eventuale corrispondenza in archivio o traduci fedelmente in italiano
+            norm_start = normalizza_zen(lij_txt[:90])
+            for e in ESEMPI_WIKI:
+                if norm_start and norm_start[:45] in normalizza_zen(e.get("lij") or ""):
+                    it_txt = (e.get("it") or "").strip()
+                    break
+            if not it_txt and os.environ.get("GEMINI_API_KEY"):
+                try:
+                    prompt = (
+                        "Traduci fedelmente in italiano naturale e chiaro questo testo genovese "
+                        "(restituisci SOLO la traduzione italiana, senza note né IPA):\n\n" + lij_txt
+                    )
+                    res_it, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT)
+                    # Se _chiama_gemini risponde con testo libero
+                    it_txt = (res_it or "").strip()
+                except Exception:
+                    it_txt = ""
+
+    ris = (lij_txt or "Testo non disponibile per questo audio.", it_txt or "Traduzione non disponibile.")
+    if lij_txt:
+        _AUDIO_TESTO_CACHE[path] = ris
+    return ris
+
+
+def _lista_audio_archivio():
     ora = time.time()
     if _AUDIO_ARCHIVIO_CACHE["items"] and (ora - _AUDIO_ARCHIVIO_CACHE["ts"]) < 600:
-        return {"audio": _AUDIO_ARCHIVIO_CACHE["items"]}
+        return _AUDIO_ARCHIVIO_CACHE["items"]
     items = []
     for folder, cat in _CARTELLE_AUDIO_PUB:
         try:
@@ -2220,91 +2294,36 @@ def api_scopri_audio_lista(request: Request):
                     nome = (r.get("name") or "").strip()
                     if not nome or nome.startswith(".") or not nome.lower().endswith((".mp3", ".m4a", ".ogg", ".wav")):
                         continue
-                    titolo = os.path.splitext(nome)[0].replace("_", " ").strip()
-                    items.append({"categoria": cat, "titolo": titolo, "path": f"{folder}/{nome}"})
+                    items.append({"categoria": cat, "path": f"{folder}/{nome}"})
         except Exception:
             continue
     _AUDIO_ARCHIVIO_CACHE["ts"] = ora
     _AUDIO_ARCHIVIO_CACHE["items"] = items
-    return {"audio": items}
+    return items
 
 
-@app.get("/api/scopri/audio_url")
-def api_scopri_audio_url(request: Request, path: str = ""):
+@app.get("/api/scopri/audio_random")
+def api_scopri_audio_random(request: Request, escludi: str = ""):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
-    p = (path or "").strip().lstrip("/")
-    if not p or ".." in p or not p.startswith(("archivio_papagallo/", "archivio_belin/", "archivio_wiki/")):
-        raise HTTPException(status_code=403, detail="Percorso audio non consentito.")
+    items = _lista_audio_archivio()
+    if not items:
+        raise HTTPException(status_code=404, detail="Nessun audio d'archivio disponibile.")
+    scelta_pool = [x for x in items if x["path"] != escludi] or items
+    scelto = random.choice(scelta_pool)
+    p = scelto["path"]
     url, _ = _supa_config()
     ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(p, safe='/')}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
     signed = ris.get("signedURL") or ""
     if not signed:
-        raise HTTPException(status_code=500, detail="Impossibile aprire audio.")
-    return {"url": f"{url}/storage/v1{signed}"}
-
-
-class RichiestaControlloGrafia(BaseModel):
-    testo: str
-
-
-class CorrezioneGrafia(BaseModel):
-    errata: str
-    corretta: str
-    motivo: str
-
-
-class RispostaControlloGrafia(BaseModel):
-    testo_corretto: str
-    correzioni: list[CorrezioneGrafia] = []
-    giudizio: str
-
-
-@app.post("/api/scopri/controlla_grafia")
-def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia):
-    _controlla_rate_limit(request, "grafia_min", 15, 60)
-    _controlla_rate_limit(request, "grafia_ora", 100, 3600)
-    if not os.environ.get("GEMINI_API_KEY"):
-        raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
-    testo = (req.testo or "").strip()
-    if not testo:
-        raise HTTPException(status_code=400, detail="Inserisci un testo in genovese da controllare.")
-    if len(testo) > 1500:
-        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri per volta).")
-
-    voci_g, verbi_c, _ = cerca_aiuti_lij_to_it(testo)
-    blocco_g = "\n".join(voci_g) if voci_g else "Nessuno."
-    blocco_v = ("\nConiugazioni:\n" + "\n".join(verbi_c)) if verbi_c else ""
-
-    prompt = f"""Lemmi ufficiali TIG di riferimento:
-{blocco_g}{blocco_v}
-
-Revisiona il seguente testo scritto in genovese affinché rispetti al 100% la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno.
-NON tradurlo in italiano e NON cambiare il senso o lo stile dell'autore: correggi SOLO l'ortografia, gli accenti (es. l'é/gh'é/s'é con acuto, ti t'ê, no-u/chò-u, 'na), np/nb al posto di mp/mb, -o al posto di -u finale, æ/ç/x/z e doppie secondo le regole ufficiali.
-Restituisci in JSON:
-- 'testo_corretto': l'intero testo revisionato in perfetta Grafîa Ofiçiâ.
-- 'correzioni': elenco delle parole/forme modificate con 'errata', 'corretta' e breve 'motivo' chiaro (es. "np/nb invece di mp/mb", "accento tonico obbligatorio", "-o finale invece di -u"). Se il testo è già perfetto, lascia lista vuota [].
-- 'giudizio': breve commento sintetico (1 frase).
-
-Testo da controllare:
----
-{testo}
----"""
-    try:
-        raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RispostaControlloGrafia)
-        dati = json.loads(raw_txt)
-        corretto = _post_pulisci_genovese(dati.get("testo_corretto") or testo)
-        correzioni = []
-        for c in (dati.get("correzioni") or []):
-            if isinstance(c, dict):
-                e = str(c.get("errata") or "").strip()
-                k = _post_pulisci_genovese(str(c.get("corretta") or "").strip())
-                m = str(c.get("motivo") or "").strip()
-                if e and k and e != k:
-                    correzioni.append({"errata": e, "corretta": k, "motivo": m})
-        giudizio = str(dati.get("giudizio") or "").strip() or ("Ottimo! Testo già conforme alla Grafîa Ofiçiâ." if not correzioni else f"Applicate {len(correzioni)} correzioni in Grafîa Ofiçiâ.")
-        return {"testo_corretto": corretto, "correzioni": correzioni, "giudizio": giudizio}
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
+    lij_txt, it_txt = _ottieni_testo_audio_bilingue(p)
+    return {
+        "path": p,
+        "categoria": scelto["categoria"],
+        "url": f"{url}/storage/v1{signed}",
+        "lij": lij_txt,
+        "it": it_txt,
+    }
 
 
 @app.get("/scopri", response_class=HTMLResponse)
@@ -2379,8 +2398,12 @@ def pagina_scopri():
 
   <!-- ASCOLTA AUDIO -->
   <div id="p-audio" class="panel">
-    <div class="card"><div style="font-weight:700;font-size:14px;margin-bottom:4px">Voci e letture d'archivio</div><div style="font-size:12px;color:#666">Premi su una registrazione per ascoltare il genovese parlato reale.</div></div>
-    <div id="lista-audio"><div class="muted">Caricamento archivio audio...</div></div>
+    <div class="card" style="text-align:center">
+      <div style="font-weight:700;font-size:14.5px;margin-bottom:6px">Voci reali in Zenéize</div>
+      <div style="font-size:12.5px;color:#666;margin-bottom:10px">Premi il bottone per ascoltare una registrazione d'archivio a caso e leggere il testo in Grafîa Ofiçiâ con la traduzione.</div>
+      <button id="btn-audio-rnd" class="btn" onclick="ascoltaACaso()">🎲 Ascolta audio a caso</button>
+    </div>
+    <div id="box-audio-rnd"></div>
   </div>
 
   <!-- QUIZ -->
@@ -2415,7 +2438,7 @@ function apriTab(id, el){
   document.querySelectorAll('.panel').forEach(p=>p.classList.remove('active'));
   el.classList.add('active');
   document.getElementById('p-'+id).classList.add('active');
-  if(id==='audio' && !audioLoaded) caricaAudio();
+  if(id==='audio' && !audioLoaded) { audioLoaded = true; }
   if(id==='quiz' && !quizLoaded) caricaQuiz();
 }
 
@@ -2630,35 +2653,36 @@ async function controllaGrafia(){
   }
 }
 
-async function caricaAudio(){
-  audioLoaded = true;
+let ultimoAudioPath = "";
+async function ascoltaACaso(){
+  const btn = document.getElementById('btn-audio-rnd');
+  const box = document.getElementById('box-audio-rnd');
+  btn.disabled = true; btn.textContent = "Caricamento audio...";
+  box.innerHTML = '<div class="muted">Preparazione audio e testo...</div>';
   try{
-    const r = await fetch('/api/scopri/audio_lista');
+    const r = await fetch(`/api/scopri/audio_random?escludi=${encodeURIComponent(ultimoAudioPath)}`);
     const d = await r.json();
-    if(!d.audio || !d.audio.length){
-      document.getElementById('lista-audio').innerHTML = '<div class="muted">Nessun audio disponibile.</div>';
-      return;
-    }
-    document.getElementById('lista-audio').innerHTML = d.audio.map((a, idx)=>`
+    if(!r.ok) throw new Error(d.detail || "Errore audio");
+    ultimoAudioPath = d.path || "";
+    box.innerHTML = `
       <div class="card">
-        <span class="badge">${esc(a.categoria)}</span>
-        <div style="font-weight:700;font-size:14px;margin-bottom:6px">${esc(a.titolo)}</div>
-        <div id="ap-${idx}"><button class="btn" onclick="suona(${idx}, '${esc(a.path)}')">▶ Ascolta</button></div>
-      </div>`).join('');
+        <span class="badge">${esc(d.categoria)}</span>
+        <audio controls autoplay src="${esc(d.url)}"></audio>
+      </div>
+      <div class="card day">
+        <span class="badge">Testo in Grafîa Ofiçiâ</span>
+        <div class="lij" style="font-size:14.5px;line-height:1.5">${esc(d.lij).replace(/\n/g,'<br>')}</div>
+      </div>
+      <div class="card">
+        <span class="badge" style="background:#EEF2F7;color:#0F2942">Traduzione in Italiano</span>
+        <div class="it" style="font-size:14px;line-height:1.5">${esc(d.it).replace(/\n/g,'<br>')}</div>
+      </div>`;
+    btn.textContent = "🎲 Ascolta un altro audio a caso";
   }catch(e){
-    document.getElementById('lista-audio').innerHTML = '<div class="muted">Impossibile caricare elenco audio.</div>';
-  }
-}
-
-async function suona(idx, path){
-  const wrap = document.getElementById('ap-'+idx);
-  wrap.innerHTML = '<span style="font-size:12px;color:#666">Apertura audio...</span>';
-  try{
-    const r = await fetch(`/api/scopri/audio_url?path=${encodeURIComponent(path)}`);
-    const d = await r.json();
-    wrap.innerHTML = `<audio controls autoplay src="${esc(d.url)}"></audio>`;
-  }catch(e){
-    wrap.innerHTML = '<span style="font-size:12px;color:#BA0A30">Errore caricamento audio.</span>';
+    box.innerHTML = `<div class="card" style="color:var(--red)">${esc(e.message || 'Errore caricamento audio.')}</div>`;
+    btn.textContent = "🎲 Riprova audio a caso";
+  }finally{
+    btn.disabled = false;
   }
 }
 

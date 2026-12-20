@@ -422,7 +422,10 @@
       "• *Maschile davanti a vocale* (n dentale /n/): diventa sempre **'n** (**'n òmmo** */n ˈɔmmu/*, **'n èrbo** */n ˈɛrbu/*, **'n ûzo** */n ˈyːzu/*).",
       "• *Maschile davanti a consonante* (n velare /ŋ/): si scrive **in** (per iotacismo, senza aferesi) **all'inizio di frase**, **dopo punteggiatura** o **quando la parola prima finisce per n velare** (**in matìn in figeu o corîva** */iŋ maˈtiŋ iŋ fiˈd͡ʒø u kuˈriːva/*); in tutti gli altri casi si scrive **'n** (**ò vìsto 'n zìn** */ɔ ˈvistu ŋ ˈziŋ/*).",
       "• *Dopo la preposizione «con»:* crasi obbligatoria in **co-in / co-îna**: **co-în amîgo** */ˈkwiːn aˈmiːɡu/* *(n dentale → i lunga)*, **co-in zoênòtto** */ˈkwiŋ zweːˈnɔttu/* *(n velare → i breve)*, **co-îna coæ** */ˈkwiːna ˈkwɛː/*, **co-în'eugiâ** */ˈkwiːn øˈd͡ʒaː/*."
-    ]
+    ],
+    "colore_sfondo": "#FDF3F4",
+    "colore_bordo": "#BA0A30",
+    "colore_titolo": "#BA0A30"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -444,7 +447,10 @@
       "• *Dalla stessa radice:* **gàllo / galìnn-a**, **âze / âzenétta**, **abòu / abadéssa**, **càn / càgna**, **rè / regìnn-a**.",
       "• *Forme indipendenti:* **fræ / seu**, **bàrba / làlla**.",
       "• *Invariabili (spesso animali):* **balénn-a**, **vórpe**."
-    ]
+    ],
+    "colore_sfondo": "#FFF9F2",
+    "colore_bordo": "#C25E00",
+    "colore_titolo": "#C25E00"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -474,7 +480,10 @@
       "• **ûn méi / e méie** *(una mela / le mele)*",
       "• **ûn péi / e péie** *(una pera / le pere)*",
       "• **cà / cæ** e **câza / câze** *(casa / case)*"
-    ]
+    ],
+    "colore_sfondo": "#FFF9F2",
+    "colore_bordo": "#C25E00",
+    "colore_titolo": "#C25E00"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -503,7 +512,10 @@
       "• **de de lasciù** *(da lassù)*, **de d'in létto** *(dal letto)*, **de d'inta stànsia** *(dalla stanza)*, **de d'in sciâ scâ** *(dalla scala)*",
       "• **De da-o barcón** *(dalla finestra)*, **de pe-a stràdda** *(per la strada)*, **de tra e féugge** *(tra le foglie)*",
       "• **a pe fónzi** *(per funghi)*, **da pe mi** *(da solo)*, **tra de niâtri** *(tra noi)*, **Ghe n'é de bezéugno** *(Ce n'è bisogno)*"
-    ]
+    ],
+    "colore_sfondo": "#F3F8F4",
+    "colore_bordo": "#3A6B4C",
+    "colore_titolo": "#3A6B4C"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -528,7 +540,10 @@
       "• **tò / teu** *(tuo, tua, tuoi, tue)* – **tò** fræ, a **teu** vôxe",
       "• **sò / seu** *(suo, sua, suoi, sue e loro)* – i **seu** amîxi",
       "• **nòstro / vòstro** *(nostro / vostro)* – a **nòstra** çitæ"
-    ]
+    ],
+    "colore_sfondo": "#F4F8FD",
+    "colore_bordo": "#155799",
+    "colore_titolo": "#155799"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -551,7 +566,10 @@
       "• voi avete – **voî éi**",
       "• essi hanno – **lô àn**",
       "• participio – **avûo / avûa**"
-    ]
+    ],
+    "colore_sfondo": "#F8F4FC",
+    "colore_bordo": "#6A3D9A",
+    "colore_titolo": "#6A3D9A"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -576,7 +594,10 @@
       "• verbi in «-isc-» (es. *capî*) – **capìscio, capìsci, capìsce, capìmmo, capî, capìscian**",
       "• imperfetto – **sentîva**",
       "• participio – **sentîo / sentîa**"
-    ]
+    ],
+    "colore_sfondo": "#F8F4FC",
+    "colore_bordo": "#6A3D9A",
+    "colore_titolo": "#6A3D9A"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -598,7 +619,10 @@
       "• **stâ:** mi stésse, ti ti stésci, lê o sté, noî stéscimo, voî stésci, lô stén",
       "• **dî:** mi ghe dìsci, ti ti ghe dìsci, lê o ghe dìsse, noî ghe dìscimo, voî ghe dìsci, lô ghe dìn / dìsan",
       "• *Altre forme:* **voéi** (o no vòsse, no vòsan), **poéi** (o no pòsse, no pòsan), **métte** (o se mìsse, se mìsan), **védde** (mi vì / vìddi, o vìdde), **vegnî** (ghe vìgne in cheu); **decìdde / ascónde / rispónde** (o decîze/decidé, l'ascôze/ascondé, rispôze/rispondé; pl. decidén, ascondén, rispondén)."
-    ]
+    ],
+    "colore_sfondo": "#F8F4FC",
+    "colore_bordo": "#6A3D9A",
+    "colore_titolo": "#6A3D9A"
   },
   {
     "sezione": "SINTASSI",
