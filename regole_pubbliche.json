@@ -31,7 +31,8 @@
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "[CENTRO][C:rosso][B][S:12]──  VOCALI  ──[/S][/B][/C][/CENTRO]",
+    "tipo": "titolo",
+    "titolo": "VOCALI",
     "sottotitolo": "",
     "punti": []
   },
@@ -85,7 +86,9 @@
       "• *3 eccezioni* in cui «u» si legge **/w/** («u» semivocale italiana): gruppo **qu** (**quande** */ˈkwaŋde/*), dittongo tonico **òu** (**zugòu** */zyˈɡɔw/*), dittongo atono **ou** (**sélou** */ˈselɔw/*)",
       "[R]Fine parola in -o[/R]",
       "• Nessuna parola genovese finisce in «-u» (sempre **-o**): **òmmo** *(mai òmmu)*."
-    ]
+    ],
+    "colore_sfondo": "#FDF3F4",
+    "colore_bordo": "#F5D7DB"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -124,7 +127,9 @@
       "[R]Parole composte[/R]",
       "• Per l'accento secondario si può scegliere tra la regola base (**lapasùppe, Bocadâze**) oppure segnare l'accento secondario e raddoppiare (**làppasùppe, Bóccadâze**; l'Académia usa **làppasùppe, Bocadâze, Picaprîa**).",
       "• I composti con **pòrta / pòrto** mantengono il suono /ɔ/: **pòrtaféuggio** */pɔrtaˈføːd͡ʒu/* *(errato /purta.../)*, **Pòrtofìn** */pɔrtuˈfiŋ/* *(errato /purtu.../)*."
-    ]
+    ],
+    "colore_sfondo": "#FDF3F4",
+    "colore_bordo": "#F5D7DB"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -149,11 +154,14 @@
       "• aseguâ */aseˈɡɥaː/* → **aseghiâ** */aseˈɡjaː/*",
       "• *Eccezioni a Genova:* **fugàssa** e **ruménta** non cambiano mai.",
       "• *Articoli vs Pronomi:* gli articoli **un / unn-a** sono sempre pretonici e diventano spesso **in / ina** (**ghe mòll'in câso**, **màngilo co-in cugiâ** */ˈkwiŋ kyˈd͡ʒaː/*). I pronomi **un / unn-a** invece non hanno un nome dopo e **non cambiano mai**: **dàmene un**, **pìgine unn-a**."
-    ]
+    ],
+    "colore_sfondo": "#FDF3F4",
+    "colore_bordo": "#F5D7DB"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "[CENTRO][C:rosso][B][S:12]──  CONSONANTI  ──[/S][/B][/C][/CENTRO]",
+    "tipo": "titolo",
+    "titolo": "CONSONANTI",
     "sottotitolo": "",
     "punti": []
   },
@@ -199,7 +207,9 @@
       "• Vale **/ʒ/** («j» francese di «bonjour»): **xàtta** */ˈʒatta/*, **vìxita** */ˈviʒita/*, **raxón** */raˈʒuŋ/*. Non è mai doppia e non vuole la «i», salvo al futuro indicativo: **lê o taxiâ** */ˈleː u taˈʒjaː/*.",
       "[R]Z[/R]",
       "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*"
-    ]
+    ],
+    "colore_sfondo": "#F2F6FB",
+    "colore_bordo": "#D6E2F0"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -220,11 +230,14 @@
       "• *Alterati (cambiano consonante spostando l'accento):* **lìbbro → librétto**, **òmmo → òmétto → òmetìn**, ma **prezépio → prezéppi**, **vìçio → vìççi**.",
       "[R]Déroga (enfasi del parlato)[/R]",
       "• Solo se si vuole sottolineare l'enfasi espressiva nelle parole piane con 2 vocali finali, finali in consonante o non piane, è consentito raddoppiare dopo tonica breve: **léppego, càmmoa, sùccido, véddan, çénn-an**."
-    ]
+    ],
+    "colore_sfondo": "#F2F6FB",
+    "colore_bordo": "#D6E2F0"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
-    "titolo": "[CENTRO][C:rosso][B][S:12]──  ALTRO  ──[/S][/B][/C][/CENTRO]",
+    "tipo": "titolo",
+    "titolo": "ALTRO",
     "sottotitolo": "",
     "punti": []
   },
@@ -260,7 +273,9 @@
       "• **v** – /v/",
       "• **x** – /ʒ/ («j» fr. di **xanbón**)",
       "• **z** – /z/ sonora (come **smangiaxón** prima di consonante e **câza** prima di vocale)"
-    ]
+    ],
+    "colore_sfondo": "#FAF7EE",
+    "colore_bordo": "#ECE2C6"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -279,7 +294,9 @@
       "[R]Anni (età) e Ore[/R]",
       "• Davanti ad **ànni**, la vocale finale del numero si elide *tranne* se finisce in **un, doî (dôe), tréi (træ), sêi**: **òtantequàttr'ànni** */ɔtaŋteˈkwatr ˈanni/*, **çentomìll'ànni** */seŋtuˈmil ˈanni/*, ma **vintisêi ànni** */viŋtiˈseːjj ˈanni/*.",
       "• Lo stesso vale davanti a **ôe** (ore): **ùnz'ôe** */yŋz ˈuːe/*, ma **træ ôe** */ˈtrɛː ˈuːe/*."
-    ]
+    ],
+    "colore_sfondo": "#FAF7EE",
+    "colore_bordo": "#ECE2C6"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -298,7 +315,9 @@
       "• **màii** */ˈmaji/* – plurale di **màio** */ˈmajju/* *(marito)*.",
       "• **méuii** */ˈmøji/* – plurale di **méuio** */ˈmøjju/* *(moggio, mucchio)*.",
       "• **péu-n** */ˈpøŋ/* – crasi di «pe un» in frasi come **doî péu-n** *(due per uno)*."
-    ]
+    ],
+    "colore_sfondo": "#FAF7EE",
+    "colore_bordo": "#ECE2C6"
   },
   {
     "sezione": "FONOLOGIA",
