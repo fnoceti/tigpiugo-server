@@ -6,6 +6,7 @@ import io
 import json
 import os
 import re
+import difflib
 import secrets
 import threading
 import time
@@ -662,6 +663,88 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
 
 _indicizza_dizionario(GLOSSARIO_TIG, "TIG")
 _indicizza_dizionario(GLOSSARIO_EXTRA, "Extra")
+
+def _chiave_fonetica_zen(s: str) -> str:
+    t = re.sub(r"[^a-z]", "", (s or "").lower())
+    if not t:
+        return ""
+    t = t.replace("mp", "np").replace("mb", "nb")
+    t = t.replace("qu", "k").replace("ch", "k").replace("gh", "g")
+    t = t.replace("ae", "e").replace("oe", "o").replace("eu", "o")
+    t = t.replace("x", "s").replace("z", "s")
+    t = t.replace("u", "o")
+    t = re.sub(r"(.)\1+", r"\1", t)
+    return t
+
+
+def _chiave_fonetica_it(s: str) -> str:
+    t = re.sub(r"[^a-z]", "", (s or "").lower())
+    if not t:
+        return ""
+    t = t.replace("cq", "k").replace("qu", "k").replace("ph", "f").replace("h", "")
+    t = t.replace("y", "i").replace("j", "i").replace("x", "ks")
+    t = re.sub(r"(.)\1+", r"\1", t)
+    return t
+
+
+TIG_IT_FON_IDX = {}
+TIG_ZEN_FON_IDX = {}
+
+for _it_base, _nw, _ntig, _vh, _it_k, _zen_v in TIG_IT_LISTA:
+    if _nw <= 3 and len(_it_base) <= 26:
+        _fk = _chiave_fonetica_it(_it_base)
+        if len(_fk) >= 3:
+            TIG_IT_FON_IDX.setdefault(_fk, []).append((_it_base, _nw, _ntig, _vh, _it_k, _zen_v))
+
+for _zn, _var_t, _nw, _ntig, _vh, _it_k, _zen_v in TIG_ZEN_LISTA:
+    if _nw <= 3:
+        for _v in _var_t:
+            if len(_v) <= 26:
+                _fk = _chiave_fonetica_zen(_v)
+                if len(_fk) >= 3:
+                    TIG_ZEN_FON_IDX.setdefault(_fk, []).append((_v, _nw, _ntig, _vh, _it_k, _zen_v))
+
+
+def _cerca_forse_cercavi(q_norm: str, verso: str, max_ris: int = 8):
+    q_comp = re.sub(r"[^a-z]", "", q_norm.lower())
+    if len(q_comp) < 3:
+        return []
+    trovati = []
+    if verso == "lij":
+        fk = _chiave_fonetica_zen(q_norm)
+        for _v, _nw, _ntig, _vh, _it_k, _zen_v in TIG_ZEN_FON_IDX.get(fk, []):
+            sc = difflib.SequenceMatcher(None, q_norm, _v).ratio()
+            trovati.append(((_ntig, -sc, _nw, len(_v), _it_k), _ntig, _nw, _it_k, _zen_v))
+        if len(trovati) < 4:
+            for _zn, _var_t, _nw, _ntig, _vh, _it_k, _zen_v in TIG_ZEN_LISTA:
+                if _nw > 2:
+                    continue
+                for _v in _var_t:
+                    if abs(len(_v) - len(q_norm)) > 3 or not _v:
+                        continue
+                    sm = difflib.SequenceMatcher(None, q_norm, _v)
+                    if sm.quick_ratio() >= 0.74:
+                        r = sm.ratio()
+                        if r >= 0.74:
+                            trovati.append(((_ntig, -r, _nw, len(_v), _it_k), _ntig, _nw, _it_k, _zen_v))
+                            break
+    else:
+        fk = _chiave_fonetica_it(q_norm)
+        for _ib, _nw, _ntig, _vh, _it_k, _zen_v in TIG_IT_FON_IDX.get(fk, []):
+            sc = difflib.SequenceMatcher(None, q_norm, _ib).ratio()
+            trovati.append(((_ntig, -sc, _nw, len(_ib), _it_k), _ntig, _nw, _it_k, _zen_v))
+        if len(trovati) < 4:
+            for _ib, _nw, _ntig, _vh, _it_k, _zen_v in TIG_IT_LISTA:
+                if _nw > 2 or abs(len(_ib) - len(q_norm)) > 3 or not _ib:
+                    continue
+                sm = difflib.SequenceMatcher(None, q_norm, _ib)
+                if sm.quick_ratio() >= 0.76:
+                    r = sm.ratio()
+                    if r >= 0.76:
+                        trovati.append(((_ntig, -r, _nw, len(_ib), _it_k), _ntig, _nw, _it_k, _zen_v))
+    trovati.sort(key=lambda x: x[0])
+    return trovati[: max_ris * 3]
+
 
 
 def _supa_config():
@@ -1586,6 +1669,11 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
             grp = 0 if tier <= 1 else tier
             candidati.append(((grp, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
 
+    forse_cercavi = False
+    if not candidati and len(q_norm) >= 3:
+        candidati = _cerca_forse_cercavi(q_norm, verso)
+        forse_cercavi = bool(candidati)
+
     candidati.sort(key=lambda x: x[0])
     out = []
     viste_coppie = set()
@@ -1602,15 +1690,24 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
         for fm in info["forme"]:
             if not fm["idem"]:
                 forme_gia_coperte.add(fm["val"].lower())
+        forme_out = list(info["forme"])
+        if forse_cercavi:
+            sugg = zen_v.split("|")[0].split(",")[0].strip() if verso == "lij" else re.sub(r"/\d+\b", "", it_k).strip()
+            forme_out.insert(0, {
+                "label": "💡 Forse cercavi:",
+                "val": sugg,
+                "idem": True,
+                "gruppo": -1,
+            })
         out.append({
             "ita": it_k,
             "zen": zen_v,
             "is_verbo": info["is_verbo"],
             "verbo_zen": info["verbo_zen"],
             "verbo_it": info["verbo_it"],
-            "forme": info["forme"],
+            "forme": forme_out,
         })
-        if len(out) >= 35:
+        if len(out) >= (8 if forse_cercavi else 35):
             break
     return {"risultati": out}
 
