@@ -213,9 +213,9 @@
       "[R]Z[/R]",
       "• Vale **sempre /z/** (sonora come in «rosa» del Nord o «freezer»): **câza** */ˈkaːza/*, **îzoa** */ˈiːzwa/*, **ripözo** */riˈpɔːzu/*, **ûzo** */ˈyːzu/*, **zenéize** */zeˈnejze/*"
     ],
-    "colore_sfondo": "#F4F8FD",
-    "colore_bordo": "#155799",
-    "colore_titolo": "#155799"
+    "colore_sfondo": "#F3F8F4",
+    "colore_bordo": "#3A6B4C",
+    "colore_titolo": "#3A6B4C"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -237,9 +237,9 @@
       "[R]Déroga (enfasi del parlato)[/R]",
       "• Solo se si vuole sottolineare l'enfasi espressiva nelle parole piane con 2 vocali finali, finali in consonante o non piane, è consentito raddoppiare dopo tonica breve: **léppego, càmmoa, sùccido, véddan, çénn-an**."
     ],
-    "colore_sfondo": "#F4F8FD",
-    "colore_bordo": "#155799",
-    "colore_titolo": "#155799"
+    "colore_sfondo": "#F3F8F4",
+    "colore_bordo": "#3A6B4C",
+    "colore_titolo": "#3A6B4C"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -282,9 +282,9 @@
       "• **x** – /ʒ/ («j» fr. di **xanbón**)",
       "• **z** – /z/ sonora (come **smangiaxón** prima di consonante e **câza** prima di vocale)"
     ],
-    "colore_sfondo": "#F3F5F8",
-    "colore_bordo": "#475569",
-    "colore_titolo": "#475569"
+    "colore_sfondo": "#F5F5F5",
+    "colore_bordo": "#9E9E9E",
+    "colore_titolo": "#525252"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -304,9 +304,9 @@
       "• Davanti ad **ànni**, la vocale finale del numero si elide *tranne* se finisce in **un, doî (dôe), tréi (træ), sêi**: **òtantequàttr'ànni** */ɔtaŋteˈkwatr ˈanni/*, **çentomìll'ànni** */seŋtuˈmil ˈanni/*, ma **vintisêi ànni** */viŋtiˈseːjj ˈanni/*.",
       "• Lo stesso vale davanti a **ôe** (ore): **ùnz'ôe** */yŋz ˈuːe/*, ma **træ ôe** */ˈtrɛː ˈuːe/*."
     ],
-    "colore_sfondo": "#F3F5F8",
-    "colore_bordo": "#475569",
-    "colore_titolo": "#475569"
+    "colore_sfondo": "#F5F5F5",
+    "colore_bordo": "#9E9E9E",
+    "colore_titolo": "#525252"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -326,9 +326,9 @@
       "• **méuii** */ˈmøji/* – plurale di **méuio** */ˈmøjju/* *(moggio, mucchio)*.",
       "• **péu-n** */ˈpøŋ/* – crasi di «pe un» in frasi come **doî péu-n** *(due per uno)*."
     ],
-    "colore_sfondo": "#F3F5F8",
-    "colore_bordo": "#475569",
-    "colore_titolo": "#475569"
+    "colore_sfondo": "#F5F5F5",
+    "colore_bordo": "#9E9E9E",
+    "colore_titolo": "#525252"
   },
   {
     "sezione": "FONOLOGIA",
