@@ -2432,10 +2432,17 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         draw.text(((W - (bb[2] - bb[0])) // 2, y), ln, font=f_it, fill=it_c)
         y += lh_it
 
-    f_foot = _carica_font_card(req.font_nome, 23)
-    ft = "tIG+ · Traduttore Italiano ↔ Genovese"
-    bbf = draw.textbbox((0, 0), ft, font=f_foot)
-    draw.text(((W - (bbf[2] - bbf[0])) // 2, 1004), ft, font=f_foot, fill=foot_c)
+    f_foot = _carica_font_card(req.font_nome, 22)
+    f_foot2 = _carica_font_card(req.font_nome, 18)
+    draw.text((70, 990), "tIG+ · Traduttore Italiano ↔ Genovese", font=f_foot, fill=foot_c)
+    draw.text((70, 1024), "Scarica l'app su Android & iOS", font=f_foot2, fill=foot_c)
+    qx, qy, qs = 924, 976, 8
+    draw.rounded_rectangle([qx - 6, qy - 6, qx + 11 * qs + 6, qy + 11 * qs + 6], radius=8, fill=(255, 255, 255, 255))
+    qr_mat = ["11111011111","10001010001","10101010101","10001010001","11111011111","00000101000","10110110110","11111010101","10001001010","10101011001","11111010111"]
+    for ry, row in enumerate(qr_mat):
+        for cx, ch in enumerate(row):
+            if ch == "1":
+                draw.rectangle([qx + cx * qs, qy + ry * qs, qx + (cx + 1) * qs - 1, qy + (ry + 1) * qs - 1], fill=(17, 17, 17, 255))
 
     out = io.BytesIO()
     img.convert("RGB").save(out, format="PNG", optimize=True)
