@@ -1711,16 +1711,45 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
             grp = 0 if tier <= 1 else tier
             candidati.append(((grp, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
 
+    ha_match_esatto = any(c[0][2] <= 1 for c in candidati)
+    cross_hits = []
+    if not ha_match_esatto and len(q_norm) >= 2:
+        if verso == "it":
+            qz = re.sub(r"\s+", " ", normalizza_zen(query)).strip()
+            qz_cands = set(_espandi_zen_ricerca(qz))
+            for zen_norm, varianti_norm, n_words, is_not_tig, is_v_hint, it_k, zen_v in TIG_ZEN_LISTA:
+                if zen_norm == qz or qz in varianti_norm:
+                    tier = 0 if n_words <= 2 else 2
+                elif any(v in qz_cands for v in varianti_norm):
+                    tier = 1 if n_words <= 2 else 2
+                else:
+                    continue
+                cross_hits.append(((0 if tier <= 1 else tier, is_not_tig, tier, is_v_hint, n_words, len(zen_norm), it_k), is_not_tig, n_words, it_k, zen_v))
+        else:
+            qi = re.sub(r"\s+", " ", normalizza_it(query)).strip()
+            qi_cands = set(espandi_candidati(qi))
+            for it_base_norm, n_words, is_not_tig, is_v_hint, it_k, zen_v in TIG_IT_LISTA:
+                if it_base_norm == qi:
+                    tier = 0 if n_words <= 2 else 2
+                elif it_base_norm in qi_cands:
+                    tier = 1 if n_words <= 2 else 2
+                else:
+                    continue
+                cross_hits.append(((0 if tier <= 1 else tier, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
+        cross_hits.sort(key=lambda x: x[0])
+
     forse_cercavi = False
-    if not candidati and len(q_norm) >= 3:
+    if not candidati and not cross_hits and len(q_norm) >= 3:
         candidati = _cerca_forse_cercavi(q_norm, verso)
         forse_cercavi = bool(candidati)
 
     candidati.sort(key=lambda x: x[0])
+    cross_paths = {(re.sub(r"/\d+\b", "", c[3]).strip().lower(), re.sub(r"\([^)]*\)", "", c[4]).strip().lower()) for c in cross_hits[:10]}
+    candidati = [(c[0], c[1], c[2], c[3], c[4], True) for c in cross_hits[:10]] + [(c[0], c[1], c[2], c[3], c[4], False) for c in candidati]
     out = []
     viste_coppie = set()
     forme_gia_coperte = set()
-    for _, is_not_tig, n_words, it_k, zen_v in candidati[:65]:
+    for _, is_not_tig, n_words, it_k, zen_v, is_cross in candidati[:65]:
         it_b = re.sub(r"/\d+\b", "", it_k).strip().lower()
         zen_b = re.sub(r"\([^)]*\)", "", zen_v).strip().lower()
         if (it_b, zen_b) in viste_coppie:
@@ -1733,7 +1762,14 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
             if not fm["idem"]:
                 forme_gia_coperte.add(fm["val"].lower())
         forme_out = list(info["forme"])
-        if forse_cercavi:
+        if is_cross:
+            forme_out.insert(0, {
+                "label": "💡 Trovato in Zenéize:" if verso == "it" else "💡 Trovato in Italiano:",
+                "val": re.sub(r"/\d+\b", "", it_k).strip() if verso == "it" else zen_v.split("|")[0].split(",")[0].strip(),
+                "idem": True,
+                "gruppo": -1,
+            })
+        elif forse_cercavi:
             sugg = zen_v.split("|")[0].split(",")[0].strip() if verso == "lij" else re.sub(r"/\d+\b", "", it_k).strip()
             forme_out.insert(0, {
                 "label": "💡 Forse cercavi:",
