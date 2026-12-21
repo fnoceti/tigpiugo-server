@@ -2476,9 +2476,13 @@ def pagina_scopri():
   .corr-item{border-left:3px solid var(--red);background:#FAF8F7;padding:8px 10px;border-radius:8px;margin-top:7px;font-size:13px}
   .cart-wrap{background:#fff;border:1px solid var(--bd);border-radius:14px;padding:10px;text-align:center;margin-bottom:10px}
   .cart-img{width:100%;max-width:460px;border-radius:12px;border:1px solid var(--bd);display:block;margin:0 auto;cursor:pointer;-webkit-touch-callout:default}
-  .stili-bar{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 8px;margin-top:6px;-webkit-overflow-scrolling:touch}
-  .stile-chip{flex:0 0 auto;border:1.5px solid var(--bd);background:#FAF8F7;color:#333;padding:5px 10px;border-radius:99px;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap}
+  .tap-hint{display:inline-block;margin-top:8px;padding:6px 12px;border-radius:99px;background:#FCE8EC;color:#BA0A30;font-size:12.5px;font-weight:800;cursor:pointer;border:1px solid #F3C4CE}
+  .color-drawer{display:none;margin-top:10px;padding:10px;background:#FAF8F7;border:1px solid var(--bd);border-radius:12px;text-align:left}
+  .color-drawer.open{display:block}
+  .color-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+  .stile-chip{border:1.5px solid var(--bd);background:#FFFFFF;color:#333;padding:6px 10px;border-radius:99px;font-size:11.5px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:5px}
   .stile-chip.active{border-color:var(--red);background:var(--acc);color:var(--red)}
+  .dot{width:11px;height:11px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,0.2)}
   .pager{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;background:#fff;border:1px solid var(--bd);border-radius:11px;padding:7px 10px;font-size:12.5px;font-weight:700;color:var(--navy)}
   .modal-bg{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.58);z-index:50;align-items:flex-end;justify-content:center;padding:12px}
   .modal-bg.open{display:flex}
@@ -2490,30 +2494,36 @@ def pagina_scopri():
 </head>
 <body>
   <div class="tabs">
-    <button class="tab active" onclick="apriTab('frasi', this)">💬 Frasi</button>
+    <button class="tab active" onclick="apriTab('cards', this)">🃏 Cards</button>
     <button class="tab" onclick="apriTab('grafia', this)">✍️ Grafîa</button>
     <button class="tab" onclick="apriTab('audio', this)">🎧 Ascolta</button>
     <button class="tab" onclick="apriTab('quiz', this)">🎯 Quiz</button>
   </div>
 
-  <!-- FRASI (1 sola alla volta direttamente come immagine) -->
-  <div id="p-frasi" class="panel active">
-    <input id="q-frasi" type="search" placeholder="Cerca una frase (es. gatto, belìn, mare...)" oninput="cercaFrasiConRitardo()">
-    <div id="pager-frasi" class="pager" style="display:none">
+  <!-- CARDS (1 sola alla volta direttamente come immagine) -->
+  <div id="p-cards" class="panel active">
+    <input id="q-cards" type="search" placeholder="Cerca una frase (es. gatto, belìn, mare...)" oninput="cercaFrasiConRitardo()">
+    <div id="pager-cards" class="pager" style="display:none">
       <button class="btn sec mini" onclick="sfogliaFrase(-1)">◀ Prec</button>
       <span id="pager-lbl">1 / 1</span>
       <button class="btn sec mini" onclick="sfogliaFrase(1)">Succ ▶</button>
     </div>
     <div id="frase-wrap" class="cart-wrap">
-      <div class="muted" id="frase-loading">Preparazione frase...</div>
-      <img id="img-frase" class="cart-img" style="display:none" alt="Cartolina genovese" onclick="apriMenuAzioni()" oncontextmenu="event.preventDefault();apriMenuAzioni();return false;">
-      <div id="frase-meta" class="meta" style="margin-top:6px"></div>
-      <div class="stili-bar" id="stili-bar"></div>
+      <div class="muted" id="frase-loading">Preparazione card...</div>
+      <img id="img-frase" class="cart-img" style="display:none" alt="Card genovese" onclick="apriMenuAzioni()" oncontextmenu="event.preventDefault();apriMenuAzioni();return false;">
+      <div id="tap-hint" class="tap-hint" style="display:none" onclick="apriMenuAzioni()">👆 Tocca l'immagine per scaricare e condividere</div>
+      <div id="frase-meta" class="meta"></div>
       <div class="row-act">
-        <button class="btn mini" onclick="fraseCasuale()">🎲 Altra frase</button>
-        <button class="btn navy mini" onclick="cambiaStileCasuale()">🎨 Cambia stile</button>
-        <button class="btn sec mini" onclick="scaricaCartolina()">💾 Scarica PNG</button>
-        <button class="btn sec mini" onclick="apriMenuAzioni()">📤 Condividi</button>
+        <button class="btn mini" onclick="fraseCasuale()">🎲 Cambia frase</button>
+        <button class="btn navy mini" onclick="cambiaStileRandom()">✨ Cambia stile</button>
+        <button class="btn sec mini" onclick="toggleColorDrawer()">🎨 Cambia colori</button>
+      </div>
+      <div id="color-drawer" class="color-drawer">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <b style="font-size:12.5px;color:var(--navy)">Scegli colori e ispirazioni liguri:</b>
+          <button class="btn mini" onclick="coloreCasuale()">🎲 A caso</button>
+        </div>
+        <div class="color-grid" id="stili-bar"></div>
       </div>
     </div>
   </div>
@@ -2551,7 +2561,7 @@ def pagina_scopri():
   <div id="modal-azioni" class="modal-bg" onclick="if(event.target===this)chiudiMenuAzioni()">
     <div class="sheet">
       <div class="sheet-title">
-        <span>Cartolina tIG+</span>
+        <span>Card tIG+</span>
         <button class="btn sec mini" onclick="chiudiMenuAzioni()">✕</button>
       </div>
       <button class="sheet-btn" onclick="chiudiMenuAzioni();condividiSistema()">📤 Condividi immagine (WhatsApp, Facebook, Mail, ecc.)</button>
@@ -2566,18 +2576,59 @@ def pagina_scopri():
 <script>
 let timerFrasi = null, audioLoaded = false, quizLoaded = false;
 let fraseCorrente = null, risultatiRicerca = [], idxRicerca = 0;
-let cartDataUrl = "", cartText = "", stileIdx = 0;
+let cartDataUrl = "", cartText = "";
+let colorIdx = 0, fontIdx = 0, layoutIdx = 0, decoIdx = 0, scaleIdx = 0;
 
-const STILI = [
-  { id:'zena', nome:'Classico Zêna', bg1:'#F7F5F4', bg2:'#EFEAE8', top:'#0F2942', band:'#BA0A30', card:'#FFFFFF', border:'#E6E0DE', lij:'#BA0A30', it:'#1E293B', head:'#FFFFFF', sub:'#CBD5E1', foot:'#64748B', motif:'none' },
-  { id:'lanterna', nome:'Lanterna & Mä', bg1:'#0C2D48', bg2:'#145DA0', top:'#081E30', band:'#F4A261', card:'rgba(255,255,255,0.94)', border:'#B1D4E0', lij:'#0C2D48', it:'#1E293B', head:'#FFFFFF', sub:'#B1D4E0', foot:'#E2E8F0', motif:'mare' },
-  { id:'bandea', nome:'Bandêa de Zêna', bg1:'#FFFFFF', bg2:'#FBF8F7', top:'#BA0A30', band:'#0F2942', card:'rgba(255,255,255,0.93)', border:'#BA0A30', lij:'#BA0A30', it:'#222222', head:'#FFFFFF', sub:'#FCE8EC', foot:'#475569', motif:'croce' },
-  { id:'ardesia', nome:'Ardesia & Oro', bg1:'#1F262A', bg2:'#2D363B', top:'#14191C', band:'#D4AF37', card:'#262E33', border:'#D4AF37', lij:'#F5D76E', it:'#F1F5F9', head:'#F5D76E', sub:'#CBD5E1', foot:'#94A3B8', motif:'cornice' },
-  { id:'pergamena', nome:'Pergamena', bg1:'#F8F0DF', bg2:'#EBDCBE', top:'#6B2D26', band:'#B5894C', card:'#FCF8EE', border:'#C4A46B', lij:'#7A1C24', it:'#3B2F2F', head:'#FFF8EB', sub:'#F2DFC1', foot:'#6E5A4F', motif:'cornice' },
-  { id:'pesto', nome:'Pesto & Salvia', bg1:'#244C35', bg2:'#3A6B4C', top:'#1A3827', band:'#E9C46A', card:'#F8FBF8', border:'#A7C9B2', lij:'#244C35', it:'#1E293B', head:'#FFFFFF', sub:'#D8EFE0', foot:'#E2EFE7', motif:'foglie' },
-  { id:'tramonto', nome:'Boccadasse', bg1:'#FF9A76', bg2:'#BA0A30', top:'#5E1742', band:'#FFD166', card:'rgba(255,255,255,0.93)', border:'#FFD166', lij:'#8B0A30', it:'#1E293B', head:'#FFFFFF', sub:'#FFE5D9', foot:'#FFF1EC', motif:'mare' },
-  { id:'notturno', nome:'Notturno Oro', bg1:'#0D0F14', bg2:'#1A1E29', top:'#11141B', band:'#E5C158', card:'#151922', border:'#E5C158', lij:'#F3D27A', it:'#E2E8F0', head:'#F3D27A', sub:'#94A3B8', foot:'#94A3B8', motif:'cornice' }
+// 29 temi colore (7 rinominati + 12 richiesti + 5 colori inventati + 5 localita liguri)
+const COLORI = [
+  // 7 rinominati
+  { nome:'Zêna', bg1:'#0F2942', bg2:'#1B4965', top:'#0A1D30', band:'#BA0A30', card:'#FFFFFF', border:'#BA0A30', lij:'#BA0A30', it:'#1E293B', head:'#FFFFFF', sub:'#CBD5E1', foot:'#E2E8F0', mode:'std' },
+  { nome:'Mâ', bg1:'#0C2D48', bg2:'#145DA0', top:'#081E30', band:'#F4A261', card:'rgba(255,255,255,0.94)', border:'#B1D4E0', lij:'#0C2D48', it:'#1E293B', head:'#FFFFFF', sub:'#B1D4E0', foot:'#E2E8F0', mode:'std' },
+  { nome:'Lavàgna', bg1:'#1F262A', bg2:'#2D363B', top:'#14191C', band:'#D4AF37', card:'#262E33', border:'#D4AF37', lij:'#F5D76E', it:'#F1F5F9', head:'#F5D76E', sub:'#CBD5E1', foot:'#CBD5E1', mode:'std' },
+  { nome:'Pergamena', bg1:'#F8F0DF', bg2:'#EBDCBE', top:'#6B2D26', band:'#B5894C', card:'#FCF8EE', border:'#C4A46B', lij:'#7A1C24', it:'#3B2F2F', head:'#FFF8EB', sub:'#F2DFC1', foot:'#5C473C', mode:'std' },
+  { nome:'Pesto', bg1:'#244C35', bg2:'#3A6B4C', top:'#1A3827', band:'#E9C46A', card:'#F8FBF8', border:'#A7C9B2', lij:'#244C35', it:'#1E293B', head:'#FFFFFF', sub:'#D8EFE0', foot:'#E2EFE7', mode:'std' },
+  { nome:'Boccadasse', bg1:'#FF9A76', bg2:'#BA0A30', top:'#5E1742', band:'#FFD166', card:'rgba(255,255,255,0.93)', border:'#FFD166', lij:'#8B0A30', it:'#1E293B', head:'#FFFFFF', sub:'#FFE5D9', foot:'#FFF1EC', mode:'std' },
+  { nome:'Oro', bg1:'#0D0F14', bg2:'#1A1E29', top:'#11141B', band:'#E5C158', card:'#151922', border:'#E5C158', lij:'#F3D27A', it:'#E2E8F0', head:'#F3D27A', sub:'#94A3B8', foot:'#CBD5E1', mode:'std' },
+
+  // 12 specifici richiesti
+  { nome:'Genoa', bg1:'#BA0A30', bg2:'#0A2240', top:'#0A2240', band:'#BA0A30', card:'rgba(255,255,255,0.94)', border:'#D4AF37', lij:'#BA0A30', it:'#0A2240', head:'#FFFFFF', sub:'#FCE8EC', foot:'#FFFFFF', mode:'split_v' },
+  { nome:'Doria', bg1:'#0052A5', bg2:'#003B7A', top:'#003366', band:'#FFFFFF', card:'rgba(255,255,255,0.95)', border:'#0052A5', lij:'#0052A5', it:'#111827', head:'#FFFFFF', sub:'#DBEAFE', foot:'#FFFFFF', mode:'blucerchiato' },
+  { nome:'Entella', bg1:'#FFFFFF', bg2:'#5BC2E7', top:'#0077C8', band:'#5BC2E7', card:'rgba(255,255,255,0.95)', border:'#0077C8', lij:'#0077C8', it:'#1E293B', head:'#FFFFFF', sub:'#E0F4FF', foot:'#0F2942', mode:'stripes_v' },
+  { nome:'Spézza', bg1:'#FFFFFF', bg2:'#141414', top:'#141414', band:'#FFFFFF', card:'rgba(255,255,255,0.96)', border:'#141414', lij:'#141414', it:'#333333', head:'#FFFFFF', sub:'#D1D5DB', foot:'#F3F4F6', mode:'split_v' },
+  { nome:'Sann-a', bg1:'#C8102E', bg2:'#FFFFFF', top:'#C8102E', band:'#FFFFFF', card:'rgba(255,255,255,0.95)', border:'#C8102E', lij:'#C8102E', it:'#1E293B', head:'#FFFFFF', sub:'#FFE4E6', foot:'#7F1D1D', mode:'croce' },
+  { nome:'Finâ', bg1:'#C8102E', bg2:'#F7C600', top:'#9E0B22', band:'#F7C600', card:'rgba(255,255,255,0.94)', border:'#C8102E', lij:'#A80820', it:'#1E293B', head:'#F7C600', sub:'#FFF3C4', foot:'#1E293B', mode:'split_h' },
+  { nome:'5 Terre', bg1:'#2E6F40', bg2:'#4EA8DE', top:'#7F4F24', band:'#4EA8DE', card:'rgba(255,255,255,0.94)', border:'#7F4F24', lij:'#2E6F40', it:'#432818', head:'#FFFFFF', sub:'#E8F5E9', foot:'#FFFFFF', mode:'tricolor' },
+  { nome:'Portofino', bg1:'#1B4332', bg2:'#0B3954', top:'#0B3954', band:'#D4AF37', card:'rgba(255,255,255,0.94)', border:'#D4AF37', lij:'#1B4332', it:'#0B3954', head:'#F5D76E', sub:'#D8F3DC', foot:'#F5D76E', mode:'std' },
+  { nome:'Monaco', bg1:'#C0C7CE', bg2:'#16181D', top:'#16181D', band:'#D4AF37', card:'rgba(255,255,255,0.94)', border:'#D4AF37', lij:'#16181D', it:'#334155', head:'#D4AF37', sub:'#E2E8F0', foot:'#F8FAFC', mode:'std' },
+  { nome:'Colìnn-e', bg1:'#A3D977', bg2:'#2D5A27', top:'#2D5A27', band:'#FAF3DD', card:'#FAF3DD', border:'#2D5A27', lij:'#2D5A27', it:'#3E2723', head:'#FAF3DD', sub:'#E9F5DB', foot:'#FAF3DD', mode:'std' },
+  { nome:'Turchinétto', bg1:'#129490', bg2:'#2B303A', top:'#2B303A', band:'#129490', card:'rgba(255,255,255,0.95)', border:'#129490', lij:'#0E7370', it:'#2B303A', head:'#FFFFFF', sub:'#CCFBF1', foot:'#E2E8F0', mode:'std' },
+  { nome:'Fugàssa', bg1:'#F7C948', bg2:'#E88D2A', top:'#B5651D', band:'#D49B27', card:'#FFFDF5', border:'#D49B27', lij:'#9C4A1A', it:'#4A2C11', head:'#FFF8E1', sub:'#FDE68A', foot:'#4A2C11', mode:'std' },
+
+  // 5 altri colori inventati
+  { nome:'Tramónto', bg1:'#FF6B35', bg2:'#F7931E', top:'#9A3412', band:'#FDE047', card:'#FFF8F0', border:'#EA580C', lij:'#C2410C', it:'#292524', head:'#FFFFFF', sub:'#FFEDD5', foot:'#FFFFFF', mode:'std' },
+  { nome:'Rêuza', bg1:'#F4ACB7', bg2:'#D8839B', top:'#8C2F4D', band:'#FFD6E0', card:'#FFF8FA', border:'#C95D7E', lij:'#8C2F4D', it:'#3D2631', head:'#FFFFFF', sub:'#FFE4EC', foot:'#5C2338', mode:'std' },
+  { nome:'Buganvìllea', bg1:'#C9184A', bg2:'#FF4D6D', top:'#800F2F', band:'#FFCCD5', card:'#FFF5F7', border:'#C9184A', lij:'#A4133C', it:'#2B1B22', head:'#FFFFFF', sub:'#FFE5EC', foot:'#FFFFFF', mode:'std' },
+  { nome:'Petròlio', bg1:'#005F73', bg2:'#0A9396', top:'#003844', band:'#94D2BD', card:'#F8FAFC', border:'#0A9396', lij:'#005F73', it:'#1E293B', head:'#FFFFFF', sub:'#CAEEF0', foot:'#E2E8F0', mode:'std' },
+  { nome:'Òcra', bg1:'#CC8B14', bg2:'#8C4A1C', top:'#5C2D0C', band:'#E9C46A', card:'#FDF6E3', border:'#B87314', lij:'#7C3E0B', it:'#3B2714', head:'#FDF6E3', sub:'#F5DFA8', foot:'#FDF6E3', mode:'std' },
+
+  // 5 località liguri (Ponente & Levante)
+  { nome:'Sànrémmo', bg1:'#0077B6', bg2:'#E63946', top:'#023E8A', band:'#F1FAEE', card:'rgba(255,255,255,0.95)', border:'#E63946', lij:'#023E8A', it:'#1D3557', head:'#FFFFFF', sub:'#CAF0F8', foot:'#FFFFFF', mode:'std' },
+  { nome:'Arbénga', bg1:'#9B2226', bg2:'#386641', top:'#6B1D1D', band:'#DDA15E', card:'#FAF3E0', border:'#9B2226', lij:'#7F1D1D', it:'#283618', head:'#FAF3E0', sub:'#FDE8D7', foot:'#FAF3E0', mode:'std' },
+  { nome:'Camóggi', bg1:'#023E8A', bg2:'#FB8500', top:'#03045E', band:'#FFB703', card:'rgba(255,255,255,0.94)', border:'#FFB703', lij:'#023E8A', it:'#1E293B', head:'#FFB703', sub:'#CAF0F8', foot:'#FFFFFF', mode:'std' },
+  { nome:'Portovénere', bg1:'#1B1B1E', bg2:'#219EBC', top:'#111113', band:'#E09F3E', card:'#1D2228', border:'#E09F3E', lij:'#F4C95D', it:'#F1F5F9', head:'#F4C95D', sub:'#B8E4F0', foot:'#F1F5F9', mode:'std' },
+  { nome:'Sèstri', bg1:'#48CAE4', bg2:'#03045E', top:'#023E8A', band:'#F4E4C1', card:'rgba(255,255,255,0.94)', border:'#0096C7', lij:'#023E8A', it:'#1E293B', head:'#FFFFFF', sub:'#E0FBFC', foot:'#F4E4C1', mode:'std' }
 ];
+
+const FONTS = [
+  { nome:'Moderno', lijStyle:'800', itStyle:'500', family:'system-ui, -apple-system, Segoe UI, Roboto, sans-serif' },
+  { nome:'Classico', lijStyle:'700', itStyle:'italic 400', family:'Georgia, "Times New Roman", serif' },
+  { nome:'Calligrafico', lijStyle:'italic 700', itStyle:'500', family:'Georgia, "Palatino Linotype", serif' },
+  { nome:'Geometrico', lijStyle:'800', itStyle:'500', family:'"Trebuchet MS", Verdana, sans-serif' },
+  { nome:'Editoriale', lijStyle:'700', itStyle:'400', family:'"Courier New", Courier, monospace' }
+];
+const LAYOUTS = ['box_round', 'box_double', 'pill_top', 'minimal_open'];
+const DECOS = ['none', 'mare', 'foglie', 'cornice', 'stelle', 'virgolette'];
+const SCALES = [1.0, 1.12, 0.90];
 
 function esc(s){return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 
@@ -2596,25 +2647,37 @@ function apriTab(id, el){
   if(id==='quiz' && !quizLoaded) caricaQuiz();
 }
 
-function renderStiliBar(){
+function toggleColorDrawer(){
+  document.getElementById('color-drawer').classList.toggle('open');
+}
+
+function renderColorButtons(){
   const bar = document.getElementById('stili-bar');
-  bar.innerHTML = STILI.map((st, i)=>`<button class="stile-chip ${i===stileIdx?'active':''}" onclick="selezionaStile(${i})">${esc(st.nome)}</button>`).join('');
+  bar.innerHTML = COLORI.map((c, i)=>`<button class="stile-chip ${i===colorIdx?'active':''}" onclick="selezionaColore(${i})"><span class="dot" style="background:linear-gradient(135deg,${c.bg1},${c.band})"></span>${esc(c.nome)}</button>`).join('');
 }
 
-function selezionaStile(i){
-  stileIdx = i;
-  renderStiliBar();
-  disegnaCartolinaCorrente();
+function selezionaColore(i){
+  colorIdx = i;
+  renderColorButtons();
+  disegnaCardCorrente();
 }
 
-function cambiaStileCasuale(){
-  if(STILI.length > 1){
-    let nxt = stileIdx;
-    while(nxt === stileIdx) nxt = Math.floor(Math.random() * STILI.length);
-    stileIdx = nxt;
+function coloreCasuale(){
+  if(COLORI.length > 1){
+    let nxt = colorIdx;
+    while(nxt === colorIdx) nxt = Math.floor(Math.random() * COLORI.length);
+    colorIdx = nxt;
   }
-  renderStiliBar();
-  disegnaCartolinaCorrente();
+  renderColorButtons();
+  disegnaCardCorrente();
+}
+
+function cambiaStileRandom(){
+  fontIdx = Math.floor(Math.random() * FONTS.length);
+  layoutIdx = Math.floor(Math.random() * LAYOUTS.length);
+  decoIdx = Math.floor(Math.random() * DECOS.length);
+  scaleIdx = Math.floor(Math.random() * SCALES.length);
+  disegnaCardCorrente();
 }
 
 function cercaFrasiConRitardo(){
@@ -2623,8 +2686,10 @@ function cercaFrasiConRitardo(){
 }
 
 async function caricaFraseIniziale(){
-  stileIdx = Math.floor(Math.random() * STILI.length);
-  renderStiliBar();
+  colorIdx = Math.floor(Math.random() * COLORI.length);
+  fontIdx = Math.floor(Math.random() * FONTS.length);
+  decoIdx = Math.floor(Math.random() * DECOS.length);
+  renderColorButtons();
   try{
     const r = await fetch('/api/scopri/metafore?offset=0&limit=1');
     const d = await r.json();
@@ -2637,20 +2702,20 @@ async function caricaFraseIniziale(){
 }
 
 async function fraseCasuale(){
-  const q = document.getElementById('q-frasi').value.trim();
+  const q = document.getElementById('q-cards').value.trim();
   try{
     const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&rnd=1&limit=1`);
     const d = await r.json();
     if(d.items && d.items.length){
       fraseCorrente = d.items[0];
-      mostraFraseCorrente(q ? 'Frase casuale trovata' : 'Frase casuale');
+      mostraFraseCorrente(q ? 'Card casuale trovata' : 'Card casuale');
     }
   }catch(e){}
 }
 
 async function cercaFrasi(){
-  const q = document.getElementById('q-frasi').value.trim();
-  const pager = document.getElementById('pager-frasi');
+  const q = document.getElementById('q-cards').value.trim();
+  const pager = document.getElementById('pager-cards');
   if(!q){
     pager.style.display = 'none';
     risultatiRicerca = [];
@@ -2658,13 +2723,14 @@ async function cercaFrasi(){
     return;
   }
   try{
-    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=0&limit=50`);
+    const r = await fetch(`/api/scopri/metafore?q=${encodeURIComponent(q)}&offset=0&limit=60`);
     const d = await r.json();
     risultatiRicerca = d.items || [];
     idxRicerca = 0;
     if(!risultatiRicerca.length){
       pager.style.display = 'none';
       document.getElementById('img-frase').style.display = 'none';
+      document.getElementById('tap-hint').style.display = 'none';
       document.getElementById('frase-loading').style.display = 'block';
       document.getElementById('frase-loading').textContent = 'Nessuna frase trovata.';
       document.getElementById('frase-meta').textContent = '';
@@ -2688,11 +2754,13 @@ function sfogliaFrase(delta){
 function mostraFraseCorrente(prefisso){
   if(!fraseCorrente) return;
   document.getElementById('frase-loading').style.display = 'none';
-  const img = document.getElementById('img-frase');
-  img.style.display = 'block';
+  document.getElementById('img-frase').style.display = 'block';
+  document.getElementById('tap-hint').style.display = 'inline-block';
   const tit = fraseCorrente.titolo ? ` · ${fraseCorrente.titolo}` : '';
-  document.getElementById('frase-meta').textContent = `${prefisso}${tit} · Tocca l'immagine per scaricare o condividere`;
-  disegnaCartolinaCorrente();
+  const cNome = (COLORI[colorIdx] || COLORI[0]).nome;
+  const fNome = (FONTS[fontIdx] || FONTS[0]).nome;
+  document.getElementById('frase-meta').textContent = `${prefisso}${tit} · ${cNome} (${fNome})`;
+  disegnaCardCorrente();
 }
 
 function wrapLines(ctx, text, maxW){
@@ -2708,9 +2776,14 @@ function wrapLines(ctx, text, maxW){
   return lines;
 }
 
-function disegnaCartolinaCorrente(){
+function disegnaCardCorrente(){
   if(!fraseCorrente) return;
-  const st = STILI[stileIdx] || STILI[0];
+  const st = COLORI[colorIdx] || COLORI[0];
+  const fn = FONTS[fontIdx] || FONTS[0];
+  const lay = LAYOUTS[layoutIdx % LAYOUTS.length];
+  const dec = DECOS[decoIdx % DECOS.length];
+  const sc = SCALES[scaleIdx % SCALES.length];
+
   const lijClean = capFirst(fraseCorrente.lij);
   const itClean = capFirst(fraseCorrente.it);
 
@@ -2718,21 +2791,48 @@ function disegnaCartolinaCorrente(){
   cv.width = 1080; cv.height = 1080;
   const ctx = cv.getContext('2d');
 
-  // Sfondo gradiente
-  const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
-  grad.addColorStop(0, st.bg1);
-  grad.addColorStop(1, st.bg2);
-  ctx.fillStyle = grad;
-  ctx.fillRect(0, 0, 1080, 1080);
+  // 1) Sfondo in base alla modalità del tema colore
+  if(st.mode === 'split_v'){
+    ctx.fillStyle = st.bg1; ctx.fillRect(0, 0, 540, 1080);
+    ctx.fillStyle = st.bg2; ctx.fillRect(540, 0, 540, 1080);
+  } else if(st.mode === 'split_h'){
+    ctx.fillStyle = st.bg1; ctx.fillRect(0, 0, 1080, 540);
+    ctx.fillStyle = st.bg2; ctx.fillRect(0, 540, 1080, 540);
+  } else if(st.mode === 'stripes_v'){
+    for(let x=0; x<1080; x+=135){
+      ctx.fillStyle = ((x/135)%2===0) ? st.bg1 : st.bg2;
+      ctx.fillRect(x, 0, 135, 1080);
+    }
+  } else if(st.mode === 'tricolor'){
+    ctx.fillStyle = st.bg1; ctx.fillRect(0, 0, 360, 1080);
+    ctx.fillStyle = st.bg2; ctx.fillRect(360, 0, 360, 1080);
+    ctx.fillStyle = st.top; ctx.fillRect(720, 0, 360, 1080);
+  } else if(st.mode === 'blucerchiato'){
+    ctx.fillStyle = st.bg1; ctx.fillRect(0, 0, 1080, 1080);
+    ctx.fillStyle = '#FFFFFF'; ctx.fillRect(0, 450, 1080, 180);
+    ctx.fillStyle = '#CE1126'; ctx.fillRect(0, 485, 1080, 44);
+    ctx.fillStyle = '#111111'; ctx.fillRect(0, 529, 1080, 26);
+    ctx.fillStyle = '#CE1126'; ctx.fillRect(0, 555, 1080, 44);
+  } else {
+    const grad = ctx.createLinearGradient(0, 0, 1080, 1080);
+    grad.addColorStop(0, st.bg1);
+    grad.addColorStop(1, st.bg2);
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, 1080, 1080);
+  }
 
-  // Motivi decorativi leggeri
-  ctx.save();
-  if(st.motif === 'croce'){
-    ctx.fillStyle = 'rgba(186, 10, 48, 0.13)';
+  if(st.mode === 'croce'){
+    ctx.save();
+    ctx.fillStyle = 'rgba(200, 16, 46, 0.22)';
     ctx.fillRect(465, 0, 150, 1080);
     ctx.fillRect(0, 465, 1080, 150);
-  } else if(st.motif === 'mare'){
-    ctx.strokeStyle = 'rgba(255, 255, 255, 0.14)';
+    ctx.restore();
+  }
+
+  // 2) Decorazioni extra random
+  ctx.save();
+  if(dec === 'mare'){
+    ctx.strokeStyle = 'rgba(255,255,255,0.16)';
     ctx.lineWidth = 6;
     for(let y=830; y<=1030; y+=46){
       ctx.beginPath();
@@ -2742,86 +2842,124 @@ function disegnaCartolinaCorrente(){
       }
       ctx.stroke();
     }
-    // Piccola silhouette stilizzata Lanterna in basso a destra
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.14)';
+    ctx.fillStyle = 'rgba(255,255,255,0.16)';
     ctx.fillRect(920, 770, 38, 170);
     ctx.fillRect(910, 755, 58, 18);
     ctx.fillRect(927, 715, 24, 42);
     ctx.beginPath(); ctx.moveTo(923, 715); ctx.lineTo(955, 715); ctx.lineTo(939, 690); ctx.closePath(); ctx.fill();
-  } else if(st.motif === 'foglie'){
-    ctx.fillStyle = 'rgba(255, 255, 255, 0.06)';
+  } else if(dec === 'foglie'){
+    ctx.fillStyle = 'rgba(255,255,255,0.10)';
     for(let i=0;i<7;i++){
-      ctx.beginPath(); ctx.ellipse(120 + i*150, 995 - (i%2)*24, 46, 20, (i%2?0.4:-0.4), 0, Math.PI*2); ctx.fill();
+      ctx.beginPath(); ctx.ellipse(120 + i*150, 995 - (i%2)*24, 48, 20, (i%2?0.4:-0.4), 0, Math.PI*2); ctx.fill();
     }
-  } else if(st.motif === 'cornice'){
-    ctx.strokeStyle = st.border;
-    ctx.globalAlpha = 0.45;
-    ctx.lineWidth = 4;
-    ctx.strokeRect(28, 28, 1024, 1024);
+  } else if(dec === 'cornice'){
+    ctx.strokeStyle = st.band;
+    ctx.globalAlpha = 0.55;
+    ctx.lineWidth = 5;
+    ctx.strokeRect(26, 26, 1028, 1028);
+  } else if(dec === 'stelle'){
+    ctx.fillStyle = 'rgba(255,255,255,0.16)';
+    const pts = [[120,220],[960,240],[140,860],[940,890],[540,185],[240,980],[840,980]];
+    for(const [px,py] of pts){
+      ctx.beginPath(); ctx.arc(px, py, 8, 0, Math.PI*2); ctx.fill();
+    }
+  } else if(dec === 'virgolette'){
+    ctx.fillStyle = st.band;
+    ctx.globalAlpha = 0.18;
+    ctx.font = '800 220px Georgia, serif';
+    ctx.textAlign = 'left';
+    ctx.fillText('«', 84, 380);
+    ctx.textAlign = 'right';
+    ctx.fillText('»', 996, 930);
   }
   ctx.restore();
 
-  // Banda superiore
-  ctx.fillStyle = st.top;
-  ctx.fillRect(0, 0, 1080, 146);
-  ctx.fillStyle = st.band;
-  ctx.fillRect(0, 146, 1080, 12);
-
-  ctx.fillStyle = st.head;
-  ctx.font = '800 50px system-ui, -apple-system, Segoe UI, sans-serif';
+  // 3) Header (fascia intera o pillola in base al layout)
   ctx.textAlign = 'center';
-  ctx.fillText('tIG+  ·  ZENÉIZE', 540, 80);
-  ctx.fillStyle = st.sub;
-  ctx.font = '600 23px system-ui, -apple-system, Segoe UI, sans-serif';
-  ctx.fillText('FRÂZE IN GRAFÎA OFIÇIÂ', 540, 118);
+  if(lay === 'pill_top'){
+    ctx.fillStyle = st.top;
+    ctx.beginPath();
+    ctx.roundRect(240, 38, 600, 92, 46);
+    ctx.fill();
+    ctx.strokeStyle = st.band; ctx.lineWidth = 4; ctx.stroke();
+    ctx.fillStyle = st.head;
+    ctx.font = `800 40px ${fn.family}`;
+    ctx.fillText('tIG+  ·  ZENÉIZE', 540, 98);
+  } else {
+    ctx.fillStyle = st.top;
+    ctx.fillRect(0, 0, 1080, 146);
+    ctx.fillStyle = st.band;
+    ctx.fillRect(0, 146, 1080, 12);
+    ctx.fillStyle = st.head;
+    ctx.font = `800 50px ${fn.family}`;
+    ctx.fillText('tIG+  ·  ZENÉIZE', 540, 80);
+    ctx.fillStyle = st.sub;
+    ctx.font = `600 22px ${fn.family}`;
+    ctx.fillText('CARD IN GRAFÎA OFIÇIÂ', 540, 118);
+  }
 
-  // Card interna
+  // 4) Card interna (sempre leggibile, con stile variabile per lay)
+  const rad = (lay === 'box_double') ? 10 : 32;
   ctx.fillStyle = st.card;
   ctx.strokeStyle = st.border;
-  ctx.lineWidth = 5;
+  ctx.lineWidth = (lay === 'minimal_open') ? 3 : 6;
   ctx.beginPath();
-  ctx.roundRect(66, 202, 948, 762, 32);
+  ctx.roundRect(66, 198, 948, 766, rad);
   ctx.fill();
   ctx.stroke();
 
-  // Testi con iniziale maiuscola garantita
-  const lijSize = lijClean.length > 95 ? 40 : (lijClean.length > 48 ? 48 : 56);
-  const itSize = itClean.length > 110 ? 33 : 39;
-  ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
-  const lijLines = wrapLines(ctx, `«${lijClean}»`, 830);
-  ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
-  const itLines = wrapLines(ctx, itClean, 830);
+  if(lay === 'box_double'){
+    ctx.save();
+    ctx.strokeStyle = st.band;
+    ctx.lineWidth = 2.5;
+    ctx.strokeRect(86, 218, 908, 726);
+    ctx.restore();
+  }
 
-  const hTot = lijLines.length * (lijSize * 1.28) + 64 + itLines.length * (itSize * 1.32);
-  let y = 202 + Math.max(92, (762 - hTot) / 2) + lijSize * 0.7;
+  // 5) Testi con font e dimensione variabili + iniziale maiuscola garantita
+  let baseLij = lijClean.length > 95 ? 38 : (lijClean.length > 48 ? 46 : 54);
+  let baseIt = itClean.length > 110 ? 31 : 37;
+  const lijSize = Math.round(baseLij * sc);
+  const itSize = Math.round(baseIt * sc);
+
+  ctx.font = `${fn.lijStyle} ${lijSize}px ${fn.family}`;
+  const lijLines = wrapLines(ctx, `«${lijClean}»`, 820);
+  ctx.font = `${fn.itStyle} ${itSize}px ${fn.family}`;
+  const itLines = wrapLines(ctx, itClean, 820);
+
+  const hTot = lijLines.length * (lijSize * 1.28) + 60 + itLines.length * (itSize * 1.32);
+  let y = 198 + Math.max(88, (766 - hTot) / 2) + lijSize * 0.7;
 
   ctx.fillStyle = st.lij;
-  ctx.font = `800 ${lijSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  ctx.font = `${fn.lijStyle} ${lijSize}px ${fn.family}`;
   for(const ln of lijLines){
     ctx.fillText(ln, 540, y);
     y += lijSize * 1.28;
   }
 
   ctx.fillStyle = st.band;
-  ctx.globalAlpha = 0.55;
+  ctx.globalAlpha = 0.6;
   ctx.fillRect(420, y + 6, 240, 4);
   ctx.globalAlpha = 1.0;
-  y += 58;
+  y += 56;
 
   ctx.fillStyle = st.it;
-  ctx.font = `500 ${itSize}px system-ui, -apple-system, Segoe UI, sans-serif`;
+  ctx.font = `${fn.itStyle} ${itSize}px ${fn.family}`;
   for(const ln of itLines){
     ctx.fillText(ln, 540, y);
     y += itSize * 1.32;
   }
 
+  // Footer elegante
   ctx.fillStyle = st.foot;
-  ctx.font = '700 24px system-ui, -apple-system, Segoe UI, sans-serif';
+  ctx.font = `700 23px ${fn.family}`;
   ctx.fillText('tIG+ · Traduttore Italiano ↔ Genovese', 540, 1028);
 
   cartDataUrl = cv.toDataURL('image/png');
   cartText = `«${lijClean}» — ${itClean} (tIG+)`;
   document.getElementById('img-frase').src = cartDataUrl;
+  const tit = fraseCorrente.titolo ? ` · ${fraseCorrente.titolo}` : '';
+  document.getElementById('frase-meta').textContent = `${st.nome} · ${fn.nome}${tit}`;
 }
 
 function apriMenuAzioni(){
@@ -2857,7 +2995,7 @@ async function scaricaCartolina(){
     const urlObj = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = urlObj;
-    a.download = 'cartolina_tigpiu.png';
+    a.download = 'card_tigpiu.png';
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -2881,7 +3019,7 @@ async function condividiSistema(){
   try{
     if(navigator.share){
       const blob = await (await fetch(cartDataUrl)).blob();
-      const file = new File([blob], 'cartolina_tigpiu.png', {type: 'image/png'});
+      const file = new File([blob], 'card_tigpiu.png', {type: 'image/png'});
       if(navigator.canShare && navigator.canShare({files: [file]})){
         await navigator.share({files: [file], title: 'tIG+ Zenéize', text: cartText});
         return;
