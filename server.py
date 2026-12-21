@@ -2245,6 +2245,218 @@ def api_pronuncia(request: Request, q: str = ""):
     return {"attiva": False, "url": "", "messaggio": "Pronuncia guidata non ancora attiva."}
 
 
+
+
+class RichiestaRenderCard(BaseModel):
+    lij: str
+    it: str
+    tema: dict = {}
+    font_nome: str = "Moderno"
+    layout: str = "box_round"
+    deco: str = "none"
+    scale: float = 1.0
+
+
+def _hex_rgba(val, fallback=(15, 41, 66, 255)):
+    s = str(val or "").strip().lstrip("#")
+    try:
+        if len(s) == 6:
+            return (int(s[0:2], 16), int(s[2:4], 16), int(s[4:6], 16), 255)
+        if len(s) == 8:
+            # Flutter AARRGGBB -> RGBA
+            return (int(s[2:4], 16), int(s[4:6], 16), int(s[6:8], 16), int(s[0:2], 16))
+    except Exception:
+        pass
+    return fallback
+
+
+def _carica_font_card(font_nome: str, size: int, italic: bool = False):
+    from PIL import ImageFont
+    fam = (font_nome or "Moderno").lower()
+    if "classico" in fam or "calligraf" in fam:
+        cands = (
+            ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf", r"C:\Windows\Fonts\georgiai.ttf"]
+            if italic else
+            ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", r"C:\Windows\Fonts\georgiab.ttf"]
+        )
+    elif "editorial" in fam:
+        cands = ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", r"C:\Windows\Fonts\courbd.ttf"]
+    else:
+        cands = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", r"C:\Windows\Fonts\arialbd.ttf", r"C:\Windows\Fonts\segoeui.ttf"]
+    cands += ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+    for p in cands:
+        if os.path.exists(p):
+            try:
+                return ImageFont.truetype(p, size=size)
+            except Exception:
+                continue
+    return ImageFont.load_default()
+
+
+def _cap_first(s: str) -> str:
+    s = (s or "").strip()
+    if not s:
+        return ""
+    return re.sub(r'^([«"\'\(\s]*)([a-zàèéìòóùîâêôûæ])', lambda m: m.group(1) + m.group(2).upper(), s)
+
+
+def _wrap_pil(draw, text: str, font, max_w: int):
+    words = (text or "").split()
+    lines, cur = [], ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        bbox = draw.textbbox((0, 0), test, font=font)
+        if (bbox[2] - bbox[0]) > max_w and cur:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = test
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
+    from PIL import Image, ImageDraw
+    W, H = 1080, 1080
+    t = req.tema or {}
+    bg1 = _hex_rgba(t.get("bg1"), (15, 41, 66, 255))
+    bg2 = _hex_rgba(t.get("bg2"), (27, 73, 101, 255))
+    top_c = _hex_rgba(t.get("top"), (10, 29, 48, 255))
+    band_c = _hex_rgba(t.get("band"), (186, 10, 48, 255))
+    card_c = _hex_rgba(t.get("card"), (255, 255, 255, 245))
+    border_c = _hex_rgba(t.get("border"), (186, 10, 48, 255))
+    lij_c = _hex_rgba(t.get("lij"), (186, 10, 48, 255))
+    it_c = _hex_rgba(t.get("it"), (30, 41, 59, 255))
+    head_c = _hex_rgba(t.get("head"), (255, 255, 255, 255))
+    sub_c = _hex_rgba(t.get("sub"), (203, 213, 225, 255))
+    foot_c = _hex_rgba(t.get("foot"), (226, 232, 240, 255))
+    mode = str(t.get("mode") or "std")
+
+    img = Image.new("RGBA", (W, H), bg1)
+    draw = ImageDraw.Draw(img, "RGBA")
+
+    if mode == "split_v":
+        draw.rectangle([0, 0, 540, H], fill=bg1)
+        draw.rectangle([540, 0, W, H], fill=bg2)
+    elif mode == "split_h":
+        draw.rectangle([0, 0, W, 540], fill=bg1)
+        draw.rectangle([0, 540, W, H], fill=bg2)
+    elif mode == "stripes_v":
+        for i in range(8):
+            draw.rectangle([i * 135, 0, (i + 1) * 135, H], fill=bg1 if i % 2 == 0 else bg2)
+    elif mode == "tricolor":
+        draw.rectangle([0, 0, 360, H], fill=bg1)
+        draw.rectangle([360, 0, 720, H], fill=bg2)
+        draw.rectangle([720, 0, W, H], fill=top_c)
+    elif mode == "blucerchiato":
+        # 12 fasce orizzontali: Blu*3, Bianco*2, Rosso, Nero, Bianco*2, Blu*3
+        BLU = (0, 82, 165, 255)
+        BIA = (255, 255, 255, 255)
+        ROS = (206, 17, 38, 255)
+        NER = (17, 17, 17, 255)
+        fasce = [BLU, BLU, BLU, BIA, BIA, ROS, NER, BIA, BIA, BLU, BLU, BLU]
+        fh = H / len(fasce)
+        for i, col in enumerate(fasce):
+            draw.rectangle([0, int(i * fh), W, int((i + 1) * fh) + 1], fill=col)
+    elif mode == "savona":
+        # 8 bande verticali: Rosso*3, Bianco*2, Rosso*3
+        ROS = (200, 16, 46, 255)
+        BIA = (255, 255, 255, 255)
+        bande = [ROS, ROS, ROS, BIA, BIA, ROS, ROS, ROS]
+        bw = W / len(bande)
+        for i, col in enumerate(bande):
+            draw.rectangle([int(i * bw), 0, int((i + 1) * bw) + 1, H], fill=col)
+    else:
+        for y in range(0, H, 4):
+            f = y / H
+            c = tuple(int(bg1[k] * (1 - f) + bg2[k] * f) for k in range(4))
+            draw.rectangle([0, y, W, y + 4], fill=c)
+
+    # Decorazione
+    if req.deco == "cornice":
+        draw.rectangle([26, 26, W - 26, H - 26], outline=(band_c[0], band_c[1], band_c[2], 140), width=5)
+    elif req.deco == "stelle":
+        for px, py in [(120, 220), (960, 240), (140, 860), (940, 890), (540, 185), (240, 980), (840, 980)]:
+            draw.ellipse([px - 8, py - 8, px + 8, py + 8], fill=(255, 255, 255, 65))
+
+    # Header
+    f_head = _carica_font_card(req.font_nome, 46)
+    f_sub = _carica_font_card(req.font_nome, 22)
+    if req.layout == "pill_top":
+        draw.rounded_rectangle([240, 38, 840, 130], radius=46, fill=top_c, outline=band_c, width=4)
+        bb = draw.textbbox((0, 0), "tIG+  ·  ZENÉIZE", font=f_head)
+        draw.text(((W - (bb[2] - bb[0])) // 2, 38 + (92 - (bb[3] - bb[1])) // 2 - 4), "tIG+  ·  ZENÉIZE", font=f_head, fill=head_c)
+    else:
+        draw.rectangle([0, 0, W, 146], fill=top_c)
+        draw.rectangle([0, 146, W, 158], fill=band_c)
+        bb = draw.textbbox((0, 0), "tIG+  ·  ZENÉIZE", font=f_head)
+        draw.text(((W - (bb[2] - bb[0])) // 2, 26), "tIG+  ·  ZENÉIZE", font=f_head, fill=head_c)
+        bb2 = draw.textbbox((0, 0), "CARD IN GRAFÎA OFIÇIÂ", font=f_sub)
+        draw.text(((W - (bb2[2] - bb2[0])) // 2, 96), "CARD IN GRAFÎA OFIÇIÂ", font=f_sub, fill=sub_c)
+
+    # Card centrale
+    rad = 10 if req.layout == "box_double" else 32
+    bw = 3 if req.layout == "minimal_open" else 6
+    draw.rounded_rectangle([66, 198, W - 66, 964], radius=rad, fill=card_c, outline=border_c, width=bw)
+    if req.layout == "box_double":
+        draw.rectangle([86, 218, W - 86, 944], outline=band_c, width=3)
+
+    lij_ok = _cap_first(req.lij)
+    it_ok = _cap_first(req.it)
+    sc = max(0.85, min(1.18, float(req.scale or 1.0)))
+    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc)
+    fs_it = int((31 if len(it_ok) > 110 else 37) * sc)
+
+    f_lij = _carica_font_card(req.font_nome, fs_lij, italic=("calligraf" in (req.font_nome or "").lower()))
+    f_it = _carica_font_card(req.font_nome, fs_it, italic=("classic" in (req.font_nome or "").lower()))
+
+    lij_lines = _wrap_pil(draw, f"«{lij_ok}»", f_lij, 820)
+    it_lines = _wrap_pil(draw, it_ok, f_it, 820)
+
+    lh_lij = int(fs_lij * 1.28)
+    lh_it = int(fs_it * 1.32)
+    tot_h = len(lij_lines) * lh_lij + 56 + len(it_lines) * lh_it
+    y = 198 + max(36, (766 - tot_h) // 2)
+
+    for ln in lij_lines:
+        bb = draw.textbbox((0, 0), ln, font=f_lij)
+        draw.text(((W - (bb[2] - bb[0])) // 2, y), ln, font=f_lij, fill=lij_c)
+        y += lh_lij
+
+    draw.rectangle([420, y + 18, 660, y + 22], fill=(band_c[0], band_c[1], band_c[2], 160))
+    y += 48
+
+    for ln in it_lines:
+        bb = draw.textbbox((0, 0), ln, font=f_it)
+        draw.text(((W - (bb[2] - bb[0])) // 2, y), ln, font=f_it, fill=it_c)
+        y += lh_it
+
+    f_foot = _carica_font_card(req.font_nome, 23)
+    ft = "tIG+ · Traduttore Italiano ↔ Genovese"
+    bbf = draw.textbbox((0, 0), ft, font=f_foot)
+    draw.text(((W - (bbf[2] - bbf[0])) // 2, 1004), ft, font=f_foot, fill=foot_c)
+
+    out = io.BytesIO()
+    img.convert("RGB").save(out, format="PNG", optimize=True)
+    return out.getvalue()
+
+
+@app.post("/api/scopri/render_card")
+def api_scopri_render_card(request: Request, req: RichiestaRenderCard, mode: str = "json"):
+    _controlla_rate_limit(request, "scopri_min", 40, 60)
+    raw = _genera_png_card_pillow(req)
+    if mode == "url":
+        ora = time.time()
+        scad = [k for k, v in _CART_TMP.items() if v["ts"] < ora - 300]
+        for k in scad:
+            del _CART_TMP[k]
+        tok = secrets.token_urlsafe(12)
+        _CART_TMP[tok] = {"ts": ora, "data": raw}
+        return {"url": f"/api/scopri/cartolina_png/{tok}.png"}
+    return Response(content=raw, media_type="image/png", headers={"Cache-Control": "no-store"})
+
+
 @app.get("/api/scopri/metafore")
 def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
