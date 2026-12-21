@@ -157,7 +157,7 @@
     {
       "attivo": true,
       "titolo": "Scopri",
-      "icona": "star",
+      "icona": "explore",
       "webview": "https://tigpiugo-server.onrender.com/scopri",
       "nativo": "scopri"
     }
@@ -652,7 +652,8 @@
       "btn_colore_bg": "#FFFFFF",
       "btn_colore_txt": "#111827",
       "btn_colore_bordo": "#D6CFCB",
-      "ricerca_hint": "Cerca una frase (es. gatto, belìn, mare...)"
+      "ricerca_hint": "Cerca una frase (es. gatto, belìn, mare...)",
+      "btn_colore_testo_chiuso": "Colori"
     },
     "esporta_ui": {
       "titolo": "Esporta Card tIG+",

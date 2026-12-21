@@ -2512,7 +2512,7 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
                 draw.rectangle([qx + cx * qs, qy + ry * qs, qx + (cx + 1) * qs - 1, qy + (ry + 1) * qs - 1], fill=(17, 17, 17, 255))
 
     out = io.BytesIO()
-    img.convert("RGB").save(out, format="PNG", optimize=True)
+    img.convert("RGB").save(out, format="PNG", compress_level=3)
     return out.getvalue()
 
 
@@ -2581,8 +2581,8 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
         filtrati = lista
     tot = len(filtrati)
     if rnd == 1 and filtrati:
-        sc = random.choice(filtrati)
-        slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "titolo": sc.get("titolo", "")}]
+        scelte = random.sample(filtrati, min(limit, len(filtrati)))
+        slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "titolo": sc.get("titolo", "")} for sc in scelte]
     else:
         slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
     return {"totale": tot, "giorno": giorno, "items": slice_m}
