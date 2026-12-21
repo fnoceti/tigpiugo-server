@@ -2317,6 +2317,7 @@ def _wrap_pil(draw, text: str, font, max_w: int):
 
 
 def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
+    import math
     from PIL import Image, ImageDraw
     W, H = 1080, 1080
     t = req.tema or {}
@@ -2345,12 +2346,66 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
     elif mode == "stripes_v":
         for i in range(8):
             draw.rectangle([i * 135, 0, (i + 1) * 135, H], fill=bg1 if i % 2 == 0 else bg2)
+    elif mode == "stripes_h":
+        for i in range(8):
+            draw.rectangle([0, i * 135, W, (i + 1) * 135], fill=bg1 if i % 2 == 0 else bg2)
     elif mode == "tricolor":
         draw.rectangle([0, 0, 360, H], fill=bg1)
         draw.rectangle([360, 0, 720, H], fill=bg2)
         draw.rectangle([720, 0, W, H], fill=top_c)
+    elif mode == "5terre":
+        # Orizzontali verde (sopra), celeste (sotto), vinaccia ai lati
+        lw = int(W * 0.14)
+        draw.rectangle([0, 0, W, H // 2], fill=bg1)
+        draw.rectangle([0, H // 2, W, H], fill=bg2)
+        draw.rectangle([0, 0, lw, H], fill=top_c)
+        draw.rectangle([W - lw, 0, W, H], fill=top_c)
+    elif mode == "carciofo":
+        # Spicchi radiali alternati (viola e verde come un carciofo)
+        cx, cy = W / 2.0, H / 2.0
+        n_spicchi = 16
+        r_ext = W * 0.9
+        for i in range(n_spicchi):
+            a0 = (2 * math.pi * i) / n_spicchi
+            a1 = (2 * math.pi * (i + 1)) / n_spicchi
+            p1 = (cx + r_ext * math.cos(a0), cy + r_ext * math.sin(a0))
+            p2 = (cx + r_ext * math.cos(a1), cy + r_ext * math.sin(a1))
+            draw.polygon([(cx, cy), p1, p2], fill=bg1 if i % 2 == 0 else bg2, outline=band_c)
+    elif mode == "diamonds":
+        # Losanghe / rombi araldici
+        draw.rectangle([0, 0, W, H], fill=bg1)
+        step = 135
+        for ry in range(-1, H // step + 2):
+            for rx in range(-1, W // step + 2):
+                cx = rx * step + (step // 2 if ry % 2 else 0)
+                cy = ry * step
+                pts = [(cx, cy - step // 2), (cx + step // 2, cy), (cx, cy + step // 2), (cx - step // 2, cy)]
+                draw.polygon(pts, fill=bg2, outline=band_c)
+    elif mode == "onde_bg":
+        draw.rectangle([0, 0, W, H], fill=bg1)
+        fasce_onde = [(0.20, bg2), (0.38, band_c), (0.56, bg1), (0.76, bg2)]
+        for idx_o, (yf, col_o) in enumerate(fasce_onde):
+            pts = []
+            for x in range(0, W + 24, 24):
+                yy = int(H * yf + math.sin(x * 0.011 + idx_o * 1.4) * 34)
+                pts.append((x, yy))
+            pts.extend([(W, H), (0, H)])
+            draw.polygon(pts, fill=col_o)
+    elif mode == "diag_split":
+        draw.polygon([(0, 0), (W, 0), (0, H)], fill=bg1)
+        draw.polygon([(W, 0), (W, H), (0, H)], fill=bg2)
+        draw.line([(0, H), (W, 0)], fill=band_c, width=14)
+    elif mode == "stripes_d":
+        draw.rectangle([0, 0, W, H], fill=bg1)
+        sw = 135
+        for k in range(-H, W + H, sw * 2):
+            draw.polygon([(k, 0), (k + sw, 0), (k + sw - H, H), (k - H, H)], fill=bg2)
+    elif mode == "quadri":
+        draw.rectangle([0, 0, 540, 540], fill=bg1)
+        draw.rectangle([540, 0, W, 540], fill=bg2)
+        draw.rectangle([0, 540, 540, H], fill=bg2)
+        draw.rectangle([540, 540, W, H], fill=bg1)
     elif mode == "blucerchiato":
-        # 12 fasce orizzontali: Blu*3, Bianco*2, Rosso, Nero, Bianco*2, Blu*3
         BLU = (0, 82, 165, 255)
         BIA = (255, 255, 255, 255)
         ROS = (206, 17, 38, 255)
@@ -2360,7 +2415,6 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         for i, col in enumerate(fasce):
             draw.rectangle([0, int(i * fh), W, int((i + 1) * fh) + 1], fill=col)
     elif mode == "savona":
-        # 8 bande verticali: Rosso*3, Bianco*2, Rosso*3
         ROS = (200, 16, 46, 255)
         BIA = (255, 255, 255, 255)
         bande = [ROS, ROS, ROS, BIA, BIA, ROS, ROS, ROS]
@@ -2374,11 +2428,24 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
             draw.rectangle([0, y, W, y + 4], fill=c)
 
     # Decorazione
-    if req.deco == "cornice":
-        draw.rectangle([26, 26, W - 26, H - 26], outline=(band_c[0], band_c[1], band_c[2], 140), width=5)
+    if req.deco == "mare":
+        for y_base in range(int(H * 0.77), int(H * 0.96), int(H * 0.042)):
+            pts = [(x, int(y_base + math.sin(x * 0.015 + y_base) * 12)) for x in range(0, W + 24, 24)]
+            draw.line(pts, fill=(255, 255, 255, 50), width=5)
+    elif req.deco == "foglie":
+        for i in range(7):
+            cx_f = int(W * (0.11 + i * 0.13))
+            cy_f = int(H * (0.92 - (i % 2) * 0.02))
+            draw.ellipse([cx_f - 36, cy_f - 16, cx_f + 36, cy_f + 16], fill=(255, 255, 255, 42))
+    elif req.deco == "cornice":
+        draw.rectangle([26, 26, W - 26, H - 26], outline=(band_c[0], band_c[1], band_c[2], 150), width=5)
     elif req.deco == "stelle":
         for px, py in [(120, 220), (960, 240), (140, 860), (940, 890), (540, 185), (240, 980), (840, 980)]:
             draw.ellipse([px - 8, py - 8, px + 8, py + 8], fill=(255, 255, 255, 65))
+    elif req.deco == "virgolette":
+        f_q = _carica_font_card("Classico", 180)
+        draw.text((76, 175), "«", font=f_q, fill=(band_c[0], band_c[1], band_c[2], 55))
+        draw.text((W - 190, 710), "»", font=f_q, fill=(band_c[0], band_c[1], band_c[2], 55))
 
     # Header
     f_head = _carica_font_card(req.font_nome, 46)
@@ -2423,20 +2490,20 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         bb = draw.textbbox((0, 0), ln, font=f_lij)
         draw.text(((W - (bb[2] - bb[0])) // 2, y), ln, font=f_lij, fill=lij_c)
         y += lh_lij
-
-    draw.rectangle([420, y + 18, 660, y + 22], fill=(band_c[0], band_c[1], band_c[2], 160))
-    y += 48
-
+    draw.rectangle([420, y + 14, 660, y + 18], fill=(band_c[0], band_c[1], band_c[2], 160))
+    y += 42
     for ln in it_lines:
         bb = draw.textbbox((0, 0), ln, font=f_it)
         draw.text(((W - (bb[2] - bb[0])) // 2, y), ln, font=f_it, fill=it_c)
         y += lh_it
 
-    f_foot = _carica_font_card(req.font_nome, 22)
-    f_foot2 = _carica_font_card(req.font_nome, 18)
-    draw.text((70, 990), "tIG+ · Traduttore Italiano ↔ Genovese", font=f_foot, fill=foot_c)
-    draw.text((70, 1024), "Scarica l'app su Android & iOS", font=f_foot2, fill=foot_c)
-    qx, qy, qs = 924, 976, 8
+    # Footer + QR segnaposto
+    f_f1 = _carica_font_card(req.font_nome, 22)
+    f_f2 = _carica_font_card(req.font_nome, 19)
+    draw.text((68, 982), "tIG+ · Traduttore Italiano ↔ Genovese", font=f_f1, fill=foot_c)
+    draw.text((68, 1014), "Scarica l'app su Android & iOS", font=f_f2, fill=foot_c)
+
+    qx, qy, qs = W - 156, 974, 8
     draw.rounded_rectangle([qx - 6, qy - 6, qx + 11 * qs + 6, qy + 11 * qs + 6], radius=8, fill=(255, 255, 255, 255))
     qr_mat = ["11111011111","10001010001","10101010101","10001010001","11111011111","00000101000","10110110110","11111010101","10001001010","10101011001","11111010111"]
     for ry, row in enumerate(qr_mat):
@@ -2463,6 +2530,31 @@ def api_scopri_render_card(request: Request, req: RichiestaRenderCard, mode: str
         return {"url": f"/api/scopri/cartolina_png/{tok}.png"}
     return Response(content=raw, media_type="image/png", headers={"Cache-Control": "no-store"})
 
+
+
+class RichiestaTxtTmp(BaseModel):
+    testo: str
+
+@app.post("/api/scopri/txt_tmp")
+def api_scopri_txt_tmp(request: Request, req: RichiestaTxtTmp):
+    _controlla_rate_limit(request, "scopri_min", 40, 60)
+    ora = time.time()
+    scad = [k for k, v in _CART_TMP.items() if v["ts"] < ora - 300]
+    for k in scad:
+        del _CART_TMP[k]
+    tok = secrets.token_urlsafe(12)
+    _CART_TMP[tok] = {"ts": ora, "data": (req.testo or "").encode("utf-8")}
+    return {"url": f"/api/scopri/txt_file/{tok}.txt"}
+
+@app.get("/api/scopri/txt_file/{tok}.txt")
+def api_scopri_txt_file(tok: str):
+    item = _CART_TMP.get(tok)
+    if not item:
+        raise HTTPException(status_code=404, detail="File scaduto.")
+    return Response(content=item["data"], media_type="text/plain; charset=utf-8", headers={
+        "Content-Disposition": 'attachment; filename="card_tigpiu.txt"',
+        "Cache-Control": "no-store"
+    })
 
 @app.get("/api/scopri/metafore")
 def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
