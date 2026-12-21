@@ -17,7 +17,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -2537,7 +2537,7 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
                 draw.rectangle([qx + cx * qs, qy + ry * qs, qx + (cx + 1) * qs - 1, qy + (ry + 1) * qs - 1], fill=(17, 17, 17, 255))
 
     out = io.BytesIO()
-    img.convert("RGB").save(out, format="PNG", compress_level=3)
+    img.convert("RGB").save(out, format="PNG", compress_level=1)
     return out.getvalue()
 
 
