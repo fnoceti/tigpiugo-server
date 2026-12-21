@@ -2650,25 +2650,15 @@ def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia)
         raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente non disponibile.")
 
     prompt = (
-        "Analizza e correggi questo testo genovese secondo la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e il TIG:
-"
-        "- Mai '-u' finale nei nomi (sempre '-o', es. òmmo; ammesse forme contratte tipo 'chò-u', 'mandòu').
-"
-        "- Sempre 'np'/'nb' invece di 'mp'/'mb' (es. ténpo, gànba).
-"
-        "- Accenti corretti (é/è/ê/ò/ó/ô/û/æ), nn- intervocalica (cànn-a), niente doppie pretoniche (camìn), niente 'gl', clitici obbligatori (o/a/ti/i).
-"
-        "- Restituisci:
-"
-        "  * 'testo_corretto': il testo riscritto in perfetta Grafîa Ofiçiâ (se già corretto, lascialo invariato).
-"
-        "  * 'giudizio': un breve commento chiaro in italiano (1-2 frasi).
-"
-        "  * 'correzioni': elenco puntuale di ogni parola o espressione modificata ('errata', 'corretta', 'motivo' breve in italiano). Se non ci sono errori, restituisci lista vuota.
-
-"
-        f"TESTO DA CONTROLLARE:
-{testo}"
+        "Analizza e correggi questo testo genovese secondo la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e il TIG:\n"
+        "- Mai '-u' finale nei nomi (sempre '-o', es. òmmo; ammesse forme contratte tipo 'chò-u', 'mandòu').\n"
+        "- Sempre 'np'/'nb' invece di 'mp'/'mb' (es. ténpo, gànba).\n"
+        "- Accenti corretti (é/è/ê/ò/ó/ô/û/æ), nn- intervocalica (cànn-a), niente doppie pretoniche (camìn), niente 'gl', clitici obbligatori (o/a/ti/i).\n"
+        "- Restituisci:\n"
+        "  * 'testo_corretto': il testo riscritto in perfetta Grafîa Ofiçiâ (se già corretto, lascialo invariato).\n"
+        "  * 'giudizio': un breve commento chiaro in italiano (1-2 frasi).\n"
+        "  * 'correzioni': elenco puntuale di ogni parola o espressione modificata ('errata', 'corretta', 'motivo' breve in italiano). Se non ci sono errori, restituisci lista vuota.\n\n"
+        f"TESTO DA CONTROLLARE:\n{testo}"
     )
     try:
         raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RispostaControlloGrafia)
