@@ -1280,7 +1280,7 @@ def ping():
         "email": os.environ.get("CONTATTO_EMAIL", gen.get("email_contatto", "tigpiu@outlook.com")).strip(),
         "logo_url": os.environ.get("LOGO_URL", gen.get("logo_url", "")).strip(),
         "sottotitolo_app": os.environ.get("SOTTOTITOLO_APP", gen.get("sottotitolo_app", "VERSIONE BETA")).strip(),
-        "avviso_app": os.environ.get("AVVISO_APP", gen.get("avviso_app", "")).strip(),
+        "avviso_app": (os.environ.get("AVVISO_APP") or gen.get("avviso_app") or "").strip(),
         "config": cfg,
         "regole": _leggi_json_locale("regole_pubbliche.json", default=[]),
         "info": _leggi_json_locale("info_pubbliche.json", default=[]),
