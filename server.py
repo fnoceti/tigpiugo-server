@@ -2544,7 +2544,10 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
 @app.post("/api/scopri/render_card")
 def api_scopri_render_card(request: Request, req: RichiestaRenderCard, mode: str = "json"):
     _controlla_rate_limit(request, "scopri_min", 40, 60)
-    raw = _genera_png_card_pillow(req)
+    try:
+        raw = _genera_png_card_pillow(req)
+    except Exception as ex:
+        raise HTTPException(status_code=500, detail=f"RENDER_ERR: {type(ex).__name__}: {ex}")
     if mode == "url":
         ora = time.time()
         scad = [k for k, v in _CART_TMP.items() if v["ts"] < ora - 300]
