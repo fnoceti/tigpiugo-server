@@ -15,7 +15,12 @@
       "• Di ogni parola si deve sapere con esattezza come mettere tutti gli accenti; poi ciascuno sceglie quanti segnarne in base al contesto.",
       "*[B]4.[/B] Semplicità informatica*",
       "• Tutte le parole, con tutti gli accenti, devono potersi scrivere al computer senza difficoltà."
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -27,7 +32,12 @@
       "• **Accenti e durata:** il trattino alto **/ˈ/** indica che la sillaba subito dopo è accentata, mentre i due punti **/ː/** indicano che la vocale precedente si pronuncia lunga.",
       "• **Perché la usiamo:** il genovese ha diversi suoni che in italiano non esistono (come la «u» alla francese /y/, il suono «eu» /ø/, la «j» francese /ʒ/ o la «n» velare /ŋ/). L'IPA permette di leggere e verificare la pronuncia esatta senza ambiguità.",
       "*Nota: i singoli suoni sono spiegati nel dettaglio nei capitoli delle Vocali e delle Consonanti qui sotto.*"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "GRAFÎA OFIÇIÂ",
@@ -352,7 +362,12 @@
       "• Vero troncamento con apostrofo quasi solo in: **Cöse ti veu? → Cös' ti veu?** */ˈkɔːs ti ˈvø/*",
       "• A differenza dell'italiano, **bèllo** e **quéllo** **non si troncano mai**.",
       "*Nota:* oggi si tende a preferire l'aferesi (**Se lascémmo 'n sànta pâxe**) all'elisione (**Se lascémm'in sànta pâxe**)."
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "FONOLOGIA",
@@ -376,7 +391,12 @@
       "• **ò+i → o-e-i:** **gh'o-e-i faxolìn** */ˈɡwej faʒuˈliŋ/*",
       "• **a+u / e+u / o+u → eu-i:** **tanto-uzæ** */ˈtaŋtøjˈzɛː/*",
       "• **e+un → éu-n:** **Doî péu-n** */ˈdwiː ˈpøŋ/*, **ciù déu-n** */ˈt͡ʃy ˈdøŋ/*"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "FONOLOGIA",
@@ -391,7 +411,12 @@
       "• Si scrive **tutto attaccato** solo se la prima parola viene modificata dalla n velare: **t'e'nbriægo** */t ˈe ŋˈbrjɛːɡu/* *(la «ê» di `ti t'ê` si è accorciata)*.",
       "• Si scrive **staccato** se la prima parola non cambia durata: **l'é 'nposcìbile** */l ˈe ŋpuˈʃibile/* *(«é» è già breve)*.",
       "• *Elisione apparente / eliminazione della crasi:* **o l'a 'ncón da vegnî** */u l ˈa ŋˈkuŋ da veˈɲiː/*; **no stæ a infiâve → no sta'nfiâve** */nu ˈsta ŋˈfjaːve/*."
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "FONOLOGIA",
@@ -403,7 +428,12 @@
       "• *Spostamento dell'accento:* **dôe paròlle** */ˈduːe paˈrɔlle/* → **doê paròlle** */ˈdweː paˈrɔlle/*.",
       "• *Combinazione di crasi, n velare e caduta di lettere:* **bèlla cómme o sô → bèlla comò-u sô** */ˈbɛlla kuˈmɔw ˈsuː/*.",
       "*Nota:* l'Académia consiglia di segnare graficamente tutti gli effetti prosodici solo quando serve documentare con precisione la pronuncia esatta (es. recitazione di attori)."
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "MORFOLOGIA",
@@ -664,7 +694,12 @@
       "*Per dire «non + verbo!» si usa no stâ a + infinito*",
       "• non farlo! – **no stâ a fâlo!**",
       "• non preoccuparti! – **no stâ a preocupâte!**"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "SINTASSI",
@@ -682,7 +717,12 @@
       "• i ragazzi sono arrivati – **I figeu són arivæ**",
       "• sono arrivati presto – **Són arivæ fîto**",
       "• sono andate via – **Són andæte vîa**"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "SINTASSI",
@@ -700,7 +740,12 @@
       "• in inverno – **a l'invèrno**",
       "• in primavera – **in primavéia**",
       "• in autunno – **in ötùnno** / **in aotùnno**"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   },
   {
     "sezione": "LESSICO E FALSI AMICI",
@@ -723,6 +768,11 @@
       "• adesso – **òua** *(«òra» vuol dire 60 minuti)*",
       "• qui – **chì**",
       "• al contrario – **a-a revèrsa**"
-    ]
+    ],
+    "colore_sfondo": "#F8FAFC",
+    "colore_bordo": "#CBD5E1",
+    "colore_titolo": "#1E293B",
+    "colore_sottotitolo": "#64748B",
+    "colore_freccia": "#334155"
   }
 ]

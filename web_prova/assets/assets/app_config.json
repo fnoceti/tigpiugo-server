@@ -41,7 +41,20 @@
     "regole": "Regole",
     "salvate": "Salvate",
     "info": "Info",
-    "mostra_etichette": true
+    "mostra_etichette": true,
+    "salvate_in_traduci": true,
+    "ordine_tab": [
+      "traduci",
+      "dizionario",
+      "regole",
+      "extra_0",
+      "salvate",
+      "info"
+    ],
+    "traduci_flex": 75,
+    "salvate_flex": 25,
+    "salvate_bg": "#FBC02D",
+    "salvate_txt": "#111827"
   },
   "traduttore": {
     "nome_it": "Italiano",
