@@ -156,7 +156,7 @@
     {
       "attivo": true,
       "titolo": "Scopri",
-      "icona": "help",
+      "icona": "star",
       "webview": "https://tigpiugo-server.onrender.com/scopri"
     }
   ]
