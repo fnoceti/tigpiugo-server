@@ -2272,18 +2272,43 @@ def _hex_rgba(val, fallback=(15, 41, 66, 255)):
 
 def _carica_font_card(font_nome: str, size: int, italic: bool = False):
     from PIL import ImageFont
+    fdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
     fam = (font_nome or "Moderno").lower()
     if "classico" in fam or "calligraf" in fam:
         cands = (
-            ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf", r"C:\Windows\Fonts\georgiai.ttf"]
+            [
+                "/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf",
+                "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf",
+                r"C:\Windows\Fonts\georgiai.ttf",
+                os.path.join(fdir, "roboto-bolditalic.ttf"),
+                os.path.join(fdir, "roboto-italic.ttf"),
+            ]
             if italic else
-            ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", r"C:\Windows\Fonts\georgiab.ttf"]
+            [
+                "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+                r"C:\Windows\Fonts\georgiab.ttf",
+                os.path.join(fdir, "roboto-bold.ttf"),
+            ]
         )
     elif "editorial" in fam:
-        cands = ["/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf", r"C:\Windows\Fonts\courbd.ttf"]
+        cands = [
+            "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",
+            r"C:\Windows\Fonts\courbd.ttf",
+            os.path.join(fdir, "roboto-bold.ttf"),
+        ]
     else:
-        cands = ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", r"C:\Windows\Fonts\arialbd.ttf", r"C:\Windows\Fonts\segoeui.ttf"]
-    cands += ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+        cands = [
+            os.path.join(fdir, "roboto-bold.ttf"),
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+            r"C:\Windows\Fonts\arialbd.ttf",
+            r"C:\Windows\Fonts\segoeui.ttf",
+        ]
+    cands += [
+        os.path.join(fdir, "roboto-bold.ttf"),
+        os.path.join(fdir, "roboto-regular.ttf"),
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ]
     for p in cands:
         if os.path.exists(p):
             try:
