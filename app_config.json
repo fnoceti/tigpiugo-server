@@ -157,7 +157,30 @@
       "attivo": true,
       "titolo": "Scopri",
       "icona": "star",
-      "webview": "https://tigpiugo-server.onrender.com/scopri"
+      "webview": "https://tigpiugo-server.onrender.com/scopri",
+      "nativo": "scopri"
     }
-  ]
+  ],
+  "scopri_ui": {
+    "forza_webview": false,
+    "ordine_tab": [
+      "cards",
+      "grafia",
+      "ascolta",
+      "quiz"
+    ],
+    "etichette": {
+      "cards": "🃏 Cards",
+      "grafia": "✍️ Grafîa",
+      "ascolta": "🎧 Ascolta",
+      "quiz": "🎯 Quiz"
+    },
+    "cards_hint": "👆 Tocca l'immagine per scaricare e condividere",
+    "grafia_titolo": "Controllore Grafîa Ofiçiâ",
+    "grafia_descrizione": "Incolla un testo, una frase o una poesia in genovese (max 1500 caratteri): controlliamo accenti, np/nb, -o finale, doppie e lessico ufficiale.",
+    "ascolta_titolo": "Voci reali in Zenéize",
+    "ascolta_descrizione": "Premi il bottone per ascoltare una registrazione d'archivio a caso e leggere il testo in Grafîa Ofiçiâ con la traduzione.",
+    "colori_extra": [],
+    "tab_extra": []
+  }
 }
