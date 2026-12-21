@@ -2620,6 +2620,74 @@ def api_scopri_txt_file(tok: str):
         "Cache-Control": "no-store"
     })
 
+
+class RichiestaControlloGrafia(BaseModel):
+    testo: str
+
+
+class VoceCorrezioneGrafia(BaseModel):
+    errata: str
+    corretta: str
+    motivo: str
+
+
+class RispostaControlloGrafia(BaseModel):
+    testo_corretto: str
+    giudizio: str
+    correzioni: list[VoceCorrezioneGrafia]
+
+
+@app.post("/api/scopri/controlla_grafia")
+def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia):
+    _controlla_rate_limit(request, "scopri_min", 25, 60)
+    _controlla_rate_limit(request, "scopri_ora", 180, 3600)
+    testo = (req.testo or "").strip()
+    if not testo:
+        raise HTTPException(status_code=400, detail="Inserisci un testo da controllare.")
+    if len(testo) > 1500:
+        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri).")
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente non disponibile.")
+
+    prompt = (
+        "Analizza e correggi questo testo genovese secondo la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e il TIG:
+"
+        "- Mai '-u' finale nei nomi (sempre '-o', es. òmmo; ammesse forme contratte tipo 'chò-u', 'mandòu').
+"
+        "- Sempre 'np'/'nb' invece di 'mp'/'mb' (es. ténpo, gànba).
+"
+        "- Accenti corretti (é/è/ê/ò/ó/ô/û/æ), nn- intervocalica (cànn-a), niente doppie pretoniche (camìn), niente 'gl', clitici obbligatori (o/a/ti/i).
+"
+        "- Restituisci:
+"
+        "  * 'testo_corretto': il testo riscritto in perfetta Grafîa Ofiçiâ (se già corretto, lascialo invariato).
+"
+        "  * 'giudizio': un breve commento chiaro in italiano (1-2 frasi).
+"
+        "  * 'correzioni': elenco puntuale di ogni parola o espressione modificata ('errata', 'corretta', 'motivo' breve in italiano). Se non ci sono errori, restituisci lista vuota.
+
+"
+        f"TESTO DA CONTROLLARE:
+{testo}"
+    )
+    try:
+        raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RispostaControlloGrafia)
+        dati = json.loads(raw_txt)
+        corretto = _post_pulisci_genovese(dati.get("testo_corretto") or testo) or testo
+        correzioni = []
+        for c in (dati.get("correzioni") or []):
+            if isinstance(c, dict):
+                e_s = (c.get("errata") or "").strip()
+                c_s = _post_pulisci_genovese((c.get("corretta") or "").strip()) or (c.get("corretta") or "").strip()
+                m_s = (c.get("motivo") or "").strip()
+                if e_s or c_s:
+                    correzioni.append({"errata": e_s, "corretta": c_s, "motivo": m_s})
+        giudizio = (dati.get("giudizio") or "Controllo completato.").strip()
+        return {"testo_corretto": corretto, "giudizio": giudizio, "correzioni": correzioni}
+    except Exception:
+        raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente occupato, riprova tra poco.")
+
+
 @app.get("/api/scopri/metafore")
 def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
