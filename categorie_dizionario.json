@@ -1,0 +1,1386 @@
+{
+  "categorie": [
+    {
+      "id": "pesci",
+      "titolo": "Pesci, Mare e Pesca",
+      "icona": "anchor",
+      "sottotitolo": "Pesci liguri, barche e vita sul mare"
+    },
+    {
+      "id": "cucina",
+      "titolo": "Cucina, Tavola e Piante",
+      "icona": "restaurant",
+      "sottotitolo": "Piatti tipici, orto, erbe e stoviglie"
+    },
+    {
+      "id": "mestieri",
+      "titolo": "Mestieri, Casa e Oggetti",
+      "icona": "handyman",
+      "sottotitolo": "Arti tradizionali, arnesi e casa d'un tempo"
+    },
+    {
+      "id": "luoghi",
+      "titolo": "Quartieri e Toponomastica",
+      "icona": "location_city",
+      "sottotitolo": "Genova e Liguria in Grafîa Ofiçiâ"
+    },
+    {
+      "id": "saluti",
+      "titolo": "Saluti e Frasario Rapido",
+      "icona": "chat",
+      "sottotitolo": "Cortesia ed espressioni di ogni giorno"
+    },
+    {
+      "id": "modi",
+      "titolo": "Modi di dire e Proverbi",
+      "icona": "auto_awesome",
+      "sottotitolo": "Locuzioni, modi popolari e ironia genovese"
+    },
+    {
+      "id": "moderno",
+      "titolo": "Vita Moderna e Tecnologia",
+      "icona": "smartphone",
+      "sottotitolo": "Parole di oggi in Grafîa Ofiçiâ"
+    }
+  ],
+  "voci": [
+    {
+      "it": "acciuga",
+      "lij": "anciôa",
+      "nota": "immancabile nella cucina ligure",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "orata",
+      "lij": "oâ",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "branzino / spigola",
+      "lij": "loâso",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "polpo",
+      "lij": "pórpo",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "seppia",
+      "lij": "sépia",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "calamaro",
+      "lij": "câmâ",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "triglia",
+      "lij": "tréggia",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "dentice",
+      "lij": "déntexo",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "mormora",
+      "lij": "mórmoa",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "pagello",
+      "lij": "pâgou",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "occhiata",
+      "lij": "eugiâ",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "boga",
+      "lij": "bôga",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "riccio di mare",
+      "lij": "zìn",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "scorfano",
+      "lij": "scórpena",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "sogliola",
+      "lij": "léngoa",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "cozza",
+      "lij": "móscolo",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "arsella / vongola",
+      "lij": "arsélla, vóngola",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "gambero",
+      "lij": "gànbou",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "granchio",
+      "lij": "grìtta, fòulo",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "aragosta",
+      "lij": "aragósta",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "anguilla",
+      "lij": "anghìlla",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "cefalo",
+      "lij": "mûzou",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "merluzzo / baccalà",
+      "lij": "merlùsso, bacalà",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "tonno",
+      "lij": "tónno",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "pesce spada",
+      "lij": "pèscio spâ",
+      "tags": [
+        "pesci",
+        "cucina"
+      ]
+    },
+    {
+      "it": "medusa",
+      "lij": "carnàssa, medûza",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "mare",
+      "lij": "mâ",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "acqua di mare",
+      "lij": "ægoa de mâ, ægoa sâ",
+      "tags": [
+        "pesci",
+        "modi"
+      ]
+    },
+    {
+      "it": "barca",
+      "lij": "bàrca",
+      "tags": [
+        "pesci",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "rete da pesca",
+      "lij": "ræ",
+      "tags": [
+        "pesci",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "remo",
+      "lij": "rémmo",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "vela",
+      "lij": "véia",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "ancora",
+      "lij": "àncoa",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "porto",
+      "lij": "pòrto",
+      "tags": [
+        "pesci",
+        "luoghi"
+      ]
+    },
+    {
+      "it": "onda",
+      "lij": "ónda",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "spiaggia",
+      "lij": "mænn-a, rîva do mâ",
+      "tags": [
+        "pesci",
+        "luoghi"
+      ]
+    },
+    {
+      "it": "scoglio",
+      "lij": "schéuggio",
+      "tags": [
+        "pesci",
+        "luoghi"
+      ]
+    },
+    {
+      "it": "pescatore",
+      "lij": "pescòu",
+      "tags": [
+        "pesci",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "marinaio",
+      "lij": "mainâ, marèn",
+      "tags": [
+        "pesci",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "focaccia",
+      "lij": "fugàssa",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "pesto",
+      "lij": "pésto",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "farinata",
+      "lij": "fainâ",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "minestrone",
+      "lij": "menestrón",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "ravioli",
+      "lij": "raieu, ravieu",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "torta (salata/dolce)",
+      "lij": "tórta",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "basilico",
+      "lij": "baxaicò, baxeicò",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "aglio",
+      "lij": "àggio",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "pinolo",
+      "lij": "pigneu",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "olio",
+      "lij": "êuio",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "oliva",
+      "lij": "oîva, öia",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "vino",
+      "lij": "vìn",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "pane",
+      "lij": "pàn",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "sale",
+      "lij": "sâ",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "carciofo",
+      "lij": "articiòcca",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "melanzana",
+      "lij": "meizànn-a",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "pomodoro",
+      "lij": "tomâta",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "cipolla",
+      "lij": "çiòula",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "prezzemolo",
+      "lij": "porsémmo",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "rosmarino",
+      "lij": "romanìn",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "salvia",
+      "lij": "sàrvia",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "ceci",
+      "lij": "çéixai",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "fico",
+      "lij": "fîgo",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "fragola",
+      "lij": "meréllo, mêlo",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "castagna",
+      "lij": "castàgna",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "noce",
+      "lij": "nôxe",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "limone",
+      "lij": "limón",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "miele",
+      "lij": "amê",
+      "tags": [
+        "cucina"
+      ]
+    },
+    {
+      "it": "mortaio",
+      "lij": "mortâ",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "pestello",
+      "lij": "pestéllo",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "pentola",
+      "lij": "pignàtta, pugnàtta",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "padella",
+      "lij": "poêla",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "piatto",
+      "lij": "piâto",
+      "nota": "ciàtto invece è l'aggettivo 'liscio/piatto'",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "bicchiere",
+      "lij": "gòtto",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "cucchiaio",
+      "lij": "cugiâ",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "forchetta",
+      "lij": "forçìnn-a",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "coltello",
+      "lij": "cotéllo, nàife",
+      "tags": [
+        "cucina",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "fabbro",
+      "lij": "ferâ",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "falegname",
+      "lij": "bancâ",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "calzolaio",
+      "lij": "caigâ, scarpâ",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "muratore",
+      "lij": "masacàn",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "barbiere",
+      "lij": "barbê",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "sarto",
+      "lij": "cuxòu, sàrto",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "medico",
+      "lij": "mêgo",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "orefice",
+      "lij": "fràvego",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "bottega",
+      "lij": "bitêga, butêga",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "ufficio",
+      "lij": "scàgno, ofìçio",
+      "tags": [
+        "mestieri",
+        "moderno"
+      ]
+    },
+    {
+      "it": "casa",
+      "lij": "câza",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "stanza",
+      "lij": "stànsia, stànsa",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "finestra",
+      "lij": "barcón",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "porta",
+      "lij": "pòrta",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "tetto",
+      "lij": "téito",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "scala",
+      "lij": "scâ",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "tavola",
+      "lij": "töa, tòua",
+      "tags": [
+        "mestieri",
+        "cucina"
+      ]
+    },
+    {
+      "it": "sedia",
+      "lij": "carêga",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "armadio",
+      "lij": "armâio",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "madia",
+      "lij": "méizoa, màstra",
+      "tags": [
+        "mestieri",
+        "cucina"
+      ]
+    },
+    {
+      "it": "stadera",
+      "lij": "cantâ",
+      "nota": "nei dizionari storici dell'800 anche 'bànsa'",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "cassa",
+      "lij": "càscia",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "chiave",
+      "lij": "ciâve",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "martello",
+      "lij": "martéllo",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "sega",
+      "lij": "særa",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "fazzoletto",
+      "lij": "mandìllo",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "scopa",
+      "lij": "spasoîa",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "secchio",
+      "lij": "ruxentâ, bolàcco",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "lanterna",
+      "lij": "lantèrna",
+      "tags": [
+        "mestieri",
+        "luoghi"
+      ]
+    },
+    {
+      "it": "candela",
+      "lij": "candéia",
+      "tags": [
+        "mestieri"
+      ]
+    },
+    {
+      "it": "Genova",
+      "lij": "Zêna",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Liguria",
+      "lij": "Ligùria",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "San Pier d'Arena",
+      "lij": "Sàn Pê d’Ænn-a",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Boccadasse",
+      "lij": "Bocadâze",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Carignano",
+      "lij": "Carignàn, Caignàn",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Albaro",
+      "lij": "Arbâ",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Quarto",
+      "lij": "Quàrto",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Quinto",
+      "lij": "Chìnto, Quìnto",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Nervi",
+      "lij": "Nèrvi",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Sturla",
+      "lij": "Stùrla",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Pegli",
+      "lij": "Pêgi",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Pra",
+      "lij": "Pra",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Voltri",
+      "lij": "Ôtri, Vôtri",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Sestri Ponente",
+      "lij": "Séstri Ponénte",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Cornigliano",
+      "lij": "Cornigén",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Bolzaneto",
+      "lij": "Bösanæo, Borsanæo",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Bisagno",
+      "lij": "Bezàgno",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Val Bisagno",
+      "lij": "Valàdda do Bezàgno",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "vicolo (tipico genovese)",
+      "lij": "caróggio",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Acquario",
+      "lij": "Acquâio",
+      "tags": [
+        "luoghi",
+        "moderno"
+      ]
+    },
+    {
+      "it": "Camogli",
+      "lij": "Camóggi",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Portofino",
+      "lij": "Pòrtofìn",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Rapallo",
+      "lij": "Rapàllo",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Chiavari",
+      "lij": "Ciâvai",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Sestri Levante",
+      "lij": "Séstri Levànte",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Savona",
+      "lij": "Sànn-a, Savónn-a",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Albenga",
+      "lij": "Arbénga",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "La Spezia",
+      "lij": "Spézza",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Sanremo",
+      "lij": "Sanrémmo",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "Ventimiglia",
+      "lij": "Vintimìggia",
+      "tags": [
+        "luoghi"
+      ]
+    },
+    {
+      "it": "buongiorno",
+      "lij": "bongiórno",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "buonasera",
+      "lij": "bónn-a séia",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "buonanotte",
+      "lij": "bónn-a néutte",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "ciao",
+      "lij": "ciâo",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "arrivederci",
+      "lij": "a revéise",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "benvenuto",
+      "lij": "benvegnûo",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "grazie",
+      "lij": "gràçie",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "prego / di niente",
+      "lij": "prêgo, de nìnte",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "scusa",
+      "lij": "scûza",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "permesso",
+      "lij": "permìsso",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "salute",
+      "lij": "salûte",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "auguri",
+      "lij": "ougûri, aogûri",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "oggi",
+      "lij": "ancheu",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "domani",
+      "lij": "domàn",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "ieri",
+      "lij": "vêi",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "adesso",
+      "lij": "òua",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "subito",
+      "lij": "sùbito",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "sempre",
+      "lij": "sénpre, de lóngo",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
+      "it": "a bizzeffe",
+      "lij": "a bezèffe, abrétio, a mùggi",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a bruciapelo",
+      "lij": "tùtt’asémme, a-a chéita",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a capo chino",
+      "lij": "co-a tésta bàssa, co-a tésta chéutta",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a casaccio",
+      "lij": "abrétio, asbæra",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a catafascio",
+      "lij": "a catafàscio, a mùggio",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "piovere a catinelle",
+      "lij": "a masétte, a ségge, a derûo, a rótta de còllo",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a cavalluccio",
+      "lij": "a cavalìn, in camalétta",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a crepapelle",
+      "lij": "a scciatapànsa, a crepapànsa, a quàttro ganàsce",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a dispetto",
+      "lij": "a despêto, a so màrso despêto, pe fìcca",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "a garganella",
+      "lij": "a-a catalànn-a",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "vicolo cieco",
+      "lij": "caróggio ciöso",
+      "tags": [
+        "modi",
+        "luoghi"
+      ]
+    },
+    {
+      "it": "acqua piovana",
+      "lij": "ægoa ciuvànn-a",
+      "tags": [
+        "modi"
+      ]
+    },
+    {
+      "it": "acqua potabile",
+      "lij": "ægoa da béive",
+      "tags": [
+        "modi",
+        "cucina"
+      ]
+    },
+    {
+      "it": "telefono",
+      "lij": "teléfono",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "cellulare",
+      "lij": "celulâre, telefonìn",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "computer",
+      "lij": "computer",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "internet",
+      "lij": "Internétte",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "messaggio",
+      "lij": "mesàggio",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "fotografia",
+      "lij": "fotografîa, ritræto, föto",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "schermo",
+      "lij": "schèrmo",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "chiavetta",
+      "lij": "ciavétta",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "televisione",
+      "lij": "televixón",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "radio",
+      "lij": "ràdio, aràdio",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "giornale",
+      "lij": "giornâle",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "orologio",
+      "lij": "relêuio",
+      "tags": [
+        "moderno",
+        "mestieri"
+      ]
+    },
+    {
+      "it": "macchina / automobile",
+      "lij": "màchina, outomòbile",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "treno",
+      "lij": "trêno, trén",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "autobus",
+      "lij": "òutobo, coriêra",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "aereo",
+      "lij": "aério, aéreo",
+      "tags": [
+        "moderno"
+      ]
+    },
+    {
+      "it": "bicicletta",
+      "lij": "biciclétta",
+      "tags": [
+        "moderno"
+      ]
+    }
+  ]
+}

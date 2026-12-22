@@ -1083,6 +1083,21 @@ class RichiestaAdminId(BaseModel):
     testo_corretto: str = ""
 
 
+class RichiestaProponiParola(BaseModel):
+    parola_it: str
+    proposta_lij: str = ""
+    nota: str = ""
+
+
+class RichiestaAdminPropostaAzione(BaseModel):
+    username: str = ""
+    pin: str
+    id: int
+    azione: str
+    parola_it: str = ""
+    proposta_lij: str = ""
+
+
 class RichiestaImportaFile(BaseModel):
     username: str = ""
     pin: str
@@ -1684,26 +1699,38 @@ def _norm_storico(s: str) -> str:
     return s
 
 
+def _norm_it_storico(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.replace("æ", "e").replace("œ", "e")
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> list:
     if not os.path.exists(STORICI_DB_PATH):
         return []
-    q_norm = _norm_storico(query)
-    if len(q_norm) < 2:
+    q_zen = _norm_storico(query)
+    q_it = _norm_it_storico(query)
+    if len(q_it) < 2 and len(q_zen) < 2:
         return []
 
-    lemma_terms = [q_norm]
-    if q_norm.endswith("o") and len(q_norm) >= 3:
-        lemma_terms.append(q_norm[:-1] + "e")
+    lemma_terms = []
+    if q_zen:
+        lemma_terms.append(q_zen)
+        if q_zen.endswith("o") and len(q_zen) >= 3:
+            lemma_terms.append(q_zen[:-1] + "e")
 
     it_terms = []
     if verso == "it":
-        it_terms.append(q_norm)
+        if q_it:
+            it_terms.append(q_it)
     else:
         for r in (risultati_tig or [])[:2]:
             ita_raw = re.sub(r"/\d+\b", "", (r.get("ita") or "")).strip()
             for part in re.split(r"[,;/()]", ita_raw):
-                pn = _norm_storico(part)
-                if len(pn) >= 3 and len(pn.split()) <= 2 and pn not in it_terms and pn != q_norm:
+                pn = _norm_it_storico(part)
+                if len(pn) >= 3 and len(pn.split()) <= 2 and pn not in it_terms and pn != q_it:
                     it_terms.append(pn)
                 if len(it_terms) >= 2:
                     break
@@ -1714,68 +1741,62 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
     try:
         conn = sqlite3.connect(f"file:{STORICI_DB_PATH}?mode=ro", uri=True, timeout=2.0)
         cur = conn.cursor()
-        has_fts = cur.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='voci_fts'").fetchone() is not None
+        cols = {r[1] for r in cur.execute("PRAGMA table_info(voci)").fetchall()}
+        if "it_gloss_norm" not in cols:
+            return []
 
         cand_map = {}
-        for t in lemma_terms:
-            rows = cur.execute(
-                "SELECT id, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm FROM voci "
-                "WHERE lemma_norm = ? OR lemma_norm LIKE ? LIMIT 18",
-                (t, f"{t} %"),
-            ).fetchall()
-            for rw in rows:
-                cand_map[rw[0]] = rw
+        if verso == "lij" or q_zen:
+            for t in lemma_terms:
+                rows = cur.execute(
+                    "SELECT id, fonte, anno, pagina, lemma, lemma_norm, it_gloss_norm, testo, noisy "
+                    "FROM voci WHERE lemma_norm = ? OR lemma_norm LIKE ? LIMIT 20",
+                    (t, f"{t} %"),
+                ).fetchall()
+                for rw in rows:
+                    cand_map[rw[0]] = rw
 
-        search_terms = []
-        for t in [q_norm] + it_terms:
-            if t and t not in search_terms:
-                search_terms.append(t)
-
-        for t in search_terms[:3]:
+        for t in it_terms[:3]:
             words = [w for w in t.split() if len(w) >= 2]
             if not words:
                 continue
-            if has_fts:
-                fts_q = '"' + " ".join(words) + '"'
-                try:
-                    rows = cur.execute(
-                        "SELECT v.id, v.fonte, v.anno, v.pagina, v.lemma, v.lemma_norm, v.testo, v.testo_norm "
-                        "FROM voci v JOIN voci_fts f ON v.id = f.rowid WHERE voci_fts MATCH ? LIMIT 24",
-                        (fts_q,),
-                    ).fetchall()
-                    for rw in rows:
-                        cand_map.setdefault(rw[0], rw)
-                except Exception:
-                    pass
-            else:
+            fts_q = 'it_gloss_norm : "' + " ".join(words) + '"'
+            try:
                 rows = cur.execute(
-                    "SELECT id, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm FROM voci "
-                    "WHERE testo_norm LIKE ? LIMIT 20",
-                    (f"% {t} %",),
+                    "SELECT v.id, v.fonte, v.anno, v.pagina, v.lemma, v.lemma_norm, v.it_gloss_norm, v.testo, v.noisy "
+                    "FROM voci v JOIN voci_fts f ON v.id = f.rowid WHERE voci_fts MATCH ? LIMIT 40",
+                    (fts_q,),
+                ).fetchall()
+                for rw in rows:
+                    cand_map.setdefault(rw[0], rw)
+            except Exception:
+                rows = cur.execute(
+                    "SELECT id, fonte, anno, pagina, lemma, lemma_norm, it_gloss_norm, testo, noisy "
+                    "FROM voci WHERE it_gloss_norm = ? OR it_gloss_norm LIKE ? OR it_gloss_norm LIKE ? LIMIT 30",
+                    (t, f"{t} %", f"% {t} %"),
                 ).fetchall()
                 for rw in rows:
                     cand_map.setdefault(rw[0], rw)
 
         scored = []
         for rw in cand_map.values():
-            _, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm = rw
-            noisy = 1 if any(ch in lemma for ch in "*^><|\\~0123456789") else 0
+            _, fonte, anno, pagina, lemma, lemma_norm, it_gn, testo, noisy = rw
             if lemma_norm in lemma_terms or any(lemma_norm.startswith(t + " ") for t in lemma_terms):
                 rank = 0
-            elif any(f" {t} " in f" {testo_norm[:75]} " for t in search_terms):
+            elif any(it_gn == t or it_gn.startswith(t + " ") for t in it_terms):
                 rank = 1
-            else:
+            elif any(f" {t} " in f" {it_gn} " for t in it_terms):
                 rank = 2
-            scored.append((rank, noisy, anno, len(lemma), pagina, fonte, lemma, testo))
+            else:
+                continue
+            scored.append((rank, noisy, anno, len(it_gn), len(lemma), pagina, fonte, lemma, testo))
 
-        ha_diretti = sum(1 for x in scored if x[0] <= 1) >= 2
-        scored.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4]))
+        scored.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4], x[5]))
+        ha_puliti = sum(1 for x in scored if x[1] == 0) >= 2
         out_st = []
         per_fonte = {}
-        for rank, noisy, anno, _, pagina, fonte, lemma, testo in scored:
-            if ha_diretti and rank >= 2:
-                continue
-            if rank >= 2 and noisy:
+        for rank, noisy, anno, _, _, pagina, fonte, lemma, testo in scored:
+            if ha_puliti and noisy > 0:
                 continue
             if per_fonte.get(fonte, 0) >= 2:
                 continue
@@ -1819,12 +1840,14 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
                 tier = 0 if n_words <= 2 else 2
             elif any(v in q_cands for v in varianti_norm):
                 tier = 1 if n_words <= 2 else 2
-            elif zen_norm.startswith(q_norm) or any(v.startswith(q_norm) for v in varianti_norm):
+            elif zen_norm.startswith(q_norm + " ") or any(v.startswith(q_norm + " ") for v in varianti_norm):
                 tier = 3
-            elif q_norm in zen_norm.split():
+            elif q_norm in zen_norm.split() or any(q_norm in v.split() for v in varianti_norm):
                 tier = 4
-            elif len(q_norm) >= 3 and q_norm in zen_norm:
+            elif zen_norm.startswith(q_norm) or any(v.startswith(q_norm) for v in varianti_norm):
                 tier = 5
+            elif len(q_norm) >= 3 and q_norm in zen_norm:
+                tier = 6
             else:
                 continue
             grp = 0 if tier <= 1 else tier
@@ -1837,12 +1860,14 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
                 tier = 0 if n_words <= 2 else 2
             elif it_base_norm in q_cands:
                 tier = 1 if n_words <= 2 else 2
-            elif it_base_norm.startswith(q_norm):
+            elif it_base_norm.startswith(q_norm + " "):
                 tier = 3
             elif q_norm in it_base_norm.split():
                 tier = 4
-            elif len(q_norm) >= 3 and q_norm in it_base_norm:
+            elif it_base_norm.startswith(q_norm):
                 tier = 5
+            elif len(q_norm) >= 3 and q_norm in it_base_norm:
+                tier = 6
             else:
                 continue
             grp = 0 if tier <= 1 else tier
@@ -1874,6 +1899,12 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
                     continue
                 cross_hits.append(((0 if tier <= 1 else tier, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
         cross_hits.sort(key=lambda x: x[0])
+
+    ha_parola_intera = any(c[0][2] <= 4 for c in candidati) or any(c[0][2] <= 4 for c in cross_hits)
+    if ha_parola_intera:
+        candidati = [c for c in candidati if c[0][2] <= 4]
+    elif any(c[0][2] == 5 for c in candidati):
+        candidati = [c for c in candidati if c[0][2] <= 5]
 
     forse_cercavi = False
     if not candidati and not cross_hits and len(q_norm) >= 3:
@@ -1922,10 +1953,53 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
             "verbo_it": info["verbo_it"],
             "forme": forme_out,
         })
-        if len(out) >= (8 if forse_cercavi else 35):
+        if len(out) >= 5:
             break
     storici = _cerca_dizionari_storici(query, verso, out)
     return {"risultati": out, "storici": storici}
+
+
+CATEGORIE_DIZ_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "categorie_dizionario.json")
+
+
+@app.get("/api/dizionario/categorie")
+def api_dizionario_categorie():
+    if not os.path.exists(CATEGORIE_DIZ_PATH):
+        return {"categorie": [], "voci": []}
+    try:
+        with open(CATEGORIE_DIZ_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return {"categorie": data.get("categorie", []), "voci": data.get("voci", [])}
+    except Exception:
+        return {"categorie": [], "voci": []}
+
+
+@app.post("/api/dizionario/proponi")
+def api_dizionario_proponi(request: Request, req: RichiestaProponiParola):
+    _controlla_rate_limit(request, "proponi_min", 3, 60)
+    _controlla_rate_limit(request, "proponi_giorno", 5, 86400)
+    parola_it = re.sub(r"\s+", " ", (req.parola_it or "")).strip()
+    proposta_lij = re.sub(r"\s+", " ", (req.proposta_lij or "")).strip()
+    nota = re.sub(r"\s+", " ", (req.nota or "")).strip()
+    if len(parola_it) < 2 or len(parola_it) > 120:
+        raise HTTPException(status_code=400, detail="Scrivi una parola italiana tra 2 e 120 caratteri.")
+    if len(proposta_lij) > 120 or len(nota) > 120:
+        raise HTTPException(status_code=400, detail="Proposta o nota troppo lunga (massimo 120 caratteri).")
+    try:
+        _supa_req(
+            "POST",
+            "",
+            {
+                "parola_it": parola_it,
+                "proposta_lij": proposta_lij,
+                "nota": nota,
+                "stato": "in_attesa",
+            },
+            tabella="proposte_parole",
+        )
+        return {"ok": True}
+    except Exception:
+        raise HTTPException(status_code=503, detail="Servizio proposte momentaneamente non disponibile.")
 
 
 @app.get("/coniuga")
@@ -2095,6 +2169,46 @@ def admin_elimina(req: RichiestaAdminId):
     REGOLE_EXTRA[:] = [x for x in REGOLE_EXTRA if x["id"] != req.id]
     ESEMPI_WIKI[:] = [x for x in ESEMPI_WIKI if x.get("supa_id") != req.id]
     _rimuovi_bocciata_per_id(req.id)
+    return {"ok": True}
+
+
+@app.post("/admin/proposte/lista")
+def admin_proposte_lista(req: RichiestaAdminAuth):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    try:
+        rows = _supa_req("GET", "?select=*&order=id.desc&limit=200", tabella="proposte_parole")
+        return {"proposte": rows}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Errore lettura proposte: {e}")
+
+
+@app.post("/admin/proposte/azione")
+def admin_proposte_azione(req: RichiestaAdminPropostaAzione):
+    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    az = (req.azione or "").strip().lower()
+    if az not in ("approva", "scarta"):
+        raise HTTPException(status_code=400, detail="Azione non valida.")
+    if az == "scarta":
+        _supa_req("PATCH", f"?id=eq.{req.id}", {"stato": "scartata"}, tabella="proposte_parole")
+        return {"ok": True}
+    it_ok = re.sub(r"\s+", " ", (req.parola_it or "")).strip().lower()
+    lij_ok = re.sub(r"\s+", " ", (req.proposta_lij or "")).strip()
+    if len(it_ok) < 2 or len(lij_ok) < 1:
+        raise HTTPException(status_code=400, detail="Per approvare servono sia la parola italiana sia la traduzione in Grafîa Ofiçiâ.")
+    res = _supa_req(
+        "POST",
+        "",
+        {"tipo": "lemma", "testo_it": it_ok, "testo_lij": lij_ok, "approvato": True},
+        extra_headers={"Prefer": "return=representation"},
+    )
+    for r in res:
+        _applica_record_in_memoria(r)
+    _supa_req(
+        "PATCH",
+        f"?id=eq.{req.id}",
+        {"stato": "approvata", "parola_it": it_ok, "proposta_lij": lij_ok},
+        tabella="proposte_parole",
+    )
     return {"ok": True}
 
 
