@@ -1759,19 +1759,25 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
         scored = []
         for rw in cand_map.values():
             _, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm = rw
+            noisy = 1 if any(ch in lemma for ch in "*^><|\\~0123456789") else 0
             if lemma_norm in lemma_terms or any(lemma_norm.startswith(t + " ") for t in lemma_terms):
                 rank = 0
             elif any(f" {t} " in f" {testo_norm[:75]} " for t in search_terms):
                 rank = 1
             else:
                 rank = 2
-            scored.append((rank, anno, len(lemma), pagina, fonte, lemma, testo))
+            scored.append((rank, noisy, anno, len(lemma), pagina, fonte, lemma, testo))
 
-        scored.sort(key=lambda x: (x[0], x[1], x[2], x[3]))
+        ha_diretti = sum(1 for x in scored if x[0] <= 1) >= 2
+        scored.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4]))
         out_st = []
         per_fonte = {}
-        for _, anno, _, pagina, fonte, lemma, testo in scored:
-            if per_fonte.get(fonte, 0) >= 3:
+        for rank, noisy, anno, _, pagina, fonte, lemma, testo in scored:
+            if ha_diretti and rank >= 2:
+                continue
+            if rank >= 2 and noisy:
+                continue
+            if per_fonte.get(fonte, 0) >= 2:
                 continue
             per_fonte[fonte] = per_fonte.get(fonte, 0) + 1
             out_st.append({
@@ -1781,7 +1787,7 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
                 "lemma": lemma,
                 "testo": testo,
             })
-            if len(out_st) >= 6:
+            if len(out_st) >= 12:
                 break
         return out_st
     except Exception:
