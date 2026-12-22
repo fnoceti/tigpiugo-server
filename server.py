@@ -5,6 +5,7 @@ import hmac
 import io
 import json
 import os
+import sqlite3
 import re
 import datetime
 import random
@@ -1668,13 +1669,138 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
     return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
 
+STORICI_DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dizionari_storici.db")
+
+
+def _norm_storico(s: str) -> str:
+    s = unicodedata.normalize("NFKD", (s or "").lower())
+    s = "".join(ch for ch in s if not unicodedata.combining(ch))
+    s = s.replace("æ", "e").replace("œ", "e")
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = s.replace("nh", "nn")
+    s = re.sub(r"([a-z])\1+", r"\1", s)
+    s = re.sub(r"\b([a-z]{2,})u\b", r"\1o", s)
+    return s
+
+
+def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> list:
+    if not os.path.exists(STORICI_DB_PATH):
+        return []
+    q_norm = _norm_storico(query)
+    if len(q_norm) < 2:
+        return []
+
+    lemma_terms = [q_norm]
+    if q_norm.endswith("o") and len(q_norm) >= 3:
+        lemma_terms.append(q_norm[:-1] + "e")
+
+    it_terms = []
+    if verso == "it":
+        it_terms.append(q_norm)
+    else:
+        for r in (risultati_tig or [])[:2]:
+            ita_raw = re.sub(r"/\d+\b", "", (r.get("ita") or "")).strip()
+            for part in re.split(r"[,;/()]", ita_raw):
+                pn = _norm_storico(part)
+                if len(pn) >= 3 and len(pn.split()) <= 2 and pn not in it_terms and pn != q_norm:
+                    it_terms.append(pn)
+                if len(it_terms) >= 2:
+                    break
+            if len(it_terms) >= 2:
+                break
+
+    conn = None
+    try:
+        conn = sqlite3.connect(f"file:{STORICI_DB_PATH}?mode=ro", uri=True, timeout=2.0)
+        cur = conn.cursor()
+        has_fts = cur.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='voci_fts'").fetchone() is not None
+
+        cand_map = {}
+        for t in lemma_terms:
+            rows = cur.execute(
+                "SELECT id, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm FROM voci "
+                "WHERE lemma_norm = ? OR lemma_norm LIKE ? LIMIT 18",
+                (t, f"{t} %"),
+            ).fetchall()
+            for rw in rows:
+                cand_map[rw[0]] = rw
+
+        search_terms = []
+        for t in [q_norm] + it_terms:
+            if t and t not in search_terms:
+                search_terms.append(t)
+
+        for t in search_terms[:3]:
+            words = [w for w in t.split() if len(w) >= 2]
+            if not words:
+                continue
+            if has_fts:
+                fts_q = '"' + " ".join(words) + '"'
+                try:
+                    rows = cur.execute(
+                        "SELECT v.id, v.fonte, v.anno, v.pagina, v.lemma, v.lemma_norm, v.testo, v.testo_norm "
+                        "FROM voci v JOIN voci_fts f ON v.id = f.rowid WHERE voci_fts MATCH ? LIMIT 24",
+                        (fts_q,),
+                    ).fetchall()
+                    for rw in rows:
+                        cand_map.setdefault(rw[0], rw)
+                except Exception:
+                    pass
+            else:
+                rows = cur.execute(
+                    "SELECT id, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm FROM voci "
+                    "WHERE testo_norm LIKE ? LIMIT 20",
+                    (f"% {t} %",),
+                ).fetchall()
+                for rw in rows:
+                    cand_map.setdefault(rw[0], rw)
+
+        scored = []
+        for rw in cand_map.values():
+            _, fonte, anno, pagina, lemma, lemma_norm, testo, testo_norm = rw
+            if lemma_norm in lemma_terms or any(lemma_norm.startswith(t + " ") for t in lemma_terms):
+                rank = 0
+            elif any(f" {t} " in f" {testo_norm[:75]} " for t in search_terms):
+                rank = 1
+            else:
+                rank = 2
+            scored.append((rank, anno, len(lemma), pagina, fonte, lemma, testo))
+
+        scored.sort(key=lambda x: (x[0], x[1], x[2], x[3]))
+        out_st = []
+        per_fonte = {}
+        for _, anno, _, pagina, fonte, lemma, testo in scored:
+            if per_fonte.get(fonte, 0) >= 3:
+                continue
+            per_fonte[fonte] = per_fonte.get(fonte, 0) + 1
+            out_st.append({
+                "fonte": fonte,
+                "anno": anno,
+                "pagina": pagina,
+                "lemma": lemma,
+                "testo": testo,
+            })
+            if len(out_st) >= 6:
+                break
+        return out_st
+    except Exception:
+        return []
+    finally:
+        if conn is not None:
+            try:
+                conn.close()
+            except Exception:
+                pass
+
+
 @app.get("/cerca_tig")
 def cerca_tig(request: Request, q: str = "", verso: str = "it"):
     _controlla_rate_limit(request, "diz_min", 60, 60)
     _controlla_rate_limit(request, "diz_ora", 500, 3600)
     query = q.strip()
     if not query:
-        return {"risultati": []}
+        return {"risultati": [], "storici": []}
     if len(query) > 120:
         raise HTTPException(status_code=400, detail="Ricerca troppo lunga.")
 
@@ -1792,7 +1918,8 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
         })
         if len(out) >= (8 if forse_cercavi else 35):
             break
-    return {"risultati": out}
+    storici = _cerca_dizionari_storici(query, verso, out)
+    return {"risultati": out, "storici": storici}
 
 
 @app.get("/coniuga")
