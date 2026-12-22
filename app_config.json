@@ -287,20 +287,20 @@
         "foot": "#FFFFFFFF",
         "mode": "blucerchiato"
       },
-      {
-        "nome": "Lavàgna",
-        "bg1": "#FF1F262A",
-        "bg2": "#FF2D363B",
-        "top": "#FF14191C",
-        "band": "#FFD4AF37",
-        "card": "#FF262E33",
-        "border": "#FFD4AF37",
-        "lij": "#FFF5D76E",
-        "it": "#FFF1F5F9",
-        "head": "#FFF5D76E",
-        "sub": "#FFCBD5E1",
-        "foot": "#FFCBD5E1",
-        "mode": "std"
+     {
+  "nome": "Lavàgna",
+  "bg1": "#FF1F262A",
+  "bg2": "#FF2D363B",
+  "top": "#FF14191C",
+  "band": "#FFE2DDD5",
+  "card": "#FF262E33",
+  "border": "#FFE2DDD5",
+  "lij": "#FFF4F1EA",
+  "it": "#FFF1F5F9",
+  "head": "#FFF4F1EA",
+  "sub": "#FFCBD5E1",
+  "foot": "#FFCBD5E1",
+  "mode": "std"
       },
       {
         "nome": "Feuggio",
