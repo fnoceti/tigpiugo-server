@@ -1746,68 +1746,65 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
             return []
 
         cand_map = {}
-        if verso == "lij" or q_zen:
+        if verso == "lij":
             for t in lemma_terms:
                 rows = cur.execute(
                     "SELECT id, fonte, anno, pagina, lemma, lemma_norm, it_gloss_norm, testo, noisy "
-                    "FROM voci WHERE lemma_norm = ? OR lemma_norm LIKE ? LIMIT 20",
+                    "FROM voci WHERE lemma_norm = ? OR lemma_norm LIKE ? LIMIT 24",
                     (t, f"{t} %"),
                 ).fetchall()
                 for rw in rows:
                     cand_map[rw[0]] = rw
 
         for t in it_terms[:3]:
+            rows = cur.execute(
+                "SELECT id, fonte, anno, pagina, lemma, lemma_norm, it_gloss_norm, testo, noisy "
+                "FROM voci WHERE it_gloss_norm = ? OR it_gloss_norm LIKE ? LIMIT 60",
+                (t, f"{t} %"),
+            ).fetchall()
+            for rw in rows:
+                cand_map.setdefault(rw[0], rw)
+
             words = [w for w in t.split() if len(w) >= 2]
-            if not words:
-                continue
-            fts_q = 'it_gloss_norm : "' + " ".join(words) + '"'
-            try:
-                rows = cur.execute(
-                    "SELECT v.id, v.fonte, v.anno, v.pagina, v.lemma, v.lemma_norm, v.it_gloss_norm, v.testo, v.noisy "
-                    "FROM voci v JOIN voci_fts f ON v.id = f.rowid WHERE voci_fts MATCH ? LIMIT 40",
-                    (fts_q,),
-                ).fetchall()
-                for rw in rows:
-                    cand_map.setdefault(rw[0], rw)
-            except Exception:
-                rows = cur.execute(
-                    "SELECT id, fonte, anno, pagina, lemma, lemma_norm, it_gloss_norm, testo, noisy "
-                    "FROM voci WHERE it_gloss_norm = ? OR it_gloss_norm LIKE ? OR it_gloss_norm LIKE ? LIMIT 30",
-                    (t, f"{t} %", f"% {t} %"),
-                ).fetchall()
-                for rw in rows:
-                    cand_map.setdefault(rw[0], rw)
+            if words:
+                fts_q = 'it_gloss_norm : "' + " ".join(words) + '"'
+                try:
+                    rows = cur.execute(
+                        "SELECT v.id, v.fonte, v.anno, v.pagina, v.lemma, v.lemma_norm, v.it_gloss_norm, v.testo, v.noisy "
+                        "FROM voci v JOIN voci_fts f ON v.id = f.rowid WHERE voci_fts MATCH ? LIMIT 40",
+                        (fts_q,),
+                    ).fetchall()
+                    for rw in rows:
+                        cand_map.setdefault(rw[0], rw)
+                except Exception:
+                    pass
 
         scored = []
         for rw in cand_map.values():
             _, fonte, anno, pagina, lemma, lemma_norm, it_gn, testo, noisy = rw
-            if lemma_norm in lemma_terms or any(lemma_norm.startswith(t + " ") for t in lemma_terms):
+            if verso == "lij" and (lemma_norm in lemma_terms or any(lemma_norm.startswith(t + " ") for t in lemma_terms)):
                 rank = 0
-            elif any(it_gn == t or it_gn.startswith(t + " ") for t in it_terms):
+            elif any(it_gn == t for t in it_terms):
+                rank = 0 if verso == "it" else 1
+            elif any(it_gn.startswith(t + " ") for t in it_terms):
                 rank = 1
-            elif any(f" {t} " in f" {it_gn} " for t in it_terms):
+            elif any(f" {t} " in f" {it_gn[:45]} " for t in it_terms) and not any(it_gn.startswith(x) for x in ("messere", "disdetta", "mezzano", "dozzinante", "pigionale", "rovistare")):
                 rank = 2
             else:
                 continue
             scored.append((rank, noisy, anno, len(it_gn), len(lemma), pagina, fonte, lemma, testo))
 
+        ha_diretti = any(x[0] <= 1 for x in scored)
         scored.sort(key=lambda x: (x[0], x[1], x[2], x[3], x[4], x[5]))
-        ha_puliti = sum(1 for x in scored if x[1] == 0) >= 2
         out_st = []
         per_fonte = {}
         for rank, noisy, anno, _, _, pagina, fonte, lemma, testo in scored:
-            if ha_puliti and noisy > 0:
+            if ha_diretti and rank >= 2:
                 continue
             if per_fonte.get(fonte, 0) >= 2:
                 continue
             per_fonte[fonte] = per_fonte.get(fonte, 0) + 1
-            out_st.append({
-                "fonte": fonte,
-                "anno": anno,
-                "pagina": pagina,
-                "lemma": lemma,
-                "testo": testo,
-            })
+            out_st.append({"fonte": fonte, "anno": anno, "pagina": pagina, "lemma": lemma, "testo": testo})
             if len(out_st) >= 12:
                 break
         return out_st
@@ -1819,6 +1816,51 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
                 conn.close()
             except Exception:
                 pass
+
+
+def _split_varianti_zen_preservando_paren(s: str) -> list:
+    parts, cur, depth = [], [], 0
+    for ch in (s or ""):
+        if ch == "(":
+            depth += 1
+        elif ch == ")" and depth > 0:
+            depth -= 1
+        if depth == 0 and ch in ",;|":
+            tok = "".join(cur).strip()
+            if tok:
+                parts.append(tok)
+            cur = []
+        else:
+            cur.append(ch)
+    tok = "".join(cur).strip()
+    if tok:
+        parts.append(tok)
+    return parts
+
+
+def _chiave_var_zen(v: str) -> str:
+    v_no_p = re.sub(r"\([^)]*\)", "", v or "").strip()
+    return re.sub(r"\s+", " ", normalizza_zen(v_no_p)).strip()
+
+
+def _unisci_varianti_zen(z1: str, z2: str) -> str:
+    vars1 = _split_varianti_zen_preservando_paren(z1)
+    vars2 = _split_varianti_zen_preservando_paren(z2)
+    ris = list(vars1)
+    chiavi = {_chiave_var_zen(x): i for i, x in enumerate(ris) if _chiave_var_zen(x)}
+    for v in vars2:
+        cv = _chiave_var_zen(v)
+        if not cv:
+            continue
+        if cv in chiavi:
+            # Se la nuova variante ha una nota tra parentesi in piu, preferisci la forma piu ricca
+            idx_e = chiavi[cv]
+            if "(" in v and "(" not in ris[idx_e]:
+                ris[idx_e] = v
+        else:
+            chiavi[cv] = len(ris)
+            ris.append(v)
+    return ", ".join(ris)
 
 
 @app.get("/cerca_tig")
@@ -1900,9 +1942,11 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
                 cross_hits.append(((0 if tier <= 1 else tier, is_not_tig, tier, is_v_hint, n_words, len(it_base_norm), it_k), is_not_tig, n_words, it_k, zen_v))
         cross_hits.sort(key=lambda x: x[0])
 
+    # Se esiste match esatto tier==0, esclude gli scambi di vocale tier==1 (es. casa != caso)
+    ha_tier_zero = any(c[0][2] == 0 for c in candidati)
     ha_parola_intera = any(c[0][2] <= 4 for c in candidati) or any(c[0][2] <= 4 for c in cross_hits)
     if ha_parola_intera:
-        candidati = [c for c in candidati if c[0][2] <= 4]
+        candidati = [c for c in candidati if c[0][2] <= 4 and (not ha_tier_zero or c[0][2] != 1)]
     elif any(c[0][2] == 5 for c in candidati):
         candidati = [c for c in candidati if c[0][2] <= 5]
 
@@ -1912,23 +1956,44 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
         forse_cercavi = bool(candidati)
 
     candidati.sort(key=lambda x: x[0])
-    cross_paths = {(re.sub(r"/\d+\b", "", c[3]).strip().lower(), re.sub(r"\([^)]*\)", "", c[4]).strip().lower()) for c in cross_hits[:10]}
     candidati = [(c[0], c[1], c[2], c[3], c[4], True) for c in cross_hits[:10]] + [(c[0], c[1], c[2], c[3], c[4], False) for c in candidati]
+
     out = []
     viste_coppie = set()
-    forme_gia_coperte = set()
     for _, is_not_tig, n_words, it_k, zen_v, is_cross in candidati[:65]:
         it_b = re.sub(r"/\d+\b", "", it_k).strip().lower()
         zen_b = re.sub(r"\([^)]*\)", "", zen_v).strip().lower()
         if (it_b, zen_b) in viste_coppie:
             continue
-        if is_not_tig == 1 and n_words == 1 and zen_b in forme_gia_coperte:
-            continue
-        info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
         viste_coppie.add((it_b, zen_b))
-        for fm in info["forme"]:
-            if not fm["idem"]:
-                forme_gia_coperte.add(fm["val"].lower())
+
+        # Cerca se in out esiste gia una scheda con stesso it_b e almeno una variante genovese in comune -> UNISCI!
+        keys_new = {_chiave_var_zen(x) for x in _split_varianti_zen_preservando_paren(zen_v)} - {""}
+        unito = False
+        for existing in out:
+            ex_it_b = re.sub(r"/\d+\b", "", existing["ita"]).strip().lower()
+            if ex_it_b == it_b:
+                keys_ex = {_chiave_var_zen(x) for x in _split_varianti_zen_preservando_paren(existing["zen"])} - {""}
+                if keys_new & keys_ex:
+                    merged_zen = _unisci_varianti_zen(existing["zen"], zen_v)
+                    if merged_zen != existing["zen"]:
+                        existing["zen"] = merged_zen
+                        info_m = analizza_voce(existing["ita"], merged_zen, TABELLE_VERBI, VERBI_CONIUGATI)
+                        existing["is_verbo"] = info_m["is_verbo"]
+                        existing["verbo_zen"] = info_m["verbo_zen"]
+                        existing["verbo_it"] = info_m["verbo_it"]
+                        # Preserva eventuale banner cross/forse_cercavi in testa
+                        banners = [fm for fm in existing["forme"] if fm.get("gruppo") == -1]
+                        existing["forme"] = banners + list(info_m["forme"])
+                    unito = True
+                    break
+        if unito:
+            continue
+
+        if len(out) >= 5:
+            continue
+
+        info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
         forme_out = list(info["forme"])
         if is_cross:
             forme_out.insert(0, {
@@ -1953,8 +2018,6 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it"):
             "verbo_it": info["verbo_it"],
             "forme": forme_out,
         })
-        if len(out) >= 5:
-            break
     storici = _cerca_dizionari_storici(query, verso, out)
     return {"risultati": out, "storici": storici}
 

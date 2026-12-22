@@ -528,21 +528,6 @@
         "mode": "std"
       },
       {
-        "nome": "Petròlio",
-        "bg1": "#FF005F73",
-        "bg2": "#FF0A9396",
-        "top": "#FF003844",
-        "band": "#FF94D2BD",
-        "card": "#FFF8FAFC",
-        "border": "#FF0A9396",
-        "lij": "#FF005F73",
-        "it": "#FF1E293B",
-        "head": "#FFFFFFFF",
-        "sub": "#FFCAEEF0",
-        "foot": "#FFE2E8F0",
-        "mode": "std"
-      },
-      {
         "nome": "Òcra",
         "bg1": "#FFCC8B14",
         "bg2": "#FF8C4A1C",

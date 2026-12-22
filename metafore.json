@@ -791,11 +791,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "acqua di fiori di arancio",
-    "lij": "vedi acqua di fiori d’arancio"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "acqua di mare",
     "lij": "ægoa de mâ, ægoa sâ"
   },
@@ -1281,11 +1276,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "brutto tempo",
-    "lij": "vedi tempo brutto"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "cane barbone",
     "lij": "càn barbìn"
   },
@@ -1741,11 +1731,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "in cinta",
-    "lij": "vedi incinta"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "in disordine",
     "lij": "a foticû"
   },
@@ -1806,11 +1791,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "in panciolle",
-    "lij": "vedi stare in panciolle"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "in pendio",
     "lij": "in scugiâ"
   },
@@ -1858,11 +1838,6 @@
     "titolo": "Dizionario TIG",
     "it": "in vitro",
     "lij": "in vîtro"
-  },
-  {
-    "titolo": "Dizionario TIG",
-    "it": "leone di mare",
-    "lij": "vedi leone marino"
   },
   {
     "titolo": "Dizionario TIG",
@@ -1961,11 +1936,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "monterosso al mare",
-    "lij": "vedi Monterosso"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "naso da pulcinella",
     "lij": "nâzo da poriscinélla"
   },
@@ -2053,11 +2023,6 @@
     "titolo": "Dizionario TIG",
     "it": "pelle d’oca",
     "lij": "pélle de galìnn-a"
-  },
-  {
-    "titolo": "Dizionario TIG",
-    "it": "per bacco",
-    "lij": "vedi perbacco"
   },
   {
     "titolo": "Dizionario TIG",
@@ -2171,11 +2136,6 @@
   },
   {
     "titolo": "Dizionario TIG",
-    "it": "santo olcese",
-    "lij": "vedi Sant’Olcese"
-  },
-  {
-    "titolo": "Dizionario TIG",
     "it": "santo stefano",
     "lij": "sàn Stêva, sàn Stêa"
   },
@@ -2273,21 +2233,6 @@
     "titolo": "Dizionario TIG",
     "it": "sotto braccio",
     "lij": "a brasétto"
-  },
-  {
-    "titolo": "Dizionario TIG",
-    "it": "sotto terra",
-    "lij": "vedi sottoterra"
-  },
-  {
-    "titolo": "Dizionario TIG",
-    "it": "sotto voce",
-    "lij": "vedi sottovoce"
-  },
-  {
-    "titolo": "Dizionario TIG",
-    "it": "sotto zero",
-    "lij": "vedi sottozero"
   },
   {
     "titolo": "Dizionario TIG",
@@ -2446,11 +2391,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "dare retta",
-    "lij": "dâ a mente"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di colpo",
     "lij": "de bòtto, tut'asémme"
   },
@@ -2458,11 +2398,6 @@
     "titolo": "Dizionario Extra",
     "it": "di fatti",
     "lij": "de fæti"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nuovo",
-    "lij": "torna, de nêuvo"
   },
   {
     "titolo": "Dizionario Extra",
@@ -2801,11 +2736,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di biancheria",
-    "lij": "abbrucciacchiare, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "prendere l’abitudine",
     "lij": "pigiâ l’àndio"
   },
@@ -2828,11 +2758,6 @@
     "titolo": "Dizionario Extra",
     "it": "non valere niente",
     "lij": "no vài ’n’àcca"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "da falegnami) ascétta (pl",
-    "lij": "accetta, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -3156,16 +3081,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) adataménto (pl",
-    "lij": "ambientamento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) adaménto (pl",
-    "lij": "ambientazione, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "prendere l’ambio",
     "lij": "pigiâ o portànte"
   },
@@ -3396,16 +3311,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di spazio",
-    "lij": "angustia, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di tempo) scarsitæ (pl",
-    "lij": "angustia, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "avere qualcuno sull’anima",
     "lij": "avéi in sce l’ànima"
   },
@@ -3468,11 +3373,6 @@
     "titolo": "Dizionario Extra",
     "it": "in pena",
     "lij": "stâ in anscjêtæ"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) ansciêtôzo (pl",
-    "lij": "ansioso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -3686,11 +3586,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "non bagnato) sciûto (pl",
-    "lij": "asciutto, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere all’asciutto",
     "lij": "sciûto comm’â lésca, zenziggio"
   },
@@ -3776,11 +3671,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di dolore",
-    "lij": "attutire, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere in auge",
     "lij": "êse in àoge"
   },
@@ -3853,11 +3743,6 @@
     "titolo": "Dizionario Extra",
     "it": "avere la vista logora",
     "lij": "avéi a vìsta frùsta"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "avere appetìto",
-    "lij": "avéi apetìtto"
   },
   {
     "titolo": "Dizionario Extra",
@@ -4111,11 +3996,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di teatro) galerîa (pl",
-    "lij": "balconata, s.f. pogiölo lóngo"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere in balìa di",
     "lij": "êse inte màn de"
   },
@@ -4163,11 +4043,6 @@
     "titolo": "Dizionario Extra",
     "it": "essere il primo",
     "lij": "portâ a bandêa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di avvisi) banditô (pl",
-    "lij": "banditore, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -4353,11 +4228,6 @@
     "titolo": "Dizionario Extra",
     "it": "mettere nero su bianco",
     "lij": "métte o néigro in sciô giànco"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di sguardo) stòrto (pl",
-    "lij": "bieco, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -4641,11 +4511,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "a puntini) apitetòu (pl",
-    "lij": "brizzolato, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare il broncio",
     "lij": "inversâ... tiâ zu e grónde, fâ i môri, inpetâse, fâ o sapìn"
   },
@@ -4793,11 +4658,6 @@
     "titolo": "Dizionario Extra",
     "it": "essere senza cervello",
     "lij": "avéi a tésta a caccia"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "dare la càccia",
-    "lij": "dâ a càccia"
   },
   {
     "titolo": "Dizionario Extra",
@@ -5071,16 +4931,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di chiodo) rebólla (pl",
-    "lij": "capocchia, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di artista",
-    "lij": "capolavoro, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare cappotto",
     "lij": "dâ capòtto"
   },
@@ -5283,11 +5133,6 @@
     "titolo": "Dizionario Extra",
     "it": "mettere alla catena",
     "lij": "métte a-a cadénn-a"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di insegnamento) catedràtico (pl",
-    "lij": "cattedratico, agg. e s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -5631,11 +5476,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di materiale) scciàsso (pl",
-    "lij": "coeso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "avere collera",
     "lij": "avéi a fótta"
   },
@@ -5748,11 +5588,6 @@
     "titolo": "Dizionario Extra",
     "it": "metter mano al coltello",
     "lij": "métte màn a-o cotéllo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "essere in combutta",
-    "lij": "combutta, s.f. còcca // êse inta còcca"
   },
   {
     "titolo": "Dizionario Extra",
@@ -6151,11 +5986,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di strade",
-    "lij": "convergere, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare conversazione",
     "lij": "fâ conversaçión"
   },
@@ -6188,11 +6018,6 @@
     "titolo": "Dizionario Extra",
     "it": "andare in coppia",
     "lij": "andâ in cóbia"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "non ha plurale",
-    "lij": "coraggio, s.m. coràggio"
   },
   {
     "titolo": "Dizionario Extra",
@@ -6308,11 +6133,6 @@
     "titolo": "Dizionario Extra",
     "it": "per cortesia",
     "lij": "in cortexîa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di atteggiamento) adulatô (pl",
-    "lij": "cortigiano, s.m. òmmo de córte"
   },
   {
     "titolo": "Dizionario Extra",
@@ -6626,11 +6446,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di tempo) scûo (pl",
-    "lij": "cupo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare in cura",
     "lij": "dâ in cûa"
   },
@@ -6816,26 +6631,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di comportamento) decénte (pl",
-    "lij": "decente, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di liquidi) flùsso (pl",
-    "lij": "deflusso, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "in ospedale) ricòvero (pl",
-    "lij": "degenza, s.f. periôdo da moutîa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di sensazione) deliçiózo (pl",
-    "lij": "delizioso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "in contanti",
     "lij": "a dinæ contànti"
   },
@@ -6871,43 +6666,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) desdâ (pres",
-    "lij": "deperire, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di merce) ribàsso (pl",
-    "lij": "deprezzamento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di merce) ribasâ (pres",
-    "lij": "deprezzare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) trìste (pl",
-    "lij": "desolante, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) adolorâ (pres",
-    "lij": "desolare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) adoloròu (pl",
-    "lij": "desolato, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "tenere la destra",
     "lij": "tegnî a drîta"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) decixón (pl",
-    "lij": "determinatezza, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -7063,16 +6823,6 @@
     "titolo": "Dizionario Extra",
     "it": "di giusta ragione",
     "lij": "de giùsto drîto"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di legno",
-    "lij": "dirozzare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di marmo) sbosâ (pres",
-    "lij": "dirozzare, v.tr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -7271,16 +7021,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di soldati) drapèllo (pl",
-    "lij": "drappello, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di rimedio) estrêmo (pl",
-    "lij": "drastico, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dalla mano destra",
     "lij": "a màn drîta"
   },
@@ -7391,23 +7131,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di nave) sequèstro (pl",
-    "lij": "embargo, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "non mi entra",
     "lij": "o no me gh’ìntra"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di problema",
-    "lij": "enucleare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di atteggiamento",
-    "lij": "equidistante, agg. a-a mæxima distànsa"
   },
   {
     "titolo": "Dizionario Extra",
@@ -7421,33 +7146,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di costruzione) alsòu (pl",
-    "lij": "eretto, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di argomentazione) convinçénte (pl",
-    "lij": "esauriente, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nervi) ezaoriménto (pl",
-    "lij": "esaurimento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di deposito",
-    "lij": "esausto, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare in escandescenze",
     "lij": "fâse vegnî ’n scciupón de fótta"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di giudizio",
-    "lij": "esclusivismo, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -8096,11 +7796,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di carta) lìsta (pl",
-    "lij": "fascetta, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "in fàsce",
     "lij": "inta fascêua"
   },
@@ -8136,11 +7831,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) pràtico (pl",
-    "lij": "fattivo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fatto a mano",
     "lij": "fæto a màn"
   },
@@ -8153,11 +7843,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare dei fatti",
     "lij": "fâ di fæti"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di luogo",
-    "lij": "favoloso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -8311,11 +7996,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "a mano) curlétto (pl",
-    "lij": "filatoio, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare tela",
     "lij": "fâ têla"
   },
@@ -8358,11 +8038,6 @@
     "titolo": "Dizionario Extra",
     "it": "andare a fiuto",
     "lij": "andâ a l’anàsto"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di imbarcazioni) galezâ (pres",
-    "lij": "fluttuare, v.intr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -8463,11 +8138,6 @@
     "titolo": "Dizionario Extra",
     "it": "a forza di",
     "lij": "a són de... a fòrsa de"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di scritto) incomplêto (pl",
-    "lij": "frammentario, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -8611,16 +8281,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di evento) mortâle (pl",
-    "lij": "funesto, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) fâ (pres",
-    "lij": "fungere, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere in funzione",
     "lij": "êse in fonçión"
   },
@@ -8728,16 +8388,6 @@
     "titolo": "Dizionario Extra",
     "it": "andare di furia",
     "lij": "andâ de rónsa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di atto",
-    "lij": "furtivo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di gesto) ascôzo (pl",
-    "lij": "furtivo, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9036,11 +8686,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di sapore",
-    "lij": "gradevole, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di buon grado",
     "lij": "de bón gràddo"
   },
@@ -9221,11 +8866,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di chiesa",
-    "lij": "guglia, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di modo che",
     "lij": "de mòddo che"
   },
@@ -9256,11 +8896,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) figeu (pl",
-    "lij": "immaturo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere pari",
     "lij": "êse pàtta"
   },
@@ -9271,28 +8906,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di fortezza) inacescìbile (pl",
-    "lij": "impenetrabile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fortezza) inacescìbilitæ (pl",
-    "lij": "impenetrabilità, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di cammino",
-    "lij": "impervio, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare un impiastro",
     "lij": "fâ ’n inciàstro"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di odio",
-    "lij": "implacabile, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9311,41 +8926,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di strada",
-    "lij": "impraticabile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di lavoro",
-    "lij": "improbo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "per importanza) incalcolàbile (pl",
-    "lij": "inapprezzabile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di vino e sim",
-    "lij": "inasprirsi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di bandiera) alsâ (pres",
-    "lij": "inastare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di notizia) inprobàbile (pl",
-    "lij": "inattendibile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "in un’insidia",
-    "lij": "incappare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "incassare soldi",
     "lij": "incasciâ dinæ"
   },
@@ -9361,16 +8941,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) incleménte (pl",
-    "lij": "inclemente, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di esistenza) grîxo (pl",
-    "lij": "incolore, incoloro, agg. sénsa cô"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere simpatici",
     "lij": "incontrâse de génio"
   },
@@ -9378,11 +8948,6 @@
     "titolo": "Dizionario Extra",
     "it": "avere le stesse idee",
     "lij": "incontrâse de génio"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di natura",
-    "lij": "incorrotto, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9456,11 +9021,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di temperatura) aoménto (pl",
-    "lij": "innalzamento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere innamorato perso",
     "lij": "êse màtto pèrso de ’na persónn-a"
   },
@@ -9468,11 +9028,6 @@
     "titolo": "Dizionario Extra",
     "it": "a stagione inoltrata",
     "lij": "in pìnn-a stagión"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) inòspitâle (pl",
-    "lij": "inospitale, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9506,21 +9061,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di barba",
-    "lij": "intonso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di concetto",
-    "lij": "intuitivo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "in burocrazia) anulâ (pres",
-    "lij": "invalidare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "da me a te",
     "lij": "da mi a ti"
   },
@@ -9533,31 +9073,6 @@
     "titolo": "Dizionario Extra",
     "it": "in odio",
     "lij": "avéi in îra"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di ipotesi",
-    "lij": "irrazionale, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona",
-    "lij": "irreprensibile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di comportamento) perfètto (pl",
-    "lij": "irreprensibile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di procedimento",
-    "lij": "irreversibile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di prezzo",
-    "lij": "irriducibile, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9576,11 +9091,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di compito",
-    "lij": "laborioso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di donna",
     "lij": "lâgrime de cocodrìllo, lâgrime de dònna"
   },
@@ -9588,16 +9098,6 @@
     "titolo": "Dizionario Extra",
     "it": "che dà una mano",
     "lij": "L’é tànto làddro chi aröba cómme quéllo ch’o pìggia e chi ghe têgne màn"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) cianzinònna (pl",
-    "lij": "lagnoso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di discorso) artefæto (pl",
-    "lij": "lambiccato, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -9878,11 +9378,6 @@
     "titolo": "Dizionario Extra",
     "it": "vedere lontano",
     "lij": "védde da lontàn"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "luccio di mare",
-    "lij": "lùsou de mâ"
   },
   {
     "titolo": "Dizionario Extra",
@@ -10286,11 +9781,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di filo) àssa (pl",
-    "lij": "matassa, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare la matassa",
     "lij": "fâ l’àssa"
   },
@@ -10418,11 +9908,6 @@
     "titolo": "Dizionario Extra",
     "it": "di capra",
     "lij": "mèrda de cavàllo, de cónbo, de crâva"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di spettacolo) raprezentaçión (pl",
-    "lij": "messinscena, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -10596,18 +10081,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di quantità) mezuòu (pres",
-    "lij": "misurato, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere di moda",
     "lij": "êse de mòdda"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "per fusione) zìtto (pl",
-    "lij": "modellatura, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -10773,11 +10248,6 @@
     "titolo": "Dizionario Extra",
     "it": "mugolare del cane",
     "lij": "luâ, mogognâ"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) laménto (pl",
-    "lij": "mugolio, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -10956,11 +10426,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di evento) conosciûo (pl",
-    "lij": "noto, agg. e s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a notte inoltrata",
     "lij": "a néutte avansâ"
   },
@@ -10973,11 +10438,6 @@
     "titolo": "Dizionario Extra",
     "it": "in piena notte",
     "lij": "into cheu da néutte"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "senza vestiti) nûo (pl",
-    "lij": "nudo, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -11113,11 +10573,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare l’occhiolino",
     "lij": "sciacâ de l’éuggio"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "non hanno plurale",
-    "lij": "occidente, s.m. òcidénte, ponénte"
   },
   {
     "titolo": "Dizionario Extra",
@@ -11666,11 +11121,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "in spettacoli e sim",
-    "lij": "partner, s.m.ingl"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "morire di parto",
     "lij": "moî de pàrto"
   },
@@ -11688,11 +11138,6 @@
     "titolo": "Dizionario Extra",
     "it": "passare il tempo",
     "lij": "pasâ o ténpo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "a pavimenti",
-    "lij": "passata, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -11896,11 +11341,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "per scrivere) pénna (pl",
-    "lij": "penna, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "scritto a mano",
     "lij": "scrîto a pénna"
   },
@@ -11958,11 +11398,6 @@
     "titolo": "Dizionario Extra",
     "it": "mettere alla perdizione",
     "lij": "métte a-a perdiçión"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiori) bersò (pl",
-    "lij": "pergolato, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12161,11 +11596,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di terreno) ciàn (pl",
-    "lij": "piattaforma, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di piatto",
     "lij": "de ciàtto"
   },
@@ -12361,11 +11791,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di fiume) inondaçión (pl",
-    "lij": "piena, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "avere la pancia piena",
     "lij": "avéi a pànsa pìnn-a"
   },
@@ -12403,16 +11828,6 @@
     "titolo": "Dizionario Extra",
     "it": "dare la disdetta",
     "lij": "dâ a disdétta"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di uccello) piâ (pres",
-    "lij": "pigolare, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di uccello) barbacîo (pl",
-    "lij": "pigolio, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12486,11 +11901,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di cielo",
-    "lij": "plumbeo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a poco per volta",
     "lij": "a pitìn a pitìn"
   },
@@ -12513,11 +11923,6 @@
     "titolo": "Dizionario Extra",
     "it": "per un poco",
     "lij": "pe’n pö"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di interessi",
-    "lij": "poliedrico, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12596,11 +12001,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di convento",
-    "lij": "portineria, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere a buon porto",
     "lij": "êse a bón pòrto"
   },
@@ -12646,11 +12046,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) potençialitæ (pl",
-    "lij": "potenzialità, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a più non posso",
     "lij": "a ciù no poéi"
   },
@@ -12693,11 +12088,6 @@
     "titolo": "Dizionario Extra",
     "it": "portare pregiudizio",
     "lij": "portâ pregiudìçio"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di donna) incìnta (pl",
-    "lij": "pregnante, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12801,11 +12191,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di fortezza",
-    "lij": "presidiare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "mettere in pressa",
     "lij": "métte in prèssa"
   },
@@ -12813,16 +12198,6 @@
     "titolo": "Dizionario Extra",
     "it": "sotto pressa",
     "lij": "métte in prèssa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "mettere fretta) aspresciâ (pres",
-    "lij": "pressare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "non mantenere) preterî (pres",
-    "lij": "preterire, v.intr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12886,11 +12261,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) favorévole (pl",
-    "lij": "propizio, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a proporzione",
     "lij": "a proporçión"
   },
@@ -12898,11 +12268,6 @@
     "titolo": "Dizionario Extra",
     "it": "a proposito",
     "lij": "a propòxito de quel’afâre"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di acque) straripâ (pres",
-    "lij": "prorompere, v.intr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -12926,11 +12291,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "appellativo di santo stefano",
-    "lij": "protomartire, s.m. prìmmo màrtire"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare la prova",
     "lij": "dâ a præuva"
   },
@@ -12946,11 +12306,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di fanciullo) infantîle (pl",
-    "lij": "puerile, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare dei pugni",
     "lij": "dâ di pùgni"
   },
@@ -12958,11 +12313,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare a cazzotti",
     "lij": "dâse di pùgni, fâ a pùgni"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di gente) afolâse (pres",
-    "lij": "pullulare, v.intr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13096,11 +12446,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di capelli",
-    "lij": "radere, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di rado",
     "lij": "de ræo, ræe vòtte"
   },
@@ -13131,16 +12476,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di acqua) scaturî (pres",
-    "lij": "rampollare, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di acqua) vivàgna (pl",
-    "lij": "rampollo, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "essere rancido",
     "lij": "avéi o rànçio"
   },
@@ -13148,16 +12483,6 @@
     "titolo": "Dizionario Extra",
     "it": "mettere del rancore",
     "lij": "métte de rouxîe"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di cielo) ascciaîo (pl",
-    "lij": "rasserenato, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di terreno) indurî (pres",
-    "lij": "rassodare, v.tr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13186,28 +12511,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di posizione) retrocesción (pl",
-    "lij": "recessione, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di luogo) ascôzo (pl",
-    "lij": "recondito, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di un foglio",
     "lij": "o davànti de ’na monæa, de ’n féuggio"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) indiferénsa (pl",
-    "lij": "refrattarietà, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di struttura) arêze (pres",
-    "lij": "reggere, v.tr."
   },
   {
     "titolo": "Dizionario Extra",
@@ -13231,11 +12536,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di meccanismo",
-    "lij": "regolazione, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "non c’è remissione",
     "lij": "no gh’é de remisción"
   },
@@ -13253,11 +12553,6 @@
     "titolo": "Dizionario Extra",
     "it": "senza compassione",
     "lij": "sénsa remisción"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di tempo",
-    "lij": "remoto, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13326,11 +12621,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di mosto) fermentâ (pres",
-    "lij": "ribollire, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a ricciolini",
     "lij": "a risétti"
   },
@@ -13348,11 +12638,6 @@
     "titolo": "Dizionario Extra",
     "it": "ricco come il mare",
     "lij": "rìcco comò-u mâ"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) alêgro (pl",
-    "lij": "ridanciano, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13376,23 +12661,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di fiume",
-    "lij": "rifluire, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di acqua) pasâ (pres",
-    "lij": "rifluire, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di danni) rinborsâ (pres",
     "lij": "rimanézzo – p.p. rimanezòu)"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di danni",
-    "lij": "rifusione, s.f. nêuva fuxón"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13418,11 +12688,6 @@
     "titolo": "Dizionario Extra",
     "it": "rigirarsi i soldi",
     "lij": "regjâse i dinæ"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di vegetazione) ezuberànte (pl",
-    "lij": "rigoglioso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13521,16 +12786,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di suono) difóndise (pres",
-    "lij": "ripercuotersi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di suono) difuxón (pl",
-    "lij": "ripercussione, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di cosa fatta riscaldare",
     "lij": "savéi de rescâdòu"
   },
@@ -13571,11 +12826,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di parola",
-    "lij": "risonanza, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "con lo zafferano",
     "lij": "rizòtto a-a milanéize"
   },
@@ -13598,11 +12848,6 @@
     "titolo": "Dizionario Extra",
     "it": "per le rime",
     "lij": "rispónde a tón, pe-e rìmme"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di dimensioni) êse stréito",
-    "lij": "ristrettezza, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13636,28 +12881,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di perdita",
-    "lij": "rivalersi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare la rivincita",
     "lij": "dâ a revìnçita"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nuovo) regiâ (pres",
-    "lij": "rivolgere, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nuovo) regiâse (pres",
-    "lij": "rivolgersi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nuovo) rivoltâ (pres",
-    "lij": "rivoltare, v.tr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13808,11 +13033,6 @@
     "titolo": "Dizionario Extra",
     "it": "rubare il tempo",
     "lij": "aröbâ o ténpo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nozione",
-    "lij": "rudimentale, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -13981,16 +13201,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "dalla bocca",
-    "lij": "sbruffare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di animale) sciortî (pres",
-    "lij": "sbucare, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare scacco matto",
     "lij": "dâ scàcomàtto"
   },
@@ -14066,11 +13276,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di molla) schìtto (pl",
-    "lij": "scatto, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare lo scemo",
     "lij": "fâ o scémmo"
   },
@@ -14116,16 +13321,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di soldati) schieraménto (pl",
-    "lij": "schiera, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di colore) spèrso (pl",
-    "lij": "scialbo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare la scimmia",
     "lij": "fâ a scìmia"
   },
@@ -14151,18 +13346,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "mettere sottosopra) devastâ (pres",
-    "lij": "sconvolgere, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "la scorciatoia del diavolo",
     "lij": "o strazétto do Diâo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di scritto",
-    "lij": "scorretto, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14178,11 +13363,6 @@
     "titolo": "Dizionario Extra",
     "it": "stare a pigione",
     "lij": "êse a scòtto"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "da forno) scoàsso (pl",
-    "lij": "scovolo, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14366,11 +13546,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di iscrizione) fùnebre (pl",
-    "lij": "sepolcrale, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dare la buonasera",
     "lij": "dâ a bónn-a séia"
   },
@@ -14446,31 +13621,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di oggetti) rîga (pl",
-    "lij": "sfilza, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di pianta",
-    "lij": "sfiorire, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiore) apasî (pres",
-    "lij": "sfiorire, v.intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiore) apasîo (pl",
-    "lij": "sfiorito, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di siepi",
-    "lij": "sfoltimento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare un ultimo sforzo",
     "lij": "fâ ’n ùrtimo sfòrso"
   },
@@ -14478,11 +13628,6 @@
     "titolo": "Dizionario Extra",
     "it": "senza sforzo",
     "lij": "sénsa sfòrso"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "non confezionato) sfûzo (pl",
-    "lij": "sfuso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14541,18 +13686,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "in medicina) articolaçión (pl",
-    "lij": "sinfisi, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a sinistra",
     "lij": "a-a scinìstra"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di ferita",
-    "lij": "slabbrare, v.tr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14566,43 +13701,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di calze",
-    "lij": "smagliare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di maglia) desfiâ (pres",
-    "lij": "smagliare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di maglia) desfiâse (pres",
-    "lij": "smagliarsi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "non portarlo più",
     "lij": "desmétte ’n vestî"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di pànna",
-    "lij": "smontarsi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiamma) asbasciaménto (pl",
-    "lij": "smorzamento, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiamma) asbasciâ (pres",
-    "lij": "smorzare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di fiamma) asbasciaòu (pl",
-    "lij": "smorzato, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14613,11 +13713,6 @@
     "titolo": "Dizionario Extra",
     "it": "in soccida",
     "lij": "dâ, pigiâ in séussia"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "non c’è il p",
-    "lij": "soccombere, v.intr. socónbe [pres. mi socónbo"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14686,11 +13781,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di luogo) remöto (pl",
-    "lij": "solingo, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "di consueto",
     "lij": "a-o sòlito, de sòlito"
   },
@@ -14703,11 +13793,6 @@
     "titolo": "Dizionario Extra",
     "it": "andare in sollucchero",
     "lij": "andâ in bròddo de tagiæn"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di suono) bàsso (pl",
-    "lij": "sommesso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14743,11 +13828,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare il sordo",
     "lij": "fâ o sórdo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di persona) alsâse (pres",
-    "lij": "sorgere, v.intr"
   },
   {
     "titolo": "Dizionario Extra",
@@ -14871,11 +13951,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di dolore) dolorôzo (pl",
-    "lij": "spasmodico, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "andare a spasso",
     "lij": "andâ a spàçio, a dipòrto"
   },
@@ -14946,16 +14021,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di liquido) sproìn (pl",
-    "lij": "sprazzo, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di prigione) sprexonâ (pres",
-    "lij": "sprigionare, v.tr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "le corna",
     "lij": "a bàrba, e còrne, i dénti"
   },
@@ -14978,21 +14043,6 @@
     "titolo": "Dizionario Extra",
     "it": "pelle di squalo",
     "lij": "pélle de squæo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di voce) schilénte (pl",
-    "lij": "squillante, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di libro) desquinternòu (pl",
-    "lij": "squinternato, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di cibo) bón (pl",
-    "lij": "squisito, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -15181,11 +14231,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di persona) stìggio (pl",
-    "lij": "stecchito, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "portare alle stelle",
     "lij": "portâ a-e stélle"
   },
@@ -15271,11 +14316,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di suono) acûto (pl",
-    "lij": "stridente, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "stringere la mano",
     "lij": "strénze a màn"
   },
@@ -15288,11 +14328,6 @@
     "titolo": "Dizionario Extra",
     "it": "stringere il vento",
     "lij": "strénze o vénto"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di limone",
-    "lij": "strizzata, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -15391,11 +14426,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di oggetto",
-    "lij": "tabù, s.m.invar. tabó"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "il vento tace",
     "lij": "o vénto o tâxe"
   },
@@ -15411,11 +14441,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di abiti) sàrto (pl",
-    "lij": "tagliatore, s.m"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "a due tagli",
     "lij": "a doî tàggi"
   },
@@ -15423,16 +14448,6 @@
     "titolo": "Dizionario Extra",
     "it": "avere una bella taglia",
     "lij": "avéi ’n bèllo tàggio de vìtta"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "per estensione) martelâ (pres",
-    "lij": "tambureggiare, v.intr. bàtte o tanbûo, sunâ o tanbûo"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di nave) cistèrna (pl",
-    "lij": "tanca, s.f"
   },
   {
     "titolo": "Dizionario Extra",
@@ -15636,11 +14651,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di luogo) scûo (pl",
-    "lij": "tenebroso, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "tenere a dieta",
     "lij": "tegnî a diêta"
   },
@@ -15761,11 +14771,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di acqua) minerâle (pl",
-    "lij": "termale, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "cadere in terra",
     "lij": "càzze in tæra"
   },
@@ -15773,11 +14778,6 @@
     "titolo": "Dizionario Extra",
     "it": "per conto terzi",
     "lij": "pe cónto tèrsci"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "a partito",
-    "lij": "tesseramento, s.m"
   },
   {
     "titolo": "Dizionario Extra",
@@ -15873,11 +14873,6 @@
     "titolo": "Dizionario Extra",
     "it": "essere stufo",
     "lij": "avéine ’na testâ"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di citazione) leterâle (pl",
-    "lij": "testuale, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -16036,11 +15031,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di colore) gradaçión (pl",
-    "lij": "tonalità, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "andare fuori tono",
     "lij": "andâ fêua de tón"
   },
@@ -16048,11 +15038,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare una scicchezza",
     "lij": "fâ tòpica"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di momento e sim",
-    "lij": "topico, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -16116,16 +15101,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "per topi) rataieu (pl",
-    "lij": "trappola, s.f"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di umidi e sim",
-    "lij": "trasudare, v.tr. e intr"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "atto di mano",
     "lij": "àtto de màn, træto da vilàn"
   },
@@ -16146,11 +15121,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di linguaggio) volgâre (pl",
-    "lij": "triviale, agg"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "da trivio",
     "lij": "volgâre, indecénte, desbocòu"
   },
@@ -16166,18 +15136,8 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di innamorati) amoezâ (pres",
-    "lij": "tubare, v.intr. mogognâ do cónbo"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "fare un tùffo",
     "lij": "bolâse sott’ægoa"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di folla) romorôzo (pl",
-    "lij": "tumultuoso, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -16278,11 +15238,6 @@
     "titolo": "Dizionario Extra",
     "it": "fare lega",
     "lij": "fâ unión"
-  },
-  {
-    "titolo": "Dizionario Extra",
-    "it": "di suono) scìncrono (pl",
-    "lij": "unisono, agg"
   },
   {
     "titolo": "Dizionario Extra",
@@ -16756,11 +15711,6 @@
   },
   {
     "titolo": "Dizionario Extra",
-    "it": "di liquidi) (v",
-    "lij": "volatilizzarsi, v.rifl"
-  },
-  {
-    "titolo": "Dizionario Extra",
     "it": "dio voglia",
     "lij": "Dîo véugge... voêse"
   },
@@ -17066,11 +16016,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di biancheria, peluria, piume ecc",
-    "lij": "abbrucciacchiare, v.intr"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere in abito – succinto - da casa",
     "lij": "in dezabiglié"
   },
@@ -17201,11 +16146,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "non in senso materiale) acquistâ (pres",
-    "lij": "acquisire, v.tr"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "i ravioli mi hanno fatto venire l’acquolina in bocca",
     "lij": "i ravieu m’àn fæto vegnî l’ægoétta in bócca"
   },
@@ -17293,11 +16233,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "stare all’erta, stare in guardia",
     "lij": "stâ a l’èrta"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "fare una lega) aligaçión (pl",
-    "lij": "alligazione, s.f"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -17536,11 +16471,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di spazio, di tempo) scarsitæ (pl",
-    "lij": "angustia, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere adirato, di malumore",
     "lij": "avéi l’ànima invèrsa"
   },
@@ -17638,11 +16568,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "non essere un’aquila ossia, avere poco ingegno",
     "lij": "no êse ’n’àquila"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "detto di naso",
-    "lij": "aquilino, agg. aquilìn"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -17768,11 +16693,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "avere attorno, essere circondato",
     "lij": "avéi d’atórno"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di dolore, sentimento) carmâ (pres",
-    "lij": "attutire, v.tr"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -18061,11 +16981,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di cannoni – strumento musicale) baterîa (pl",
-    "lij": "batteria, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "avere la faccia di bronzo",
     "lij": "avéi a fàccia comm’a batûa da bàlla"
   },
@@ -18313,11 +17228,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "tirare il sasso e nascondere il braccio",
     "lij": "Tiâ o sàscio e ascónde o bràsso"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di poltrona o seggiola) bràsso (pl",
-    "lij": "bracciolo, s.m"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -18701,11 +17611,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di studio, analisi, e sim",
-    "lij": "capillarità, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "non capire niente",
     "lij": "no capî ’n còrno"
   },
@@ -18723,11 +17628,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "mi ha squadrato da capo a piedi",
     "lij": "o m’à squadròu da cap’a pê"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di artista, ecc",
-    "lij": "capolavoro, s.m"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -19401,11 +18301,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di corsi d’acqua) sbócco (pl",
-    "lij": "confluenza, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "andarsene via confuso a testa bassa",
     "lij": "andâsene vîa confûzo, andâsene mócco mócco"
   },
@@ -19538,11 +18433,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "non ci trovo la mia convenienza",
     "lij": "no ghe trêuvo a mæ conveniénsa"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di strade, fiumi) conzónzise (pres",
-    "lij": "convergere, v.intr"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -19748,11 +18638,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "dare la Cresima, cresimare",
     "lij": "dâ a Crêxima"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "in chiesa) êuio sànto // (burocr",
-    "lij": "crisma, s.m"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -20231,11 +19116,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di legno, di marmo) sbosâ (pres",
-    "lij": "dirozzare, v.tr"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "andare giù per la china",
     "lij": "andâ in descinâ"
   },
@@ -20371,11 +19251,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "le donne ne sanno una più del diavolo",
-    "lij": "E dònne ne sàn unn-a ciù do diâo"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere una donnetta, una femminuccia",
     "lij": "êse ’na donétta"
   },
@@ -20486,28 +19361,8 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di piroscafo o in generale) elìce (pl",
-    "lij": "elica, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "prendere i primi ordini religiosi",
     "lij": "intrâ in sacris"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di problema, questione) spiegâ (pres",
-    "lij": "enucleare, v.tr"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "non ha plurale",
-    "lij": "equatore, s.m. equatô"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di atteggiamento, posizione) neotrâle (pl",
-    "lij": "equidistante, agg. a-a mæxima distànsa"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -20518,16 +19373,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "fare una vita da eremita, ritirato dal mondo",
     "lij": "fâ ’na vìtta da ermìtto"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di deposito, ecc",
-    "lij": "esausto, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di giudizio, opinioni) intolerànsa (pl",
-    "lij": "esclusivismo, s.m"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -21036,11 +19881,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "la farina del diavolo va tutta in crusca",
-    "lij": "A fænn-a do diâo a va tùtta in brenno"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "di farina di castagna) (v",
     "lij": "mette accenti quindi la pronuncia è dubbia"
   },
@@ -21058,11 +19898,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "essere pieno di grattacapi, di problemi",
     "lij": "êse pìn de fastìddi"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di luogo, personaggio) fantàstico (pl",
-    "lij": "favoloso, agg"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -21258,11 +20093,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "non muove foglia che Dio non voglia",
     "lij": "No méscia féuggia che Dîo no véugge"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "non ha plurale",
-    "lij": "fogliame, s.m. fugiàmme"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -21501,11 +20331,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di atto, di gesto) ascôzo (pl",
-    "lij": "furtivo, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "i galantuomini hanno il pelo nel palmo della mano",
     "lij": "I galantòmmi àn o péi into crêuzo da màn"
   },
@@ -21626,11 +20451,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "pelle del collo dei ruminanti) zôvo (pl",
-    "lij": "giogaia, s.f. cadénn-a de mónti"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "andare a lavorare a giornata",
     "lij": "andâ in giornâ"
   },
@@ -21691,11 +20511,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di sapore, odore) bón (pl",
-    "lij": "gradevole, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere in grado di fare una cosa",
     "lij": "êse in gràddo... êse in câxo de fâ ’na cösa"
   },
@@ -21703,11 +20518,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "non c’è pane meglio che di grano",
     "lij": "No gh’é pàn mêgio che de gràn"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "dare il colpo di grazia",
-    "lij": "dâ o còrpo de gràçia"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -21826,11 +20636,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di chiesa, palazzo) pìssa (pl",
-    "lij": "guglia, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "a guisa di, di modo che",
     "lij": "de mòddo che"
   },
@@ -21853,11 +20658,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "dare il bianco, imbiancare una stanza, ecc",
     "lij": "dâ o giànco"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "mettere le briglie al cavallo) inbrilâ (pres",
-    "lij": "imbrigliare, v.tr"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -21886,26 +20686,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di luogo, di fortezza) inacescìbile (pl",
-    "lij": "impenetrabile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di luogo, di fortezza) inacescìbilitæ (pl",
-    "lij": "impenetrabilità, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di cammino, sentiero",
-    "lij": "impervio, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di odio, vendetta) incagnîo (pl",
-    "lij": "implacabile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "non me ne inporta nulla) (v",
     "lij": "no me n’inpòrta nìnte"
   },
@@ -21916,43 +20696,13 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di strada, ecc",
-    "lij": "impraticabile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di lavoro, fatica",
-    "lij": "improbo, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di luogo, meta) inacescìbile (pl",
-    "lij": "inarrivabile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "in un’insidia, un tranello) càzze (pres",
-    "lij": "incappare, v.tr"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere incerto, dubbioso",
     "lij": "êse inçèrto"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di terreno) no coltivòu (pl",
-    "lij": "incolto, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "essere simpatici, avere le stesse idee",
     "lij": "incontrâse de génio"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di natura, ambiente) intàtto (pl",
-    "lij": "incorrotto, agg"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -22036,11 +20786,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "a pontezatûa òrtogràfica) // interpoxiçión (pl",
-    "lij": "interpunzione, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "smetterla, finirla di colpo",
     "lij": "dâne ’n ciànto li"
   },
@@ -22051,53 +20796,8 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di barba, capelli) lóngo (pl",
-    "lij": "intonso, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di concetto, verità e sim",
-    "lij": "intuitivo, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di figura retorica) ezageròu (pl",
-    "lij": "iperbolico, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "avere in ira, in odio",
     "lij": "avéi in îra"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di ipotesi, comportamento) asùrdo (pl",
-    "lij": "irrazionale, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di ipotesi, comportamento) incoerénsa (pl",
-    "lij": "irrazionalità, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di persona, di comportamento) perfètto (pl",
-    "lij": "irreprensibile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di procedimento, direzione) invertìbile (pl",
-    "lij": "irreversibile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di prezzo, costo, ecc",
-    "lij": "irriducibile, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "in territorio nemico) asâto (pl",
-    "lij": "irruzione, s.f"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -22106,18 +20806,8 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "essere più di là che di qua",
-    "lij": "êse ciù de la che de sa"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "labbra chiuse ossia bocca chiusa, non voler dir alcunché",
     "lij": "lèrfe sciûte"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "di compito, ricerca) difìçile (pl",
-    "lij": "laborioso, agg"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -22216,11 +20906,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di partito politico) càppo (pl",
-    "lij": "leader, s.m.ingl"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "legare le mani a una persona",
     "lij": "ligâ e màn a ’na persónn-a"
   },
@@ -22283,11 +20968,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "essere di leva, in età per fare il soldato",
     "lij": "êse de lêva"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "non ha plurale",
-    "lij": "levante, s.m. levànte"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -22516,11 +21196,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "di stato d’animo) ròuzo (pl",
-    "lij": "maldisposto, agg"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "da un male spesso nasce un bene",
     "lij": "da ’n mâ spésso nàsce ’n bén"
   },
@@ -22618,11 +21293,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "manico nella cui testa è conficcata una bietta",
     "lij": "mànego instecòu"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "per le mani delle signore) mófoa (pl",
-    "lij": "manicotto, s.m"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -22776,11 +21446,6 @@
   },
   {
     "titolo": "Modi di dire (Dizionario)",
-    "it": "colpo di mattone) monâ (pl",
-    "lij": "mattonata, s.f"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
     "it": "senza vantarmi il mio è meglio del suo",
     "lij": "sénsa vantâme, o mæ o l’é mêgio do sò"
   },
@@ -22893,11 +21558,6 @@
     "titolo": "Modi di dire (Dizionario)",
     "it": "lasciare un bambino nella ruota",
     "lij": "métte into cùrlo ’n figeu"
-  },
-  {
-    "titolo": "Modi di dire (Dizionario)",
-    "it": "mettere insieme",
-    "lij": "métte insémme"
   },
   {
     "titolo": "Modi di dire (Dizionario)",
@@ -23038,11 +21698,6 @@
     "titolo": "Modi di dire",
     "it": "Addio / arrivederci (saluto di commiato)",
     "lij": "Böna"
-  },
-  {
-    "titolo": "Modi di dire",
-    "it": "Vedi di piantarla lì / Smettila",
-    "lij": "Che ti l'aciànti li"
   },
   {
     "titolo": "Modi di dire",
