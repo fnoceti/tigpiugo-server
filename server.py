@@ -1588,14 +1588,9 @@ def _prompt_ocr(direzione: str) -> str:
     )
 
 
-@app.post("/traduci_file")
-def traduci_file(request: Request, req: RichiestaTraduciFile):
-    _controlla_rate_limit(request, "traduci_file_min", 10, 60)
-    _controlla_rate_limit(request, "traduci_file_ora", 50, 3600)
-    if not os.environ.get("GEMINI_API_KEY"):
-        raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
+def _estrai_testo_da_file(nome_file: str, contenuto_base64: str, direzione_ocr: str = "it_to_lij") -> tuple[str, bool]:
     try:
-        raw_bytes = base64.b64decode(req.contenuto_base64)
+        raw_bytes = base64.b64decode(contenuto_base64)
     except Exception:
         raise HTTPException(status_code=400, detail="File non valido")
     if len(raw_bytes) > 6 * 1024 * 1024:
@@ -1603,14 +1598,14 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
     if len(raw_bytes) < 10:
         raise HTTPException(status_code=400, detail="File vuoto.")
 
-    ext = os.path.splitext((req.nome_file or "").lower())[1]
+    ext = os.path.splitext((nome_file or "").lower())[1]
     mime_img = {".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".png": "image/png", ".webp": "image/webp"}
     testo_estratto = ""
 
     try:
         if ext in mime_img:
             raw_ocr, _ = _chiama_gemini(
-                [types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), _prompt_ocr(req.direzione)],
+                [types.Part.from_bytes(data=raw_bytes, mime_type=mime_img[ext]), _prompt_ocr(direzione_ocr)],
                 "Sei un sistema OCR preciso e fedele. Trascrivi esattamente il testo visibile senza tradurlo né modificarlo.",
             )
             testo_estratto = "" if raw_ocr.strip() == "NESSUN_TESTO" else raw_ocr.strip()
@@ -1630,7 +1625,7 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
             testo_estratto = "\n".join([(p.extract_text() or "").strip() for p in reader.pages[:15] if (p.extract_text() or "").strip()]).strip()
             if len(testo_estratto) < 25:
                 raw_ocr, _ = _chiama_gemini(
-                    [types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), _prompt_ocr(req.direzione)],
+                    [types.Part.from_bytes(data=raw_bytes, mime_type="application/pdf"), _prompt_ocr(direzione_ocr)],
                     "Sei un sistema OCR preciso e fedele. Trascrivi esattamente il testo visibile senza tradurlo né modificarlo.",
                 )
                 testo_estratto = "" if raw_ocr.strip() == "NESSUN_TESTO" else raw_ocr.strip()
@@ -1659,6 +1654,16 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
         taglio = testo_estratto[:1500].rsplit(" ", 1)[0].strip()
         testo_estratto = taglio if len(taglio) >= 200 else testo_estratto[:1500].strip()
 
+    return testo_estratto, troncato
+
+
+@app.post("/traduci_file")
+def traduci_file(request: Request, req: RichiestaTraduciFile):
+    _controlla_rate_limit(request, "traduci_file_min", 10, 60)
+    _controlla_rate_limit(request, "traduci_file_ora", 50, 3600)
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
+    testo_estratto, troncato = _estrai_testo_da_file(req.nome_file, req.contenuto_base64, req.direzione)
     ris = _esegui_traduzione(testo_estratto, req.direzione, req.stile)
     return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
@@ -2637,18 +2642,12 @@ class RispostaControlloGrafia(BaseModel):
     correzioni: list[VoceCorrezioneGrafia]
 
 
-@app.post("/api/scopri/controlla_grafia")
-def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia):
-    _controlla_rate_limit(request, "scopri_min", 25, 60)
-    _controlla_rate_limit(request, "scopri_ora", 180, 3600)
-    testo = (req.testo or "").strip()
-    if not testo:
-        raise HTTPException(status_code=400, detail="Inserisci un testo da controllare.")
-    if len(testo) > 1500:
-        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri).")
-    if not os.environ.get("GEMINI_API_KEY"):
-        raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente non disponibile.")
+class RichiestaControlloGrafiaFile(BaseModel):
+    nome_file: str
+    contenuto_base64: str
 
+
+def _esegui_controllo_grafia(testo: str) -> dict:
     prompt = (
         "Analizza e correggi questo testo genovese secondo la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e il TIG:\n"
         "- Mai '-u' finale nei nomi (sempre '-o', es. òmmo; ammesse forme contratte tipo 'chò-u', 'mandòu').\n"
@@ -2676,6 +2675,31 @@ def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia)
         return {"testo_corretto": corretto, "giudizio": giudizio, "correzioni": correzioni}
     except Exception:
         raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente occupato, riprova tra poco.")
+
+
+@app.post("/api/scopri/controlla_grafia")
+def api_scopri_controlla_grafia(request: Request, req: RichiestaControlloGrafia):
+    _controlla_rate_limit(request, "scopri_min", 25, 60)
+    _controlla_rate_limit(request, "scopri_ora", 180, 3600)
+    testo = (req.testo or "").strip()
+    if not testo:
+        raise HTTPException(status_code=400, detail="Inserisci un testo da controllare.")
+    if len(testo) > 1500:
+        raise HTTPException(status_code=400, detail="Testo troppo lungo (massimo 1500 caratteri).")
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente non disponibile.")
+    return _esegui_controllo_grafia(testo)
+
+
+@app.post("/api/scopri/controlla_grafia_file")
+def api_scopri_controlla_grafia_file(request: Request, req: RichiestaControlloGrafiaFile):
+    _controlla_rate_limit(request, "scopri_file_min", 10, 60)
+    _controlla_rate_limit(request, "scopri_file_ora", 50, 3600)
+    if not os.environ.get("GEMINI_API_KEY"):
+        raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente non disponibile.")
+    testo_estratto, troncato = _estrai_testo_da_file(req.nome_file, req.contenuto_base64, "lij_to_it")
+    ris = _esegui_controllo_grafia(testo_estratto)
+    return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
 
 @app.get("/api/scopri/metafore")
