@@ -2625,7 +2625,15 @@ def _carica_font_card(font_nome: str, size: int, italic: bool = False):
     from PIL import ImageFont
     fdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
     fam = (font_nome or "Moderno").lower()
-    if "classico" in fam or "calligraf" in fam:
+    if "mano" in fam:
+        cands = [os.path.join(fdir, "Caveat-Bold.ttf"), os.path.join(fdir, "roboto-bold.ttf")]
+    elif "poetico" in fam or "corsivo" in fam or "script" in fam:
+        cands = [os.path.join(fdir, "DancingScript-Bold.ttf"), os.path.join(fdir, "roboto-bolditalic.ttf")]
+    elif "elegante" in fam:
+        cands = [os.path.join(fdir, "PlayfairDisplay-Bold.ttf"), os.path.join(fdir, "roboto-bold.ttf")]
+    elif "manifesto" in fam:
+        cands = [os.path.join(fdir, "roboto-black.ttf"), os.path.join(fdir, "roboto-bold.ttf")]
+    elif "classico" in fam or "calligraf" in fam:
         cands = (
             [
                 "/usr/share/fonts/truetype/dejavu/DejaVuSerif-BoldItalic.ttf",
@@ -3044,9 +3052,216 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
     return {"totale": tot, "giorno": giorno, "items": slice_m}
 
 
+_QUIZ_ERRORI_TIPICI = {
+    "accenti": [
+        {
+            "domanda": "Come si scrive correttamente «adesso» in Grafîa Ofiçiâ?",
+            "opzioni": ["òua", "ôa", "òa", "óua"],
+            "corretta": 0,
+            "spiegazione": "«òua» (con ò aperta e u) significa «adesso»; «ôa» significa «ora» (60 minuti).",
+        },
+        {
+            "domanda": "Qual è la grafia corretta per «ora» (60 minuti)?",
+            "opzioni": ["ôa", "òua", "óua", "oa"],
+            "corretta": 0,
+            "spiegazione": "«ôa» porta l'accento circonflesso perché la vocale o chiusa è lunga.",
+        },
+        {
+            "domanda": "Come si scrive «Genova» in Grafîa Ofiçiâ?",
+            "opzioni": ["Zêna", "Zèna", "Zéna", "Zena"],
+            "corretta": 0,
+            "spiegazione": "«Zêna» vuole l'accento circonflesso «ê» sulla e chiusa lunga.",
+        },
+        {
+            "domanda": "Come si scrive «medico» in Grafîa Ofiçiâ?",
+            "opzioni": ["mêgo", "mègo", "mégo", "mêgu"],
+            "corretta": 0,
+            "spiegazione": "In Grafîa Ofiçiâ si scrive «mêgo» (e chiusa lunga + -o finale).",
+        },
+        {
+            "domanda": "Come si scrive «tavola / tavolo»?",
+            "opzioni": ["töa", "tòa", "tôa", "toà"],
+            "corretta": 0,
+            "spiegazione": "La dieresi su «ö» indica il suono arrotondato lungo tipico del genovese (/ˈtøːa/).",
+        },
+        {
+            "domanda": "Quale forma è corretta per «casa»?",
+            "opzioni": ["câza", "càza", "cáza", "caza"],
+            "corretta": 0,
+            "spiegazione": "La «a» tonica lunga di «câza» porta sempre l'accento circonflesso «â».",
+        },
+        {
+            "domanda": "Come si scrive «ufficio / studio»?",
+            "opzioni": ["scàgno", "scâgno", "scágno", "scagno"],
+            "corretta": 0,
+            "spiegazione": "«scàgno» ha una «a» breve accentata, quindi vuole l'accento grave «à».",
+        },
+        {
+            "domanda": "Come si scrive «bicchiere» in Grafîa Ofiçiâ?",
+            "opzioni": ["gòtto", "gótto", "gôtto", "gotto"],
+            "corretta": 0,
+            "spiegazione": "«gòtto» ha la «o» aperta breve e vuole l'accento grave «ò».",
+        },
+        {
+            "domanda": "Quale grafia distingue «piatto» (da tavola) da «piatto» (liscio)?",
+            "opzioni": ["piâto (stoviglia) / ciàtto (agg.)", "piàto / ciâto", "piáto / ciàtto", "piâto / ciâtto"],
+            "corretta": 0,
+            "spiegazione": "«piâto» ha la «a» lunga (accento circonflesso), mentre l'aggettivo «ciàtto» ha «a» breve.",
+        },
+        {
+            "domanda": "Come si scrive «focaccia»?",
+            "opzioni": ["fugàssa", "fugâssa", "fugássa", "fùgassa"],
+            "corretta": 0,
+            "spiegazione": "In «fugàssa» l'accento cade sulla «a» breve (grave) prima della doppia ss.",
+        },
+        {
+            "domanda": "Come si scrive «treno» in Grafîa Ofiçiâ?",
+            "opzioni": ["trêno", "tréno", "trèno", "treno"],
+            "corretta": 0,
+            "spiegazione": "«trêno» ha la «e» chiusa lunga e vuole il circonflesso «ê».",
+        },
+        {
+            "domanda": "Come si scrive «buona» (es. buona sera: ___ séia)?",
+            "opzioni": ["bónn-a", "bònn-a", "bônn-a", "bónna"],
+            "corretta": 0,
+            "spiegazione": "«bónn-a» ha la «o» chiusa breve («ó») e il gruppo nasale intervocalico «nn-».",
+        },
+    ],
+    "ortografia": [
+        {
+            "domanda": "Come si scrive «tempo» secondo la regola np/nb?",
+            "opzioni": ["ténpo", "témpo", "tèmpu", "tempo"],
+            "corretta": 0,
+            "spiegazione": "In Grafîa Ofiçiâ davanti a «p» e «b» si scrive sempre «n» (np, nb), mai «m»!",
+        },
+        {
+            "domanda": "Qual è la grafia corretta per «uomo»?",
+            "opzioni": ["òmmo", "òmmu", "òmo", "ómmo"],
+            "corretta": 0,
+            "spiegazione": "In Grafîa Ofiçiâ i nomi finiscono in «-o» (mai «-u») e dopo vocale tonica breve si raddoppia la «m».",
+        },
+        {
+            "domanda": "Come si scrive «gamba»?",
+            "opzioni": ["gànba", "gàmba", "gànpa", "gàmmba"],
+            "corretta": 0,
+            "spiegazione": "Davanti a «b» in genovese si scrive sempre «n» («nb»), quindi «gànba».",
+        },
+        {
+            "domanda": "Come si scrive «canna» (con la n nasale velare)?",
+            "opzioni": ["cànn-a", "cànna", "càna", "cânn-a"],
+            "corretta": 0,
+            "spiegazione": "Il trattino in «nn-» indica il suono nasale velare seguito da vocale (come in «Zêna», «lùnn-a», «bónn-a»).",
+        },
+        {
+            "domanda": "Come si scrive «figlio» in Grafîa Ofiçiâ?",
+            "opzioni": ["fìggio", "fìglio", "fìgio", "fìggiu"],
+            "corretta": 0,
+            "spiegazione": "Il gruppo italiano «gl» non si usa: il suono corrispondente in genovese si scrive «gg» («fìggio»).",
+        },
+        {
+            "domanda": "Come si scrive «cammino / percorso» (senza doppie pretoniche)?",
+            "opzioni": ["camìn", "cammìn", "camìnn", "càmmin"],
+            "corretta": 0,
+            "spiegazione": "In genovese non si scrivono le doppie consonanti prima della sillaba accentata (pretoniche): «camìn», non «cammìn».",
+        },
+        {
+            "domanda": "Come si scrive «ubriaco» in Grafîa Ofiçiâ?",
+            "opzioni": ["inbriægo", "imbriægo", "inbriægu", "imbriego"],
+            "corretta": 0,
+            "spiegazione": "Si applicano tre regole insieme: «nb» (mai mb), «æ» per il suono aperto lungo, e «-o» finale!",
+        },
+        {
+            "domanda": "Qual è il participio corretto di «tradûe» (tradotto)?",
+            "opzioni": ["tradûto", "tradùtto", "tradòuto", "tradûtu"],
+            "corretta": 0,
+            "spiegazione": "Il participio è «tradûto» (con «û» alla francese lunga e «-o» finale).",
+        },
+        {
+            "domanda": "Qual è il participio corretto di «piâxe» (piaciuto/a/e)?",
+            "opzioni": ["piâxûo / piâxûe", "piaciûo / piaciûe", "piâxiùo", "piâxûu"],
+            "corretta": 0,
+            "spiegazione": "Si usa la «x» (/ʒ/) e non «ci» italianizzato: quindi «piâxûo / piâxûe», mai «piaciûe».",
+        },
+        {
+            "domanda": "Come si scrive «appoggiato»?",
+            "opzioni": ["arenbòu", "arembòu", "arrembòu", "arenbòo"],
+            "corretta": 0,
+            "spiegazione": "Niente doppia pretonica («ar», non «arr»), «nb» («nb», non mb) e finale «-òu»!",
+        },
+    ],
+    "clitici": [
+        {
+            "domanda": "Completa: «Ti ___ pàrli bén zenéize» (Tu parli bene genovese)",
+            "opzioni": ["ti", "o", "a", "(nessuno)"],
+            "corretta": 0,
+            "spiegazione": "Alla 2ª persona singolare il clitico soggetto «ti» è obbligatorio davanti al verbo: «Ti ti pàrli».",
+        },
+        {
+            "domanda": "Completa: «O Màrio ___ travàggia a Zêna»",
+            "opzioni": ["o", "a", "ti", "(nessuno)"],
+            "corretta": 0,
+            "spiegazione": "Alla 3ª persona maschile singolare serve il clitico «o» davanti a consonante: «O Màrio o travàggia».",
+        },
+        {
+            "domanda": "Completa: «A Màia ___ l'é partîa vêi» (Maria è partita ieri)",
+            "opzioni": ["a", "o", "ti", "i"],
+            "corretta": 0,
+            "spiegazione": "Alla 3ª persona femminile singolare serve il clitico «a» (seguito da l' davanti al verbo ése): «A Màia a l'é...».",
+        },
+        {
+            "domanda": "Completa: «Lê ___ l'à dîto a veitæ» (Lui ha detto la verità)",
+            "opzioni": ["o", "a", "ti", "(nessuno)"],
+            "corretta": 0,
+            "spiegazione": "Con soggetto maschile («lê» = lui) e verbo iniziato per vocale serve «o l'»: «Lê o l'à dîto».",
+        },
+        {
+            "domanda": "Completa: «Ti ___ ê arivòu prèsto!» (Sei arrivato presto!)",
+            "opzioni": ["t'", "o", "a", "l'"],
+            "corretta": 0,
+            "spiegazione": "Davanti a vocale del verbo «êse», il clitico «ti» di 2ª persona si elide in «t'»: «Ti t'ê arivòu».",
+        },
+        {
+            "domanda": "Quale di queste frasi è corretta per dire «Il tempo è bello»?",
+            "opzioni": ["O ténpo o l'é bèllo", "O ténpo é bèllo", "O témpo o l'é bèllo", "O ténpo l'é bèllo"],
+            "corretta": 0,
+            "spiegazione": "Servono sia il clitico «o» che «l'» davanti a «é» («o l'é»), oltre a «np» in «ténpo».",
+        },
+        {
+            "domanda": "Completa: «A câza ___ l'é vixìn a-o mâ» (La casa è vicino al mare)",
+            "opzioni": ["a", "o", "ti", "i"],
+            "corretta": 0,
+            "spiegazione": "«Câza» è femminile singolare, quindi il verbo vuole il clitico «a» (+ «l'» davanti a «é»): «a l'é».",
+        },
+        {
+            "domanda": "Completa: «Ti ___ væ a-o mercòu?» (Vai al mercato?)",
+            "opzioni": ["ti", "o", "a", "(nessuno)"],
+            "corretta": 0,
+            "spiegazione": "La 2ª persona singolare con verbo per consonante richiede sempre il clitico «ti»: «Ti ti væ».",
+        },
+    ],
+}
+
+
 @app.get("/api/scopri/quiz")
-def api_scopri_quiz(request: Request):
+def api_scopri_quiz(request: Request, tipo: str = "misto"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
+    t_norm = (tipo or "misto").strip().lower()
+    if t_norm in _QUIZ_ERRORI_TIPICI:
+        banca = list(_QUIZ_ERRORI_TIPICI[t_norm])
+        scelte = random.sample(banca, min(5, len(banca)))
+        domande = []
+        for q in scelte:
+            opts = list(q["opzioni"])
+            ans_txt = opts[q["corretta"]]
+            random.shuffle(opts)
+            domande.append({
+                "domanda": q["domanda"],
+                "opzioni": opts,
+                "corretta": opts.index(ans_txt),
+                "spiegazione": q.get("spiegazione", ""),
+            })
+        return {"tipo": t_norm, "domande": domande}
+
     pool = []
     if "METAFORE" in globals() and METAFORE:
         for m in METAFORE:
@@ -3061,7 +3276,7 @@ def api_scopri_quiz(request: Request):
             if 3 <= len(it_p) <= 40 and 3 <= len(lij_p) <= 40:
                 pool.append((lij_p, it_p))
     if len(pool) < 10:
-        return {"domande": []}
+        return {"tipo": "misto", "domande": []}
     scelte = random.sample(pool, min(5, len(pool)))
     domande = []
     for lij_ok, it_ok in scelte:
@@ -3080,8 +3295,9 @@ def api_scopri_quiz(request: Request):
             "domanda": lij_ok,
             "opzioni": opzioni,
             "corretta": opzioni.index(it_ok),
+            "spiegazione": "",
         })
-    return {"domande": domande}
+    return {"tipo": "misto", "domande": domande}
 
 
 _AUDIO_TESTO_CACHE = {}
