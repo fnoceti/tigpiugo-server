@@ -18,7 +18,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response, Response
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse, Response
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from google import genai
@@ -3934,6 +3934,358 @@ caricaFraseIniziale();
 </script>
 </body>
 </html>"""
+
+# ==========================================================
+# tIG+ CHAT INTERNA (FASE 1: CODICE AMICO + TRADUZIONE LIVE)
+# ==========================================================
+_CHAT_CACHE_IT_LIJ = {
+    "ciao": "ciâo",
+    "buongiorno": "bongiórno",
+    "buonasera": "bónn-a séia",
+    "buonanotte": "bónn-a néutte",
+    "grazie": "gràçie",
+    "prego": "prêgo",
+    "scusa": "scûza",
+    "arrivederci": "a revéise",
+    "a presto": "a fîto",
+    "ok": "va bén",
+    "va bene": "va bén",
+    "sì": "scì",
+    "si": "scì",
+    "no": "no",
+    "come stai": "comm'o ti stæ?",
+    "come stai?": "comm'o ti stæ?",
+    "tutto bene": "tùtto bén",
+}
+_CHAT_CACHE_LOCK = threading.Lock()
+
+
+class RichiestaChatRegistra(BaseModel):
+    nickname: str
+    pin: str
+
+
+class RichiestaChatLogin(BaseModel):
+    codice_amico: str
+    pin: str
+
+
+class RichiestaChatContatto(BaseModel):
+    codice_peer: str
+    alias: str = ""
+
+
+class RichiestaChatInvia(BaseModel):
+    destinatario: str
+    testo: str
+    modo: str = "it_to_lij"
+
+
+class RichiestaChatLetto(BaseModel):
+    peer: str
+    ultimo_id: int
+
+
+class RichiestaChatBlocca(BaseModel):
+    peer: str
+    blocca: bool = True
+
+
+class RichiestaChatSegnala(BaseModel):
+    messaggio_id: int
+    motivo: str = ""
+
+
+def _chat_secret() -> bytes:
+    raw = "|".join([
+        os.environ.get("CHAT_SECRET", ""),
+        os.environ.get("SUPABASE_KEY", ""),
+        os.environ.get("ADMIN_PIN", ""),
+        os.environ.get("PROVA_PASS", ""),
+    ])
+    return hashlib.sha256(raw.encode("utf-8")).digest()
+
+
+def _crea_chat_token(codice: str) -> str:
+    exp = int(time.time()) + 30 * 86400
+    payload = f"{codice}|{exp}"
+    sig = hmac.new(_chat_secret(), payload.encode("utf-8"), hashlib.sha256).hexdigest()[:32]
+    return base64.urlsafe_b64encode(f"{payload}|{sig}".encode("utf-8")).decode("ascii")
+
+
+def _verifica_chat_token(request: Request) -> str:
+    auth = (request.headers.get("Authorization") or "").strip()
+    tok = auth[7:].strip() if auth.lower().startswith("bearer ") else (request.headers.get("X-Chat-Token") or "").strip()
+    if not tok:
+        raise HTTPException(status_code=401, detail="Accesso chat richiesto.")
+    try:
+        dec = base64.urlsafe_b64decode(tok.encode("ascii")).decode("utf-8")
+        codice, exp_s, sig = dec.split("|", 2)
+        if int(exp_s) < int(time.time()):
+            raise HTTPException(status_code=401, detail="Sessione chat scaduta, accedi di nuovo.")
+        att = hmac.new(_chat_secret(), f"{codice}|{exp_s}".encode("utf-8"), hashlib.sha256).hexdigest()[:32]
+        if not hmac.compare_digest(sig, att):
+            raise HTTPException(status_code=401, detail="Token chat non valido.")
+        return codice.strip().upper()
+    except HTTPException:
+        raise
+    except Exception:
+        raise HTTPException(status_code=401, detail="Token chat non valido.")
+
+
+def _genera_codice_amico(nickname: str) -> str:
+    pul = re.sub(r"[^A-Z0-9]", "", unicodedata.normalize("NFKD", nickname.upper()))
+    pref = (pul[:6] if len(pul) >= 2 else "ZENA")
+    for _ in range(8):
+        cod = f"{pref}-{random.randint(1000, 9999)}"
+        es = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(cod)}&select=id&limit=1", tabella="chat_utenti")
+        if not es:
+            return cod
+    return f"{pref}-{secrets.token_hex(2).upper()}"
+
+
+def _traduci_veloce_chat(testo: str, modo: str) -> str:
+    t = re.sub(r"\s+", " ", (testo or "")).strip()
+    if not t:
+        return ""
+    if modo == "correggi_lij":
+        ris = _esegui_controllo_grafia(t)
+        return (ris.get("testo_corretto") or t).strip()
+    low = t.lower().strip()
+    with _CHAT_CACHE_LOCK:
+        if low in _CHAT_CACHE_IT_LIJ:
+            return _CHAT_CACHE_IT_LIJ[low]
+    # Controllo veloce su glossario solo per singole parole senza punteggiatura complessa
+    if " " not in low and len(low) <= 25:
+        voci = GLOSSARIO_IDX.get(re.sub(r"[^a-zàèéìòóù]", "", low), [])
+        if voci:
+            prima = re.sub(r"\([^)]*\)", "", str(voci[0][1])).split("|")[0].split(",")[0].strip()
+            if prima and len(prima.split()) <= 3:
+                with _CHAT_CACHE_LOCK:
+                    _CHAT_CACHE_IT_LIJ[low] = prima
+                return prima
+    ris = _esegui_traduzione(t, "it_to_lij", "idiomatica")
+    zen = (ris.get("traduzione") or "").strip()
+    if not zen and ris.get("per_senso"):
+        zen = (ris["per_senso"][0].get("testo") or "").strip()
+    zen = zen or t
+    if len(low) <= 80:
+        with _CHAT_CACHE_LOCK:
+            if len(_CHAT_CACHE_IT_LIJ) > 1500:
+                _CHAT_CACHE_IT_LIJ.clear()
+            _CHAT_CACHE_IT_LIJ[low] = zen
+    return zen
+
+
+@app.post("/api/chat/registra")
+def api_chat_registra(request: Request, req: RichiestaChatRegistra):
+    _controlla_rate_limit(request, "chat_reg", 10, 3600)
+    nick = re.sub(r"\s+", " ", (req.nickname or "")).strip()
+    pin = (req.pin or "").strip()
+    if len(nick) < 2 or len(nick) > 24:
+        raise HTTPException(status_code=400, detail="Il nickname deve avere tra 2 e 24 caratteri.")
+    if len(pin) < 4 or len(pin) > 20:
+        raise HTTPException(status_code=400, detail="Il PIN deve avere tra 4 e 20 caratteri.")
+    try:
+        cod = _genera_codice_amico(nick)
+        _supa_req(
+            "POST",
+            "",
+            {"codice_amico": cod, "nickname": nick, "pin_hash": _hash_password(pin), "stato": "attivo"},
+            tabella="chat_utenti",
+        )
+        return {"ok": True, "codice_amico": cod, "nickname": nick, "token": _crea_chat_token(cod)}
+    except HTTPException:
+        raise
+    except Exception:
+        raise HTTPException(status_code=503, detail="Servizio chat momentaneamente non disponibile.")
+
+
+@app.post("/api/chat/login")
+def api_chat_login(request: Request, req: RichiestaChatLogin):
+    _controlla_rate_limit(request, "chat_login", 15, 300)
+    cod = (req.codice_amico or "").strip().upper()
+    pin = (req.pin or "").strip()
+    if not cod or not pin:
+        raise HTTPException(status_code=400, detail="Inserisci Codice Amico e PIN.")
+    rows = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(cod)}&limit=1", tabella="chat_utenti")
+    if not rows:
+        raise HTTPException(status_code=403, detail="Codice Amico o PIN errati.")
+    u = rows[0]
+    if (u.get("stato") or "attivo") != "attivo":
+        raise HTTPException(status_code=403, detail="Account chat sospeso.")
+    ok, _ = _verifica_password(pin, u.get("pin_hash") or "")
+    if not ok:
+        raise HTTPException(status_code=403, detail="Codice Amico o PIN errati.")
+    return {"ok": True, "codice_amico": cod, "nickname": u.get("nickname", cod), "token": _crea_chat_token(cod)}
+
+
+@app.post("/api/chat/aggiungi_contatto")
+def api_chat_aggiungi_contatto(request: Request, req: RichiestaChatContatto):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_cont", 20, 600)
+    peer = (req.codice_peer or "").strip().upper()
+    if not peer or peer == me:
+        raise HTTPException(status_code=400, detail="Inserisci un Codice Amico valido (diverso dal tuo).")
+    rows_p = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(peer)}&select=codice_amico,nickname,stato&limit=1", tabella="chat_utenti")
+    if not rows_p or (rows_p[0].get("stato") or "attivo") != "attivo":
+        raise HTTPException(status_code=404, detail="Nessun utente trovato con questo Codice Amico.")
+    nick_p = (req.alias or "").strip()[:24] or rows_p[0].get("nickname", peer)
+    rows_me = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(me)}&select=nickname&limit=1", tabella="chat_utenti")
+    nick_me = rows_me[0].get("nickname", me) if rows_me else me
+
+    es_me = _supa_req("GET", f"?owner_codice=eq.{urllib.parse.quote(me)}&peer_codice=eq.{urllib.parse.quote(peer)}&limit=1", tabella="chat_contatti")
+    if not es_me:
+        _supa_req("POST", "", {"owner_codice": me, "peer_codice": peer, "alias": nick_p, "ultimo_letto_id": 0, "bloccato": False}, tabella="chat_contatti")
+    es_peer = _supa_req("GET", f"?owner_codice=eq.{urllib.parse.quote(peer)}&peer_codice=eq.{urllib.parse.quote(me)}&limit=1", tabella="chat_contatti")
+    if not es_peer:
+        _supa_req("POST", "", {"owner_codice": peer, "peer_codice": me, "alias": nick_me, "ultimo_letto_id": 0, "bloccato": False}, tabella="chat_contatti")
+    return {"ok": True, "peer": peer, "alias": nick_p}
+
+
+@app.get("/api/chat/stato")
+def api_chat_stato(request: Request):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_stato", 40, 60)
+    contatti = _supa_req("GET", f"?owner_codice=eq.{urllib.parse.quote(me)}&order=id.desc", tabella="chat_contatti")
+    q_me = urllib.parse.quote(me)
+    msgs = _supa_req(
+        "GET",
+        f"?or=(mittente_codice.eq.{q_me},destinatario_codice.eq.{q_me})&order=id.desc&limit=250",
+        tabella="chat_messaggi",
+    )
+    by_peer = {}
+    for m in msgs:
+        mitt, dest = m.get("mittente_codice"), m.get("destinatario_codice")
+        peer = dest if mitt == me else mitt
+        if peer:
+            by_peer.setdefault(peer, []).append(m)
+
+    chat_list = []
+    tot_non_letti = 0
+    seen_peers = set()
+    for c in contatti:
+        peer = c.get("peer_codice") or ""
+        if not peer or peer in seen_peers:
+            continue
+        seen_peers.add(peer)
+        ult_letto = int(c.get("ultimo_letto_id") or 0)
+        bloccato = bool(c.get("bloccato"))
+        p_msgs = by_peer.get(peer, [])
+        non_letti = 0 if bloccato else sum(1 for m in p_msgs if m.get("mittente_codice") == peer and int(m.get("id") or 0) > ult_letto)
+        tot_non_letti += non_letti
+        last_m = p_msgs[0] if p_msgs else None
+        chat_list.append({
+            "peer": peer,
+            "alias": c.get("alias") or peer,
+            "bloccato": bloccato,
+            "non_letti": non_letti,
+            "ultimo_lij": (last_m.get("testo_lij") or "") if last_m else "",
+            "ultimo_data": (last_m.get("created_at") or "") if last_m else "",
+            "ultimo_id": int(last_m.get("id") or 0) if last_m else 0,
+        })
+    chat_list.sort(key=lambda x: x["ultimo_id"], reverse=True)
+    return {"ok": True, "codice_amico": me, "totale_non_letti": tot_non_letti, "chats": chat_list}
+
+
+@app.get("/api/chat/messaggi")
+def api_chat_messaggi(request: Request, peer: str = ""):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_read", 60, 60)
+    peer_c = (peer or "").strip().upper()
+    if not peer_c:
+        raise HTTPException(status_code=400, detail="Contatto mancante.")
+    q_me, q_peer = urllib.parse.quote(me), urllib.parse.quote(peer_c)
+    rows = _supa_req(
+        "GET",
+        f"?or=(and(mittente_codice.eq.{q_me},destinatario_codice.eq.{q_peer}),and(mittente_codice.eq.{q_peer},destinatario_codice.eq.{q_me}))&order=id.desc&limit=80",
+        tabella="chat_messaggi",
+    )
+    rows.reverse()
+    if rows:
+        max_id = max(int(r.get("id") or 0) for r in rows)
+        try:
+            _supa_req("PATCH", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_peer}", {"ultimo_letto_id": max_id}, tabella="chat_contatti")
+        except Exception:
+            pass
+    return {"ok": True, "messaggi": rows}
+
+
+@app.post("/api/chat/invia")
+def api_chat_invia(request: Request, req: RichiestaChatInvia):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_send_min", 30, 60)
+    _controlla_rate_limit(request, "chat_send_ora", 250, 3600)
+    dest = (req.destinatario or "").strip().upper()
+    testo = re.sub(r"\s+", " ", (req.testo or "")).strip()
+    if not dest or dest == me:
+        raise HTTPException(status_code=400, detail="Destinatario non valido.")
+    if not testo:
+        raise HTTPException(status_code=400, detail="Scrivi prima un messaggio.")
+    if len(testo) > 500:
+        raise HTTPException(status_code=400, detail="Messaggio troppo lungo (massimo 500 caratteri).")
+
+    # Verifica che il destinatario esista e non abbia bloccato il mittente
+    q_me, q_dest = urllib.parse.quote(me), urllib.parse.quote(dest)
+    c_dest = _supa_req("GET", f"?owner_codice=eq.{q_dest}&peer_codice=eq.{q_me}&limit=1", tabella="chat_contatti")
+    if c_dest and c_dest[0].get("bloccato"):
+        raise HTTPException(status_code=403, detail="Non puoi inviare messaggi a questo contatto.")
+
+    modo = (req.modo or "it_to_lij").strip().lower()
+    testo_lij = _traduci_veloce_chat(testo, modo)
+
+    # Assicura che il destinatario abbia il contatto aperto per vedere la chat
+    if not c_dest:
+        u_me = _supa_req("GET", f"?codice_amico=eq.{q_me}&select=nickname&limit=1", tabella="chat_utenti")
+        nick_me = u_me[0].get("nickname", me) if u_me else me
+        try:
+            _supa_req("POST", "", {"owner_codice": dest, "peer_codice": me, "alias": nick_me, "ultimo_letto_id": 0, "bloccato": False}, tabella="chat_contatti")
+        except Exception:
+            pass
+
+    ins = _supa_req(
+        "POST",
+        "",
+        {"mittente_codice": me, "destinatario_codice": dest, "testo_orig": testo, "testo_lij": testo_lij, "stato": "inviato"},
+        extra_headers={"Prefer": "return=representation"},
+        tabella="chat_messaggi",
+    )
+    msg_obj = ins[0] if ins else {"mittente_codice": me, "destinatario_codice": dest, "testo_orig": testo, "testo_lij": testo_lij}
+    if msg_obj.get("id"):
+        try:
+            _supa_req("PATCH", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_dest}", {"ultimo_letto_id": int(msg_obj["id"])}, tabella="chat_contatti")
+        except Exception:
+            pass
+    return {"ok": True, "messaggio": msg_obj}
+
+
+@app.post("/api/chat/blocca")
+def api_chat_blocca(request: Request, req: RichiestaChatBlocca):
+    me = _verifica_chat_token(request)
+    peer = (req.peer or "").strip().upper()
+    if not peer:
+        raise HTTPException(status_code=400, detail="Contatto mancante.")
+    _supa_req(
+        "PATCH",
+        f"?owner_codice=eq.{urllib.parse.quote(me)}&peer_codice=eq.{urllib.parse.quote(peer)}",
+        {"bloccato": bool(req.blocca)},
+        tabella="chat_contatti",
+    )
+    return {"ok": True, "bloccato": bool(req.blocca)}
+
+
+@app.post("/api/chat/segnala")
+def api_chat_segnala(request: Request, req: RichiestaChatSegnala):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_rep", 10, 3600)
+    _supa_req(
+        "POST",
+        "",
+        {"segnalante_codice": me, "messaggio_id": int(req.messaggio_id), "motivo": (req.motivo or "").strip()[:120]},
+        tabella="chat_segnalazioni",
+    )
+    return {"ok": True}
+
 
 _WEB_PROVA_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "web_prova"))
 _MIME_WEB_PROVA = {

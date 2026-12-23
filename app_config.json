@@ -707,5 +707,19 @@
     "avviso_bordo": "#E5B4B4",
     "avviso_testo": "#8B0000",
     "avviso": "Grafia storica dell'epoca (non Grafîa Ofiçiâ moderna). I testi provengono da acquisizione digitale di edizioni antiche e possono contenere piccole imprecisioni di lettura."
+  },
+  "chat_ui": {
+    "attiva": true,
+    "titolo": "tIG+ Chat",
+    "sfondo": "#E6ECF2",
+    "mio_bg": "#1B3B5C",
+    "mio_txt": "#FFFFFF",
+    "mio_sub": "#CBD5E1",
+    "altro_bg": "#FDF8EC",
+    "altro_bordo": "#E6DEC8",
+    "altro_txt": "#1E293B",
+    "altro_sub": "#64748B",
+    "badge_bg": "#BA0A30",
+    "icona_header": "#454545"
   }
 }
