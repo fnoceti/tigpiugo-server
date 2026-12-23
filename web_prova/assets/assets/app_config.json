@@ -287,20 +287,20 @@
         "foot": "#FFFFFFFF",
         "mode": "blucerchiato"
       },
-     {
-  "nome": "Lavàgna",
-  "bg1": "#FF1F262A",
-  "bg2": "#FF2D363B",
-  "top": "#FF14191C",
-  "band": "#FFE2DDD5",
-  "card": "#FF262E33",
-  "border": "#FFE2DDD5",
-  "lij": "#FFF4F1EA",
-  "it": "#FFF1F5F9",
-  "head": "#FFF4F1EA",
-  "sub": "#FFCBD5E1",
-  "foot": "#FFCBD5E1",
-  "mode": "std"
+      {
+        "nome": "Lavàgna",
+        "bg1": "#FF1F262A",
+        "bg2": "#FF2D363B",
+        "top": "#FF14191C",
+        "band": "#FFE2DDD5",
+        "card": "#FF262E33",
+        "border": "#FFE2DDD5",
+        "lij": "#FFF4F1EA",
+        "it": "#FFF1F5F9",
+        "head": "#FFF4F1EA",
+        "sub": "#FFCBD5E1",
+        "foot": "#FFCBD5E1",
+        "mode": "std"
       },
       {
         "nome": "Feuggio",
@@ -316,7 +316,7 @@
         "sub": "#FFF2DFC1",
         "foot": "#FF5C473C",
         "mode": "std"
-      },     
+      },
       {
         "nome": "Bocadâze",
         "bg1": "#FFFF9A76",
@@ -637,9 +637,9 @@
         "ricerca"
       ],
       "colori_aperti_default": false,
-      "casella_w": 64,
-      "casella_h": 40,
-      "casella_raggio": 10,
+      "casella_w": 42,
+      "casella_h": 42,
+      "casella_raggio": 8,
       "raggio_bottoni": 20,
       "btn_frasi_testo": "Frasi",
       "btn_frasi_bg": "#BA0A30",
@@ -651,7 +651,12 @@
       "btn_colore_txt": "#111827",
       "btn_colore_bordo": "#D6CFCB",
       "ricerca_hint": "Cerca una frase (es. gatto, belìn, mare...)",
-      "btn_colore_testo_chiuso": "Colori"
+      "btn_colore_testo_chiuso": "Colori",
+      "random_rotondo": true,
+      "random_bg": "#F59E0B",
+      "random_fg": "#FFFFFF",
+      "random_bordo": "#B45309",
+      "random_icona": "casino"
     },
     "esporta_ui": {
       "titolo": "Esporta Card tIG+",
@@ -662,5 +667,45 @@
       "btn_salva_img": "Salva PNG",
       "btn_salva_txt": "Salva TXT"
     }
+  },
+  "condivisione": {
+    "formato_dizionario": "{orig} → {trad}\n(verificato con traduttore tIG+)",
+    "firma_regole": "\n\n(verificato con traduttore tIG+)"
+  },
+  "categorie_ui": {
+    "aperte_default": false,
+    "btn_titolo": "Esplora per categoria",
+    "btn_icona": "category_outlined",
+    "btn_bg": "#EDF2F8",
+    "btn_bordo": "#0F2942",
+    "btn_testo": "#0F2942",
+    "btn_raggio": 14,
+    "allineamento_btn": "center",
+    "voci_allineamento": "left",
+    "voci_bg": "#FFFFFF",
+    "voci_bordo": "#DCE2EA",
+    "voci_testo": "#1E293B",
+    "voci_raggio": 11,
+    "voci_padding_v": 8,
+    "mostra_conteggio": true,
+    "mostra_freccia": true,
+    "proponi_titolo": "Parola non trovata? Proponila",
+    "proponi_chip": "Proponi parola",
+    "proponi_icona": "lightbulb_outline",
+    "proponi_bg": "#FFF8E1",
+    "proponi_bordo": "#D97706",
+    "proponi_testo": "#92400E",
+    "proponi_raggio": 12
+  },
+  "storici_ui": {
+    "btn_bg": "#F5E6C8",
+    "btn_bordo": "#A67C37",
+    "btn_testo": "#3B2313",
+    "titolo_singolare": "Nei Dizionari Storici (1 voce)",
+    "titolo_plurale": "Nei Dizionari Storici ({n} voci)",
+    "avviso_bg": "#FFF5F5",
+    "avviso_bordo": "#E5B4B4",
+    "avviso_testo": "#8B0000",
+    "avviso": "Grafia storica dell'epoca (non Grafîa Ofiçiâ moderna). I testi provengono da acquisizione digitale di edizioni antiche e possono contenere piccole imprecisioni di lettura."
   }
 }
