@@ -669,34 +669,47 @@
     },
     "home_ui": {
       "attiva": true,
-      "descrizione": "Esplora la lingua genovese: crea cartoline in Grafîa Ofiçiâ, verifica un testo o una foto, ascolta voci reali e mettiti alla prova con i quiz.",
+      "titolo": "Scopri il Zenéize",
+      "descrizione": "Crea cartoline in Grafîa Ofiçiâ, controlla testi o foto, ascolta voci reali e allenati con i quiz.",
       "riquadri": [
         {
           "id": "cards",
           "titolo": "Cards",
           "sottotitolo": "Proverbi, frasi e cartoline",
-          "colore": "#1D4ED8",
+          "colore": "#EFF6FF",
+          "bordo": "#3B82F6",
+          "colore_testo": "#1E3A8A",
+          "colore_icona": "#2563EB",
           "icona": "style"
         },
         {
           "id": "grafia",
           "titolo": "Grafîa",
           "sottotitolo": "Controlla testo, foto o file",
-          "colore": "#EA580C",
+          "colore": "#FFF7ED",
+          "bordo": "#F97316",
+          "colore_testo": "#9A3412",
+          "colore_icona": "#EA580C",
           "icona": "edit"
         },
         {
           "id": "ascolta",
           "titolo": "Ascolta",
           "sottotitolo": "Voci reali in Zenéize",
-          "colore": "#B45309",
+          "colore": "#FEF3C7",
+          "bordo": "#D99B16",
+          "colore_testo": "#854D0E",
+          "colore_icona": "#CA8A04",
           "icona": "headphones"
         },
         {
           "id": "quiz",
           "titolo": "Quiz",
           "sottotitolo": "Accenti, suoni ed errori",
-          "colore": "#15803D",
+          "colore": "#ECFDF5",
+          "bordo": "#2E6F40",
+          "colore_testo": "#166534",
+          "colore_icona": "#2E6F40",
           "icona": "quiz"
         }
       ]

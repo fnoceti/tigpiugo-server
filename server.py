@@ -2850,7 +2850,8 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
     fam_low = (req.font_nome or "").lower()
     is_callig = ("mano" in fam_low or "poetico" in fam_low or "corsivo" in fam_low or "script" in fam_low)
     callig_head = 1.18 if is_callig else 1.0
-    callig_body = 1.32 if is_callig else 1.0
+    callig_lij = 1.35 if is_callig else 1.0
+    callig_it = 1.46 if is_callig else 1.0
 
     # Header
     f_head = _carica_font_card(req.font_nome, int(46 * callig_head))
@@ -2876,9 +2877,9 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
 
     lij_ok = _cap_first(req.lij)
     it_ok = _cap_first(req.it)
-    sc = max(0.85, min(1.18, float(req.scale or 1.0)))
-    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc * callig_body)
-    fs_it = int((31 if len(it_ok) > 110 else 37) * sc * callig_body)
+    sc = max(0.75, min(1.65, float(req.scale or 1.0)))
+    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc * callig_lij)
+    fs_it = int((35 if len(it_ok) > 110 else 43) * sc * callig_it)
 
     while True:
         f_lij = _carica_font_card(req.font_nome, fs_lij, italic=("calligraf" in fam_low))
