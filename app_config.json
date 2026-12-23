@@ -666,6 +666,40 @@
       "btn_copia": "Copia",
       "btn_salva_img": "Salva PNG",
       "btn_salva_txt": "Salva TXT"
+    },
+    "home_ui": {
+      "attiva": true,
+      "descrizione": "Esplora la lingua genovese: crea cartoline in Grafîa Ofiçiâ, verifica un testo o una foto, ascolta voci reali e mettiti alla prova con i quiz.",
+      "riquadri": [
+        {
+          "id": "cards",
+          "titolo": "Cards",
+          "sottotitolo": "Proverbi, frasi e cartoline",
+          "colore": "#1D4ED8",
+          "icona": "style"
+        },
+        {
+          "id": "grafia",
+          "titolo": "Grafîa",
+          "sottotitolo": "Controlla testo, foto o file",
+          "colore": "#EA580C",
+          "icona": "edit"
+        },
+        {
+          "id": "ascolta",
+          "titolo": "Ascolta",
+          "sottotitolo": "Voci reali in Zenéize",
+          "colore": "#B45309",
+          "icona": "headphones"
+        },
+        {
+          "id": "quiz",
+          "titolo": "Quiz",
+          "sottotitolo": "Accenti, suoni ed errori",
+          "colore": "#15803D",
+          "icona": "quiz"
+        }
+      ]
     }
   },
   "condivisione": {
@@ -721,5 +755,13 @@
     "altro_sub": "#64748B",
     "badge_bg": "#BA0A30",
     "icona_header": "#454545"
+  },
+  "proponi_solo_loggati": false,
+  "cards_ui": {
+    "random_rotondo": true,
+    "random_bg": "#00E676",
+    "random_fg": "#000000",
+    "random_bordo": "#00A844",
+    "random_icona": "question_mark"
   }
 }

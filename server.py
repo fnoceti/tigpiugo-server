@@ -974,10 +974,9 @@ def _chiama_gemini(contents, sys_instr, schema=None):
     if think_h not in ("low", "medium", "high", "xhigh"):
         think_h = "low"
     modelli = [
-        ("gemini-3-flash-preview", "minimal"),
+        ("gemini-3.5-flash-lite", "minimal"),
         ("gemini-4-helium", "low"),
         ("gemini-4-hydrogen", think_h),
-        ("gemini-3.5-flash-lite", "minimal"),
     ]
     ora = time.time()
     attivi = [(m, t) for m, t in modelli if _COOLDOWN_MODELLI.get(m, 0) <= ora]
@@ -1087,6 +1086,8 @@ class RichiestaProponiParola(BaseModel):
     parola_it: str
     proposta_lij: str = ""
     nota: str = ""
+    username: str = ""
+    pin: str = ""
 
 
 class RichiestaAdminPropostaAzione(BaseModel):
@@ -2040,7 +2041,22 @@ def api_dizionario_categorie():
 @app.post("/api/dizionario/proponi")
 def api_dizionario_proponi(request: Request, req: RichiestaProponiParola):
     _controlla_rate_limit(request, "proponi_min", 3, 60)
-    _controlla_rate_limit(request, "proponi_giorno", 5, 86400)
+    cfg_corrente = carica_app_config() if "carica_app_config" in globals() else {}
+    solo_loggati = bool(cfg_corrente.get("proponi_solo_loggati", False))
+    utente_ok = None
+    if (req.username or "").strip() and (req.pin or "").strip():
+        try:
+            utente_ok = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+        except HTTPException:
+            if solo_loggati:
+                raise HTTPException(status_code=403, detail="Per proporre una parola devi prima accedere con un account valido.")
+            utente_ok = None
+    elif solo_loggati:
+        raise HTTPException(status_code=403, detail="Per proporre una parola effettua prima l'accesso nella scheda Info.")
+    if utente_ok is not None:
+        _controlla_rate_limit(request, f"proponi_g_u_{utente_ok['username']}", 10, 86400)
+    else:
+        _controlla_rate_limit(request, "proponi_giorno", 3, 86400)
     parola_it = re.sub(r"\s+", " ", (req.parola_it or "")).strip()
     proposta_lij = re.sub(r"\s+", " ", (req.proposta_lij or "")).strip()
     nota = re.sub(r"\s+", " ", (req.nota or "")).strip()
@@ -2831,9 +2847,14 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         draw.text((76, 175), "«", font=f_q, fill=(band_c[0], band_c[1], band_c[2], 55))
         draw.text((W - 190, 710), "»", font=f_q, fill=(band_c[0], band_c[1], band_c[2], 55))
 
+    fam_low = (req.font_nome or "").lower()
+    is_callig = ("mano" in fam_low or "poetico" in fam_low or "corsivo" in fam_low or "script" in fam_low)
+    callig_head = 1.18 if is_callig else 1.0
+    callig_body = 1.32 if is_callig else 1.0
+
     # Header
-    f_head = _carica_font_card(req.font_nome, 46)
-    f_sub = _carica_font_card(req.font_nome, 22)
+    f_head = _carica_font_card(req.font_nome, int(46 * callig_head))
+    f_sub = _carica_font_card(req.font_nome, int(22 * callig_head))
     if req.layout == "pill_top":
         draw.rounded_rectangle([240, 38, 840, 130], radius=46, fill=top_c, outline=band_c, width=4)
         bb = draw.textbbox((0, 0), "tIG+  ·  ZENÉIZE", font=f_head)
@@ -2856,18 +2877,21 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
     lij_ok = _cap_first(req.lij)
     it_ok = _cap_first(req.it)
     sc = max(0.85, min(1.18, float(req.scale or 1.0)))
-    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc)
-    fs_it = int((31 if len(it_ok) > 110 else 37) * sc)
+    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc * callig_body)
+    fs_it = int((31 if len(it_ok) > 110 else 37) * sc * callig_body)
 
-    f_lij = _carica_font_card(req.font_nome, fs_lij, italic=("calligraf" in (req.font_nome or "").lower()))
-    f_it = _carica_font_card(req.font_nome, fs_it, italic=("classic" in (req.font_nome or "").lower()))
-
-    lij_lines = _wrap_pil(draw, f"«{lij_ok}»", f_lij, 820)
-    it_lines = _wrap_pil(draw, it_ok, f_it, 820)
-
-    lh_lij = int(fs_lij * 1.28)
-    lh_it = int(fs_it * 1.32)
-    tot_h = len(lij_lines) * lh_lij + 56 + len(it_lines) * lh_it
+    while True:
+        f_lij = _carica_font_card(req.font_nome, fs_lij, italic=("calligraf" in fam_low))
+        f_it = _carica_font_card(req.font_nome, fs_it, italic=("classic" in fam_low))
+        lij_lines = _wrap_pil(draw, f"«{lij_ok}»", f_lij, 820)
+        it_lines = _wrap_pil(draw, it_ok, f_it, 820)
+        lh_lij = int(fs_lij * 1.24)
+        lh_it = int(fs_it * 1.28)
+        tot_h = len(lij_lines) * lh_lij + 56 + len(it_lines) * lh_it
+        if tot_h <= 690 or fs_lij <= 26:
+            break
+        fs_lij = max(26, int(fs_lij * 0.90))
+        fs_it = max(22, int(fs_it * 0.90))
     y = 198 + max(36, (766 - tot_h) // 2)
 
     for ln in lij_lines:
@@ -3020,6 +3044,131 @@ def api_scopri_controlla_grafia_file(request: Request, req: RichiestaControlloGr
     return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
 
+_SCOPRI_SUGG_CACHE = None
+
+
+def _chiave_tollerante_zen(testo: str) -> str:
+    t = unicodedata.normalize("NFKD", (testo or "").lower().replace("æ", "e").replace("ç", "s"))
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    t = re.sub(r"[^\w\s]", " ", t)
+    t = t.replace("ae", "e").replace("sc", "s").replace("x", "s").replace("z", "s")
+    t = t.replace("u", "o").replace("mp", "np").replace("mb", "nb")
+    t = re.sub(r"(.)\1+", r"\1", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _pulisci_gloss_breve(it_key: str) -> str:
+    s = re.sub(r"/\d+\b", "", str(it_key or "")).strip()
+    s = re.sub(r"\([^)]*\)", "", s).strip()
+    s = re.split(r"[;|]", s)[0].strip()
+    parti = [p.strip() for p in s.split(",") if p.strip()]
+    if len(parti) > 2:
+        s = ", ".join(parti[:2])
+    if len(s) > 36:
+        s = s[:34].rstrip(" ,;") + "..."
+    return s
+
+
+def _get_scopri_suggerimenti_idx():
+    global _SCOPRI_SUGG_CACHE
+    if _SCOPRI_SUGG_CACHE is not None:
+        return _SCOPRI_SUGG_CACHE
+    pool = _get_frasi_scopri_pool()
+    cnt_exact = {}
+    for m in pool:
+        viste_frase = set()
+        for raw_w in re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿ’'\-]+", m.get("lij") or ""):
+            w = raw_w.strip("’'-").lower()
+            if len(w) < 2:
+                continue
+            if w not in viste_frase:
+                viste_frase.add(w)
+                cnt_exact[w] = cnt_exact.get(w, 0) + 1
+
+    tig_best = {}
+    for zen_norm_full, varianti_norm, n_words, is_not_tig, is_v_hint, it_key, zen_val in TIG_ZEN_LISTA:
+        if is_not_tig != 0:
+            continue
+        it_br = _pulisci_gloss_breve(it_key)
+        if not it_br or " " in it_br:
+            continue
+        zen_pul = re.sub(r"\([^)]*\)", "", zen_val)
+        forme_raw = [p.strip() for p in re.split(r"[|,;/]", zen_pul) if p.strip()]
+        is_unica = 0 if len(forme_raw) == 1 else 1
+        is_num1 = 0 if ("/1" in it_key or "/" not in it_key) else 1
+        it_n = normalizza_it(it_br).strip()
+        for fr in forme_raw:
+            if " " in fr or len(fr) < 2:
+                continue
+            fr_low = fr.lower()
+            if fr_low not in cnt_exact:
+                continue
+            fr_n = normalizza_zen(fr_low).strip()
+            rad_aff = 0 if (len(it_n) >= 2 and len(fr_n) >= 2 and it_n[:2] == fr_n[:2]) else 1
+            rank = (is_unica, is_num1, rad_aff, len(it_br), it_br)
+            cur = tig_best.get(fr_low)
+            if cur is None or rank < cur[0]:
+                tig_best[fr_low] = (rank, fr, it_br)
+
+    idx = []
+    skip_exact = {"de", "in", "pe", "da", "su", "co", "no", "se", "un", "na", "ti", "mi", "le", "lo", "la", "ch", "gh", "ma", "do", "da", "a", "o", "e", "i", "u"}
+    for w_low, n_cards in cnt_exact.items():
+        if w_low in skip_exact:
+            continue
+        info = tig_best.get(w_low)
+        if not info:
+            continue
+        _, lij_uff, it_br = info
+        idx.append({
+            "lij": lij_uff,
+            "it": it_br,
+            "zn": re.sub(r"\s+", "", normalizza_zen(lij_uff)),
+            "zt": _chiave_tollerante_zen(lij_uff).replace(" ", ""),
+            "in": re.sub(r"\s+", " ", normalizza_it(it_br)).strip(),
+            "n": n_cards,
+        })
+    idx.sort(key=lambda x: (-x["n"], len(x["lij"])))
+    _SCOPRI_SUGG_CACHE = idx
+    return idx
+
+
+@app.get("/api/scopri/suggerimenti")
+def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16):
+    _controlla_rate_limit(request, "scopri_min", 120, 60)
+    q_clean = (q or "").strip()
+    if len(q_clean) < 2:
+        return {"items": []}
+    limit = max(1, min(24, limit))
+    qn_zen = re.sub(r"\s+", "", normalizza_zen(q_clean))
+    qn_tol = _chiave_tollerante_zen(q_clean).replace(" ", "")
+    qn_it = re.sub(r"\s+", " ", normalizza_it(q_clean)).strip()
+    idx = _get_scopri_suggerimenti_idx()
+    cand = []
+    for item in idx:
+        score = None
+        if qn_zen and item["zn"] == qn_zen:
+            score = 0
+        elif qn_it and item["in"] == qn_it:
+            score = 1
+        elif qn_tol and item["zt"] == qn_tol:
+            score = 2
+        elif qn_zen and item["zn"].startswith(qn_zen):
+            score = 3
+        elif qn_it and (item["in"].startswith(qn_it) or f" {qn_it}" in item["in"]):
+            score = 4
+        elif qn_tol and item["zt"].startswith(qn_tol):
+            score = 5
+        elif len(qn_zen) >= 3 and qn_zen in item["zn"]:
+            score = 6
+        elif len(qn_tol) >= 3 and qn_tol in item["zt"]:
+            score = 7
+        if score is not None:
+            cand.append((score, -item["n"], len(item["lij"]), item))
+    cand.sort(key=lambda x: (x[0], x[1], x[2]))
+    out = [{"lij": c[3]["lij"], "it": c[3]["it"], "n": c[3]["n"]} for c in cand[:limit]]
+    return {"items": out}
+
+
 @app.get("/api/scopri/metafore")
 def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
@@ -3033,14 +3182,22 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
         giorno = {"lij": g.get("lij", ""), "it": g.get("it", ""), "titolo": g.get("titolo", "")}
     q_clean = (q or "").strip()
     if q_clean:
-        qn_it = normalizza_it(q_clean)
-        qn_zen = normalizza_zen(q_clean)
-        filtrati = [
-            m for m in lista
-            if (qn_it and qn_it in normalizza_it(m.get("it", "")))
-            or (qn_zen and qn_zen in normalizza_zen(m.get("lij", "")))
-            or q_clean.lower() in (m.get("titolo", "") or "").lower()
-        ]
+        qn_it = normalizza_it(q_clean).strip()
+        qn_zen = normalizza_zen(q_clean).strip()
+        qn_tol = _chiave_tollerante_zen(q_clean)
+        esatti = []
+        tolleranti = []
+        for m in lista:
+            m_it = normalizza_it(m.get("it", ""))
+            m_zen = normalizza_zen(m.get("lij", ""))
+            m_tit = (m.get("titolo", "") or "").lower()
+            if (qn_it and qn_it in m_it) or (qn_zen and qn_zen in m_zen) or (q_clean.lower() in m_tit):
+                esatti.append(m)
+            elif qn_tol and len(qn_tol) >= 2:
+                parole_t = _chiave_tollerante_zen(m.get("lij", "")).split()
+                if any(pw == qn_tol or (len(qn_tol) >= 3 and pw.startswith(qn_tol)) for pw in parole_t):
+                    tolleranti.append(m)
+        filtrati = esatti + tolleranti
     else:
         filtrati = lista
     tot = len(filtrati)
