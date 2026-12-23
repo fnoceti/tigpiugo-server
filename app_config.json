@@ -653,10 +653,10 @@
       "ricerca_hint": "Cerca una frase (es. gatto, belìn, mare...)",
       "btn_colore_testo_chiuso": "Colori",
       "random_rotondo": true,
-      "random_bg": "#F59E0B",
-      "random_fg": "#FFFFFF",
-      "random_bordo": "#B45309",
-      "random_icona": "casino"
+      "random_bg": "#00E676",
+      "random_fg": "#000000",
+      "random_bordo": "#00A844",
+      "random_icona": "question_mark"
     },
     "esporta_ui": {
       "titolo": "Esporta Card tIG+",
@@ -769,12 +769,5 @@
     "badge_bg": "#BA0A30",
     "icona_header": "#454545"
   },
-  "proponi_solo_loggati": false,
-  "cards_ui": {
-    "random_rotondo": true,
-    "random_bg": "#00E676",
-    "random_fg": "#000000",
-    "random_bordo": "#00A844",
-    "random_icona": "question_mark"
-  }
+  "proponi_solo_loggati": false
 }
