@@ -178,6 +178,7 @@ if os.path.exists("mio_glossario.json"):
 SOGLIA_VOTO_BASSO = int(os.environ.get("SOGLIA_VOTO_BASSO", "6"))
 REGOLE_EXTRA = []
 TRADUZIONI_BOCCIATE = []
+GRAFIE_CORRETTE_FISSATE = {}
 FRASI_SEGNALATE_IDS = set()
 PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
 _COOLDOWN_MODELLI = {}
@@ -329,23 +330,58 @@ def _norm_solo_accenti(s: str) -> str:
     return "".join(c for c in t if not unicodedata.combining(c))
 
 
+_PAROLE_GATTO_SOLO_LIJ = {"mossa", "mosse"}
+_RX_AGRI_CONTESTO = re.compile(
+    r"\b(?:piant[ae]|erbo|erbi|alber[oi]|ram[oia]|ramm[oi]|inest[oi]|innest[oi]|vign[ae]|vit[ei]|"
+    r"oliv[oi]|uliv[oi]|fig[oi]|fic[oi]|taera|terra|orto|frut[oi]|frutt[oi]|feuggi[ae]|fogli[ae]|"
+    r"giardin[oi]|pot[aà]|potar[ei]|semm[ei]|sem[ei]|agricol\w*|coltiv\w*|selvatic[oa])\b",
+    re.IGNORECASE,
+)
+_RX_CUCINA_PORCO = re.compile(
+    r"\b(?:carn[ei]|salam[me]*|presutt[oi]|prosciutt[oi]|arost[oi]|arrost[oi]|sarsiss[ae]|salsicci[ae]|"
+    r"macell[oi]|allev\w*|cotolett[ae]|costolett[ae]|lard[oi]|pancett[ae]|pansett[ae]|ragu|sugo|brod[oi]|"
+    r"braciol[ae]|stufat[oi]|maial[ei]|suin[oi])\b",
+    re.IGNORECASE,
+)
+
+
 def _compila_regex_gatto():
     if not PAROLE_GATTO:
         return None, None
     esatte = sorted({w.lower() for w in PAROLE_GATTO}, key=len, reverse=True)
-    senza_acc = sorted({_norm_solo_accenti(w) for w in PAROLE_GATTO}, key=len, reverse=True)
+    senza_acc = sorted({_norm_solo_accenti(w) for w in PAROLE_GATTO if _norm_solo_accenti(w) not in _PAROLE_GATTO_SOLO_LIJ}, key=len, reverse=True)
     r_es = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in esatte) + r")\b", re.IGNORECASE)
-    r_no = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in senza_acc) + r")\b", re.IGNORECASE)
+    r_no = re.compile(r"\b(?:" + "|".join(re.escape(w) for w in senza_acc) + r")\b", re.IGNORECASE) if senza_acc else None
     return r_es, r_no
 
 
 _RX_GATTO_ES, _RX_GATTO_NO = _compila_regex_gatto()
 
 
-def contiene_parola_gatto(testo: str) -> bool:
+def contiene_parola_gatto(testo: str, lingua: str = "lij") -> bool:
     if not testo or not _RX_GATTO_ES:
         return False
-    return bool(_RX_GATTO_ES.search(testo) or _RX_GATTO_NO.search(_norm_solo_accenti(testo)))
+    t_norm = _norm_solo_accenti(testo)
+    trovati = set(m.group(0).lower() for m in _RX_GATTO_ES.finditer(testo))
+    if _RX_GATTO_NO:
+        trovati.update(m.group(0).lower() for m in _RX_GATTO_NO.finditer(t_norm))
+    if lingua == "lij":
+        for m in re.finditer(r"\b(?:mossa|mosse)\b", t_norm):
+            # Se nel testo originale e scritta esplicitamente 'mòssa' aperta (movimento) non e volgare
+            if not re.search(r"\bmòss[ae]\b", testo, re.IGNORECASE):
+                trovati.add(m.group(0).lower())
+    elif lingua == "it":
+        # In italiano 'mossa/mosse' e normale, non scatta salvo forma genovese esplicita 'móssa'
+        trovati.discard("mossa")
+        trovati.discard("mosse")
+    if not trovati:
+        return False
+    trovati_norm = {_norm_solo_accenti(x) for x in trovati}
+    if trovati_norm <= {"bastardo", "bastarda", "bastardi", "bastarde"} and _RX_AGRI_CONTESTO.search(t_norm):
+        return False
+    if trovati_norm <= {"porco", "porca", "porchi", "porche"} and _RX_CUCINA_PORCO.search(t_norm):
+        return False
+    return True
 
 
 def _post_pulisci_genovese(t: str) -> str:
@@ -371,7 +407,7 @@ def _ordina_e_marca_senso(lista_frasi: list, principale_letterale: str = ""):
         if low in viste or (lett_norm and low == lett_norm):
             continue
         viste.add(low)
-        if contiene_parola_gatto(s):
+        if contiene_parola_gatto(s, lingua="it"):
             colorite.append({"testo": s, "attenzione": True})
         else:
             pulite.append({"testo": s, "attenzione": False})
@@ -814,6 +850,8 @@ def _applica_record_in_memoria(r: dict):
         testo_reg = it_t if it_t else lij_t
         if not any(x["id"] == rid for x in REGOLE_EXTRA):
             REGOLE_EXTRA.append({"id": rid, "testo": testo_reg})
+    elif tipo == "grafia_fissa" and it_t and lij_t:
+        GRAFIE_CORRETTE_FISSATE[_norm_testo_confronto(it_t)] = lij_t
     elif tipo == "lemma" and it_t and lij_t:
         _indicizza_dizionario({it_t.lower(): lij_t}, "SezioneSegreta")
     elif tipo == "esempio" and it_t and lij_t:
@@ -1410,6 +1448,21 @@ def _traduci_uscita_straniera(testo_it: str, lingua_nome: str) -> str:
         return testo_it
 
 
+def _trova_grafie_fisse_per_frase(testo: str):
+    k_ex = _norm_testo_confronto(testo)
+    if k_ex in GRAFIE_CORRETTE_FISSATE:
+        return GRAFIE_CORRETTE_FISSATE[k_ex], []
+    suggerimenti = []
+    if GRAFIE_CORRETTE_FISSATE:
+        parole_n = set(normalizza_zen(testo).split())
+        for orig_n, corr_v in GRAFIE_CORRETTE_FISSATE.items():
+            if " " not in orig_n and len(orig_n) >= 2:
+                pn = normalizza_zen(orig_n).strip()
+                if pn and pn in parole_n:
+                    suggerimenti.append(f'"{orig_n}" -> "{corr_v}"')
+    return "", suggerimenti[:8]
+
+
 def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
@@ -1438,7 +1491,9 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
             nota = "Metti in 'letterale_it' una stringa vuota e in 'varianti_senso' 1-3 rese naturali/idiomatiche in buon italiano (solo se autentiche, la prima senza volgarità se possibile)."
         else:
             nota = "Metti in 'letterale_it' la traduzione letterale fedele, e in 'varianti_senso' da 0 a 3 rese 'per senso'/idiomatiche solo se differiscono dalla letterale e sono naturali (altrimenti lista vuota [])."
-        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
+        graf_esatta_adm, graf_parole_adm = _trova_grafie_fisse_per_frase(testo)
+        blocco_gf = ("\nGrafîe Ofiçiæ verificate dall\'Admin (OBBLIGATORIE in grafia_corretta): " + "; ".join(graf_parole_adm)) if graf_parole_adm else ""
+        prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}{blocco_gf}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
         try:
             raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
             dati = json.loads(raw_txt)
@@ -1481,7 +1536,9 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
             for ps in per_senso:
                 if ps.get("testo"):
                     ps["testo"] = _traduci_uscita_straniera(ps["testo"], lingua_out)
-        return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": per_senso, "grafia_corretta": graf}
+        if graf_esatta_adm:
+            graf = graf_esatta_adm
+        return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="it"), "per_senso": per_senso, "grafia_corretta": graf}
 
     else:
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
@@ -2148,6 +2205,41 @@ def salva_valutazione(request: Request, req: RichiestaValutazione):
     return {"ok": True}
 
 
+class RichiestaSegnalaGrafia(BaseModel):
+    originale: str
+    grafia_app: str = ""
+    grafia_suggerita: str = ""
+
+
+@app.post("/segnala_grafia")
+def segnala_grafia_errata(request: Request, req: RichiestaSegnalaGrafia):
+    _controlla_rate_limit(request, "segnala_grafia_min", 15, 60)
+    orig = re.sub(r"\s+", " ", (req.originale or "")).strip()
+    g_app = re.sub(r"\s+", " ", (req.grafia_app or "")).strip()
+    g_sugg = re.sub(r"\s+", " ", (req.grafia_suggerita or "")).strip()
+    if len(orig) < 1 or len(orig) > 230:
+        raise HTTPException(status_code=400, detail="Testo originale non valido.")
+    val_lij = g_sugg if g_sugg else g_app
+    if not val_lij:
+        val_lij = orig
+    url, key = _supa_config()
+    if url and key:
+        try:
+            _supa_req(
+                "POST",
+                "",
+                {
+                    "tipo": "correzione",
+                    "testo_it": f"[grafia_lij] {orig[:230]}",
+                    "testo_lij": val_lij[:280],
+                    "approvato": False,
+                },
+            )
+        except Exception as e:
+            print(f"[Avviso segnala_grafia Supabase] {e}", flush=True)
+    return {"ok": True}
+
+
 @app.post("/auth/login")
 def auth_login(request: Request, req: RichiestaLogin):
     _controlla_rate_limit(request, "auth_min", 10, 60)
@@ -2243,8 +2335,11 @@ def admin_approva(req: RichiestaAdminId):
     raw_it = r.get("testo_it", "")
     orig = re.sub(r"^(?:\[VOTO:\d+\])?(?:\[[^\]]+\])?\s*", "", raw_it).strip()
     corr = req.testo_corretto.strip() or r.get("testo_lij", "").strip()
-    it_t, lij_t = (corr, orig) if "[lij_to_it]" in raw_it else (orig, corr)
-    upd = _supa_req("PATCH", f"?id=eq.{req.id}", {"tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True}, extra_headers={"Prefer": "return=representation"})
+    if "[grafia_lij]" in raw_it:
+        upd = _supa_req("PATCH", f"?id=eq.{req.id}", {"tipo": "grafia_fissa", "testo_it": orig, "testo_lij": corr, "approvato": True}, extra_headers={"Prefer": "return=representation"})
+    else:
+        it_t, lij_t = (corr, orig) if "[lij_to_it]" in raw_it else (orig, corr)
+        upd = _supa_req("PATCH", f"?id=eq.{req.id}", {"tipo": "esempio", "testo_it": it_t, "testo_lij": lij_t, "approvato": True}, extra_headers={"Prefer": "return=representation"})
     _rimuovi_bocciata_per_id(req.id)
     for u in upd:
         _applica_record_in_memoria(u)
@@ -3001,6 +3096,15 @@ class RichiestaControlloGrafiaFile(BaseModel):
 
 
 def _esegui_controllo_grafia(testo: str) -> dict:
+    graf_esatta_adm, graf_parole_adm = _trova_grafie_fisse_per_frase(testo)
+    if graf_esatta_adm:
+        uguale = (_norm_testo_confronto(graf_esatta_adm) == _norm_testo_confronto(testo) and graf_esatta_adm.strip() == testo.strip())
+        return {
+            "testo_corretto": graf_esatta_adm,
+            "giudizio": "Grafîa Ofiçiâ già verificata e approvata manualmente." if uguale else "Applicata la Grafîa Ofiçiâ verificata dall'amministratore.",
+            "correzioni": [] if uguale else [{"errata": testo.strip(), "corretta": graf_esatta_adm, "motivo": "Correzione approvata dall'amministratore su Grafîa Ofiçiâ."}],
+        }
+    nota_adm = ("\n- Correzioni verificate dall\'Admin (priorità assoluta): " + "; ".join(graf_parole_adm)) if graf_parole_adm else ""
     prompt = (
         "Analizza e correggi questo testo genovese secondo la Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e il TIG:\n"
         "- Mai '-u' finale nei nomi (sempre '-o', es. òmmo; ammesse forme contratte tipo 'chò-u', 'mandòu').\n"
@@ -3010,7 +3114,7 @@ def _esegui_controllo_grafia(testo: str) -> dict:
         "  * 'testo_corretto': il testo riscritto in perfetta Grafîa Ofiçiâ (se già corretto, lascialo invariato).\n"
         "  * 'giudizio': un breve commento chiaro in italiano (1-2 frasi).\n"
         "  * 'correzioni': elenco puntuale di ogni parola o espressione modificata ('errata', 'corretta', 'motivo' breve in italiano). Se non ci sono errori, restituisci lista vuota.\n\n"
-        f"TESTO DA CONTROLLARE:\n{testo}"
+        f"{nota_adm}\nTESTO DA CONTROLLARE:\n{testo}"
     )
     try:
         raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_IT_TO_LIJ, schema=RispostaControlloGrafia)
