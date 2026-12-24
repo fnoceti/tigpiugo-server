@@ -1718,9 +1718,19 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
 
     lemma_terms = []
     if q_zen:
-        lemma_terms.append(q_zen)
-        if q_zen.endswith("o") and len(q_zen) >= 3:
-            lemma_terms.append(q_zen[:-1] + "e")
+        base_terms = [q_zen]
+        if "ae" in q_zen:
+            base_terms.append(q_zen.replace("ae", "e"))
+        for bt in list(base_terms):
+            if bt.endswith("o") and len(bt) >= 3:
+                base_terms.append(bt[:-1] + "e")
+            if "oa" in bt:
+                base_terms.append(bt.replace("oa", "ua"))
+            elif "ua" in bt:
+                base_terms.append(bt.replace("ua", "oa"))
+        for bt in base_terms:
+            if bt not in lemma_terms:
+                lemma_terms.append(bt)
 
     it_terms = []
     if verso == "it":
