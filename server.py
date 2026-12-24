@@ -704,6 +704,20 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
 _indicizza_dizionario(GLOSSARIO_TIG, "TIG")
 _indicizza_dizionario(GLOSSARIO_EXTRA, "Extra")
 
+# Ordina TIG_ZEN_SINGOLI mettendo per primi i lemmi singoli esatti e brevi
+for _wk, _lst in TIG_ZEN_SINGOLI.items():
+    _lst.sort(key=lambda item: (
+        0 if re.sub(r"\s+", "", normalizza_zen(re.sub(r"\([^)]*\)", "", item[0]))) == _wk else 1,
+        0 if "/" not in item[1] or "/1" in item[1] else 1,
+        _parole_pulite_zen(item[0]),
+        len(item[0]),
+    ))
+
+# Aggiunge varianti verbali frequenti (es. vaggo -> andare) in VERBI_LIJ_IDX
+for _v_form, _v_it in [("vaggo", "andare"), ("vanni", "andare"), ("daggo", "dare"), ("staggo", "stare"), ("fasso", "fare"), ("femo", "fare")]:
+    if _v_it in VERBI_CONIUGATI:
+        VERBI_LIJ_IDX.setdefault(_v_form, set()).add(_v_it)
+
 def _chiave_fonetica_zen(s: str) -> str:
     t = re.sub(r"[^a-z]", "", (s or "").lower())
     if not t:
@@ -938,7 +952,8 @@ ATTENZIONE AI FALSI AMICI E ALLE FORME CHIAVE GENOVESI:
 - avéi (avere): ò = ho | t'æ = hai | l'à = ha | émmo = abbiamo | æi = avete | àn = hanno.
 - êse (essere): són = sono | t'ê = sei | l'é / gh'é / n'é / s'é = è / c'è / ne è / si è | sémmo = siamo | sæi = siete | són = sono.
 - Pronomi: mi = io | me = mi | ti = tu | te = ti | ne = ci / ne | se = si / ci riflessivo ("se vedémmo" = ci vediamo).
-- Lessico tipico: cà/cæ = casa/case | figgeu/figeu = ragazzo/ragazzi | òmmu/òmmo/òmmi = uomo/uomini | seu = sorella/sorelle | fræ = fratello/fratelli | moæ = madre | poæ = padre | sêuxoa = suocera | chì = qui | là = lì | òua = adesso | ancheu = oggi | dômàn = domani | vêi = ieri | ciù = più | aprêuvo a = dietro a / stare + gerundio | acatâ = comprare | cangiâ = cambiare | demoâse = divertirsi | scibén che = sebbene.
+- Lessico tipico: cà/cæ = casa/case | figgeu/figeu = ragazzo/ragazzi | òmmu/òmmo/òmmi = uomo/uomini | seu = sorella/sorelle | fræ = fratello/fratelli | moæ = madre | poæ = padre | sêuxoa = suocera | chì = qui | là = lì | òua = adesso (ôa = ora!) | ancheu = oggi | dômàn = domani | vêi = ieri | ciù = più | aprêuvo a = dietro a / stare + gerundio | acatâ = comprare | cangiâ = cambiare | demoâse = divertirsi | scibén che = sebbene.
+- Falsi amici frequenti: bàrba = zio | scàgno = ufficio | gràmmo = cattivo | lèsto = svelto oppure finito/spacciato | tòcco = pezzo | mêgo = medico | gòtto = bicchiere | fàmme = fame | mànco = meno/neppure | móscio = benestante | bùllo = elegante | fàtto = insipido | serâ = chiudere | càssa = mestolo | ràngo = zoppo | dîto = detto | sósta = superbia.
 
 Restituisci sempre in JSON:
 - 'letterale_it': traduzione italiana fedele, precisa e naturale del significato letterale della frase genovese (rispettando tempi verbali, genere, numero e pronomi).
@@ -1012,9 +1027,9 @@ def _chiama_gemini(contents, sys_instr, schema=None):
     if think_h not in ("low", "medium", "high", "xhigh"):
         think_h = "low"
     modelli = [
-        ("gemini-3.5-flash-lite", "minimal"),
         ("gemini-4-helium", "low"),
         ("gemini-4-hydrogen", think_h),
+        ("gemini-3.5-flash-lite", "minimal"),
     ]
     ora = time.time()
     attivi = [(m, t) for m, t in modelli if _COOLDOWN_MODELLI.get(m, 0) <= ora]
@@ -1246,14 +1261,28 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                 verbi_visti.add(cand)
         for cand in cands:
             if cand in GLOSSARIO_IDX:
-                for orig, trad, fonte in sorted(GLOSSARIO_IDX[cand], key=lambda x: PRIORITA_FONTE.get(x[2], 9))[:2]:
+                ord_g = sorted(
+                    GLOSSARIO_IDX[cand],
+                    key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _parole_pulite_zen(x[1]), len(x[1])),
+                )
+                ha_tig = any(x[2] == "TIG" for x in ord_g)
+                prese = 0
+                for orig, trad, fonte in ord_g:
+                    # Se esiste gia una voce TIG pulita, evita frasi lunghe fuori tema da Extra
+                    if ha_tig and fonte == "Extra" and _parole_pulite_zen(trad) > 3:
+                        continue
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
+                    prese += 1
+                    if prese >= 2:
+                        break
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
     punteggi = []
     for ex in ESEMPI_WIKI:
+        if ex.get("peso", 1) <= 2 and ("ventemigli" in (ex.get("lij") or "").lower() or re.search(r"\b[a-zàèéìòóùîâêôû]*(?:mp|mb)[a-zàèéìòóùîâêôû]*\b", ex.get("lij") or "", re.I)):
+            continue
         comuni = parole_chiave & ex["parole_it_norm"]
         if not comuni or _esempio_e_bocciato("it_to_lij", ex):
             continue
@@ -1267,16 +1296,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
     tokens = normalizza_zen(frase_lij).split()
-    voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
-    for n in (3, 2):
-        for i in range(len(tokens) - n + 1):
-            sub = " ".join(tokens[i:i + n])
-            if sub in TIG_ZEN_FRASI_IDX:
-                for zen_p, it_k in TIG_ZEN_FRASI_IDX[sub][:2]:
-                    chiave = f"{zen_p}->{it_k}"
-                    if chiave not in viste:
-                        voci_trovate.append(f"- {zen_p} = {it_k}")
-                        viste.add(chiave)
+    voci_trovate, frasi_trovate, viste, verbi_trovati, verbi_visti = [], [], set(), [], set()
     for tok in tokens:
         if len(tok) < 2 or tok in STOPWORDS_LIJ:
             continue
@@ -1292,6 +1312,16 @@ def cerca_aiuti_lij_to_it(frase_lij: str):
                     if chiave not in viste:
                         voci_trovate.append(f"- {zen_v} = {it_k}")
                         viste.add(chiave)
+    for n in (3, 2):
+        for i in range(len(tokens) - n + 1):
+            sub = " ".join(tokens[i:i + n])
+            if sub in TIG_ZEN_FRASI_IDX:
+                for zen_p, it_k in TIG_ZEN_FRASI_IDX[sub][:2]:
+                    chiave = f"{zen_p}->{it_k}"
+                    if chiave not in viste:
+                        frasi_trovate.append(f"- {zen_p} = {it_k}")
+                        viste.add(chiave)
+    voci_trovate = (voci_trovate[:20] + frasi_trovate[:8])
     parole_chiave = set()
     for t in tokens:
         if t not in STOPWORDS_LIJ:
