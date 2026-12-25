@@ -3,7 +3,7 @@
   "categorie": [
     {
       "id": "medioevo",
-      "titolo": "Medioevo (sec. XIII–XIV)"
+      "titolo": "Medioevo (XIII–XIV)"
     },
     {
       "id": "cinque_sette",
@@ -11,15 +11,15 @@
     },
     {
       "id": "ottocento",
-      "titolo": "'800 (Dizionari e Teatro)"
+      "titolo": "'800"
     },
     {
       "id": "novecento",
-      "titolo": "'900 (Poesia e Canzone)"
+      "titolo": "'900"
     },
     {
       "id": "oggi",
-      "titolo": "Oggi (Grafîa Ofiçiâ)"
+      "titolo": "Oggi"
     },
     {
       "id": "teatro",
@@ -27,11 +27,15 @@
     },
     {
       "id": "musica",
-      "titolo": "Musica e Cantanti"
+      "titolo": "Musica (Storia)"
+    },
+    {
+      "id": "canzoni",
+      "titolo": "Canzoni (per anno)"
     },
     {
       "id": "cinema",
-      "titolo": "Cinema e Audiovisivi"
+      "titolo": "Cinema"
     }
   ],
   "tappe": [
@@ -46,7 +50,8 @@
       "autore": "Poeta e notaio della Repubblica di Genova",
       "descrizione": "Primo grande monumento letterario in volgare genovese: 147 rime tra cronaca civile, battaglie navali (Meloria, Curzola), vita quotidiana e riflessioni morali.",
       "citazione_ze": "Zena e puoì a l'é citae pinn-a de zente e d'ogni ben.",
-      "citazione_it": "Genova è città piena di gente e di ogni bene (adattamento dal corpus)."
+      "citazione_it": "Genova è città piena di gente e di ogni bene (adattamento dal corpus).",
+      "ordine_anno": 1290
     },
     {
       "id": "giustiniani_foglietta",
@@ -59,7 +64,8 @@
       "autore": "Mons. Agostino Giustiniani (1537) · Paolo Foglietta (1598)",
       "descrizione": "Dagli «Annali della Repubblica di Genova» di Agostino Giustiniani (1537) alle «Rime diverse in lingua genovese» di Paolo Foglietta (1598), prima celebre raccolta a stampa che rivendica la dignità della lingua della Repubblica.",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1537
     },
     {
       "id": "cavalli",
@@ -72,7 +78,8 @@
       "autore": "Gian Giacomo Cavalli (edizioni 1636, 1745, 1823)",
       "descrizione": "Capolavoro del Barocco genovese: sonetti, canzoni e madrigali che portano la lingua ligure ai vertici della lirica colta europea (digitalizzato anche nella Mediatêca di zeneize.net).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1636
     },
     {
       "id": "defranchi_balilla",
@@ -86,7 +93,8 @@
       "autore": "Stefano De Franchi (1714–1785)",
       "descrizione": "Nel Settecento brilla la frase storica di Portoria del 1746 («Che l'ìnse?», dal verbo zenéize insâ = incominciare), mentre Stefano De Franchi porta sul palco «Ro Chitarrin o sae strologamento» (1772) e gli adattamenti genovesi da Molière.",
       "citazione_ze": "Che l'ìnse?",
-      "citazione_it": "Che si cominci? / Lo incominciamo? (dal verbo zenéize «insâ»)."
+      "citazione_it": "Che si cominci? / Lo incominciamo? (dal verbo zenéize «insâ»).",
+      "ordine_anno": 1746
     },
     {
       "id": "piaggio",
@@ -99,7 +107,8 @@
       "autore": "Martin Piaggio (1774–1843)",
       "descrizione": "Favolista e satiro amatissimo dal popolo genovese, autore dei celebri almanacchi popolari e delle favole in versi, fonte preziosa anche per le forme verbali storiche.",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1815
     },
     {
       "id": "olivieri_1841",
@@ -112,7 +121,8 @@
       "autore": "Giuseppe Olivieri",
       "descrizione": "Pioniere della lessicografia genovese moderna con due edizioni fondamentali (1841 e 1851), integralmente consultabili nei Dizionari Storici di tIG+.",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1841
     },
     {
       "id": "casaccia_paganini_pfb",
@@ -125,7 +135,8 @@
       "autore": "Giovanni Casaccia (1851, 1876), Angelo Paganini (1857), P.F.B. (1873), Luigi Persoglio",
       "descrizione": "La stagione d'oro dei grandi vocabolari dell'800 (tutti e 6 i volumi = 59.315 voci sono ricercabili nei Dizionari Storici di tIG+), affiancata dalla produzione narrativa e religiosa in genovese di padre Luigi Persoglio (su lij.wikisource.org).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1851
     },
     {
       "id": "drammaturghi_800_900",
@@ -140,7 +151,8 @@
       "autore": "Nicolò Bacigalupo (1837–1904), Emanuele Canesi, Emerico Valentinetti, Enzo La Rosa, Ugo Palmerini, Umberto Morucchio, Aldo Acquarone, Orengo, Alessandro Varaldo, Sabatino Lopez",
       "descrizione": "Attribuzioni verificate: Bacigalupo («I manezzi pe maiâ unn-a figgia», «Piggiase ò mâ dò Ròsso ò cartâ», «A balla de fumme», «Un bel caxo», «A filosofia do peruché»); Valentinetti («Pignasecca e Pignaverde»); Canesi («I Guastavino e i Passalacqua», «Trotto d'ase»); La Rosa («Colpi di timone»); Palmerini («Articolo quinto», «Il dente del giudizio»); Morucchio («Metallurgiche Tiscornia»); Acquarone («Bocce»); Orengo («Sotto a chi tocca»); Varaldo («Quando a rôcca a cerca ô füso»); Lopez («Si chiude»).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1874
     },
     {
       "id": "randaccio_malinverni_frisoni",
@@ -154,7 +166,23 @@
       "autore": "Carlo Randaccio (1894), Gaetano Frisoni & P. A. F. Gazzo (1910), Carlo Malinverni (1908, 1921)",
       "descrizione": "«Dell'idioma e della letteratura genovese» di Randaccio (1894), il «Dizionario Moderno Genovese-Italiano» di Frisoni (1910, con 1000 proverbi e rimario di P. Gazzo) e le raccolte liriche di Carlo Malinverni («Due brócche de viovétta» 1908, «Bólle de savón» 1921).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1894
+    },
+    {
+      "id": "govi_teatro",
+      "anno": "1913–1966",
+      "epoca": "Teatro & TV (RAI)",
+      "categorie": [
+        "novecento",
+        "teatro"
+      ],
+      "titolo": "Gilberto Govi, Rina Gaioni e le storiche riprese RAI (1958–1960)",
+      "autore": "Gilberto Govi (1885–1966), Rina Gaioni (1893–1984) · Regia TV: Vito Molinari · Cast storici: Luigi Dameri, Sergio Fosco, Anna Bolens, Lina Volonghi, Alberto Sorrentino, Franco Sportelli, Carlo Bagno, Piero Mazzarella",
+      "descrizione": "Dalla compagnia «La dialettale» (1913 con Achille Chiarella) alle sette riprese RAI registrate nel 1958–1960 (cofanetto «Tutto Govi»: Maneggi, Pignasecca, Sotto a chi tocca, Quello bonanima, Colpi di timone, Impresa trasporti, Gildo Peragallo). Copioni e documenti conservati nel Fondo Govi al Museo Biblioteca dell'Attore.",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1913
     },
     {
       "id": "trallalero_trad",
@@ -170,7 +198,8 @@
       "autore": "Repertorio orale anonimo · Elaborazioni: Paolo Besagno (1919–2008), Carbone/Margutti · Studi: Edward Neill, Laura Parodi",
       "descrizione": "Canto polifonico a cappella a 5 voci (Tenore, Contralto/Bagascetta, Chitarra vocale, Baritono, Basso), documentato anche da Alan Lomax nel 1954 (Cultural Equity). Squadre storiche e attive: I Giovani Canterini di Sant'Olcese, Squadra Valpolcevera, Canterini della Vecchia Sturla, La Squadra, La Concordia Valbisagno, Balilla Portoria. Nota: il repertorio orale anonimo va distinto dagli arrangiamenti moderni.",
       "citazione_ze": "Quando son stæto in mëzo a-o mâ, / me son voltòu inderê a guardâ: / ho visto Zena tutta illuminâ, / e me son misso a cianze e a sospirâ.",
-      "citazione_it": "Quando sono stato in mezzo al mare, mi sono voltato indietro a guardare: ho visto Genova tutta illuminata e mi sono messo a piangere e sospirare (da «La partenza»)."
+      "citazione_it": "Quando sono stato in mezzo al mare, mi sono voltato indietro a guardare: ho visto Genova tutta illuminata e mi sono messo a piangere e sospirare (da «La partenza»).",
+      "ordine_anno": 1919
     },
     {
       "id": "cappello_carbone_classici",
@@ -184,21 +213,8 @@
       "autore": "Mario Cappello (1895–1954), Attilio Margutti (1898–1946), Costanzo Carbone (1888–1969), Piero Bozzo (1906–1986), Agostino Dodero (1909–1988)",
       "descrizione": "«Ma se ghe penso» (1925, prima esecutrice segnalata Luisa Rondolotti; poi Cappello, Govi, Mina/Martelli, Paoli, Lauzi, Otto, Antonella Ruggiero); «A canson da Cheullia» (1927), «Piccon, dagghe cianin!» (1928), «Zena sotta in pê» (1944, Cappello), «Ave Maria Zeneize» (Bozzo/Dodero, 1962–64). Testo originale del 1925 qui sotto.",
       "citazione_ze": "E son chi lontan da-o mê paize / e son chi tra gente forestêa, / ma a-a seia quando s'inbrunn-a l'ôrizonte / me sento in cheu un stranho magon. / Ma se ghe penso, alôa mi veddo o mâ...",
-      "citazione_it": "E sono qui lontano dal mio paese / tra gente straniera / ma la sera quando imbrunisce l'orizzonte / sento in cuore uno strano nodo alla gola. / Ma se ci penso, allora vedo il mare..."
-    },
-    {
-      "id": "govi_teatro",
-      "anno": "1913–1966",
-      "epoca": "Teatro & TV (RAI)",
-      "categorie": [
-        "novecento",
-        "teatro"
-      ],
-      "titolo": "Gilberto Govi, Rina Gaioni e le storiche riprese RAI (1958–1960)",
-      "autore": "Gilberto Govi (1885–1966), Rina Gaioni (1893–1984) · Regia TV: Vito Molinari · Cast storici: Luigi Dameri, Sergio Fosco, Anna Bolens, Lina Volonghi, Alberto Sorrentino, Franco Sportelli, Carlo Bagno, Piero Mazzarella",
-      "descrizione": "Dalla compagnia «La dialettale» (1913 con Achille Chiarella) alle sette riprese RAI registrate nel 1958–1960 (cofanetto «Tutto Govi»: Maneggi, Pignasecca, Sotto a chi tocca, Quello bonanima, Colpi di timone, Impresa trasporti, Gildo Peragallo). Copioni e documenti conservati nel Fondo Govi al Museo Biblioteca dell'Attore.",
-      "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "E sono qui lontano dal mio paese / tra gente straniera / ma la sera quando imbrunisce l'orizzonte / sento in cuore uno strano nodo alla gola. / Ma se ci penso, allora vedo il mare...",
+      "ordine_anno": 1925
     },
     {
       "id": "marzari_parodi_genova_canta",
@@ -213,7 +229,8 @@
       "autore": "Interpreti: Giuseppe Marzari (1900–1974), Piero Parodi (1935–2022), Giuanin du Righi, Franca Lai, I Condor · Autori accreditati: Moretto, Ruju, Samuele Isopiro, Anselmi, Odino, Piccone, Buzzelli/Lugaro, Borgo, Risso",
       "descrizione": "Crediti discografici documentati: «A seissento» (Moretto / Parodi), «Canto perché son imbriego» (Moretto / Parodi), «U sturnellu du pescou» e «U povou miliu» (Ruju / Parodi), «Sensa maûê» (Isopiro), «Agenzia Pacciugo» e «Diluvio universale» (Anselmi / Marzari), «Tiribi Taraba» (Ruju / Parodi, anche canto tradizionale). Nella Mediatêca ALB anche «Aténti a-o Brêuxo» e «A stràdda bónna» di Marzari.",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1930
     },
     {
       "id": "firpo_gismondi",
@@ -226,95 +243,8 @@
       "autore": "Edoardo Firpo (1889–1957) · Alfredo Gismondi (1955)",
       "descrizione": "La poesia in genovese raggiunge con Firpo («O fiore in sce-o rian») la grande lirica contemporanea italiana, mentre Alfredo Gismondi pubblica nel 1955 il Nuovo Vocabolario Genovese-Italiano ricostruendo anche la coniugazione storica del passato remoto.",
       "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "scuola_genovese_autore",
-      "anno": "1962–2017",
-      "epoca": "Scuola Genovese & Cantautori",
-      "categorie": [
-        "novecento",
-        "oggi",
-        "musica"
-      ],
-      "titolo": "Lauzi, Otto, Sentieri, Paoli, De André, Pagani, Fossati, De Scalzi, Alloisio",
-      "autore": "Giorgio Calabrese, Bruno Lauzi, Natalino Otto, Joe Sentieri, Gino Paoli, Fabrizio De André, Mauro Pagani, Ivano Fossati, Vittorio & Aldo De Scalzi, Roberta Alloisio, Paolo Cogorno, Roberto Ballerini, Max Manfredi, Federico Sirianni",
-      "descrizione": "«O frigideiro» e «A bertoela» (Calabrese/Lauzi, 1962); brani di Calabrese per Natalino Otto e Joe Sentieri (1964–65); «Ciao, salutime un po' Zena» (Paoli, 1975); «Crêuza de mä» (De André/Pagani, 1984: 7 tracce + crediti d'album Mussida, Calloni, Arcari, Domna Samiou); «'Â çimma» e «Mégu megùn» (De André/Fossati, 1990); «Mandilli» (De Scalzi, 2008); «Janua» (Alloisio, Targa Tenco 2011).",
-      "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "trilli_gruppi_folk",
-      "anno": "1973–Oggi",
-      "epoca": "Folk Genovese",
-      "categorie": [
-        "novecento",
-        "oggi",
-        "musica"
-      ],
-      "titolo": "I Trilli (Pucci Deliperi & Pippo Zullo) e i gruppi folk cittadini",
-      "autore": "Giuseppe «Pucci» Deliperi (1938–1997), Giuseppe «Pippo» Zullo (1948–2007), Vladimiro «Vladi» Zullo, Gruppo Folclorico Città di Genova, Gruppo Folk I Zeneixi",
-      "descrizione": "Il repertorio popolare riportato al successo negli anni '70 («Trilli Trilli», «Vico drito Pontexello», «Saluta Zena», «Olidin olidena», «Noiatri do Braxil») e le antologie folk cittadine («Liguria Folk», 2008).",
-      "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "academia_brenno_1970_2008",
-      "anno": "1970–2008–Oggi",
-      "epoca": "Académia Ligùstica do Brénno",
-      "categorie": [
-        "novecento",
-        "oggi"
-      ],
-      "titolo": "Académia Ligùstica do Brénno (zeneize.net), Grafîa Ofiçiâ & TIG",
-      "autore": "Fondatori 1970: Aldo Agosto, Luigi De Martini, Carlo P. Pessino, Vito Elio Petrucci, William Piastra · Lessicografi: Fiorenzo Toso (1998), Carlo Olivari (2006) · Web & TIG 2008: Franco Bampi",
-      "descrizione": "Fondata il 24 giugno 1970, promotrice della Bibliografia dialettale ligure (1980, con A Compagna). Dopo il sito pioniere «Ziàrdua» di Conrad Montpetit (2000), il 23 aprile 2008 nasce zeneize.net con la Grafîa Ofiçiâ (volume S.E.S. 2009) e il TIG di Franco Bampi — lo standard di tIG+.",
-      "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "mediateca_cansoin_alb",
-      "anno": "Archivio ALB",
-      "epoca": "Mediatêca Cansoìn Zenéixi",
-      "categorie": [
-        "novecento",
-        "oggi",
-        "musica"
-      ],
-      "titolo": "Autori trascritti nella Mediatêca dell'Académia (zeneize.net)",
-      "autore": "Bubi Senarega & Vito Elio Petrucci, Matteo Merli, Sergio Alemanno, Mario Bertorello, Marco Cambri, Luigi Cornetto, Benito «Bunny» Merli, Bartolomeo Marcenaro & L.G. Dellepiane, Carlo Cinelli",
-      "descrizione": "Brani in Grafîa Ofiçiâ su zeneize.net: «Serenâta» (Petrucci/Senarega, 2008), «O fràvego» (Matteo Merli), «Górfo de Zêna» (Belleno/De Scalzi/Merli), «O strasê» (Alemanno), «Ninnami» (Cambri), «Caróggi» (Cornetto), «O dialétto» (Marcenaro/Dellepiane), «Rónpo o teléfono» e «A rêua» (Bunny Merli), «Castéllo Ràggio» (Cinelli).",
-      "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "teatro_moderno",
-      "anno": "1980–Oggi",
-      "epoca": "Teatro Contemporaneo",
-      "categorie": [
-        "novecento",
-        "oggi",
-        "teatro"
-      ],
-      "titolo": "Teatri, compagnie attive e interpreti contemporanei",
-      "autore": "Tullio Solenghi, Jurij Ferrini, Broncoviz (Crozza, Dighero, Cesena, Pirovano, Signoris), Teatro Rina e Gilberto Govi, Teatro Nazionale di Genova, Compagnie dialettali",
-      "descrizione": "Sulle scene moderne proseguono le compagnie storiche (San Fruttuoso, Goliardica Mario Baistrocchi dal 1913, Nuova Compagnia Comica Genovese, La Torretta di Savona, Teatro Govi di Bolzaneto diretto da Ivaldo Castellani) e le produzioni di Tullio Solenghi dai classici di Govi. Repertorio storico censito su teatrodialettaleligure.it e archivio.teatrodigenova.org.",
-      "citazione_ze": "",
-      "citazione_it": ""
-    },
-    {
-      "id": "musica_oggi",
-      "anno": "1995–Oggi",
-      "epoca": "Pop, Ska, Folk-Rock & Rap",
-      "categorie": [
-        "oggi",
-        "musica"
-      ],
-      "titolo": "Buio Pesto, Sensasciou, Mandillâ e scena rap/indie ligure",
-      "autore": "Buio Pesto (Massimo Morini & Massimo Bosso), Sensasciou, Mandillâ, Mike fC",
-      "descrizione": "Dai Buio Pesto («Belinlandia» 1995, «Basilico» 2004, «Palanche» 2006, «Zeneize» 2012 — nota: alternano brani in genovese e in italiano), allo ska/reggae dei Sensasciou («In scio bleu»), al folk-rock dei Mandillâ fino al rap in genovese di Mike fC («Inte 'n abrasso»).",
-      "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1931
     },
     {
       "id": "cinema_genovese_e_teatro",
@@ -329,7 +259,8 @@
       "autore": "Registi: Gennaro Righelli, Giorgio Bianchi, Nunzio Malasomma, Anton Giulio Majano, Massimo Morini, Pietro Marcello, Daniele Costantini, Yuri Dellacasa & Paolo Fossati",
       "descrizione": "Distinzione rigorosa: film con Govi («Colpi di timone» 1942; «Che tempi!» 1948 in italiano; «Il diavolo in convento» 1950; «Lui, lei e il nonno» 1959); film dei Buio Pesto («InvaXön» 2004, «Capitan Basilico» 2008 e 2011); il docufilm nei caruggi con dialoghi originali in genovese «La bocca del lupo» (2009); «Amore che vieni, amore che vai» (2008); il documentario «La nuova scuola genovese» (2021).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1942
     },
     {
       "id": "cinema_ambientato_liguria",
@@ -344,7 +275,102 @@
       "autore": "Registi: René Clément, Roberto Rossellini, Renato Castellani, Dino Risi, Fred Zinnemann, Stelvio Massi, Silvio Soldini, Enrico Casarosa, Paolo Sorrentino",
       "descrizione": "Nota metodologica: «girato a Genova» non equivale a «in lingua genovese». Tra i grandi titoli ambientati sul territorio: «Le mura di Malapaga» (1949, Oscar), «Il generale Della Rovere» (1959, Leone d'Oro), «Mare matto» (1963), «Profumo di donna» (1974), «Mark il poliziotto» / «Genova a mano armata» (1975–76), «Giorni e nuvole» (2007), «Fabrizio De André - Principe libero» (2018), «Luca» (Disney-Pixar, 2021) e «Parthenope» (2024).",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 1949
+    },
+    {
+      "id": "scuola_genovese_autore",
+      "anno": "1962–2017",
+      "epoca": "Scuola Genovese & Cantautori",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Lauzi, Otto, Sentieri, Paoli, De André, Pagani, Fossati, De Scalzi, Alloisio",
+      "autore": "Giorgio Calabrese, Bruno Lauzi, Natalino Otto, Joe Sentieri, Gino Paoli, Fabrizio De André, Mauro Pagani, Ivano Fossati, Vittorio & Aldo De Scalzi, Roberta Alloisio, Paolo Cogorno, Roberto Ballerini, Max Manfredi, Federico Sirianni",
+      "descrizione": "«O frigideiro» e «A bertoela» (Calabrese/Lauzi, 1962); brani di Calabrese per Natalino Otto e Joe Sentieri (1964–65); «Ciao, salutime un po' Zena» (Paoli, 1975); «Crêuza de mä» (De André/Pagani, 1984: 7 tracce + crediti d'album Mussida, Calloni, Arcari, Domna Samiou); «'Â çimma» e «Mégu megùn» (De André/Fossati, 1990); «Mandilli» (De Scalzi, 2008); «Janua» (Alloisio, Targa Tenco 2011).",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1962
+    },
+    {
+      "id": "academia_brenno_1970_2008",
+      "anno": "1970–2008–Oggi",
+      "epoca": "Académia Ligùstica do Brénno",
+      "categorie": [
+        "novecento",
+        "oggi"
+      ],
+      "titolo": "Académia Ligùstica do Brénno (zeneize.net), Grafîa Ofiçiâ & TIG",
+      "autore": "Fondatori 1970: Aldo Agosto, Luigi De Martini, Carlo P. Pessino, Vito Elio Petrucci, William Piastra · Lessicografi: Fiorenzo Toso (1998), Carlo Olivari (2006) · Web & TIG 2008: Franco Bampi",
+      "descrizione": "Fondata il 24 giugno 1970, promotrice della Bibliografia dialettale ligure (1980, con A Compagna). Dopo il sito pioniere «Ziàrdua» di Conrad Montpetit (2000), il 23 aprile 2008 nasce zeneize.net con la Grafîa Ofiçiâ (volume S.E.S. 2009) e il TIG di Franco Bampi — lo standard di tIG+.",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1970
+    },
+    {
+      "id": "trilli_gruppi_folk",
+      "anno": "1973–Oggi",
+      "epoca": "Folk Genovese",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "I Trilli (Pucci Deliperi & Pippo Zullo) e i gruppi folk cittadini",
+      "autore": "Giuseppe «Pucci» Deliperi (1938–1997), Giuseppe «Pippo» Zullo (1948–2007), Vladimiro «Vladi» Zullo, Gruppo Folclorico Città di Genova, Gruppo Folk I Zeneixi",
+      "descrizione": "Il repertorio popolare riportato al successo negli anni '70 («Trilli Trilli», «Vico drito Pontexello», «Saluta Zena», «Olidin olidena», «Noiatri do Braxil») e le antologie folk cittadine («Liguria Folk», 2008).",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1973
+    },
+    {
+      "id": "teatro_moderno",
+      "anno": "1980–Oggi",
+      "epoca": "Teatro Contemporaneo",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "teatro"
+      ],
+      "titolo": "Teatri, compagnie attive e interpreti contemporanei",
+      "autore": "Tullio Solenghi, Jurij Ferrini, Broncoviz (Crozza, Dighero, Cesena, Pirovano, Signoris), Teatro Rina e Gilberto Govi, Teatro Nazionale di Genova, Compagnie dialettali",
+      "descrizione": "Sulle scene moderne proseguono le compagnie storiche (San Fruttuoso, Goliardica Mario Baistrocchi dal 1913, Nuova Compagnia Comica Genovese, La Torretta di Savona, Teatro Govi di Bolzaneto diretto da Ivaldo Castellani) e le produzioni di Tullio Solenghi dai classici di Govi. Repertorio storico censito su teatrodialettaleligure.it e archivio.teatrodigenova.org.",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1980
+    },
+    {
+      "id": "musica_oggi",
+      "anno": "1995–Oggi",
+      "epoca": "Pop, Ska, Folk-Rock & Rap",
+      "categorie": [
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Buio Pesto, Sensasciou, Mandillâ e scena rap/indie ligure",
+      "autore": "Buio Pesto (Massimo Morini & Massimo Bosso), Sensasciou, Mandillâ, Mike fC",
+      "descrizione": "Dai Buio Pesto («Belinlandia» 1995, «Basilico» 2004, «Palanche» 2006, «Zeneize» 2012 — nota: alternano brani in genovese e in italiano), allo ska/reggae dei Sensasciou («In scio bleu»), al folk-rock dei Mandillâ fino al rap in genovese di Mike fC («Inte 'n abrasso»).",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 1995
+    },
+    {
+      "id": "mediateca_cansoin_alb",
+      "anno": "Archivio ALB",
+      "epoca": "Mediatêca Cansoìn Zenéixi",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Autori trascritti nella Mediatêca dell'Académia (zeneize.net)",
+      "autore": "Bubi Senarega & Vito Elio Petrucci, Matteo Merli, Sergio Alemanno, Mario Bertorello, Marco Cambri, Luigi Cornetto, Benito «Bunny» Merli, Bartolomeo Marcenaro & L.G. Dellepiane, Carlo Cinelli",
+      "descrizione": "Brani in Grafîa Ofiçiâ su zeneize.net: «Serenâta» (Petrucci/Senarega, 2008), «O fràvego» (Matteo Merli), «Górfo de Zêna» (Belleno/De Scalzi/Merli), «O strasê» (Alemanno), «Ninnami» (Cambri), «Caróggi» (Cornetto), «O dialétto» (Marcenaro/Dellepiane), «Rónpo o teléfono» e «A rêua» (Bunny Merli), «Castéllo Ràggio» (Cinelli).",
+      "citazione_ze": "",
+      "citazione_it": "",
+      "ordine_anno": 2008
     },
     {
       "id": "fonti_archivi_liguri",
@@ -360,7 +386,214 @@
       "autore": "Regione Liguria, Università & Archivi nazionali",
       "descrizione": "Risorse ufficiali e aperte per approfondire: zeneize.net (Académia), acompagna.org, bibliotecadigitale.regione.liguria.it, bibliocat.regione.liguria.it, lij.wikisource.org (es. Luigi Persoglio), gutenberg.org/ebooks/51857 (E. Rossi 1865), archive.org (G.B. Ratto 1893), culturalequity.org (Trallaleri Lomax 1954), discografia.dds.it, teatrodialettaleligure.it, archivio.teatrodigenova.org, europeana.eu.",
       "citazione_ze": "",
-      "citazione_it": ""
+      "citazione_it": "",
+      "ordine_anno": 2025
+    }
+  ],
+  "canzoni": [
+    {
+      "anno": 1925,
+      "titolo": "Ma se ghe penso",
+      "autori": "Mario Cappello (testo), Mario Cappello & Attilio Margutti (musica)",
+      "esecutori": "Luisa Rondolotti (prima segnalata), Mario Cappello, Gilberto Govi, Mina, Gino Paoli, Bruno Lauzi, Natalino Otto, Piero Parodi, I Trilli"
+    },
+    {
+      "anno": 1927,
+      "titolo": "A canson da Cheullia",
+      "autori": "Costanzo Carbone (testo), Attilio Margutti (musica)",
+      "esecutori": "Mario Cappello, I Trilli, Franca Lai"
+    },
+    {
+      "anno": 1928,
+      "titolo": "Piccon, dagghe cianin!",
+      "autori": "Costanzo Carbone (testo), Attilio Margutti & Mario Cappello (musica)",
+      "esecutori": "Mario Cappello, Giuseppe Marzari, Piero Parodi, I Trilli"
+    },
+    {
+      "anno": 1944,
+      "titolo": "Zena sotta in pê",
+      "autori": "Mario Cappello",
+      "esecutori": "Mario Cappello"
+    },
+    {
+      "anno": 1954,
+      "titolo": "La partenza / Trallaleri (raccolta Alan Lomax)",
+      "autori": "Tradizionale anonimo",
+      "esecutori": "Squadre di Trallalero genovesi (archivio Cultural Equity)"
+    },
+    {
+      "anno": 1962,
+      "titolo": "A bertoela",
+      "autori": "Giorgio Calabrese (testo), Bruno Lauzi (musica)",
+      "esecutori": "Bruno Lauzi"
+    },
+    {
+      "anno": 1962,
+      "titolo": "O frigideiro",
+      "autori": "Giorgio Calabrese (testo), Bruno Lauzi (musica)",
+      "esecutori": "Bruno Lauzi"
+    },
+    {
+      "anno": 1964,
+      "titolo": "Ave Maria Zeneize",
+      "autori": "Piero Bozzo (testo 1962), Agostino Dodero (musica 1964)",
+      "esecutori": "Agostino Dodero, Coro Campodonico, Vecchia Sturla, I Trilli, Vittorio De Scalzi"
+    },
+    {
+      "anno": 1964,
+      "titolo": "Bossa figgeu / Arrio",
+      "autori": "Giorgio Calabrese, Joe Sentieri",
+      "esecutori": "Joe Sentieri"
+    },
+    {
+      "anno": 1964,
+      "titolo": "Madda-enna / O pescou",
+      "autori": "Giorgio Calabrese, Natalino Otto",
+      "esecutori": "Natalino Otto"
+    },
+    {
+      "anno": 1965,
+      "titolo": "Texo / Me son innamoou de ti",
+      "autori": "Giorgio Calabrese, Natalino Otto",
+      "esecutori": "Natalino Otto"
+    },
+    {
+      "anno": 1969,
+      "titolo": "Neutte a Boccadaze / Valzer de Portofin (LP Canzoni Genovesi)",
+      "autori": "Repertorio tradizionale / vari",
+      "esecutori": "Corale Vecchia Sturla (dir. Agostino Dodero), Gruppo Folcloristico Genovese"
+    },
+    {
+      "anno": 1970,
+      "titolo": "Foxe de Zena",
+      "autori": "Piccone (e rielab. Giuseppe Deliperi)",
+      "esecutori": "Giovani Canterini di Sant'Olcese, I Trilli, La Concordia Valbisagno"
+    },
+    {
+      "anno": 1972,
+      "titolo": "A seissento",
+      "autori": "Moretto / Piero Parodi (crediti Genova Canta)",
+      "esecutori": "Piero Parodi, Mario Cappello, I Trilli"
+    },
+    {
+      "anno": 1972,
+      "titolo": "Strazzetti d'Arbà / Ballata triste (LP Genova 1)",
+      "autori": "Repertorio cittadino / vari",
+      "esecutori": "Piero Parodi"
+    },
+    {
+      "anno": 1973,
+      "titolo": "Agenzia Pacciugo / U povou miliu (LP Genova vol. 6)",
+      "autori": "Anselmi (Agenzia Pacciugo); Ruju (U povou miliu)",
+      "esecutori": "Giuseppe Marzari, Giuanin du Righi, Piero Parodi"
+    },
+    {
+      "anno": 1973,
+      "titolo": "Saluta Zena",
+      "autori": "Giuseppe Deliperi, Giuseppe Zullo",
+      "esecutori": "I Trilli, Trio Universal"
+    },
+    {
+      "anno": 1973,
+      "titolo": "Trilli Trilli",
+      "autori": "Tradizionale (rielab. Giuseppe Deliperi & Giuseppe Zullo)",
+      "esecutori": "I Trilli, Joe Sentieri, Buio Pesto"
+    },
+    {
+      "anno": 1973,
+      "titolo": "U sturnellu du pescou / Sensa maûê (LP Genova 3)",
+      "autori": "Ruju / Isopiro",
+      "esecutori": "Piero Parodi"
+    },
+    {
+      "anno": 1975,
+      "titolo": "Ciao, salutime un po' Zena",
+      "autori": "Gino Paoli",
+      "esecutori": "Gino Paoli"
+    },
+    {
+      "anno": 1975,
+      "titolo": "L'ultimo tango / Schitta pescio",
+      "autori": "Giuseppe Deliperi, Giuseppe Zullo",
+      "esecutori": "I Trilli, Piero Parodi"
+    },
+    {
+      "anno": 1976,
+      "titolo": "Vico drito Pontexello / Boccadaze",
+      "autori": "Giuseppe Deliperi, Giuseppe Zullo",
+      "esecutori": "I Trilli"
+    },
+    {
+      "anno": 1977,
+      "titolo": "Noiatri do Braxil",
+      "autori": "Giuseppe Deliperi, Giuseppe Zullo",
+      "esecutori": "I Trilli"
+    },
+    {
+      "anno": 1984,
+      "titolo": "Crêuza de mä (e album: Jamin-a, Sidún, Sinàn Capudàn Pascià, Â pittima, Â duménega, D'ä mæ riva)",
+      "autori": "Fabrizio De André & Mauro Pagani",
+      "esecutori": "Fabrizio De André (con Mauro Pagani, Franco Mussida, Walter Calloni)"
+    },
+    {
+      "anno": 1990,
+      "titolo": "'Â çimma / Mégu megùn",
+      "autori": "Fabrizio De André, Ivano Fossati",
+      "esecutori": "Fabrizio De André"
+    },
+    {
+      "anno": 1992,
+      "titolo": "Catainin a fa u pisettu / A mè muè ghe l'ho ditu (LP Valpolcevera)",
+      "autori": "Tradizionale",
+      "esecutori": "Squadra di Canto Popolare Valpolcevera"
+    },
+    {
+      "anno": 1995,
+      "titolo": "Belinlandia",
+      "autori": "Massimo Morini, Massimo Bosso",
+      "esecutori": "Buio Pesto"
+    },
+    {
+      "anno": 1996,
+      "titolo": "Dolcenera (strofe in genovese)",
+      "autori": "Fabrizio De André, Ivano Fossati",
+      "esecutori": "Fabrizio De André"
+    },
+    {
+      "anno": 2004,
+      "titolo": "Basilico / Mia",
+      "autori": "Massimo Morini, Massimo Bosso",
+      "esecutori": "Buio Pesto"
+    },
+    {
+      "anno": 2008,
+      "titolo": "Comme t'e bella Zena / Mandilli (album)",
+      "autori": "Vittorio De Scalzi, Aldo De Scalzi (con Paolo Cogorno e coll.)",
+      "esecutori": "Vittorio De Scalzi, Aldo De Scalzi"
+    },
+    {
+      "anno": 2008,
+      "titolo": "Serenâta",
+      "autori": "Vito Elio Petrucci, Bubi Senarega",
+      "esecutori": "Bubi Senarega (Mediatêca ALB)"
+    },
+    {
+      "anno": 2011,
+      "titolo": "Janua (album — Targa Tenco)",
+      "autori": "Vittorio & Aldo De Scalzi, Paolo Cogorno, Gian Piero Alloisio",
+      "esecutori": "Roberta Alloisio"
+    },
+    {
+      "anno": 2012,
+      "titolo": "Zeneize (album)",
+      "autori": "Massimo Morini, Massimo Bosso",
+      "esecutori": "Buio Pesto"
+    },
+    {
+      "anno": 2022,
+      "titolo": "Verde (singolo)",
+      "autori": "Massimo Morini, Massimo Bosso",
+      "esecutori": "Buio Pesto"
     }
   ]
 }

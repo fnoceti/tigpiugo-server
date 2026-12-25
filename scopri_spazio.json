@@ -8,7 +8,7 @@
         "Centro Storico",
         "Ponente",
         "Levante",
-        "Colline e Valbisagno"
+        "Valli del Genovesato"
       ]
     },
     {
@@ -29,9 +29,18 @@
     },
     {
       "id": "entroterra",
-      "titolo": "Entrotæra e Monti",
+      "titolo": "Entrotæra e Valli",
       "sottosezioni": [
+        "Valli del Genovesato",
         "Apenìn e Valli"
+      ]
+    },
+    {
+      "id": "oltregiogo",
+      "titolo": "Oltregiogo",
+      "sottosezioni": [
+        "Novese e Val Scrivia",
+        "Ovadese e Val Trebbia"
       ]
     },
     {
@@ -55,56 +64,6 @@
   ],
   "voci": [
     {
-      "id": "zena",
-      "ze": "Zêna",
-      "it": "Genova",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Centro Storico",
-      "descrizione": "Capoluogo ligure; il nome storico in Grafîa Ofiçiâ."
-    },
-    {
-      "id": "bocadaze",
-      "ze": "Bocadâze",
-      "it": "Boccadasse",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Levante",
-      "descrizione": "Antico borgo marinaro di Genova tra Albaro e Sturla."
-    },
-    {
-      "id": "arba",
-      "ze": "Arbâ",
-      "it": "Albaro",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Levante",
-      "descrizione": "Storico quartiere collinare a levante del centro."
-    },
-    {
-      "id": "carignan",
-      "ze": "Carignàn",
-      "it": "Carignano",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Centro Storico",
-      "descrizione": "Collina affacciata sul porto antico, sede della basilica di S. Maria Assunta."
-    },
-    {
-      "id": "aegoaverde",
-      "ze": "Ægoavèrde",
-      "it": "Acquaverde",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Centro Storico",
-      "descrizione": "Piazza storica davanti alla stazione di Genova Piazza Principe."
-    },
-    {
       "id": "acaseua",
       "ze": "Acasêua",
       "it": "Acquasola",
@@ -113,306 +72,6 @@
       ],
       "sottosezione": "Centro Storico",
       "descrizione": "Storica spianata e parco pubblico ottocentesco nel cuore di Genova."
-    },
-    {
-      "id": "cornigen",
-      "ze": "Cornigén",
-      "it": "Cornigliano",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Ponente",
-      "descrizione": "Delegazione del ponente genovese allo sbocco della Val Polcevera."
-    },
-    {
-      "id": "pegi",
-      "ze": "Pêgi",
-      "it": "Pegli",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Ponente",
-      "descrizione": "Delegazione costiera del ponente celebre per Villa Durazzo-Pallavicini."
-    },
-    {
-      "id": "votri",
-      "ze": "Vôtri",
-      "it": "Voltri",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Ponente",
-      "descrizione": "Estremo ponente cittadino, antica tradizione cartaria e marinara."
-    },
-    {
-      "id": "nervi",
-      "ze": "Nèrvi",
-      "it": "Nervi",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Levante",
-      "descrizione": "Estremo levante cittadino noto per la passeggiata Anita Garibaldi e i parchi."
-    },
-    {
-      "id": "camoggi",
-      "ze": "Camóggi",
-      "it": "Camogli",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Golfo Paradiso e Tigullio",
-      "descrizione": "Borgo marinaro del Golfo Paradiso celebre per le case alte e colorate."
-    },
-    {
-      "id": "portofin",
-      "ze": "Pòrtofìn",
-      "it": "Portofino",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Golfo Paradiso e Tigullio",
-      "descrizione": "Piazzetta e insenatura simbolo del promontorio omonimo."
-    },
-    {
-      "id": "rapallo",
-      "ze": "Rapàllo",
-      "it": "Rapallo",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Golfo Paradiso e Tigullio",
-      "descrizione": "Città principale del Tigullio occidentale."
-    },
-    {
-      "id": "ciavari",
-      "ze": "Ciàvari",
-      "it": "Chiavari",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Golfo Paradiso e Tigullio",
-      "descrizione": "Città dei portici alla foce del torrente Entella."
-    },
-    {
-      "id": "lavagna",
-      "ze": "Lavàgna",
-      "it": "Lavagna",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Golfo Paradiso e Tigullio",
-      "descrizione": "Località che dà il nome alla celebre pietra ardesia."
-    },
-    {
-      "id": "spezza",
-      "ze": "Spézza",
-      "it": "La Spezia",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Spezzino e 5 Tære",
-      "descrizione": "Capoluogo del Levante ligure affacciato sul Golfo dei Poeti."
-    },
-    {
-      "id": "portovenere",
-      "ze": "Portovénere",
-      "it": "Portovenere",
-      "categorie": [
-        "levante"
-      ],
-      "sottosezione": "Spezzino e 5 Tære",
-      "descrizione": "Antico borgo fortificato all'imbocco del Golfo della Spezia."
-    },
-    {
-      "id": "sanna",
-      "ze": "Sànn-a",
-      "it": "Savona",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Savonese",
-      "descrizione": "Capoluogo del Ponente centrale, celebre per la Torretta e la ceramica."
-    },
-    {
-      "id": "finale",
-      "ze": "Finâ",
-      "it": "Finale Ligure",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Savonese",
-      "descrizione": "Borgo storico tra Finalborgo, Finalmarina e Finalpia."
-    },
-    {
-      "id": "arbenga",
-      "ze": "Arbénga",
-      "it": "Albenga",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Savonese",
-      "descrizione": "Città delle torri nella piana omonima."
-    },
-    {
-      "id": "inperia",
-      "ze": "Inpéria",
-      "it": "Imperia",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Imperiese",
-      "descrizione": "Capoluogo nato dall'unione di Porto Maurizio e Oneglia."
-    },
-    {
-      "id": "sanreummo",
-      "ze": "Sanréummo",
-      "it": "Sanremo",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Imperiese",
-      "descrizione": "Città dei fiori nella Riviera di Ponente."
-    },
-    {
-      "id": "vintimiggia",
-      "ze": "Vintimìggia",
-      "it": "Ventimiglia",
-      "categorie": [
-        "ponente"
-      ],
-      "sottosezione": "Imperiese",
-      "descrizione": "Città di confine alla foce del Roia."
-    },
-    {
-      "id": "antoa",
-      "ze": "Àntoa",
-      "it": "Monte Antola",
-      "categorie": [
-        "entroterra"
-      ],
-      "sottosezione": "Apenìn e Valli",
-      "descrizione": "Vetta simbolo dell'Appennino ligure tra Val Trebbia, Scrivia e Brevenna."
-    },
-    {
-      "id": "caroggio",
-      "ze": "caróggio",
-      "it": "vicolo stretto",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Città e Vie",
-      "descrizione": "Tipica viuzza stretta e ombrosa dei centri storici liguri."
-    },
-    {
-      "id": "creuza",
-      "ze": "crêuza",
-      "it": "viottola mattonata in salita",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Città e Vie",
-      "descrizione": "Stradina pedonale acciottolata tra muretti a secco che scende verso il mare o sale in collina."
-    },
-    {
-      "id": "ciassa",
-      "ze": "ciàssa",
-      "it": "piazza",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Città e Vie",
-      "descrizione": "Spazio pubblico aperto tra le case o davanti alle chiese."
-    },
-    {
-      "id": "meu",
-      "ze": "méu",
-      "it": "molo",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Mâ e Còsta",
-      "descrizione": "Banchina o diga foranea a protezione del porto."
-    },
-    {
-      "id": "scheuggio",
-      "ze": "schéuggio",
-      "it": "scoglio",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Mâ e Còsta",
-      "descrizione": "Masso roccioso emergente dal mare lungo la costa ligure."
-    },
-    {
-      "id": "maenna",
-      "ze": "mænn-a",
-      "it": "marina, litorale, spiaggia",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Mâ e Còsta",
-      "descrizione": "Fascia costiera abitata o arenile affacciato sul mare."
-    },
-    {
-      "id": "bricco",
-      "ze": "brìcco",
-      "it": "altura, poggio, cima rocciosa",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Campàgna e Mónti",
-      "descrizione": "Rilievo collinare o montuoso molto frequente nella toponomastica ligure."
-    },
-    {
-      "id": "alb_san_pe",
-      "ze": "Sàn Pê d'Ænn-a",
-      "it": "Sampierdarena",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Ponente",
-      "descrizione": "Storica delegazione del ponente genovese (da zeneize.net: nel '500 vi sorgevano ville patrizie lungo la lunga spiaggia davanti alle case)."
-    },
-    {
-      "id": "alb_pra",
-      "ze": "Prà",
-      "it": "Pra'",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Ponente",
-      "descrizione": "Delegazione del ponente celebre in tutto il mondo per il basilico genovese DOP."
-    },
-    {
-      "id": "alb_cheulia",
-      "ze": "A Chéulia",
-      "it": "La Cheullia (Sarzano / Ravecca)",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Centro Storico",
-      "descrizione": "Antico rione popolare del centro storico dove nacque anche Niccolò Paganini."
-    },
-    {
-      "id": "alb_portoia",
-      "ze": "Portöia",
-      "it": "Portoria",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Centro Storico",
-      "descrizione": "Storico sestiere genovese legato alla rivolta del 1746 (Balilla: «Che l'ìnse?»)."
-    },
-    {
-      "id": "alb_portego",
-      "ze": "pòrtego",
-      "it": "androne / ingresso del palazzo",
-      "categorie": [
-        "termini"
-      ],
-      "sottosezione": "Città e Vie",
-      "descrizione": "Nota ALB: nei palazzi e caruggi genovesi lo spazio da cui partono le scale si chiama «pòrtego» (non «portón», che indica una porta grande)."
     },
     {
       "id": "cat_luogo_0",
@@ -425,6 +84,47 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "pron_ae_fuori",
+      "ze": "æ → ai / ê  —  IPA /ɛː/ → /aj/ oppure /eː/",
+      "it": "Assenza della «æ» aperta lunga fuori Genova",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Vocali (å, æ → ai/ê)",
+      "descrizione": "Fuori Genova la vocale anteriore semiaperta lunga genovese «æ» /ɛː/ spesso non esiste: in diverse aree è conservato l'antico dittongo «ai» /aj/ (o /ai/), mentre in altre si chiude in «ê» lunga /eː/."
+    },
+    {
+      "id": "val_aegoasanta",
+      "ze": "Ægoasànta",
+      "it": "Acquasanta",
+      "categorie": [
+        "genova",
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Santuario e stazione termale tra Mele e Voltri."
+    },
+    {
+      "id": "aegoaverde",
+      "ze": "Ægoavèrde",
+      "it": "Acquaverde",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Piazza storica davanti alla stazione di Genova Piazza Principe."
+    },
+    {
+      "id": "antoa",
+      "ze": "Àntoa",
+      "it": "Monte Antola",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Vetta simbolo dell'Appennino ligure tra Val Trebbia, Scrivia e Brevenna."
+    },
+    {
       "id": "cat_luogo_1",
       "ze": "Aràsce, Aràsci",
       "it": "Alassio",
@@ -435,14 +135,74 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
-      "id": "cat_luogo_2",
-      "ze": "Rensén, Insén",
-      "it": "Arenzano",
+      "id": "arba",
+      "ze": "Arbâ",
+      "it": "Albaro",
       "categorie": [
         "genova"
       ],
-      "sottosezione": "Zêna e Quartieri (TIG)",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+      "sottosezione": "Levante",
+      "descrizione": "Storico quartiere collinare a levante del centro."
+    },
+    {
+      "id": "arbenga",
+      "ze": "Arbénga",
+      "it": "Albenga",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Città delle torri nella piana omonima."
+    },
+    {
+      "id": "oltre_arqua",
+      "ze": "Arquâ",
+      "it": "Arquata Scrivia",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Porta d'ingresso della Valle Scrivia nell'Oltregiogo."
+    },
+    {
+      "id": "val_bargaggi",
+      "ze": "Bargàggi",
+      "it": "Bargagli",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune dell'alta Val Bisagno verso la Scoffera."
+    },
+    {
+      "id": "oltre_bazalusso",
+      "ze": "Bazalùsso",
+      "it": "Basaluzzo",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Località dell'Oltregiogo novese."
+    },
+    {
+      "id": "oltre_beubio",
+      "ze": "Béubio",
+      "it": "Bobbio",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Ovadese e Val Trebbia",
+      "descrizione": "Storica città dell'alta Val Trebbia legata alle antiche vie liguri-appenniniche."
+    },
+    {
+      "id": "oltre_beuxo",
+      "ze": "Bêuxo",
+      "it": "Bosio",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Comune dell'Oltregiogo tra i piani delle Capanne di Marcarolo e Gavi."
     },
     {
       "id": "cat_luogo_3",
@@ -452,6 +212,26 @@
         "genova"
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "bocadaze",
+      "ze": "Bocadâze",
+      "it": "Boccadasse",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Antico borgo marinaro di Genova tra Albaro e Sturla."
+    },
+    {
+      "id": "cat_luogo_5",
+      "ze": "Bordighêa",
+      "it": "Bordighera",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
@@ -465,14 +245,106 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
-      "id": "cat_luogo_5",
-      "ze": "Bordighêa",
-      "it": "Bordighera",
+      "id": "bricco",
+      "ze": "brìcco",
+      "it": "altura, poggio, cima rocciosa",
       "categorie": [
-        "ponente"
+        "termini"
       ],
-      "sottosezione": "Riviera di Ponente",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+      "sottosezione": "Campàgna e Mónti",
+      "descrizione": "Rilievo collinare o montuoso molto frequente nella toponomastica ligure."
+    },
+    {
+      "id": "stor_bricco_detto",
+      "ze": "brìcco (Andâ pe-i brìcchi)",
+      "it": "balza, dirupo, greppo (Casaccia 1876)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Casaccia (1876): «Luogo selvaggio, dirupato e scosceso. Andä pe-i bricchi = arrampicarsi per dirupi, per balze»."
+    },
+    {
+      "id": "val_buzalla",
+      "ze": "Buzàlla",
+      "it": "Busalla",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Centro principale dell'alta Valle Scrivia."
+    },
+    {
+      "id": "oltre_cabella",
+      "ze": "Cabélla Lìgure",
+      "it": "Cabella Ligure",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Comune dell'alta Val Borbera nell'Oltregiogo storico."
+    },
+    {
+      "id": "camoggi",
+      "ze": "Camóggi",
+      "it": "Camogli",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Borgo marinaro del Golfo Paradiso celebre per le case alte e colorate."
+    },
+    {
+      "id": "val_canpo",
+      "ze": "Cànpo",
+      "it": "Campo Ligure",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Borgo della Valle Stura celebre per la filigrana."
+    },
+    {
+      "id": "val_canpomon",
+      "ze": "Canpomón",
+      "it": "Campomorone",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune dell'alta Val Polcevera verso il passo della Bocchetta."
+    },
+    {
+      "id": "carignan",
+      "ze": "Carignàn",
+      "it": "Carignano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Collina affacciata sul porto antico, sede della basilica di S. Maria Assunta."
+    },
+    {
+      "id": "stor_caroggetto",
+      "ze": "carogétto",
+      "it": "chiassuolo, piccolo vicolo (P.F.B. 1873)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Attestato nei dizionari storici ottocenteschi (P.F.B. 1873): diminutivo di caróggio («caroggetto», «caroggin»). Es. «Caroggio da Cazaña» = Vico Casana."
+    },
+    {
+      "id": "caroggio",
+      "ze": "caróggio",
+      "it": "vicolo stretto",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Tipica viuzza stretta e ombrosa dei centri storici liguri."
     },
     {
       "id": "cat_luogo_6",
@@ -505,6 +377,36 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "alb_cheulia",
+      "ze": "A Chéulia",
+      "it": "La Cheullia (Sarzano / Ravecca)",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Antico rione popolare del centro storico dove nacque anche Niccolò Paganini."
+    },
+    {
+      "id": "ciassa",
+      "ze": "ciàssa",
+      "it": "piazza",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Spazio pubblico aperto tra le case o davanti alle chiese."
+    },
+    {
+      "id": "ciavari",
+      "ze": "Ciàvari",
+      "it": "Chiavari",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Città dei portici alla foce del torrente Entella."
+    },
+    {
       "id": "cat_luogo_9",
       "ze": "Coghêuo, Cogoêuo",
       "it": "Cogoleto",
@@ -513,6 +415,36 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cornigen",
+      "ze": "Cornigén",
+      "it": "Cornigliano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione del ponente genovese allo sbocco della Val Polcevera."
+    },
+    {
+      "id": "creuza",
+      "ze": "crêuza",
+      "it": "viottola mattonata in salita",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Stradina pedonale acciottolata tra muretti a secco che scende verso il mare o sale in collina."
+    },
+    {
+      "id": "finale",
+      "ze": "Finâ",
+      "it": "Finale Ligure",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Borgo storico tra Finalborgo, Finalmarina e Finalpia."
     },
     {
       "id": "cat_luogo_10",
@@ -535,6 +467,36 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "oltre_gavi",
+      "ze": "Gâvi",
+      "it": "Gavi",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Borgo fortificato dell'Oltregiogo celebre per il Forte e il vino Cortese."
+    },
+    {
+      "id": "inperia",
+      "ze": "Inpéria",
+      "it": "Imperia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Capoluogo nato dall'unione di Porto Maurizio e Oneglia."
+    },
+    {
+      "id": "pron_a_ponente",
+      "ze": "å  —  IPA /ɒ/ ~ /ɔ/",
+      "it": "A tonica velarizzata verso O aperta (Ponente)",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Vocali (å, æ → ai/ê)",
+      "descrizione": "In molte località del Ponente la «a» tonica si arrotonda verso una vocale posteriore aperta o semiaperta arrotondata /ɒ/ ~ /ɔ/ (a metà tra /a/ e /ɔ/). Segno proposto per renderla nei toponimi e nelle forme locali: «å»."
+    },
+    {
       "id": "cat_luogo_12",
       "ze": "Itàlia",
       "it": "Italia",
@@ -555,6 +517,16 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "lavagna",
+      "ze": "Lavàgna",
+      "it": "Lavagna",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Località che dà il nome alla celebre pietra ardesia."
+    },
+    {
       "id": "cat_luogo_14",
       "ze": "Lèrxi, Lèrze",
       "it": "Lerici",
@@ -562,16 +534,6 @@
         "levante"
       ],
       "sottosezione": "Riviera di Levante",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
-    },
-    {
-      "id": "cat_luogo_15",
-      "ze": "Ligùria",
-      "it": "Liguria",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
@@ -585,6 +547,36 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "cat_luogo_15",
+      "ze": "Ligùria",
+      "it": "Liguria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "maenna",
+      "ze": "mænn-a",
+      "it": "marina, litorale, spiaggia",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Fascia costiera abitata o arenile affacciato sul mare."
+    },
+    {
+      "id": "cat_luogo_35",
+      "ze": "mænn-a, spiâgia, rîva do mâ, ciàzza",
+      "it": "spiaggia",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Lessico geografico",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
       "id": "cat_luogo_17",
       "ze": "Maràsci",
       "it": "Marassi",
@@ -593,6 +585,37 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "val_mazon",
+      "ze": "Mazón",
+      "it": "Masone",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune della Valle Stura al confine col passo del Turchino."
+    },
+    {
+      "id": "val_me",
+      "ze": "Mê",
+      "it": "Mele",
+      "categorie": [
+        "genova",
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune alle spalle di Voltri sulla salita del Turchino (Acquasanta)."
+    },
+    {
+      "id": "meu",
+      "ze": "méu",
+      "it": "molo",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Banchina o diga foranea a protezione del porto."
     },
     {
       "id": "cat_luogo_18",
@@ -615,6 +638,66 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "oltre_montaldeo",
+      "ze": "Montaldêo",
+      "it": "Montaldeo",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Ovadese e Val Trebbia",
+      "descrizione": "Antico feudo ligure-piemontese nell'Ovadese."
+    },
+    {
+      "id": "val_monteuggio",
+      "ze": "Montéuggio",
+      "it": "Montoggio",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune dell'alta Valle Scrivia."
+    },
+    {
+      "id": "nervi",
+      "ze": "Nèrvi",
+      "it": "Nervi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Estremo levante cittadino noto per la passeggiata Anita Garibaldi e i parchi."
+    },
+    {
+      "id": "oltre_neuve",
+      "ze": "Nêuve",
+      "it": "Novi Ligure",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Città storica dell'Oltregiogo genovese, legata per secoli alla Repubblica di Genova."
+    },
+    {
+      "id": "pron_nn_fuori",
+      "ze": "nn- → n  —  IPA /ŋ/ → /n/",
+      "it": "Assenza della N velare intervocalica fuori Genova",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "La tipica nasale velare intervocalica genovese resa in Grafîa Ofiçiâ con «nn-» /ŋ/ (es. lùnn-a /ˈlyŋa/) è assente in molte parlate fuori Genova, dove rimane una semplice nasale alveolare «n» /n/ (es. /ˈlyna/)."
+    },
+    {
+      "id": "oltre_oa",
+      "ze": "Oâ (Goâ)",
+      "it": "Ovada",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Ovadese e Val Trebbia",
+      "descrizione": "Centro principale dell'Ovadese tra Orba e Stura, con parlata ligure d'Oltregiogo."
+    },
+    {
       "id": "cat_luogo_20",
       "ze": "Oêgìnn-a",
       "it": "Oregina",
@@ -623,6 +706,16 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "pegi",
+      "ze": "Pêgi",
+      "it": "Pegli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione costiera del ponente celebre per Villa Durazzo-Pallavicini."
     },
     {
       "id": "cat_luogo_21",
@@ -665,6 +758,16 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "alb_portego",
+      "ze": "pòrtego",
+      "it": "androne / ingresso del palazzo",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Nota ALB: nei palazzi e caruggi genovesi lo spazio da cui partono le scale si chiama «pòrtego» (non «portón», che indica una porta grande)."
+    },
+    {
       "id": "cat_luogo_25",
       "ze": "pòrto",
       "it": "porto",
@@ -673,6 +776,46 @@
       ],
       "sottosezione": "Lessico geografico",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "portofin",
+      "ze": "Pòrtofìn",
+      "it": "Portofino",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Piazzetta e insenatura simbolo del promontorio omonimo."
+    },
+    {
+      "id": "alb_portoia",
+      "ze": "Portöia",
+      "it": "Portoria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Storico sestiere genovese legato alla rivolta del 1746 (Balilla: «Che l'ìnse?»)."
+    },
+    {
+      "id": "portovenere",
+      "ze": "Portovénere",
+      "it": "Portovenere",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Antico borgo fortificato all'imbocco del Golfo della Spezia."
+    },
+    {
+      "id": "alb_pra",
+      "ze": "Prà",
+      "it": "Pra'",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione del ponente celebre in tutto il mondo per il basilico genovese DOP."
     },
     {
       "id": "cat_luogo_27",
@@ -695,6 +838,47 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "pron_r_ponente",
+      "ze": "ř  —  IPA /ɹ/",
+      "it": "R approssimante / evanescente del Ponente",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "Articolazione approssimante /ɹ/ simile alla «r» inglese di «we are» o alla «r» monovibrante/evanescente albanese, tipica di varie zone del Ponente ligure dove la «r» intervocalica non cade del tutto come a Genova ma assume questo timbro. Segno proposto: «ř»."
+    },
+    {
+      "id": "rapallo",
+      "ze": "Rapàllo",
+      "it": "Rapallo",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Città principale del Tigullio occidentale."
+    },
+    {
+      "id": "cat_luogo_2",
+      "ze": "Rensén, Insén",
+      "it": "Arenzano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "stor_rianetto",
+      "ze": "rianétto",
+      "it": "rivoletto, ruscelletto (Casaccia 1876)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Da Casaccia (1876): diminutivo di rìan (rivo, torrente). Molto frequente nella microtoponomastica ligure."
+    },
+    {
       "id": "cat_luogo_29",
       "ze": "Róieu, Rîeu",
       "it": "Rivarolo",
@@ -715,6 +899,66 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "val_ronco",
+      "ze": "Rónco",
+      "it": "Ronco Scrivia",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune della Valle Scrivia tra Busalla e Isola del Cantone."
+    },
+    {
+      "id": "val_roscigion",
+      "ze": "Roscigión",
+      "it": "Rossiglione",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune della Valle Stura (gli abitanti lo chiamano localmente «Rsciógni»)."
+    },
+    {
+      "id": "alb_san_pe",
+      "ze": "Sàn Pê d'Ænn-a",
+      "it": "Sampierdarena",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Storica delegazione del ponente genovese (da zeneize.net: nel '500 vi sorgevano ville patrizie lungo la lunga spiaggia davanti alle case)."
+    },
+    {
+      "id": "sanna",
+      "ze": "Sànn-a",
+      "it": "Savona",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Capoluogo del Ponente centrale, celebre per la Torretta e la ceramica."
+    },
+    {
+      "id": "sanreummo",
+      "ze": "Sanréummo",
+      "it": "Sanremo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Città dei fiori nella Riviera di Ponente."
+    },
+    {
+      "id": "val_santorçeize",
+      "ze": "Sànt'Orçéize",
+      "it": "Sant'Olcese",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune collinare della Val Polcevera, patria dei Giovani Canterini di Trallalero."
+    },
+    {
       "id": "cat_luogo_32",
       "ze": "Sarzànn-a",
       "it": "Sarzana",
@@ -723,6 +967,26 @@
       ],
       "sottosezione": "Riviera di Levante",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "val_savignon",
+      "ze": "Savignón",
+      "it": "Savignone",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune dell'alta Valle Scrivia."
+    },
+    {
+      "id": "scheuggio",
+      "ze": "schéuggio",
+      "it": "scoglio",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Masso roccioso emergente dal mare lungo la costa ligure."
     },
     {
       "id": "cat_luogo_33",
@@ -745,14 +1009,14 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
-      "id": "cat_luogo_35",
-      "ze": "mænn-a, spiâgia, rîva do mâ, ciàzza",
-      "it": "spiaggia",
+      "id": "spezza",
+      "ze": "Spézza",
+      "it": "La Spezia",
       "categorie": [
-        "termini"
+        "levante"
       ],
-      "sottosezione": "Lessico geografico",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Capoluogo del Levante ligure affacciato sul Golfo dei Poeti."
     },
     {
       "id": "cat_luogo_36",
@@ -785,6 +1049,16 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
+      "id": "val_toriggia",
+      "ze": "Torìggia",
+      "it": "Torriglia",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Centro dell'alta Val Trebbia, patria dei famosi canestrelli."
+    },
+    {
       "id": "cat_luogo_39",
       "ze": "Torìn",
       "it": "Torino",
@@ -793,6 +1067,16 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "pron_z_entroterra",
+      "ze": "ts / ź  —  IPA /dz/ (sonora), /ts/ (sorda)",
+      "it": "Affricata dentale dell'Entroterra (assente a Genova)",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "In diverse parlate dell'entroterra compare un'affricata dentale/alveolare sonora /dz/ (o sorda /ts/) assente nel genovese cittadino moderno. Proposta sperimentale d'autore per la scrittura locale: «ź» per /dz/ e «ts» per /ts/ (non usate nella Grafîa Ofiçiâ di Genova)."
     },
     {
       "id": "cat_luogo_40",
@@ -825,97 +1109,24 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
-      "id": "cat_luogo_43",
-      "ze": "Zoâgi",
-      "it": "Zoagli",
+      "id": "vintimiggia",
+      "ze": "Vintimìggia",
+      "it": "Ventimiglia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Città di confine alla foce del Roia."
+    },
+    {
+      "id": "votri",
+      "ze": "Vôtri",
+      "it": "Voltri",
       "categorie": [
         "genova"
       ],
-      "sottosezione": "Zêna e Quartieri (TIG)",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
-    },
-    {
-      "id": "pron_z_entroterra",
-      "ze": "ts / ź  —  IPA /dz/ (sonora), /ts/ (sorda)",
-      "it": "Affricata dentale dell'Entroterra (assente a Genova)",
-      "categorie": [
-        "pronunce"
-      ],
-      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "In diverse parlate dell'entroterra compare un'affricata dentale/alveolare sonora /dz/ (o sorda /ts/) assente nel genovese cittadino moderno. Proposta sperimentale d'autore per la scrittura locale: «ź» per /dz/ e «ts» per /ts/ (non usate nella Grafîa Ofiçiâ di Genova)."
-    },
-    {
-      "id": "pron_r_ponente",
-      "ze": "ř  —  IPA /ɹ/",
-      "it": "R approssimante / evanescente del Ponente",
-      "categorie": [
-        "pronunce"
-      ],
-      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "Articolazione approssimante /ɹ/ simile alla «r» inglese di «we are» o alla «r» monovibrante/evanescente albanese, tipica di varie zone del Ponente ligure dove la «r» intervocalica non cade del tutto come a Genova ma assume questo timbro. Segno proposto: «ř»."
-    },
-    {
-      "id": "pron_a_ponente",
-      "ze": "å  —  IPA /ɒ/ ~ /ɔ/",
-      "it": "A tonica velarizzata verso O aperta (Ponente)",
-      "categorie": [
-        "pronunce"
-      ],
-      "sottosezione": "Vocali (å, æ → ai/ê)",
-      "descrizione": "In molte località del Ponente la «a» tonica si arrotonda verso una vocale posteriore aperta o semiaperta arrotondata /ɒ/ ~ /ɔ/ (a metà tra /a/ e /ɔ/). Segno proposto per renderla nei toponimi e nelle forme locali: «å»."
-    },
-    {
-      "id": "stor_caroggetto",
-      "ze": "carogétto",
-      "it": "chiassuolo, piccolo vicolo (P.F.B. 1873)",
-      "categorie": [
-        "termini",
-        "pronunce"
-      ],
-      "sottosezione": "Lessico storico (1841–1876)",
-      "descrizione": "Attestato nei dizionari storici ottocenteschi (P.F.B. 1873): diminutivo di caróggio («caroggetto», «caroggin»). Es. «Caroggio da Cazaña» = Vico Casana."
-    },
-    {
-      "id": "stor_rianetto",
-      "ze": "rianétto",
-      "it": "rivoletto, ruscelletto (Casaccia 1876)",
-      "categorie": [
-        "termini",
-        "pronunce"
-      ],
-      "sottosezione": "Lessico storico (1841–1876)",
-      "descrizione": "Da Casaccia (1876): diminutivo di rìan (rivo, torrente). Molto frequente nella microtoponomastica ligure."
-    },
-    {
-      "id": "stor_bricco_detto",
-      "ze": "brìcco (Andâ pe-i brìcchi)",
-      "it": "balza, dirupo, greppo (Casaccia 1876)",
-      "categorie": [
-        "termini",
-        "pronunce"
-      ],
-      "sottosezione": "Lessico storico (1841–1876)",
-      "descrizione": "Casaccia (1876): «Luogo selvaggio, dirupato e scosceso. Andä pe-i bricchi = arrampicarsi per dirupi, per balze»."
-    },
-    {
-      "id": "pron_ae_fuori",
-      "ze": "æ → ai / ê  —  IPA /ɛː/ → /aj/ oppure /eː/",
-      "it": "Assenza della «æ» aperta lunga fuori Genova",
-      "categorie": [
-        "pronunce"
-      ],
-      "sottosezione": "Vocali (å, æ → ai/ê)",
-      "descrizione": "Fuori Genova la vocale anteriore semiaperta lunga genovese «æ» /ɛː/ spesso non esiste: in diverse aree è conservato l'antico dittongo «ai» /aj/ (o /ai/), mentre in altre si chiude in «ê» lunga /eː/."
-    },
-    {
-      "id": "pron_nn_fuori",
-      "ze": "nn- → n  —  IPA /ŋ/ → /n/",
-      "it": "Assenza della N velare intervocalica fuori Genova",
-      "categorie": [
-        "pronunce"
-      ],
-      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "La tipica nasale velare intervocalica genovese resa in Grafîa Ofiçiâ con «nn-» /ŋ/ (es. lùnn-a /ˈlyŋa/) è assente in molte parlate fuori Genova, dove rimane una semplice nasale alveolare «n» /n/ (es. /ˈlyna/)."
+      "sottosezione": "Ponente",
+      "descrizione": "Estremo ponente cittadino, antica tradizione cartaria e marinara."
     },
     {
       "id": "pron_x_sc_fuori",
@@ -925,7 +1136,27 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in French «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»)."
+      "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in francese «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»)."
+    },
+    {
+      "id": "zena",
+      "ze": "Zêna",
+      "it": "Genova",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Capoluogo ligure; il nome storico in Grafîa Ofiçiâ."
+    },
+    {
+      "id": "cat_luogo_43",
+      "ze": "Zoâgi",
+      "it": "Zoagli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
     }
   ]
 }

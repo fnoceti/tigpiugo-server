@@ -2,6 +2,10 @@
   "versione": 1,
   "categorie": [
     {
+      "id": "pesto",
+      "titolo": "Pésto"
+    },
+    {
       "id": "primi",
       "titolo": "Primi"
     },
@@ -40,6 +44,7 @@
       "titolo_ze": "O Pésto a-a zenéize",
       "titolo_it": "Il Pesto alla genovese",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -484,6 +489,7 @@
       "titolo_ze": "Pésto d'àggio e baxaicò (1863–1865)",
       "titolo_it": "Pesto storico ottocentesco (G.B. Ratto / E. Rossi)",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -521,6 +527,7 @@
       "titolo_ze": "Pésto co-e nôxe (Entrotæra e Disciplinâ)",
       "titolo_it": "Pesto con le noci (variante tradizionale / Disciplinare)",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -558,6 +565,7 @@
       "titolo_ze": "Pésto de pèrsa e porsémmo",
       "titolo_it": "Pesto antico di maggiorana e prezzemolo",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -595,6 +603,7 @@
       "titolo_ze": "O Marò (Pestón de fâve)",
       "titolo_it": "Il Marò (Pesto ligure di fave fresche)",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -920,6 +929,7 @@
       "titolo_ze": "Pésto co-i pignêu, bitîro e formàggio sàrdo (Ratto 1893)",
       "titolo_it": "Pesto di G.B. Ratto — edizione 1893 (svolta coi pinoli)",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -957,6 +967,7 @@
       "titolo_ze": "Pésto antîgo con porsémmo, bitîro e formàggio piaxentìn",
       "titolo_it": "Pesto antico col prezzemolo e formaggio piacentino",
       "categorie": [
+        "pesto",
         "salse",
         "magro"
       ],
@@ -1088,6 +1099,50 @@
       ],
       "preparazione_ze": "Deslenguâ a fænn-a de çéxi inte l'ægoa fréida con a sâ sénsa lasciâ grùmmi. Mètte in sciô fêugo e mesciâ de contìnoo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piàtto bàgno e lasciâ frèida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
       "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti)."
+    }
+  ],
+  "timeline_pesto": [
+    {
+      "anno": "1851–1857",
+      "titolo": "Prime definizioni nei vocabolari storici",
+      "dettaglio": "Casaccia (1851) e Paganini (1857) descrivono il «Pesto» come battuto di basilico (o maggiorana/prezzemolo), aglio e cacio sciolto con olio e acqua di minestra.",
+      "ricetta_id": "pesto_maggiorana"
+    },
+    {
+      "anno": "1863–1887",
+      "titolo": "G.B. Ratto (1863, 7ª ed. 1887) & E. Rossi (1865)",
+      "dettaglio": "Prime ricette a stampa: aglio, basilico, formaggio d'Olanda e parmigiano, senza pinoli (nel 1863 con poco burro, nel 1887 senza burro).",
+      "ricetta_id": "pesto_storico_1863"
+    },
+    {
+      "anno": "1893",
+      "titolo": "G.B. Ratto — edizione 1893 (entrano i pinoli)",
+      "dettaglio": "Sparisce il formaggio d'Olanda: entrano ufficialmente il formaggio sardo e i pinoli insieme a poco burro.",
+      "ricetta_id": "pesto_ratto_1893"
+    },
+    {
+      "anno": "Fine '800 – Primo '900",
+      "titolo": "Ricettario antico in genovese (prezzemolo & piacentino)",
+      "dettaglio": "Variante d'epoca («I piatti tradizionali da cuxin-na zeneize») con basilico, una manciata di prezzemolo, 60 g di burro e formaggio piacentino + sardo.",
+      "ricetta_id": "pesto_piaxentin_antico"
+    },
+    {
+      "anno": "Tradizione locale",
+      "titolo": "Varianti territoriali: Noci, Maggiorana e Marò",
+      "dettaglio": "Nell'entroterra uso delle noci, d'inverno maggiorana e prezzemolo, e in primavera il Marò (pestón de fâve).",
+      "ricetta_id": "maro_fave"
+    },
+    {
+      "anno": "XX secolo",
+      "titolo": "Pesto classico moderno (tecnica rotatoria)",
+      "dettaglio": "Consolidamento di Basilico genovese, aglio, pinoli, Parmigiano, Pecorino Fiore Sardo e olio EVO (in alcune zone anche un cucchiaio di crema di latte).",
+      "ricetta_id": "pesto_zeneize"
+    },
+    {
+      "anno": "Oggi",
+      "titolo": "Disciplinare di produzione Pesto Genovese",
+      "dettaglio": "Codifica percentuale con Basilico genovese DOP (min. 25%), olio EVO, Parmigiano/Grana, Pecorino DOP, aglio, pinoli mediterranei e noci facoltative.",
+      "ricetta_id": "pesto_noci_disciplinare"
     }
   ]
 }
