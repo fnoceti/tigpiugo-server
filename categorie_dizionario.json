@@ -25,8 +25,8 @@
       "id": "cucina",
       "titolo": "Cucina, Tavola e Piante",
       "icona": "restaurant",
-      "colore": "#8C6A4E",
-      "sfondo": "#F5EDE4"
+      "colore": "#7A583B",
+      "sfondo": "#EADCCF"
     },
     {
       "id": "mestieri",
@@ -53,8 +53,8 @@
       "id": "modi",
       "titolo": "Modi di dire e Proverbi",
       "icona": "auto_awesome",
-      "colore": "#0D9488",
-      "sfondo": "#E6FAF5"
+      "colore": "#424242",
+      "sfondo": "#DCDCDC"
     },
     {
       "id": "trasporti",
