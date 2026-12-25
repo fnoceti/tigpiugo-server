@@ -354,6 +354,496 @@
       ],
       "sottosezione": "Campàgna e Mónti",
       "descrizione": "Rilievo collinare o montuoso molto frequente nella toponomastica ligure."
+    },
+    {
+      "id": "alb_san_pe",
+      "ze": "Sàn Pê d'Ænn-a",
+      "it": "Sampierdarena",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Storica delegazione del ponente genovese (da zeneize.net: nel '500 vi sorgevano ville patrizie lungo la lunga spiaggia davanti alle case)."
+    },
+    {
+      "id": "alb_pra",
+      "ze": "Prà",
+      "it": "Pra'",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione del ponente celebre in tutto il mondo per il basilico genovese DOP."
+    },
+    {
+      "id": "alb_cheulia",
+      "ze": "A Chéulia",
+      "it": "La Cheullia (Sarzano / Ravecca)",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Antico rione popolare del centro storico dove nacque anche Niccolò Paganini."
+    },
+    {
+      "id": "alb_portoia",
+      "ze": "Portöia",
+      "it": "Portoria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Storico sestiere genovese legato alla rivolta del 1746 (Balilla: «Che l'ìnse?»)."
+    },
+    {
+      "id": "alb_portego",
+      "ze": "pòrtego",
+      "it": "androne / ingresso del palazzo",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Nota ALB: nei palazzi e caruggi genovesi lo spazio da cui partono le scale si chiama «pòrtego» (non «portón», che indica una porta grande)."
+    },
+    {
+      "id": "cat_luogo_0",
+      "ze": "acquâio, acquàrio",
+      "it": "Acquario",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_1",
+      "ze": "Aràsce, Aràsci",
+      "it": "Alassio",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_2",
+      "ze": "Rensén, Insén",
+      "it": "Arenzano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_3",
+      "ze": "Bezàgno",
+      "it": "Bisagno",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_4",
+      "ze": "Bösanæo, Borsanæo",
+      "it": "Bolzaneto",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_5",
+      "ze": "Bordighêa",
+      "it": "Bordighera",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_6",
+      "ze": "castelétto",
+      "it": "Castelletto",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_7",
+      "ze": "Çélle",
+      "it": "Celle",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_8",
+      "ze": "certôza",
+      "it": "Certosa",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_9",
+      "ze": "Coghêuo, Cogoêuo",
+      "it": "Cogoleto",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_10",
+      "ze": "finâle",
+      "it": "Finale",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_11",
+      "ze": "fôxe",
+      "it": "Foce",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_12",
+      "ze": "Itàlia",
+      "it": "Italia",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_13",
+      "ze": "lantèrna",
+      "it": "lanterna",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_14",
+      "ze": "Lèrxi, Lèrze",
+      "it": "Lerici",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Riviera di Levante",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_15",
+      "ze": "Ligùria",
+      "it": "Liguria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_16",
+      "ze": "Lêua, Loàn (it)",
+      "it": "Loano",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_17",
+      "ze": "Maràsci",
+      "it": "Marassi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_18",
+      "ze": "Milàn",
+      "it": "Milano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_19",
+      "ze": "Moâsànn-a",
+      "it": "Molassana",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_20",
+      "ze": "Oêgìnn-a",
+      "it": "Oregina",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_21",
+      "ze": "Piemónte",
+      "it": "Piemonte",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_22",
+      "ze": "Ponçéivia, Porçéivia",
+      "it": "Polcevera",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_23",
+      "ze": "pónte",
+      "it": "Ponte",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Lessico geografico",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_24",
+      "ze": "Pontedêximo",
+      "it": "Pontedecimo",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Lessico geografico",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_25",
+      "ze": "pòrto",
+      "it": "porto",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Lessico geografico",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_26",
+      "ze": "Pra",
+      "it": "Pra",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_27",
+      "ze": "quàrto",
+      "it": "Quarto",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_28",
+      "ze": "quìnto",
+      "it": "Quinto",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_29",
+      "ze": "Róieu, Rîeu",
+      "it": "Rivarolo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_30",
+      "ze": "Rómma",
+      "it": "Roma",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_31",
+      "ze": "Sàn Pê d’Ænn-a",
+      "it": "San pier d’arena",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_32",
+      "ze": "Sarzànn-a",
+      "it": "Sarzana",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Riviera di Levante",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_33",
+      "ze": "Séstri Levànte",
+      "it": "Sestri levante",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Riviera di Levante",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_34",
+      "ze": "Séstri Ponénte",
+      "it": "Sestri ponente",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_35",
+      "ze": "mænn-a, spiâgia, rîva do mâ, ciàzza",
+      "it": "spiaggia",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Lessico geografico",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_36",
+      "ze": "Stagén",
+      "it": "Staglieno",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_37",
+      "ze": "Strùppa",
+      "it": "Struppa",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_38",
+      "ze": "Stùrla",
+      "it": "Sturla",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_39",
+      "ze": "Torìn",
+      "it": "Torino",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_40",
+      "ze": "Valàdda do Bezàgno",
+      "it": "Val bisagno",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_41",
+      "ze": "Valàdda do Ponçéivia",
+      "it": "Val polcevera",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_42",
+      "ze": "Vâze, Varàzze (it)",
+      "it": "Varazze",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Riviera di Ponente",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "cat_luogo_43",
+      "ze": "Zoâgi",
+      "it": "Zoagli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Zêna e Quartieri (TIG)",
+      "descrizione": "Voce ufficiale dal lessico geografico TIG."
     }
   ]
 }

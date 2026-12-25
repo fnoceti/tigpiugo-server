@@ -28,6 +28,10 @@
     {
       "id": "musica",
       "titolo": "Musica e Cantanti"
+    },
+    {
+      "id": "cinema",
+      "titolo": "Cinema a Zêna e Ligùria"
     }
   ],
   "tappe": [
@@ -178,16 +182,16 @@
     {
       "id": "cappello_musica",
       "anno": "1925",
-      "epoca": "Canzone Genovese",
+      "epoca": "Canzone Genovese (Pubblico Dominio)",
       "categorie": [
         "novecento",
         "musica"
       ],
-      "titolo": "Ma se ghe penso — l'inno dei genovesi nel mondo",
-      "autore": "Testo e voce: Mario Cappello (1895–1954) · Musica: Attilio Margutti",
-      "descrizione": "Nata per gli emigranti genovesi in Sudamerica, divenne la canzone simbolo di Genova. Mario Cappello portò il canto in genovese nei teatri e alla radio, insieme a brani come «A Madonna da Guardia».",
-      "citazione_ze": "Ma se ghe pénso allôa mi véddo o mâ...",
-      "citazione_it": "Ma se ci penso allora io vedo il mare..."
+      "titolo": "Ma se ghe penso — Mario Cappello & Attilio Margutti",
+      "autore": "Testo: Mario Cappello (1895–1954) · Musica: Attilio Margutti (1898–1946)",
+      "descrizione": "Inno degli emigranti genovesi nel mondo (valzer lento 3/4). Qui sotto la prima strofa e il ritornello nella grafia storica originale del 1925.",
+      "citazione_ze": "E son chi lontan da-o mê paize / e son chi tra gente forestêa, / ma a-a seia quando s'inbrunn-a l'ôrizonte / me sento in cheu un stranho magon. / Ma se ghe penso, alôa mi veddo o mâ...",
+      "citazione_it": "E sono qui lontano dal mio paese / tra gente straniera / ma la sera quando imbrunisce l'orizzonte / sento in cuore uno strano nodo alla gola. / Ma se ci penso, allora vedo il mare..."
     },
     {
       "id": "govi_teatro",
@@ -273,6 +277,182 @@
       "descrizione": "Dal pop ironico in genovese dei Buio Pesto («Belinlandia», «Così bella») al cantautorato d'autore di Max Manfredi fino al rap e alle produzioni indipendenti delle nuove generazioni.",
       "citazione_ze": "",
       "citazione_it": ""
+    },
+    {
+      "id": "carbone_classici",
+      "anno": "1927–1928",
+      "epoca": "Canzone Genovese",
+      "categorie": [
+        "novecento",
+        "musica"
+      ],
+      "titolo": "Piccon, dagghe cianin!, A canson da Cheullia e A Seissento",
+      "autore": "Testi: Costanzo Carbone (1888–1969) · Musiche: Attilio Margutti & Mario Cappello",
+      "descrizione": "I grandi classici della Genova tra le due guerre: «A canson da Cheullia» (1927, il quartiere tra Ravecca e Sarzano), «Piccon, dagghe cianin!» (1928, sulle demolizioni di Ponticello e Via Madre di Dio) e la comica «A Seissento». Interpreti: Cappello, Piero Parodi, I Trilli, Franca Lai.",
+      "citazione_ze": "Piccon, dagghe cianin! No fâ tanti danni...",
+      "citazione_it": "Piccone, vacci piano! Non fare tanti danni... (grafia originale d'epoca)."
+    },
+    {
+      "id": "dodero_bozzo",
+      "anno": "1944–1964",
+      "epoca": "Canzone & Resistenza",
+      "categorie": [
+        "novecento",
+        "musica"
+      ],
+      "titolo": "Agostino Dodero, Piero Bozzo e Zena sotta in pê",
+      "autore": "Agostino Dodero (1909–1988), Piero Bozzo (1906–1986), Mario Cappello",
+      "descrizione": "Dalla canzone della Resistenza «Zena sotta in pê» (1944, Mario Cappello) fino all'«Ave Maria Zeneize» (testo di Piero Bozzo, 1962; musica di Agostino Dodero, 1964), dedicata alla Madonna della Guardia e portata in concerto anche dal Coro Campodonico e da Vittorio De Scalzi.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "trallalero_trad",
+      "anno": "Tradizionale / 1919–Oggi",
+      "epoca": "Trallalero Genovese",
+      "categorie": [
+        "ottocento",
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Il Trallalero: polifonia vocale a 5 parti e Paolo Besagno",
+      "autore": "Paolo Besagno (1919–2008) e Squadre storiche (I Giovani Canterini di Sant'Olcese, La Squadra, Gruppo Spontaneo Trallalero, Valbisagno, Vecchia Sturla, Valpolcevera)",
+      "descrizione": "Canto polifonico a cappella unico al mondo (Tenore, Contralto/Bagascetta, Chitarra vocale, Baritono, Basso). Tra i brani simbolo: «La partenza», «Trallalero antigo», «Quarto a-o mâ», «O trallalero canson de 'na vitta».",
+      "citazione_ze": "Quando son stæto in mëzo a-o mâ, / me son voltòu inderê a guardâ: / ho visto Zena tutta illuminâ, / e me son misso a cianze e a sospirâ.",
+      "citazione_it": "Quando sono stato in mezzo al mare, mi sono voltato indietro a guardare: ho visto Genova tutta illuminata e mi sono messo a piangere e sospirare."
+    },
+    {
+      "id": "cantautori_moderni",
+      "anno": "1962–2017",
+      "epoca": "Scuola Genovese & Nuova Musica",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Lauzi, Otto, Sentieri, De Scalzi, Alloisio, Cogorno e Ballerini",
+      "autore": "Giorgio Calabrese, Bruno Lauzi, Natalino Otto, Joe Sentieri, Gino Paoli, Vittorio & Aldo De Scalzi, Roberta Alloisio, Paolo Cogorno, Roberto Ballerini",
+      "descrizione": "Dai 45 giri di Calabrese-Lauzi («O frigideiro», «A bertoela») e Natalino Otto («Madda-enna», «O pescou»), all'album «Ciao, salutime un po' Zena» (Paoli, 1975), fino all'album «Mandilli» dei De Scalzi (2008) e «Janua» di Roberta Alloisio (Targa Tenco 2011).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "drammaturghi_minori",
+      "anno": "1880–1960",
+      "epoca": "Teatro Dialettale",
+      "categorie": [
+        "ottocento",
+        "novecento",
+        "teatro"
+      ],
+      "titolo": "I grandi commediografi del repertorio genovese",
+      "autore": "Nicolò Bacigalupo, Emerico Valentinetti, Enzo La Rosa, Luigi Orengo, Enrico Bassano, Emanuele Canesi, Umberto Morucchio, Sabatino Lopez, Alessandro Varaldo, Enrico Scaravelli, Achille Chiarella",
+      "descrizione": "Un repertorio ricchissimo oltre i titoli più famosi: «I manezzi pe majâ na figgia» (Bacigalupo), «Pignasecca e Pignaverde» e «Gildo Peragallo» (Valentinetti), «Colpi di timone» (La Rosa), «Sotto a chi tocca» (Orengo), «Il porto di casa mia» (Bassano), «Piggiâse o mâ do Rosso o cartâ» (Canesi), «Impresa trasporti» (Morucchio), «I Sciantilin» (Scaravelli).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "cinema_govi_ligure",
+      "anno": "1942–1960",
+      "epoca": "Cinema Storico",
+      "categorie": [
+        "novecento",
+        "cinema"
+      ],
+      "titolo": "Gilberto Govi sul grande schermo e i grandi classici a Genova",
+      "autore": "Registi: Gennaro Righelli, Giorgio Bianchi, Nunzio Malasomma, Anton Giulio Majano, René Clément, Roberto Rossellini",
+      "descrizione": "I film con Gilberto Govi: «Colpi di timone» (1942), «Che tempi!» (1948, con Alberto Sordi e Walter Chiari), «Il diavolo in convento» (1950), «Lui, lei e il nonno» (1959). E i capolavori girati a Genova: «Le mura di Malapaga» (1949, Oscar), «Il generale Della Rovere» (1959, Leone d'Oro).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "cinema_moderno_ligure",
+      "anno": "1974–2024",
+      "epoca": "Cinema Moderno & Contemporaneo",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "cinema"
+      ],
+      "titolo": "Dal poliziottesco genovese a Buio Pesto, Pietro Marcello e Pixar",
+      "autore": "Registi: Massimo Morini, Pietro Marcello, Daniele Costantini, Silvio Soldini, Enrico Casarosa, Dino Risi, Stelvio Massi",
+      "descrizione": "I film in lingua genovese: «Invaxön» (2004), «Capitan Basilico» (2008 e 2011), il docufilm «La bocca del lupo» (2009) e «Amore che vieni, amore che vai» (2008). E le grandi produzioni girate in Liguria: «Profumo di donna» (1974), «Giorni e nuvole» (2007), «Fabrizio De André - Principe libero» (2018), «Luca» (Disney-Pixar, 2021) e «Parthenope» (2024).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "annali_poeti_academia",
+      "anno": "1537–1921",
+      "epoca": "Biblioteca dell'Académia",
+      "categorie": [
+        "cinque_sette",
+        "ottocento",
+        "novecento"
+      ],
+      "titolo": "Testi storici e raccolte digitalizzate dall'Académia",
+      "autore": "Agostino Giustiniani, Gian Giacomo Cavalli, Carlo Randaccio, Carlo Malinverni",
+      "descrizione": "Nella Mediatêca di zeneize.net sono conservate opere rare: gli «Annali della Repubblica di Genova» di Mons. Giustiniani (1537), «Çitara Zeneize» di Cavalli (1745/1823), «Dell'idioma e della letteratura genovese» di Carlo Randaccio (1894), e le poesie di Carlo Malinverni («Due brócche de viovétta» 1908, «Bólle de savón» 1921). Celebre anche l'espressione storica del Balilla «Che l'ìnse?» (da insâ, incominciare qualcosa di chiuso).",
+      "citazione_ze": "Che l'ìnse?",
+      "citazione_it": "Che si cominci? / Lo incominciamo? (dal verbo zenéize «insâ», iniziare qualcosa di intatto)."
+    },
+    {
+      "id": "vocabolari_academia",
+      "anno": "1910–2006",
+      "epoca": "Lessicografia Moderna",
+      "categorie": [
+        "novecento",
+        "oggi"
+      ],
+      "titolo": "Da Frisoni (1910) a Gismondi (1955), Toso e Olivari",
+      "autore": "Gaetano Frisoni, P. Angelico Federico Gazzo, Alfredo Gismondi, Fiorenzo Toso, Carlo Olivari",
+      "descrizione": "Dopo i grandi vocabolari ottocenteschi, il '900 vede il «Dizionario Moderno» di Gaetano Frisoni (1910, con 1000 proverbi e rimario di P. Gazzo), il «Nuovo Vocabolario Genovese-Italiano» di Alfredo Gismondi (1955, che ricostruì anche il passato remoto da Martin Piaggio), fino ai dizionari moderni di Fiorenzo Toso (1998) e «Zeneise Riso Ræo» di Carlo Olivari (2006).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "academia_brenno_1970_2008",
+      "anno": "1970–2008–Oggi",
+      "epoca": "Académia Ligùstica do Brénno",
+      "categorie": [
+        "novecento",
+        "oggi"
+      ],
+      "titolo": "Nascita e rinascita dell'Académia Ligùstica do Brénno (zeneize.net)",
+      "autore": "Fondatori 1970: Aldo Agosto, Luigi De Martini, Carlo P. Pessino, Vito Elio Petrucci, William Piastra · Sito web 2008: Franco Bampi",
+      "descrizione": "Proposta il 28 febbraio 1970 nella Consulta Ligure e fondata nella Notte di San Giovanni Battista (24 giugno 1970), promosse la «Bibliografia dialettale ligure» (1980). Dopo il sito pioniere «Ziàrdua» di Conrad Montpetit (14 luglio 2000), il 23 aprile 2008 (Festa di San Giorgio) nasce zeneize.net, che codifica la Grafîa Ofiçiâ (libro ed. S.E.S. 2009) e ospita il TIG di Franco Bampi.",
+      "citazione_ze": "No gh'é 'na grafîa giùsta... A grafîa a l'é 'na convençión. E se tùtti sémmo d'acòrdio a grafîa a vêgne ofiçiâ.",
+      "citazione_it": "Non c'è una grafia giusta... La grafia è una convenzione. E se siamo tutti d'accordo la grafia diventa ufficiale (Académia Ligùstica do Brénno)."
+    },
+    {
+      "id": "marzari_academia",
+      "anno": "1900–1977",
+      "epoca": "Teatro & Avanspettacolo",
+      "categorie": [
+        "novecento",
+        "teatro",
+        "musica"
+      ],
+      "titolo": "Giöxèppe Marzâri: i suoi autori e le scene nella Mediatêca ALB",
+      "autore": "Giuseppe Marzari · Testi di Gigio Anselmi, Angelo Luigi Fiorita, Piero Bozzo · Omaggio poetico di Jean Aicardi (1977)",
+      "descrizione": "Definito dall'Académia esempio vivo della parlata schietta di Genova centro. Nella Mediatêca ALB si trovano i suoi pezzi e canzoni: «A stràdda bónna», «Aténti a-o Brêuxo», «Cansón a-a revèrsa», «Toponomàstega zenéize» (con Fiorita), «Prò e cóntro» (con Piero Bozzo), e la poesia «O sciô Teodolindo» di Jean Aicardi («Pàn föe - Zêna in rìmma», 1977).",
+      "citazione_ze": "Són andæto sciù pe Trâxo pe çercâ de êuve frésche ciù a bón prêxo...",
+      "citazione_it": "Sono andato su per Traso a cercare uova fresche a miglior prezzo... (da «Aténti a-o Brêuxo»)."
+    },
+    {
+      "id": "mediateca_cansoin_alb",
+      "anno": "Archivio ALB",
+      "epoca": "Mediatêca Cansoìn Zenéixi",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "musica"
+      ],
+      "titolo": "Cantautori e interpreti nella Mediatêca dell'Académia",
+      "autore": "Bubi Senarega, Vito Elio Petrucci, Matteo Merli, Sergio Alemanno, Mario Bertorello, Marco Cambri, Luigi Cornetto, Benito «Bunny» Merli, Bartolomeo Marcenaro, Samuele Isopiro",
+      "descrizione": "Raccolta trascritta in Grafîa Ofiçiâ sul sito dell'Académia: «Serenâta» (Petrucci – Bubi Senarega, 2008), «O fràvego» (Matteo Merli), «Górfo de Zêna» (Belleno – De Scalzi – Merli), «O strasê» (Sergio Alemanno), «Ninnami» (Marco Cambri), «Caróggi» (Luigi Cornetto), «O dialétto» (Marcenaro – Dellepiane), «Rónpo o teléfono» e «A rêua» (Bunny Merli), «Sénsa moæ» (Isopiro – Ruju), oltre a «A mogê de Cécco Bèppe», «A scignôa do sciàllo», «A Madonìnn-a di pescoéi» e «Castéllo Ràggio».",
+      "citazione_ze": "Àrvi Maria, àrvi Maria, che són mi.",
+      "citazione_it": "Apri Maria, apri Maria, che sono io (da «Serenâta», Petrucci – Bubi Senarega, 2008)."
     }
   ]
 }

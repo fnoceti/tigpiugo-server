@@ -77,7 +77,7 @@
           "it": "Qualche grano di sale grosso"
         }
       ],
-      "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pignêu scìn a fâ 'na crémma. Mìssce e féugge de baxaicò pöco pe vòtta con movimentu circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi grattæ e in ùrtimo versâ l'êuio a fî scìn a ótegnî 'na sàrsa cremôza e omogènea.",
+      "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pignêu scìn a fâ 'na crémma. Mìssce e féugge de baxaicò pöco pe vòtta con moviménto circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi grattæ e in ùrtimo versâ l'êuio a fî scìn a ótegnî 'na sàrsa cremôza e omogènea.",
       "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea."
     },
     {
@@ -268,6 +268,216 @@
       ],
       "preparazione_ze": "Lavorâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de scióe de çetrón e o crescénte. Incorporâ l'ûa sécca amollâ e sciugâ, i candîi a dadìn e i pignêu. Fâ 'na pàlla léggia e schiciâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe çìrca 45-50 menûti scìn ch'o l'é ben doròu.",
       "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura."
+    },
+    {
+      "id": "torta_pasqualina",
+      "titolo_ze": "A Tórta Pasqualìnn-a",
+      "titolo_it": "La Torta Pasqualina alla genovese",
+      "categorie": [
+        "torte",
+        "magro"
+      ],
+      "sottosezione": "Ricettari storici (Rossi 1865)",
+      "tempo": "1 ora e 30 min",
+      "difficolta": "Media",
+      "nota_storica": "Tratta dalla tradizione di Emanuele Rossi (1865): nelle occasioni solenni si tiravano fino a 33 sfoglie sottili unte d'olio.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a giànca",
+          "it": "600 g di farina bianca per le sfoglie"
+        },
+        {
+          "ze": "Giæe nóve (ò articiòcche)",
+          "it": "1,5 kg di bietole novelle (o carciofi teneri)"
+        },
+        {
+          "ze": "Prescinsêua",
+          "it": "400 g di prescinsêua (cagliata genovese)"
+        },
+        {
+          "ze": "Formàggio parmixàn grattòu",
+          "it": "100 g di Parmigiano grattugiato"
+        },
+        {
+          "ze": "Êuva",
+          "it": "6–8 uova intere"
+        },
+        {
+          "ze": "Çigólla nóva e pèrsa",
+          "it": "1 cipolla novella tritata e maggiorana fresca"
+        },
+        {
+          "ze": "Êuio d'òiva, sâ e péivie",
+          "it": "Olio extravergine d'oliva, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Fâ bógge e giæe inte pòca ægoa, struchîle bén e tagiâle fìnn-e, pöi passâle in poêla co-a çigólla inte l'êuio. Unî int'ina terìnn-a a prescinsêua, metà do parmixàn, dôe êuva sbattûe, a pèrsa, a sâ e o péivie. Tîâ e sféugge sotilìscime óngéndone ògnidùnn-a d'êuio prìmma de méttile inta téggia. Versâ o rîpin, scavâ 6 fòsse co-o cugiâ e métteghe drénto e êuva intrêghe. Crovî co-e âtre sféugge, sérâ o bórdo e cheuxe in fórno câdo pe 45-50 menûti.",
+      "preparazione_it": "Lessare le bietole in pochissima acqua, strizzarle bene e tritarle fini, quindi ripassarle in padella con la cipolla stufata nell'olio. Unire in una terrina la prescinsêua, metà del parmigiano, due uova sbattute, la maggiorana, il sale e il pepe. Tirare le sfoglie sottilissime ungendole una a una con l'olio prima di sovrapporle nella teglia. Versare il ripieno, scavare 6 fossette con il cucchiaio e sgusciarvi le uova intere. Coprire con le sfoglie superiori, sigillare il bordo e cuocere in forno ben caldo per 45-50 minuti."
+    },
+    {
+      "id": "pansoti_noci",
+      "titolo_ze": "Pansöti co-a sàrsa de nôxe",
+      "titolo_it": "Pansoti con salsa di noci",
+      "categorie": [
+        "primi",
+        "magro"
+      ],
+      "sottosezione": "Primi della tradizione (Ratto / Rossi)",
+      "tempo": "1 ora e 20 min",
+      "difficolta": "Media",
+      "nota_storica": "Ripieni di «preboggion» (misticanza di erbe selvatiche liguri) e conditi con la salsa di noci pestata al mortaio.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a, êuvu e vìn giànco",
+          "it": "400 g di farina, 1 uovo, vino bianco secco, acqua e sale per la pasta"
+        },
+        {
+          "ze": "Èrbe sarvæghe (preboggión)",
+          "it": "800 g di erbe miste (borragine, bietole, tarassaco, radicchio)"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta sciûta",
+          "it": "300 g di prescinsêua o ricotta asciutta + 80 g di parmigiano"
+        },
+        {
+          "ze": "Nôxe pellæ",
+          "it": "250 g di gherigli di noce spellati (sbollentati 2 minuti)"
+        },
+        {
+          "ze": "Molìcca de pàn into læte",
+          "it": "Mollica di mezzo panino ammollata nel latte"
+        },
+        {
+          "ze": "Àggio, pèrsa e êuio d'òiva",
+          "it": "1/2 spicchio d'aglio, maggiorana, 40 g di parmigiano e olio EVO"
+        }
+      ],
+      "preparazione_ze": "Fâ bógge e èrbe, struchîle bén, tagiâle fìnn-e e mesciâle co-a prescinsêua, l'êuvu, o parmixàn e a pèrsa. Tîâ a sféuggia, tagiâla a quadrâti e sérâ i pansöti a triàngolo co-e pónte unîe. Pestâ into mortâ e nôxe con l'àggio, a pèrsa e a molìcca strizzâ, azonzéndo o parmixàn e l'êuio a fî. Fâ bógge i pansöti e condî co-a sàrsa stempiâ con in pò d'ægoa de cotûa.",
+      "preparazione_it": "Lessare le erbe, strizzarle perfettamente, tritarle finissime e amalgamarle con la prescinsêua, l'uovo, il parmigiano e la maggiorana. Tirare la sfoglia, tagliarla a quadrati e chiudere i pansoti a triangolo unendo le due punte opposte. Pestare nel mortaio le noci con aglio, maggiorana e mollica strizzata, aggiungendo parmigiano e olio a filo. Lessare i pansoti e condirli con la salsa diluita con poca acqua di cottura."
+    },
+    {
+      "id": "stoccafisso_accomodato",
+      "titolo_ze": "Stochefìsce accomodòu",
+      "titolo_it": "Stoccafisso accomodato alla genovese",
+      "categorie": [
+        "secondi",
+        "magro"
+      ],
+      "sottosezione": "Secondi storici (Ratto 1863)",
+      "tempo": "1 ora e 15 min",
+      "difficolta": "Media",
+      "nota_storica": "Piatto classico descritto da G.B. Ratto nel 1863: non va mai mescolato col cucchiaio, ma solo scuotendo il tegame.",
+      "ingredienti": [
+        {
+          "ze": "Stochefìsce amollòu",
+          "it": "800 g di stoccafisso già ammollato e spinato"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e",
+          "it": "500 g di patate quarantine genovesi"
+        },
+        {
+          "ze": "Òive tagiàsche, pignêu e càperi",
+          "it": "100 g di olive taggiasche, 30 g di pinoli, 2 cucchiai di capperi"
+        },
+        {
+          "ze": "Anciôe salæ e tomâta",
+          "it": "3 acciughe salate diliscate e 300 g di pomodori maturi"
+        },
+        {
+          "ze": "Çigólla, àggio e porsémmo",
+          "it": "1 cipolla, 1 spicchio d'aglio e prezzemolo"
+        },
+        {
+          "ze": "Vìn giànco e êuio d'òiva",
+          "it": "1 bicchiere di vino bianco secco, olio EVO, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Preparâ in batûo de çigólla, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'òiva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pignêu, i càperi e e òive. Dòppo vìnti menûti de cotûa lènta, mètte e patàtte a dadìn e crovî a fî con ægoa câda. Cheuxe adâxo pe âtri quarànta menûti sénsa mesciâ co-o cugiâ, scozéndo sôlo a pignàtta.",
+      "preparazione_it": "Preparare un battuto di cipolla, aglio, prezzemolo e acciughe e farlo appassire nell'olio d'oliva. Unire lo stoccafisso a pezzi e sfumare con il vino bianco. Aggiungere i pomodori, i pinoli, i capperi dissalati e le olive taggiasche. Dopo 20 minuti di cottura lenta, aggiungere le patate a tocchetti e coprire a filo con acqua calda. Cuocere dolcemente per altri 35-40 minuti senza mescolare con il cucchiaio, scuotendo solo il tegame."
+    },
+    {
+      "id": "tocco_zeneize",
+      "titolo_ze": "O Tócco a-a zenéize",
+      "titolo_it": "Il Tocco alla genovese",
+      "categorie": [
+        "salse",
+        "secondi",
+        "carne"
+      ],
+      "sottosezione": "Salse e carni storiche (Rossi 1865)",
+      "tempo": "3 ore e 45 min",
+      "difficolta": "Media",
+      "nota_storica": "Ragù lento di un unico pezzo intero di manzo (mai macinato): il sugo condisce i ravioli o le trenette, la carne affettata si serve come secondo.",
+      "ingredienti": [
+        {
+          "ze": "Càrne de mànzo intrêga",
+          "it": "800 g di manzo in un unico pezzo (cappello del prete o scanello)"
+        },
+        {
+          "ze": "Fónzi pòrçìn sécchi",
+          "it": "30 g di funghi porcini secchi ammollati"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "25 g di pinoli"
+        },
+        {
+          "ze": "Çigólla, caròtta, séleno e àggio",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e 1 spicchio d'aglio"
+        },
+        {
+          "ze": "Romanìn e pèrsa",
+          "it": "Rosmarino e maggiorana fresca"
+        },
+        {
+          "ze": "Vìn rósso e tomâta",
+          "it": "1 bicchiere di vino rosso, 400 g di passata di pomodoro, olio EVO e burro"
+        }
+      ],
+      "preparazione_ze": "Steccâ o tòcco de càrne con àggio, romanìn e pignêu, ligâlo co-o spâgo e rosolâlo da tùtte e parte inte l'êuio e bitîro. Unî o batûo fìn de çigólla, caròtta e séleno e sfumâ co-o vìn rósso. Azónze i fónzi tagiæ, i rèsti de pignêu, a pèrsa e a tomâta. Crovî e lasciâ bógge adâxo a fêugo bàsso pe ciù de trê ôe, scìn che a càrne a l'é tenerìscima e o sûgo scûo e velutòu.",
+      "preparazione_it": "Steccare il pezzo intero di carne con aglio, rosmarino e pinoli, legarlo con spago da cucina e rosolarlo su tutti i lati in olio e burro. Unire il trito fine di cipolla, carota e sedano, far imbiondire e sfumare con il vino rosso. Aggiungere i funghi tritati (con la loro acqua filtrata), i pinoli, la maggiorana e il pomodoro. Coprire e lasciar sobbollire a fuoco bassissimo per almeno 3 ore e mezza, finché la carne è tenerissima e il sugo scuro e vellutato."
+    },
+    {
+      "id": "capon_magro",
+      "titolo_ze": "O Capón mâgro",
+      "titolo_it": "Il Cappon magro",
+      "categorie": [
+        "secondi",
+        "magro"
+      ],
+      "sottosezione": "Piatti monumentali (Ratto 1863)",
+      "tempo": "2 ore e 30 min",
+      "difficolta": "Impegnativa",
+      "nota_storica": "Piatto barocco delle feste di magro: nasce sulle galee o tra i servi che recuperavano gli avanzi di pesce, verdure e gallette.",
+      "ingredienti": [
+        {
+          "ze": "Galétte do mainâ",
+          "it": "4 gallette del marinaio strofinate con aglio e bagnate con acqua e aceto"
+        },
+        {
+          "ze": "Péscio giànco e gànberi",
+          "it": "1 kg di pesce bianco lesso (scorfano, cappone, nasello), 300 g di gamberi e muscoli"
+        },
+        {
+          "ze": "Verdûe lésse",
+          "it": "Patate, carote, fagiolini, barbabietole rosse, sedano, cavolfiore"
+        },
+        {
+          "ze": "Porsémmo, anciôe e càperi",
+          "it": "1 mazzo di prezzemolo, 4 acciughe salate e 40 g di capperi"
+        },
+        {
+          "ze": "Pignêu, òive e êuva sôde",
+          "it": "50 g di pinoli, 30 g di olive verdi, 2 tuorli d'uovo sodo"
+        },
+        {
+          "ze": "Molìcca inte l'axòu, àggio e êuio",
+          "it": "Mollica di pane bagnata nell'aceto, 1 spicchio d'aglio e olio EVO"
+        }
+      ],
+      "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, càperi, pignêu, òive, tórli d'êuvo sôdo, molìcca e àggio con tant'êuio d'òiva. Sistemâ e galétte in sciô piàtto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànberi, e êuva sôde, e òive e i càperi.",
+      "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi."
     }
   ]
 }
