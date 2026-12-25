@@ -46,7 +46,7 @@
       "sottosezione": "Salse storiche",
       "tempo": "15 min",
       "difficolta": "Media",
-      "nota_storica": "Codificato nell'800 (Ratto 1863), si lavora a freddo nel mortaio di marmo.",
+      "nota_storica": "Nei dizionari storici: Casaccia (1851) definisce il Pesto «condimento che si fa alla minestra... composto per lo più di basilico, prezzemolo, maggiorana, aglio e cacio pestati insieme. In Toscana non s'usa». Paganini (1857) precisa che in genovese Pesto indica proprio questo battuto preparato nel mortaio.",
       "ingredienti": [
         {
           "ze": "Baxaicò frésco (Prà)",
@@ -280,7 +280,7 @@
       "sottosezione": "Ricettari storici (Rossi 1865)",
       "tempo": "1 ora e 30 min",
       "difficolta": "Media",
-      "nota_storica": "Tratta dalla tradizione di Emanuele Rossi (1865): nelle occasioni solenni si tiravano fino a 33 sfoglie sottili unte d'olio.",
+      "nota_storica": "Casaccia (1876), Olivieri (1841/1851) e Paganini (1857) dedicano voci ampie alla «Prescinsêua»: latte rappreso e inacidito separato dal siero (schéuggia), usato dai Genovesi nelle torte e nei ripieni al posto della ricotta.",
       "ingredienti": [
         {
           "ze": "Fænn-a giànca",
@@ -325,7 +325,7 @@
       "sottosezione": "Primi della tradizione (Ratto / Rossi)",
       "tempo": "1 ora e 20 min",
       "difficolta": "Media",
-      "nota_storica": "Ripieni di «preboggion» (misticanza di erbe selvatiche liguri) e conditi con la salsa di noci pestata al mortaio.",
+      "nota_storica": "Casaccia (1876) descrive il «Preboggión» come mazzo d'ortaggi (biete, cavoli cappucci primaticci detti gagge, prezzemolo e altre erbe) cotti insieme. Nei dizionari del 1873 compare anche «Preboggî» = scottare leggermente.",
       "ingredienti": [
         {
           "ze": "Fænn-a, êuvu e vìn giànco",
@@ -478,6 +478,616 @@
       ],
       "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, càperi, pignêu, òive, tórli d'êuvo sôdo, molìcca e àggio con tant'êuio d'òiva. Sistemâ e galétte in sciô piàtto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànberi, e êuva sôde, e òive e i càperi.",
       "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi."
+    },
+    {
+      "id": "pesto_storico_1863",
+      "titolo_ze": "Pésto d'àggio e baxaicò (1863–1865)",
+      "titolo_it": "Pesto storico ottocentesco (G.B. Ratto / E. Rossi)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "15 min",
+      "difficolta": "Media",
+      "nota_storica": "Prima codificazione a stampa (G.B. Ratto 1863, E. Rossi 1865): invece del pecorino sardo si usava il formaggio d'Olanda (molto diffuso nei traffici del porto di Genova), spesso senza pinoli e con poco burro nell'emulsione.",
+      "ingredienti": [
+        {
+          "ze": "Féugge de baxaicò frésco",
+          "it": "Alcune manciate di foglie tenere di basilico fresco"
+        },
+        {
+          "ze": "Àggio mondòu",
+          "it": "3 o 4 spicchi d'aglio sbucciati"
+        },
+        {
+          "ze": "Formàggio d'Olànda e parmixàn",
+          "it": "Formaggio d'Olanda (Gouda/Edam) e Parmigiano grattugiati insieme"
+        },
+        {
+          "ze": "Bitîro (fàcoltatîvo, 1863)",
+          "it": "Una piccola noce di burro per legare (nella versione Ratto 1863)"
+        },
+        {
+          "ze": "Êuio d'òiva de Rivêa e sâ",
+          "it": "Olio d'oliva finissimo in abbondanza e un pizzico di sale"
+        }
+      ],
+      "preparazione_ze": "Mètte into mortâ i spìcchi d'àggio mondæ co-e féugge de baxaicò ben lavæ e sciugæ, i formàggi grattæ (Olànda e parmixàn) e, segóndo a riçètta do 1863, in pò de bitîro. Pestâ tùtto scìn a ótegnî 'na pàsta fìnn-a, pöi deslenguâla con abbondànte êuio d'òiva. Prìmma de condî e lasàgne, i tagiaìn ò i gnòcchi, stempiâ con döi cugiæ d'ægoa câda da pignàtta.",
+      "preparazione_it": "Mettere nel mortaio gli spicchi d'aglio mondati con le foglie di basilico lavate e asciugate, i formaggi grattugiati (Olanda e parmigiano) e, secondo la ricetta del 1863, una piccola noce di burro. Pestare il tutto fino a ottenere una pasta fine, poi sciogliere con abbondante olio d'oliva. Prima di condire lasagne, taglierini o gnocchi, stemperare con due cucchiai d'acqua calda della pentola."
+    },
+    {
+      "id": "pesto_noci_disciplinare",
+      "titolo_ze": "Pésto co-e nôxe (Entrotæra e Disciplinâ)",
+      "titolo_it": "Pesto con le noci (variante tradizionale / Disciplinare)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "20 min",
+      "difficolta": "Media",
+      "nota_storica": "Anche il Disciplinare regionale ammette le noci europee accanto o al posto dei pinoli, uso frequente nelle vallate interne liguri.",
+      "ingredienti": [
+        {
+          "ze": "Baxaicò zenéize frésco",
+          "it": "50 g di foglie di basilico genovese"
+        },
+        {
+          "ze": "Nôxe pellæ (e pignêu)",
+          "it": "25 g di gherigli di noce (o metà noci e metà pinoli)"
+        },
+        {
+          "ze": "Formàggio parmixàn e pecorìn",
+          "it": "60 g di Parmigiano Reggiano + 25 g di Pecorino"
+        },
+        {
+          "ze": "Àggio e sâ gròssa",
+          "it": "1 o 2 spicchi d'aglio e qualche grano di sale grosso"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'òiva",
+          "it": "100 ml di olio extravergine d'oliva ligure"
+        }
+      ],
+      "preparazione_ze": "Pestâ into mortâ l'àggio co-a sâ gròssa, azónze e nôxe pellæ scìn ch'e fàn 'na crémma morbida. Incorporâ e féugge de baxaicò pöco pe vòtta sénsa schiciâle tròppo fòrte, pöi unî o parmixàn e o pecorìn. Finî versàndo l'êuio a fî scìn a 'na sàrsa spèssa e profumâ.",
+      "preparazione_it": "Pestare nel mortaio l'aglio con il sale grosso, aggiungere i gherigli di noce fino a ottenere una crema morbida. Incorporare le foglie di basilico poco alla volta senza scaldarle, poi unire parmigiano e pecorino. Terminare versando l'olio extravergine a filo fino a una salsa densa e profumata."
+    },
+    {
+      "id": "pesto_maggiorana",
+      "titolo_ze": "Pésto de pèrsa e porsémmo",
+      "titolo_it": "Pesto antico di maggiorana e prezzemolo",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Documentato già in G.B. Ratto (1863): d'inverno o quando mancava il basilico fresco si preparava con maggiorana («pèrsa») e prezzemolo.",
+      "ingredienti": [
+        {
+          "ze": "Pèrsa frésca e porsémmo",
+          "it": "1 mazzetto di maggiorana fresca e 1 di prezzemolo"
+        },
+        {
+          "ze": "Àggio",
+          "it": "2 spicchi d'aglio"
+        },
+        {
+          "ze": "Formàggio parmixàn (e pecorìn)",
+          "it": "70 g di Parmigiano grattugiato (e 20 g di pecorino)"
+        },
+        {
+          "ze": "Pignêu ò nôxe",
+          "it": "20 g di pinoli o noci"
+        },
+        {
+          "ze": "Êuio d'òiva e sâ gròssa",
+          "it": "80-100 ml di olio extravergine d'oliva e un pizzico di sale"
+        }
+      ],
+      "preparazione_ze": "Mondâ e féugge de pèrsa e de porsémmo, sciugâle bén e pestâle into mortâ insemme a l'àggio, a sâ e i pignêu. Unî i formàggi grattæ e sciòggie tùtto con l'êuio d'òiva scìn a ótegnî in condiménto vèrde e aromàtico da dêuviâ sciù pàsta ò patàtte boggîe.",
+      "preparazione_it": "Mondare le foglie di maggiorana e prezzemolo, asciugarle bene e pestarle nel mortaio insieme ad aglio, sale e pinoli. Unire i formaggi grattugiati e sciogliere tutto con l'olio d'oliva fino a ottenere un condimento verde e aromatico ottimo su pasta o patate lesse."
+    },
+    {
+      "id": "maro_fave",
+      "titolo_ze": "O Marò (Pestón de fâve)",
+      "titolo_it": "Il Marò (Pesto ligure di fave fresche)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "20 min",
+      "difficolta": "Facile",
+      "nota_storica": "Antica salsa primaverile diffusa sia nel Ponente sia nel Levante ligure, ideale su pane tostato, patate lesse o pasta.",
+      "ingredienti": [
+        {
+          "ze": "Fâve frésche sgranæ",
+          "it": "300 g di fave fresche sgusciate e sbucciate"
+        },
+        {
+          "ze": "Féugge de ménta",
+          "it": "6–8 foglie di menta fresca"
+        },
+        {
+          "ze": "Àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "Formàggio pecorìn stagionòu",
+          "it": "60 g di pecorino grattugiato"
+        },
+        {
+          "ze": "Êuio d'òiva, sâ e péivie",
+          "it": "70 ml di olio EVO ligure, sale grosso e pepe"
+        }
+      ],
+      "preparazione_ze": "Levâ a pellìnn-a a-e fâve crûe e métte into mortâ con l'àggio, a ménta e in pò de sâ gròssa. Pestâ scìn a fâ 'na crémma gròssa, azónze o pecorìn grattòu, o péivie e l'êuio d'òiva a fî. Se spàrze in sciô pàn brustolîo ò con e trofie.",
+      "preparazione_it": "Togliere la pellicina alle fave crude e metterle nel mortaio con aglio, menta e sale grosso. Pestare fino a ottenere una crema rustica, aggiungere il pecorino grattugiato, il pepe e l'olio extravergine a filo. Ottimo su pane abbrustolito o per condire la pasta."
+    },
+    {
+      "id": "frisieu_erbe",
+      "titolo_ze": "I Friscêu de èrbe (ò gianchétti)",
+      "titolo_it": "I Friscêu (frittelle salate alle erbe o bianchetti)",
+      "categorie": [
+        "focacce",
+        "magro"
+      ],
+      "sottosezione": "Forni e sciamadde",
+      "tempo": "1 ora e 20 min",
+      "difficolta": "Facile",
+      "nota_storica": "Casaccia (1876) e Olivieri (1841) definiscono i «Frisciêu»: vivande di pasta quasi liquida con mele, pere affettate, erbe battute o altro, fritte nella padella con olio.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "300 g di farina bianca"
+        },
+        {
+          "ze": "Ægoa tîa",
+          "it": "350–400 ml di acqua tiepida"
+        },
+        {
+          "ze": "Crescénte de bîra",
+          "it": "12 g di lievito di birra fresco"
+        },
+        {
+          "ze": "Porsémmo, làitûga ò boràxe",
+          "it": "1 mazzo di erbe tritate (o 200 g di gianchétti)"
+        },
+        {
+          "ze": "Sâ e êuio pe frìzze",
+          "it": "Un pizzico di sale e olio abbondante per friggere"
+        }
+      ],
+      "preparazione_ze": "Deslenguâ o crescénte inte l'ægoa tîa e mesciâ co-a fænn-a e a sâ pe fâ 'na pastélla lìscia. Lasciâ crésce pe 'n'ôa a-o câdo, pöi azónze e èrbe tagiæ fìnn-e ò i gianchétti. Caciâ a cugiæ inte l'êuio bogénte scìn ch'i són ben doræ e sgonfi.",
+      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida e mescolare con la farina e il sale fino a ottenere una pastella liscia. Far lievitare per un'ora al caldo, quindi unire il trito di erbe (prezzemolo, lattuga o borragine) oppure i bianchetti. Friggere a cucchiaiate in olio bollente fino a doratura croccante."
+    },
+    {
+      "id": "fugassa_succa",
+      "titolo_ze": "A Fugàssa de sùcca (Sèstri Ponénte)",
+      "titolo_it": "La Focaccia di zucca (o farinata di zucca)",
+      "categorie": [
+        "focacce",
+        "torte",
+        "magro"
+      ],
+      "sottosezione": "Tradizioni di quartiere",
+      "tempo": "2 ore + 30 min cottura",
+      "difficolta": "Media",
+      "nota_storica": "Specialità popolare di Sestri Ponente: una sfoglia sottilissima sormontata da zucca, cipolla o erbe aromatiche.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a giànca",
+          "it": "400 g di farina 00"
+        },
+        {
+          "ze": "Sùcca giàlla",
+          "it": "500 g di zucca gialla pulita"
+        },
+        {
+          "ze": "Ægoa e êuio d'òiva",
+          "it": "150 ml di acqua tiepida e 80 ml di olio EVO"
+        },
+        {
+          "ze": "Crescénte, sâ e péivie",
+          "it": "5 g di lievito di birra, sale e pepe"
+        },
+        {
+          "ze": "Còrnabùggia ò romanìn",
+          "it": "Origano, rosmarino o cipolla tritata a piacere"
+        }
+      ],
+      "preparazione_ze": "Preparâ 'n'inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pò d'êuio e lasciâ crésce. Sténde 'na sféuggia sotî inta téggia ónta. Grattugiâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sorvia in stròu regolâre con sâ, péivie, èrbe e êuio. Cheuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
+      "preparazione_it": "Preparare un impasto morbido con farina, acqua, lievito, sale e olio e lasciar riposare. Stendere una sfoglia sottile nella teglia unta. Grattugiare la zucca cruda (o passarla brevemente) e distribuirla sopra in strato uniforme con sale, pepe, aromi e olio d'oliva. Cuocere in forno caldo per 25-30 minuti fino a doratura."
+    },
+    {
+      "id": "fugassa_recco",
+      "titolo_ze": "A Fugàssa de Récco co-o formàggio",
+      "titolo_it": "La Focaccia di Recco col formaggio",
+      "categorie": [
+        "focacce",
+        "torte",
+        "magro"
+      ],
+      "sottosezione": "Riviera di Levante",
+      "tempo": "45 min",
+      "difficolta": "Media",
+      "nota_storica": "Senza lievito: due sfoglie sottilissime tirate a mano che racchiudono stracchino o crescenza freschi.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina di forza (manitoba o 00)"
+        },
+        {
+          "ze": "Ægoa e êuio d'òiva",
+          "it": "250 ml di acqua e 50 ml di olio extravergine"
+        },
+        {
+          "ze": "Formàggio frésco (stracchìn)",
+          "it": "500 g di crescenza o stracchino fresco"
+        },
+        {
+          "ze": "Sâ fìnn-a",
+          "it": "10 g di sale fino"
+        }
+      ],
+      "preparazione_ze": "Inpastâ fænn-a, ægoa, êuio e sâ sénsa crescénte e lasciâ ripozâ meza ôa. Divìdde in dôe parte e tîâ dôe sféugge sotî che se ghe védda tra mêzo. Métte a prìmma inta téggia ónta, distribuî o stracchìn a fiorétti, crovî co-a segónda sféuggia e pizigâla in çìmma co-i dîi pe fâ i bûxi. Ónze d'êuio e cheuxe a fórno altìscimo pe 10 menûti.",
+      "preparazione_it": "Impastare farina, acqua, olio e sale senza lievito e far riposare 30 minuti. Dividere in due e tirare due sfoglie sottilissime quasi trasparenti. Adagiare la prima nella teglia unta, distribuire lo stracchino a fiocchi, coprire con la seconda sfoglia, pizzicare la pasta in alcuni punti formando piccoli fori, irrorare d'olio e cuocere in forno al massimo per circa 10 minuti."
+    },
+    {
+      "id": "bacala_zeneize",
+      "titolo_ze": "O Bacalâ accomodòu a-a zenéize",
+      "titolo_it": "Il Baccalà accomodato alla genovese",
+      "categorie": [
+        "secondi",
+        "magro"
+      ],
+      "sottosezione": "Secondi di mare",
+      "tempo": "1 ora",
+      "difficolta": "Facile",
+      "nota_storica": "A differenza dello stoccafisso (essiccato), il baccalà è sotto sale: va dissalato bene e mai girato col cucchiaio in cottura per non sfaldarlo.",
+      "ingredienti": [
+        {
+          "ze": "Bacalâ za dissalòu",
+          "it": "800 g di baccalà ammollato 48 ore e tagliato a tranci"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e",
+          "it": "400 g di patate a tocchetti"
+        },
+        {
+          "ze": "Tomâta pelâ, pignêu e oîve",
+          "it": "300 g di pomodori pelati, 30 g di pinoli, 80 g di olive taggiasche"
+        },
+        {
+          "ze": "Çigólla, àggio e porsémmo",
+          "it": "1 cipolla, 1 spicchio d'aglio e prezzemolo"
+        },
+        {
+          "ze": "Vìn giànco e êuio d'òiva",
+          "it": "1/2 bicchiere di vino bianco secco, olio EVO e pepe"
+        }
+      ],
+      "preparazione_ze": "Inbiondî inte l'êuio in batûo de çigólla, àggio e porsémmo. Adagiâ i tòcchi de bacalâ da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pignêu, e oîve e e patàtte. Cheuxe a fêugo dòçe pe quarànta menûti scozéndo a pignàtta sénsa mai tocâ o péscio co-o cugiâ.",
+      "preparazione_it": "Far appassire nell'olio un trito di cipolla, aglio e prezzemolo. Adagiare i tranci di baccalà dal lato della pelle, sfumare con vino bianco e unire pomodori, pinoli, olive taggiasche e patate. Cuocere dolcemente per circa 40 minuti scuotendo il tegame senza mescolare con il cucchiaio."
+    },
+    {
+      "id": "coniggio_ligure",
+      "titolo_ze": "O Conìggio a-a lìgure",
+      "titolo_it": "Il Coniglio alla ligure",
+      "categorie": [
+        "secondi",
+        "carne"
+      ],
+      "sottosezione": "Piatti di terra e valli",
+      "tempo": "1 ora e 15 min",
+      "difficolta": "Media",
+      "nota_storica": "Piatto principe dell'entroterra ligure, profumato di olive taggiasche, rosmarino, timo e vino di Riviera.",
+      "ingredienti": [
+        {
+          "ze": "Conìggio a tòcchi",
+          "it": "1 coniglio intero tagliato a pezzi"
+        },
+        {
+          "ze": "Oîve tagiàsche e pignêu",
+          "it": "100 g di olive taggiasche e 30 g di pinoli"
+        },
+        {
+          "ze": "Vìn giànco ò rósso lìgure",
+          "it": "1 bicchiere di Pigato o Rossese"
+        },
+        {
+          "ze": "Romanìn, sàrvia, làoro e àggio",
+          "it": "Rosmarino, salvia, alloro e 2 spicchi d'aglio"
+        },
+        {
+          "ze": "Êuio d'òiva, sâ e péivie",
+          "it": "Olio extravergine d'oliva, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Rosolâ i tòcchi de conìggio inte l'êuio câdo con l'àggio, o romanìn e a sàrvia scìn ch'i són ben doræ. Bagnâ co-o vìn e lasciâ sfumâ, pöi azónze e oîve tagiàsche e i pignêu. Crovî e cheuxe a fêugo bàsso pe 'n'ôa scìn che o sûgo o s'arestrenze bén.",
+      "preparazione_it": "Rosolare i pezzi di coniglio in olio caldo con aglio, rosmarino e salvia fino a doratura. Sfumare con il vino ligure, poi unire le olive taggiasche e i pinoli. Coprire e cuocere dolcemente per circa un'ora finché la carne è tenera e il fondo ben ristretto."
+    },
+    {
+      "id": "tomaxelle_zeneixi",
+      "titolo_ze": "E Tomaxélle zenéixi",
+      "titolo_it": "Le Tomaxelle (involtini ripieni alla genovese)",
+      "categorie": [
+        "secondi",
+        "carne"
+      ],
+      "sottosezione": "Secondi storici (Rossi 1865)",
+      "tempo": "1 ora e 30 min",
+      "difficolta": "Media",
+      "nota_storica": "Casaccia (1851): «Sorta di polpetta involta nella carne». Nell'edizione 1876 aggiunge la variante «Tomaxella de magro»: frittata sottile dentro cui si avvolge un battuto o pere cotte!",
+      "ingredienti": [
+        {
+          "ze": "Fétte de vitéllo",
+          "it": "600 g di fettine sottili di noce di vitello"
+        },
+        {
+          "ze": "Càrne trîta e funzi sécchi",
+          "it": "150 g di polpa di vitello tritata e 20 g di porcini secchi"
+        },
+        {
+          "ze": "Êuvu e parmixàn",
+          "it": "1 uovo, 50 g di parmigiano e mollica di pane nel latte"
+        },
+        {
+          "ze": "Pèrsa, pignêu e àggio",
+          "it": "Maggiorana, pinoli, prezzemolo e aglio"
+        },
+        {
+          "ze": "Tomâta e vìn giànco",
+          "it": "300 g di passata di pomodoro, vino bianco e olio EVO"
+        }
+      ],
+      "preparazione_ze": "Mesciâ a càrne trîta co-i fónzi rinvegnûi, a molìcca, l'êuvu, o parmixàn, i pignêu e a pèrsa. Sténde e fétte de vitéllo, méttighe o rîpin, invortigiâle e ligâle co-o fî. Rosolâle inte l'êuio, sfumâ co-o vìn e fâle cheuxe adâxo inta tomâta pe quæxi 'n'ôa.",
+      "preparazione_it": "Amalgamare la carne tritata con i funghi ammollati, la mollica, l'uovo, il parmigiano, i pinoli e la maggiorana. Distribuire il ripieno sulle fettine di vitello, arrotolarle a involtino e legarle con spago da cucina. Rosolare nell'olio, sfumare col vino e cuocere dolcemente nella passata di pomodoro per circa un'ora."
+    },
+    {
+      "id": "canestrelli_torriggia",
+      "titolo_ze": "I Canestrélli de Torìggia",
+      "titolo_it": "I Canestrelli liguri",
+      "categorie": [
+        "dolci"
+      ],
+      "sottosezione": "Pasticceria tradizionale",
+      "tempo": "50 min",
+      "difficolta": "Facile",
+      "nota_storica": "Frollini friabili a forma di margherita col foro centrale, preparati con tuorli sodi setacciati che danno la tipica consistenza scioglievole.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "300 g di farina 00"
+        },
+        {
+          "ze": "Bitîro frésco",
+          "it": "200 g di burro morbido"
+        },
+        {
+          "ze": "Sùcou a vêlo",
+          "it": "100 g di zucchero a velo (più altro per spolverare)"
+        },
+        {
+          "ze": "Tórli d'êuvo sôdi",
+          "it": "3 tuorli d'uovo sodi passati al setaccio"
+        },
+        {
+          "ze": "Scòrsa de limón",
+          "it": "Scorza grattugiata di 1 limone non trattato"
+        }
+      ],
+      "preparazione_ze": "Passâ i tórli sôdi a-o setàccio e inpastâli a-a svèlta co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Cheuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a vêlo.",
+      "preparazione_it": "Setacciare i tuorli sodi e impastarli velocemente con burro, zucchero a velo, farina e scorza di limone fino a ottenere una frolla omogenea. Far riposare in frigorifero, stendere a circa 1 cm, tagliare a fiore con foro centrale e cuocere a 170 °C per 15 minuti mantenendoli chiari. Spolverare di zucchero a velo."
+    },
+    {
+      "id": "panera_zeneize",
+      "titolo_ze": "A Panêra zenéize",
+      "titolo_it": "La Pànera (semifreddo genovese al caffè)",
+      "categorie": [
+        "dolci"
+      ],
+      "sottosezione": "Pasticceria tradizionale",
+      "tempo": "30 min + riposo in gelo",
+      "difficolta": "Facile",
+      "nota_storica": "Crema ghiacciata genovese nata nell'Ottocento nelle latterie cittadine, profumata con infusione a freddo di caffè in chicchi nella panna.",
+      "ingredienti": [
+        {
+          "ze": "Pànna frésca",
+          "it": "500 ml di panna fresca da montare"
+        },
+        {
+          "ze": "Cafè macinòu (ò in grén)",
+          "it": "60 g di caffè macinato fresco (o 1 tazzina forte + chicchi)"
+        },
+        {
+          "ze": "Tórli d'êuvo",
+          "it": "4 tuorli d'uovo freschissimi"
+        },
+        {
+          "ze": "Sùcou fìn",
+          "it": "120 g di zucchero"
+        }
+      ],
+      "preparazione_ze": "Lasciâ in infuxón o cafè inta pànna a-o fréido pe tùtta a néutte, pöi filtrâ bén co-ina téila. Montâ i tórli co-o sùcou scìn ch'i són giànco-ciæi, incorporâ a pànna a-o cafè montâ e mètte a zeâ into stànpo pe quattr'ôe.",
+      "preparazione_it": "Lasciare in infusione a freddo il caffè nella panna per tutta la notte in frigorifero, poi filtrare con un telo fine. Montare i tuorli con lo zucchero fino a renderli chiari e spumosi, incorporare delicatamente la panna al caffè montata e far rapprendere in freezer per almeno 4 ore."
+    },
+    {
+      "id": "pesto_ratto_1893",
+      "titolo_ze": "Pésto co-i pignêu, bitîro e formàggio sàrdo (Ratto 1893)",
+      "titolo_it": "Pesto di G.B. Ratto — edizione 1893 (svolta coi pinoli)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "15 min",
+      "difficolta": "Media",
+      "nota_storica": "Nell'edizione del 1893 di G.B. Ratto (n. 11) sparisce il formaggio d'Olanda delle edizioni 1863–1887: arrivano il formaggio sardo, i pinoli e un po' di burro.",
+      "ingredienti": [
+        {
+          "ze": "Baxaicò frésco",
+          "it": "Foglie fresche di basilico"
+        },
+        {
+          "ze": "Àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "Formàggio sàrdo e parmixàn",
+          "it": "Formaggio pecorino sardo e Parmigiano grattugiati e mescolati"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "Una manciata di pinoli"
+        },
+        {
+          "ze": "Bitîro e êuio d'òiva",
+          "it": "Poco burro nell'impasto + olio fino in abbondanza"
+        }
+      ],
+      "preparazione_ze": "Pestâ into mortâ o spìcchio d'àggio, o baxaicò, i formàggi sàrdo e parmixàn, i pignêu e in pò de bitîro scìn ch'o l'é ridûto in pàsta. Sciòggie co-in bón êuio in abbondànsa e, pe condî lasàgne, tagiaìn ò trofie, azónze 'n pò d'ægoa câda sénsa sâ.",
+      "preparazione_it": "Pestare nel mortaio lo spicchio d'aglio, il basilico, i formaggi sardo e parmigiano, i pinoli e poco burro finché sia ridotto in pasta. Sciogliere quindi con olio fino in abbondanza e, per condire lasagne, taglierini e gnocchi (trofie), unire poca acqua calda senza sale per renderlo più liquido."
+    },
+    {
+      "id": "pesto_piaxentin_antico",
+      "titolo_ze": "Pésto antîgo con porsémmo, bitîro e formàggio piaxentìn",
+      "titolo_it": "Pesto antico col prezzemolo e formaggio piacentino",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Varianti storiche del Pesto",
+      "tempo": "20 min",
+      "difficolta": "Media",
+      "nota_storica": "Da un antico ricettario in genovese («I piatti tradizionali da cuxin-na zeneize», p. 5): unisce una manciata di prezzemolo al basilico e usa 60 g di burro e formaggio piacentino insieme al sardo.",
+      "ingredienti": [
+        {
+          "ze": "Baxaicò e 'na brancâ de porsémmo",
+          "it": "1 o 2 mazzi di basilico + 1 manciata di prezzemolo"
+        },
+        {
+          "ze": "Dôi spìcchi d'àggio",
+          "it": "2 spicchi d'aglio"
+        },
+        {
+          "ze": "Formàggio piaxentìn e formàggio sàrdo",
+          "it": "1 tazza di grana piacentino + mezza tazza di pecorino sardo"
+        },
+        {
+          "ze": "Bitîro",
+          "it": "60 g di burro"
+        },
+        {
+          "ze": "Êuio d'òiva",
+          "it": "Mezza tazza d'olio d'oliva (più altro per coprire)"
+        }
+      ],
+      "preparazione_ze": "Pestâ bén l'àggio into mortâ; lavâ a parte, spremmî e tritâ e féugge de baxaicò e de porsémmo con metà do formàggio. Pestâ tùtto into mortâ co-o rèsto do formàggio scìn a fâ 'na pàsta, unî o bitîro e crovî co-l'êuio. Pe condî a pàsta se stempia co-in cugiarón d'ægoa de cotûa; in sciô menestrón, invecce, se mètte sénsa ægoa.",
+      "preparazione_it": "Pestare bene l'aglio nel mortaio; lavare, strizzare e tritare le foglie di basilico e prezzemolo con metà del formaggio grattugiato. Pestare tutto nel mortaio con il resto del formaggio fino a formare una pasta, incorporare il burro e coprire d'olio in una tazza. Per la pasta si allunga con un mestolino di acqua di cottura; per il minestrone si usa invece senza aggiungere acqua."
+    },
+    {
+      "id": "croxetti_stanpae",
+      "titolo_ze": "I Croxétti stanpæ",
+      "titolo_it": "I Corzetti stampati",
+      "categorie": [
+        "primi",
+        "magro"
+      ],
+      "sottosezione": "Dizionari storici (1857–1876)",
+      "tempo": "1 ora e 15 min",
+      "difficolta": "Media",
+      "nota_storica": "Paganini (1857) e Casaccia (1876): «Voce nostra. Specie di lasagna tonda, su cui da una parte è impresso un rabesco mediante una stampa di legno; staccasi dalla sfoglia (crōsta) col tagliapaste di legno».",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "400 g di farina 00"
+        },
+        {
+          "ze": "Êuva e vìn giànco",
+          "it": "2 uova, mezzo bicchiere di vino bianco secco e un pizzico di sale"
+        },
+        {
+          "ze": "Pignêu, pèrsa e nôxe",
+          "it": "Condimento tipico: salsa di noci oppure pesto di pinoli e maggiorana (o burro e salvia)"
+        }
+      ],
+      "preparazione_ze": "Inpastâ a fænn-a co-e êuva, o vìn giànco e a sâ scìn a avéi 'na pàsta sóda. Tîâ a sféuggia, tagiâ i dischétti co-o tagiapàsta de légno e stanpâ o dixégno in sce ògni croxétto co-a sò fórma. Fâ bógge inte l'ægoa salâ e condî con sàrsa de nôxe, pignêu ò pèrsa.",
+      "preparazione_it": "Impastare la farina con le uova, il vino bianco e il sale fino a ottenere una pasta soda. Tirare la sfoglia, ricavare i dischetti con il tagliapasta di legno e imprimere il decoro con lo stampo inciso. Cuocere in acqua salata e condire con salsa di noci, pinoli, pesto o burro e maggiorana."
+    },
+    {
+      "id": "buridda_zeneize",
+      "titolo_ze": "A Burìdda a-a zenéize",
+      "titolo_it": "La Buridda (pesce o stoccafisso in guazzetto)",
+      "categorie": [
+        "secondi",
+        "magro"
+      ],
+      "sottosezione": "Dizionari storici (1851–1876)",
+      "tempo": "50 min",
+      "difficolta": "Media",
+      "nota_storica": "Casaccia (1876): «Pesce in guazzetto. Pesce tagliato a pezzi e cucinato in umido con olio, finocchi, càpperi, funghi, prezzemolo ed altro». Olivieri (1851) cita anche la buridda di stoccafisso.",
+      "ingredienti": [
+        {
+          "ze": "Péscio da zùppa ò stochefìsce",
+          "it": "800 g di pesce da taglio (palombo, seppie, scorfano o stoccafisso)"
+        },
+        {
+          "ze": "Fónzi sécchi e càperi (tàppani)",
+          "it": "20 g di funghi secchi ammollati e 1 cucchiaio di capperi"
+        },
+        {
+          "ze": "Çigólla, àggio, porsémmo e finòcchio",
+          "it": "Cipolla, aglio, prezzemolo e finocchietto o sedano"
+        },
+        {
+          "ze": "Tomâta, vìn giànco e êuio d'òiva",
+          "it": "250 g di pomodori, mezzo bicchiere di vino bianco e olio EVO"
+        },
+        {
+          "ze": "Fétte de pàn brustolîo",
+          "it": "Fette di pane raffermo abbrustolite e strofinate d'aglio"
+        }
+      ],
+      "preparazione_ze": "Fâ amòrbidî inte l'êuio in batûo de çigólla, àggio, porsémmo, finòcchio e fónzi. Bagnâ co-o vìn giànco, azónze a tomâta e i càperi e fâ strénze o sûgo. Unî i tòcchi de péscio e cheuxe adâxo pe vìnti menûti sénsa mesciâ tròppo. Servî câda in sciô pàn brustolîo.",
+      "preparazione_it": "Far appassire nell'olio un battuto di cipolla, aglio, prezzemolo, finocchio e funghi ammollati. Sfumare con vino bianco, unire il pomodoro e i capperi e lasciar insaporire. Aggiungere il pesce a tocchetti e cuocere dolcemente per circa 20 minuti. Servire ben caldo sulle fette di pane abbrustolito."
+    },
+    {
+      "id": "panissa_zeneize",
+      "titolo_ze": "A Panìssa zenéize",
+      "titolo_it": "La Panissa di farina di ceci",
+      "categorie": [
+        "focacce",
+        "secondi",
+        "magro"
+      ],
+      "sottosezione": "Dizionari storici (1851–1876)",
+      "tempo": "40 min + raffreddamento",
+      "difficolta": "Facile",
+      "nota_storica": "Casaccia (1876): «Polenta di farina di ceci, che si mangia calda condita con olio e pepe, o, ridotta in panicci e freddata, si taglia in fette per condirla come l'insalata o per friggerla».",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de çéxi",
+          "it": "300 g di farina di ceci"
+        },
+        {
+          "ze": "Ægoa",
+          "it": "1 litro d'acqua"
+        },
+        {
+          "ze": "Sâ",
+          "it": "10 g di sale fino"
+        },
+        {
+          "ze": "Êuio d'òiva, péivie e çigolétti",
+          "it": "Olio EVO e pepe (o olio abbondante per friggere, o cipollotti per l'insalata)"
+        }
+      ],
+      "preparazione_ze": "Deslenguâ a fænn-a de çéxi inte l'ægoa fréida con a sâ sénsa lasciâ grùmmi. Mètte in sciô fêugo e mesciâ de contìnoo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piàtto bàgno e lasciâ frèida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
+      "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti)."
     }
   ]
 }

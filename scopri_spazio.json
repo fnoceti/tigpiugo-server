@@ -42,6 +42,15 @@
         "Mâ e Còsta",
         "Campàgna e Mónti"
       ]
+    },
+    {
+      "id": "pronunce",
+      "titolo": "Pronunce e Suoni Locali",
+      "sottosezioni": [
+        "Vocali (å, æ → ai/ê)",
+        "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+        "Lessico storico (1841–1876)"
+      ]
     }
   ],
   "voci": [
@@ -666,16 +675,6 @@
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
     },
     {
-      "id": "cat_luogo_26",
-      "ze": "Pra",
-      "it": "Pra",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Zêna e Quartieri (TIG)",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
-    },
-    {
       "id": "cat_luogo_27",
       "ze": "quàrto",
       "it": "Quarto",
@@ -709,16 +708,6 @@
       "id": "cat_luogo_30",
       "ze": "Rómma",
       "it": "Roma",
-      "categorie": [
-        "genova"
-      ],
-      "sottosezione": "Zêna e Quartieri (TIG)",
-      "descrizione": "Voce ufficiale dal lessico geografico TIG."
-    },
-    {
-      "id": "cat_luogo_31",
-      "ze": "Sàn Pê d’Ænn-a",
-      "it": "San pier d’arena",
       "categorie": [
         "genova"
       ],
@@ -844,6 +833,99 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "pron_z_entroterra",
+      "ze": "ts / ź  —  IPA /dz/ (sonora), /ts/ (sorda)",
+      "it": "Affricata dentale dell'Entroterra (assente a Genova)",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "In diverse parlate dell'entroterra compare un'affricata dentale/alveolare sonora /dz/ (o sorda /ts/) assente nel genovese cittadino moderno. Proposta sperimentale d'autore per la scrittura locale: «ź» per /dz/ e «ts» per /ts/ (non usate nella Grafîa Ofiçiâ di Genova)."
+    },
+    {
+      "id": "pron_r_ponente",
+      "ze": "ř  —  IPA /ɹ/",
+      "it": "R approssimante / evanescente del Ponente",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "Articolazione approssimante /ɹ/ simile alla «r» inglese di «we are» o alla «r» monovibrante/evanescente albanese, tipica di varie zone del Ponente ligure dove la «r» intervocalica non cade del tutto come a Genova ma assume questo timbro. Segno proposto: «ř»."
+    },
+    {
+      "id": "pron_a_ponente",
+      "ze": "å  —  IPA /ɒ/ ~ /ɔ/",
+      "it": "A tonica velarizzata verso O aperta (Ponente)",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Vocali (å, æ → ai/ê)",
+      "descrizione": "In molte località del Ponente la «a» tonica si arrotonda verso una vocale posteriore aperta o semiaperta arrotondata /ɒ/ ~ /ɔ/ (a metà tra /a/ e /ɔ/). Segno proposto per renderla nei toponimi e nelle forme locali: «å»."
+    },
+    {
+      "id": "stor_caroggetto",
+      "ze": "carogétto",
+      "it": "chiassuolo, piccolo vicolo (P.F.B. 1873)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Attestato nei dizionari storici ottocenteschi (P.F.B. 1873): diminutivo di caróggio («caroggetto», «caroggin»). Es. «Caroggio da Cazaña» = Vico Casana."
+    },
+    {
+      "id": "stor_rianetto",
+      "ze": "rianétto",
+      "it": "rivoletto, ruscelletto (Casaccia 1876)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Da Casaccia (1876): diminutivo di rìan (rivo, torrente). Molto frequente nella microtoponomastica ligure."
+    },
+    {
+      "id": "stor_bricco_detto",
+      "ze": "brìcco (Andâ pe-i brìcchi)",
+      "it": "balza, dirupo, greppo (Casaccia 1876)",
+      "categorie": [
+        "termini",
+        "pronunce"
+      ],
+      "sottosezione": "Lessico storico (1841–1876)",
+      "descrizione": "Casaccia (1876): «Luogo selvaggio, dirupato e scosceso. Andä pe-i bricchi = arrampicarsi per dirupi, per balze»."
+    },
+    {
+      "id": "pron_ae_fuori",
+      "ze": "æ → ai / ê  —  IPA /ɛː/ → /aj/ oppure /eː/",
+      "it": "Assenza della «æ» aperta lunga fuori Genova",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Vocali (å, æ → ai/ê)",
+      "descrizione": "Fuori Genova la vocale anteriore semiaperta lunga genovese «æ» /ɛː/ spesso non esiste: in diverse aree è conservato l'antico dittongo «ai» /aj/ (o /ai/), mentre in altre si chiude in «ê» lunga /eː/."
+    },
+    {
+      "id": "pron_nn_fuori",
+      "ze": "nn- → n  —  IPA /ŋ/ → /n/",
+      "it": "Assenza della N velare intervocalica fuori Genova",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "La tipica nasale velare intervocalica genovese resa in Grafîa Ofiçiâ con «nn-» /ŋ/ (es. lùnn-a /ˈlyŋa/) è assente in molte parlate fuori Genova, dove rimane una semplice nasale alveolare «n» /n/ (es. /ˈlyna/)."
+    },
+    {
+      "id": "pron_x_sc_fuori",
+      "ze": "x → sc  —  IPA /ʒ/ → /ʃ/",
+      "it": "Desonorizzazione di «x» in «sc» fuori Genova",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
+      "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in French «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»)."
     }
   ]
 }

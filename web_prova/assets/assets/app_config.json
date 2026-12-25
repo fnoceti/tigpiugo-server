@@ -793,7 +793,10 @@
         "colore_testo": "#244D29",
         "colore_accento": "#3B7A45",
         "hint_ricerca": "Cerca un luogo o termine (es. Bocadâze, crêuza, Arbénga...)",
-        "mostra_sottosezioni": true
+        "mostra_sottosezioni": true,
+        "btn_proponi": "Suggerisci località o pronuncia locale",
+        "titolo_proponi": "Segnala località, nome o pronuncia locale",
+        "nota_pronunce": "Nota: la Grafîa Ofiçiâ è codificata per il genovese cittadino. Per i suoni non presenti a Genova si segnalano proposte sperimentali dell'autore (ts / ź, ř, å)."
       },
       "tempo": {
         "titolo": "Tempo — Stöia do Zenéize",
