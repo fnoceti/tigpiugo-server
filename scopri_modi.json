@@ -1,0 +1,98 @@
+{
+  "versione": 1,
+  "categorie": [
+    {
+      "id": "tutti",
+      "titolo": "Tutti (4.451+)",
+      "keywords": []
+    },
+    {
+      "id": "mare",
+      "titolo": "Mâ e Témpо",
+      "keywords": [
+        "mare",
+        "mâ",
+        "vento",
+        "vénto",
+        "barca",
+        "bàrca",
+        "pesce",
+        "péscio",
+        "acqua",
+        "ægoa",
+        "pioggia",
+        "çê"
+      ]
+    },
+    {
+      "id": "cucina",
+      "titolo": "Töa e Cuxìnn-a",
+      "keywords": [
+        "pane",
+        "pàn",
+        "vino",
+        "vìn",
+        "olio",
+        "êuio",
+        "sale",
+        "sâ",
+        "fame",
+        "fàmme",
+        "mangiare",
+        "mangiâ",
+        "pentola",
+        "pignàtta"
+      ]
+    },
+    {
+      "id": "animali",
+      "titolo": "Béstie e Natûa",
+      "keywords": [
+        "gatto",
+        "gàtto",
+        "cane",
+        "càn",
+        "lupo",
+        "lô",
+        "asino",
+        "âze",
+        "uccello",
+        "öxéllo",
+        "mosca",
+        "mósca"
+      ]
+    },
+    {
+      "id": "saggezza",
+      "titolo": "Saviéssa e Vìtta",
+      "keywords": [
+        "soldi",
+        "palànche",
+        "casa",
+        "câza",
+        "tempo",
+        "ténpo",
+        "amico",
+        "amîgo",
+        "occhio",
+        "éuggio",
+        "mano",
+        "màn"
+      ]
+    },
+    {
+      "id": "zena",
+      "titolo": "Zêna e Ligùria",
+      "keywords": [
+        "genova",
+        "zêna",
+        "genovese",
+        "zenéize",
+        "porto",
+        "pòrto",
+        "lanterna",
+        "lantèrna"
+      ]
+    }
+  ]
+}

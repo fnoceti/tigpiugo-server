@@ -1,0 +1,278 @@
+{
+  "versione": 1,
+  "categorie": [
+    {
+      "id": "medioevo",
+      "titolo": "Medioevo (sec. XIII–XIV)"
+    },
+    {
+      "id": "cinque_sette",
+      "titolo": "'500–'700 (Umanesimo e Barocco)"
+    },
+    {
+      "id": "ottocento",
+      "titolo": "'800 (I grandi Dizionari)"
+    },
+    {
+      "id": "novecento",
+      "titolo": "'900 (Poesia e Canzone)"
+    },
+    {
+      "id": "oggi",
+      "titolo": "Oggi (Grafîa Ofiçiâ e TIG)"
+    },
+    {
+      "id": "teatro",
+      "titolo": "Teatro e Commedie"
+    },
+    {
+      "id": "musica",
+      "titolo": "Musica e Cantanti"
+    }
+  ],
+  "tappe": [
+    {
+      "id": "anonimo",
+      "anno": "1290–1311",
+      "epoca": "Medioevo",
+      "categorie": [
+        "medioevo"
+      ],
+      "titolo": "L'Anonimo Genovese",
+      "autore": "Poeta e notaio della Repubblica di Genova",
+      "descrizione": "Primo grande monumento letterario in volgare genovese: 147 rime tra cronaca civile, battaglie navali (Meloria, Curzola), vita quotidiana e riflessioni morali.",
+      "citazione_ze": "Zena e puoì a l'é citae pinn-a de zente e d'ogni ben.",
+      "citazione_it": "Genova è città piena di gente e di ogni bene (adattamento dal corpus)."
+    },
+    {
+      "id": "foglietta",
+      "anno": "1598",
+      "epoca": "Cinquecento",
+      "categorie": [
+        "cinque_sette"
+      ],
+      "titolo": "Rime diverse in lingua genovese",
+      "autore": "Paolo Foglietta e poeti cinquecenteschi",
+      "descrizione": "Prima celebre raccolta a stampa di poesia in lingua genovese, che difende la dignità espressiva e politica della lingua della Repubblica.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "cavalli",
+      "anno": "1636",
+      "epoca": "Seicento",
+      "categorie": [
+        "cinque_sette"
+      ],
+      "titolo": "Çìttara zenéize",
+      "autore": "Gian Giacomo Cavalli",
+      "descrizione": "Capolavoro del Barocco genovese: sonetti, canzoni e madrigali che portano la lingua ligure ai vertici della lirica colta europea.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "defranchi",
+      "anno": "1772",
+      "epoca": "Settecento",
+      "categorie": [
+        "cinque_sette"
+      ],
+      "titolo": "Ro Chitarrin o sae strologamento",
+      "autore": "Stefano De Franchi",
+      "descrizione": "Autore teatrale e poeta del Settecento che portò sulle scene le commedie di Molière adattate con brio alla Genova dell'epoca.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "piaggio",
+      "anno": "1815–1842",
+      "epoca": "Primo Ottocento",
+      "categorie": [
+        "ottocento"
+      ],
+      "titolo": "Esopo zenéize e Lunâio do Sciô Reginn-a",
+      "autore": "Martin Piaggio",
+      "descrizione": "Favolista e satiro amatissimo dal popolo genovese, autore dei celebri almanacchi popolari e delle favole in versi.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "olivieri_1841",
+      "anno": "1841 / 1851",
+      "epoca": "Ottocento",
+      "categorie": [
+        "ottocento"
+      ],
+      "titolo": "Dizionario Genovese-Italiano di Giuseppe Olivieri",
+      "autore": "Giuseppe Olivieri",
+      "descrizione": "Pioniere della lessicografia genovese moderna: due edizioni fondamentali (1841 e 1851), integralmente consultabili nei Dizionari Storici di tIG+.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "casaccia_paganini_pfb",
+      "anno": "1851–1876",
+      "epoca": "Ottocento",
+      "categorie": [
+        "ottocento"
+      ],
+      "titolo": "Casaccia, Paganini e Padre Federico da Bonifazio",
+      "autore": "Giovanni Casaccia (1851, 1876), Angelo Paganini (1857), P.F.B. (1873)",
+      "descrizione": "La stagione d'oro dei grandi vocabolari genovesi dell'Ottocento, inclusi i termini di arti, mestieri, botanica e zoologia. Tutti e 6 i volumi (59.315 voci) sono ricercabili in tIG+.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "firpo",
+      "anno": "1931–1960",
+      "epoca": "Novecento",
+      "categorie": [
+        "novecento"
+      ],
+      "titolo": "O fiore in sce-o rian e la grande lirica del '900",
+      "autore": "Edoardo Firpo (con Nicolò Bacigalupo, Carlo Malinverni, Cesare Vivaldi)",
+      "descrizione": "La poesia in genovese diventa alta lirica contemporanea capace di raccontare il mare, la malinconia, la luce e i monti della Liguria.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "deandre",
+      "anno": "1984",
+      "epoca": "Novecento",
+      "categorie": [
+        "novecento"
+      ],
+      "titolo": "Crêuza de mä",
+      "autore": "Fabrizio De André & Mauro Pagani",
+      "descrizione": "Pietra miliare della musica mondiale cantata interamente in genovese, simbolo di un Mediterraneo crocevia di lingue e culture.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "grafia_ufficiale",
+      "anno": "Oggi",
+      "epoca": "Contemporaneità",
+      "categorie": [
+        "oggi"
+      ],
+      "titolo": "Grafîa Ofiçiâ e TIG (Traduttore Italiano-Genovese)",
+      "autore": "Académia Ligùstica do Brénno & Franco Bampi",
+      "descrizione": "Sistema ortografico scientifico e coerente che permette di scrivere e pronunciare in modo univoco il genovese moderno — lo standard adottato integralmente da tIG+.",
+      "citazione_ze": "A léngoa a l'é a câza da nòstra stöia.",
+      "citazione_it": "La lingua è la casa della nostra storia."
+    },
+    {
+      "id": "bacigalupo_teatro",
+      "anno": "1880–1904",
+      "epoca": "Teatro Genovese",
+      "categorie": [
+        "ottocento",
+        "teatro"
+      ],
+      "titolo": "I manezzi pe majâ 'na figgia e il teatro di Nicolò Bacigalupo",
+      "autore": "Commediografo: Nicolò Bacigalupo (1837–1904)",
+      "descrizione": "Padre del teatro dialettale genovese moderno. Tra le sue commedie più celebri: «I manezzi pe majâ 'na figgia», «Piggite o mâ che te peu», «O sciô Reginn-a». Fu anche autore della celebre traduzione parodistica dell'Eneide.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "cappello_musica",
+      "anno": "1925",
+      "epoca": "Canzone Genovese",
+      "categorie": [
+        "novecento",
+        "musica"
+      ],
+      "titolo": "Ma se ghe penso — l'inno dei genovesi nel mondo",
+      "autore": "Testo e voce: Mario Cappello (1895–1954) · Musica: Attilio Margutti",
+      "descrizione": "Nata per gli emigranti genovesi in Sudamerica, divenne la canzone simbolo di Genova. Mario Cappello portò il canto in genovese nei teatri e alla radio, insieme a brani come «A Madonna da Guardia».",
+      "citazione_ze": "Ma se ghe pénso allôa mi véddo o mâ...",
+      "citazione_it": "Ma se ci penso allora io vedo il mare..."
+    },
+    {
+      "id": "govi_teatro",
+      "anno": "1923–1966",
+      "epoca": "Teatro Genovese",
+      "categorie": [
+        "novecento",
+        "teatro"
+      ],
+      "titolo": "Gilberto Govi e la Compagnia Stabile Genovese",
+      "autore": "Attore: Gilberto Govi (1885–1966) con Rina Gaioni e Anna Caroli · Autori: Emerico Valentinetti, Enzo La Rosa, Nicolò Bacigalupo",
+      "descrizione": "Capolavori immortali portati in tutta Italia e in TV: «I manezzi pe majâ 'na figgia», «Pignasecca e Pignaverde», «Colpi di timone», «Quello bonanima», «Sotto a chi tocca», «Gildo Peragallo ingegnere».",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "marzari_teatro",
+      "anno": "1930–1974",
+      "epoca": "Teatro e Cabaret",
+      "categorie": [
+        "novecento",
+        "teatro"
+      ],
+      "titolo": "Giuseppe Marzari e la commedia popolare",
+      "autore": "Attore e autore: Giuseppe Marzari (1900–1974)",
+      "descrizione": "Maestro dell'ironia genovese tra teatro, radio e macchiette. Celebre per commedie e scenette come «O sciô Cristòffa» e i suoi ritratti comici della vita nei caruggi.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "lauzi_musica",
+      "anno": "1962–1975",
+      "epoca": "Scuola Genovese",
+      "categorie": [
+        "novecento",
+        "musica"
+      ],
+      "titolo": "Bruno Lauzi e Natalino Otto: dal jazz al genovese",
+      "autore": "Cantanti: Natalino Otto, Bruno Lauzi, Piero Parodi, Franca Lai",
+      "descrizione": "Dalla voce storica di Natalino Otto («Zena in to chêu», «Piccon dagghe cianin») ai celebri brani di Bruno Lauzi («O frigideiro», «A berretta», «O sô») fino alle voci popolari di Piero Parodi e Franca Lai.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "trilli_musica",
+      "anno": "1973–1990",
+      "epoca": "Folk Genovese",
+      "categorie": [
+        "novecento",
+        "musica"
+      ],
+      "titolo": "I Trilli e la riscoperta della canzone popolare",
+      "autore": "Cantanti: I Trilli (Giuseppe Deliperi e Giuseppe Zullo)",
+      "descrizione": "Il duo simbolo del folk genovese: portarono al grande pubblico titoli come «Trilli Trilli», «Olidin Olidena», «Vico drito Pontexello», «Piccon dagghe cianin» e «Senza moae».",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "teatro_moderno",
+      "anno": "1980–Oggi",
+      "epoca": "Teatro Contemporaneo",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "teatro"
+      ],
+      "titolo": "Il teatro genovese contemporaneo e la memoria di Govi",
+      "autore": "Attori e registi: Vito Molinari, Lina Volonghi, Tullio Solenghi, Maurizio Crozza, Compagnia Govi",
+      "descrizione": "La tradizione comica e brillante ligure continua sulle scene genovesi: dalle regie storiche di Vito Molinari fino ai recenti allestimenti di Tullio Solenghi nei grandi classici di Govi.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
+      "id": "musica_oggi",
+      "anno": "1995–Oggi",
+      "epoca": "Musica Contemporanea",
+      "categorie": [
+        "oggi",
+        "musica"
+      ],
+      "titolo": "La musica ligure contemporanea",
+      "autore": "Artisti: Buio Pesto, Max Manfredi, Carlo Denei, Mike fC, Vladi",
+      "descrizione": "Dal pop ironico in genovese dei Buio Pesto («Belinlandia», «Così bella») al cantautorato d'autore di Max Manfredi fino al rap e alle produzioni indipendenti delle nuove generazioni.",
+      "citazione_ze": "",
+      "citazione_it": ""
+    }
+  ]
+}

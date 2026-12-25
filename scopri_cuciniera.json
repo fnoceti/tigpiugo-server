@@ -1,0 +1,273 @@
+{
+  "versione": 1,
+  "categorie": [
+    {
+      "id": "primi",
+      "titolo": "Primi"
+    },
+    {
+      "id": "secondi",
+      "titolo": "Secondi"
+    },
+    {
+      "id": "torte",
+      "titolo": "Torte salate"
+    },
+    {
+      "id": "salse",
+      "titolo": "Salse"
+    },
+    {
+      "id": "focacce",
+      "titolo": "Fugàsse e Pàn"
+    },
+    {
+      "id": "dolci",
+      "titolo": "Dolci"
+    },
+    {
+      "id": "magro",
+      "titolo": "De mâgro"
+    },
+    {
+      "id": "carne",
+      "titolo": "De càrne"
+    }
+  ],
+  "ricette": [
+    {
+      "id": "pesto_zeneize",
+      "titolo_ze": "O Pésto a-a zenéize",
+      "titolo_it": "Il Pesto alla genovese",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse storiche",
+      "tempo": "15 min",
+      "difficolta": "Media",
+      "nota_storica": "Codificato nell'800 (Ratto 1863), si lavora a freddo nel mortaio di marmo.",
+      "ingredienti": [
+        {
+          "ze": "Baxaicò frésco (Prà)",
+          "it": "50 g di foglie di basilico genovese fresco"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'òiva lìgure",
+          "it": "100 ml di olio extravergine d'oliva ligure"
+        },
+        {
+          "ze": "Formàggio parmixàn stagionòu",
+          "it": "70 g di Parmigiano Reggiano grattugiato"
+        },
+        {
+          "ze": "Formàggio pecorìn sàrdo",
+          "it": "30 g di Fiore Sardo grattugiato"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "15 g di pinoli italiani"
+        },
+        {
+          "ze": "Àggio (Vessàllico)",
+          "it": "1 o 2 spicchi d'aglio dolce"
+        },
+        {
+          "ze": "Sâ gròssa",
+          "it": "Qualche grano di sale grosso"
+        }
+      ],
+      "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pignêu scìn a fâ 'na crémma. Mìssce e féugge de baxaicò pöco pe vòtta con movimentu circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi grattæ e in ùrtimo versâ l'êuio a fî scìn a ótegnî 'na sàrsa cremôza e omogènea.",
+      "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea."
+    },
+    {
+      "id": "fugassa_zeneize",
+      "titolo_ze": "A Fugàssa zenéize",
+      "titolo_it": "La Focaccia genovese",
+      "categorie": [
+        "focacce",
+        "magro"
+      ],
+      "sottosezione": "Forni e sciamadde",
+      "tempo": "3 ore (con lievitazione)",
+      "difficolta": "Media",
+      "nota_storica": "Colazione classica di Genova da gustare calda appena sfornata.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina di grano tenero"
+        },
+        {
+          "ze": "Ægoa tîa",
+          "it": "300 ml di acqua tiepida"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'òiva",
+          "it": "80 ml di olio extravergine d'oliva"
+        },
+        {
+          "ze": "Crescénte de bîra",
+          "it": "12 g di lievito di birra fresco"
+        },
+        {
+          "ze": "Sâ fìnn-a e sâ gròssa",
+          "it": "10 g di sale fino + sale grosso per la superficie"
+        }
+      ],
+      "preparazione_ze": "Fâ deslenguâ o crescénte inte l'ægoa tîa. Inpastâ a fænn-a con l'ægoa, mêza parte de l'êuio e a sâ fìnn-a scìn a avéi 'na pàsta lìscia e mòrbia. Lasciâ crésce pe 'n'ôa, pöi sténde inta téggia ben ónta d'êuio. Dòppo 'n'âtra meza ôa de ripöso, fâ e fòsse co-i dîi, versâghe sorvia a salamuîa de ægoa e êuio e o sâ gròsso, e cheuxe in fórno ben câdo a 230° pe 15-18 menûti.",
+      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida. Impastare la farina con l'acqua, metà dell'olio e il sale fino fino a ottenere un impasto liscio ed elastico. Far lievitare per circa un'ora, poi stendere nella teglia ben unta d'olio. Dopo un'altra mezz'ora di riposo, premere con i polpastrelli per formare le tipiche fossette, versare sopra l'emulsione di acqua e olio con il sale grosso e cuocere in forno ben caldo a 230 °C per 15-18 minuti."
+    },
+    {
+      "id": "faina_cexi",
+      "titolo_ze": "A Fainâ de çéxi",
+      "titolo_it": "La Farinata di ceci",
+      "categorie": [
+        "torte",
+        "focacce",
+        "magro"
+      ],
+      "sottosezione": "Forni e sciamadde",
+      "tempo": "5 ore (riposo) + 20 min cottura",
+      "difficolta": "Facile",
+      "nota_storica": "Cotta tradizionalmente nella teglia di rame stagnato (testo).",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de çéxi",
+          "it": "250 g di farina di ceci"
+        },
+        {
+          "ze": "Ægoa frésca",
+          "it": "750 ml di acqua"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'òiva",
+          "it": "80 ml di olio extravergine d'oliva"
+        },
+        {
+          "ze": "Sâ",
+          "it": "10 g di sale fino"
+        },
+        {
+          "ze": "Péivie néigro (a piàxéi)",
+          "it": "Pepe nero macinato al momento (a piacere)"
+        }
+      ],
+      "preparazione_ze": "Versâ a fænn-a de çéxi inte l'ægoa mesciàndo bén pe no fâ di grùmmi. Lasciâ ripozâ l'inpàsto pe 4 ò 5 ôe, levàndo a scciùmma ch'a sàlle in çìmma. Azónze a sâ e metà de l'êuio. Ónze bén o tésto co-o rèsto de l'êuio, versâ l'inpàsto sotî e cheuxe in fórno a-o màscimo scìn ch'a no se fa dorâ e croccànte. Servî câda co-o péivie néigro.",
+      "preparazione_it": "Sciogliere la farina di ceci nell'acqua mescolando bene per evitare grumi. Lasciare riposare la pastella per 4 o 5 ore, eliminando la schiuma che affiora in superficie. Aggiungere il sale e metà dell'olio. Ungere bene la teglia (meglio di rame stagnato) con il resto dell'olio, versare il composto in strato sottile e cuocere in forno al massimo fino a doratura croccante. Servire caldissima con pepe nero."
+    },
+    {
+      "id": "trenette_pesto",
+      "titolo_ze": "Trenétte co-o pésto, patàtte e faxolìn",
+      "titolo_it": "Trenette al pesto con patate e fagiolini",
+      "categorie": [
+        "primi",
+        "magro"
+      ],
+      "sottosezione": "Primi della tradizione",
+      "tempo": "30 min",
+      "difficolta": "Facile",
+      "nota_storica": "Il piatto simbolo della domenica genovese.",
+      "ingredienti": [
+        {
+          "ze": "Trenétte",
+          "it": "350 g di trenette"
+        },
+        {
+          "ze": "Pésto a-a zenéize",
+          "it": "150 g di pesto alla genovese"
+        },
+        {
+          "ze": "Patàtte",
+          "it": "2 patate pelate e tagliate a dadini"
+        },
+        {
+          "ze": "Faxolìn (cornétti)",
+          "it": "150 g di fagiolini verdi spuntati"
+        },
+        {
+          "ze": "Sâ gròssa",
+          "it": "Sale grosso per la cottura"
+        }
+      ],
+      "preparazione_ze": "Mètte a bógge l'ægoa salâ e calâghe e patàtte a tòcchi co-i faxolìn. Quànde e verdûe són quæxi chéutte, butâ e trenétte inta mæxima pignàtta. Prima de scolâ, tegnî da parte in cugiâ d'ægoa de cotûa pe stempiâ o pésto. Condî tùtto insemme fêua do fêugo e servî sùbito.",
+      "preparazione_it": "Portare a bollore l'acqua salata e cuocere insieme le patate a cubetti e i fagiolini. Quando le verdure sono quasi cotte, calare le trenette nella stessa pentola. Prima di scolare, tenere da parte un paio di cucchiai di acqua di cottura per stemperare il pesto. Condire tutto lontano dal fuoco e servire subito."
+    },
+    {
+      "id": "cima_zeneize",
+      "titolo_ze": "A Cìma a-a zenéize",
+      "titolo_it": "La Cima alla genovese",
+      "categorie": [
+        "secondi",
+        "carne"
+      ],
+      "sottosezione": "Secondi delle feste",
+      "tempo": "2 ore e 30 min",
+      "difficolta": "Impegnativa",
+      "nota_storica": "Richiede pazienza nella cucitura e nella cottura lenta per non farla scoppiare.",
+      "ingredienti": [
+        {
+          "ze": "Pànsa de vitéllo (tàsca)",
+          "it": "800 g di pancia di vitello aperta a tasca"
+        },
+        {
+          "ze": "Êuva",
+          "it": "6 uova"
+        },
+        {
+          "ze": "Formàggio parmixàn",
+          "it": "80 g di Parmigiano grattugiato"
+        },
+        {
+          "ze": "Pèrsa e porsémmo",
+          "it": "Maggiorana e prezzemolo tritati"
+        },
+        {
+          "ze": "Pignêu, pixélli e cervellìn",
+          "it": "Pinoli, piselli, animelle e dadini di magro"
+        }
+      ],
+      "preparazione_ze": "Cuze a tàsca de càrne da trêi lâti lasciàndo avèrto in bàsso pe inpinîla. Preparâ o rîpin con e êuva sbattûe, formàggio, pèrsa, pignêu, pixélli e tòcchi de càrne sbolentæ. Inpinî sénsa sforzâ tròppo, sérâ co-o fî e cheuxe adâxo inte 'n bròddo tîo pe quæxi dôe ôe, sbusàndo co-in àgo se a s'infîa. Lasciâ frèida sótta 'n péizo prima de tagiâ a fétte.",
+      "preparazione_it": "Cucire la tasca di vitello su tre lati lasciando un'apertura per farcirla. Preparare il ripieno con uova sbattute, formaggio, maggiorana, pinoli, piselli e animelle/carni sbollentate. Riempire senza forzare troppo, cucire l'apertura e cuocere dolcemente in acqua o brodo tiepido per quasi due ore, pungendo con uno spillo se tende a gonfiarsi. Lasciar raffreddare sotto un peso prima di affettare."
+    },
+    {
+      "id": "pandolce_basso",
+      "titolo_ze": "O Pandôçe zenéize (bàsso)",
+      "titolo_it": "Il Pandolce genovese basso",
+      "categorie": [
+        "dolci"
+      ],
+      "sottosezione": "Dolci delle feste",
+      "tempo": "1 ora e 15 min",
+      "difficolta": "Media",
+      "nota_storica": "La versione bassa con lievito istantaneo o per dolci, ricca di uvetta, pinoli e canditi.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina 00"
+        },
+        {
+          "ze": "Bitîro",
+          "it": "180 g di burro morbido"
+        },
+        {
+          "ze": "Sùcou",
+          "it": "180 g di zucchero"
+        },
+        {
+          "ze": "Ûa sécca, çetrón candîo e pignêu",
+          "it": "250 g di uvetta sultanina, 100 g di cedro e arancia canditi, 60 g di pinoli"
+        },
+        {
+          "ze": "Ægoa de scióe de çetrón",
+          "it": "2 cucchiai di acqua di fiori d'arancio"
+        },
+        {
+          "ze": "Læte e crescénte pe dôci",
+          "it": "100 ml di latte + 1 bustina di lievito per dolci"
+        }
+      ],
+      "preparazione_ze": "Lavorâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de scióe de çetrón e o crescénte. Incorporâ l'ûa sécca amollâ e sciugâ, i candîi a dadìn e i pignêu. Fâ 'na pàlla léggia e schiciâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe çìrca 45-50 menûti scìn ch'o l'é ben doròu.",
+      "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura."
+    }
+  ]
+}

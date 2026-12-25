@@ -3544,6 +3544,78 @@ _QUIZ_ERRORI_TIPICI = {
 }
 
 
+@app.get("/api/scopri/modulo/{nome}")
+def api_scopri_modulo(request: Request, nome: str):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    ammessi = {
+        "spazio": "scopri_spazio.json",
+        "tempo": "scopri_tempo.json",
+        "modi": "scopri_modi.json",
+        "cuciniera": "scopri_cuciniera.json",
+    }
+    key = (nome or "").strip().lower()
+    if key not in ammessi:
+        raise HTTPException(status_code=404, detail="Modulo Scopri non trovato.")
+    data = _leggi_json_locale(ammessi[key], default={})
+    return data if isinstance(data, dict) else {}
+
+
+@app.get("/api/scopri/modi")
+def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    cfg_modi = _leggi_json_locale("scopri_modi.json", default={})
+    cats = cfg_modi.get("categorie", []) if isinstance(cfg_modi, dict) else []
+    kw = []
+    cat_clean = (cat or "tutti").strip().lower()
+    for c in cats:
+        if isinstance(c, dict) and str(c.get("id", "")).strip().lower() == cat_clean:
+            kw = [str(k).strip().lower() for k in (c.get("keywords") or []) if str(k).strip()]
+            break
+    pool = []
+    src_m = METAFORE if "METAFORE" in globals() and METAFORE else []
+    for m in src_m:
+        if not isinstance(m, dict):
+            continue
+        lij = str(m.get("lij") or "").strip()
+        it = str(m.get("it") or "").strip()
+        tit = str(m.get("titolo") or "").strip()
+        if not lij or not it:
+            continue
+        if kw:
+            blob = f"{lij} {it} {tit}".lower()
+            if not any(k in blob for k in kw):
+                continue
+        pool.append({"lij": lij, "it": it, "titolo": tit})
+
+    q_clean = (q or "").strip()
+    if q_clean:
+        qn_it = normalizza_it(q_clean).strip()
+        qn_zen = normalizza_zen(q_clean).strip()
+        qn_tol = _chiave_tollerante_zen(q_clean)
+        esatti, tolleranti = [], []
+        for m in pool:
+            m_it = normalizza_it(m["it"])
+            m_zen = normalizza_zen(m["lij"])
+            m_tit = m["titolo"].lower()
+            if (qn_it and qn_it in m_it) or (qn_zen and qn_zen in m_zen) or (q_clean.lower() in m_tit):
+                esatti.append(m)
+            elif qn_tol and len(qn_tol) >= 2:
+                parole_t = _chiave_tollerante_zen(m["lij"]).split()
+                if any(qn_tol in pt or pt.startswith(qn_tol) for pt in parole_t):
+                    tolleranti.append(m)
+        pool = esatti + tolleranti
+
+    totale = len(pool)
+    limit = max(1, min(60, limit))
+    offset = max(0, offset)
+    if rnd == 1 and pool:
+        k = min(limit, len(pool))
+        items = random.sample(pool, k)
+    else:
+        items = pool[offset:offset + limit]
+    return {"totale": totale, "categorie": cats, "items": items}
+
+
 @app.get("/api/scopri/quiz")
 def api_scopri_quiz(request: Request, tipo: str = "misto"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)

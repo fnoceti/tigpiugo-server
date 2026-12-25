@@ -113,7 +113,10 @@
     "placeholder_vuoto": "Scrivi una parola per cercare subito nei dizionari.",
     "etichetta_coniugazione": "coniugazione",
     "font_size_lemma": 15,
-    "font_size_traduzione": 16
+    "font_size_traduzione": 16,
+    "colore_audio": "#2471A3",
+    "colore_coniugazione": "#4338CA",
+    "colore_grafia": "#D64545"
   },
   "regole_ui": {
     "titolo": "[C:rosso][B][S:22]GRAFIA[/S][/B][/C]",
@@ -181,13 +184,21 @@
       "cards",
       "grafia",
       "ascolta",
-      "quiz"
+      "quiz",
+      "spazio",
+      "tempo",
+      "modi",
+      "cuciniera"
     ],
     "etichette": {
       "cards": "🃏 Cards",
       "grafia": "✍️ Grafîa",
       "ascolta": "🎧 Ascolta",
-      "quiz": "🎯 Quiz"
+      "quiz": "🎯 Quiz",
+      "spazio": "🗺️ Spazio",
+      "tempo": "⏳ Tempo",
+      "modi": "💬 Modi di dire",
+      "cuciniera": "🍲 Cuciniera"
     },
     "cards_hint": "Tocca l'immagine per scaricare o condividere",
     "grafia_titolo": "Controllore Grafîa Ofiçiâ",
@@ -670,49 +681,160 @@
     "home_ui": {
       "attiva": true,
       "titolo": "Scopri il Zenéize",
-      "descrizione": "Crea cartoline in Grafîa Ofiçiâ, controlla testi o foto, ascolta voci reali e allenati con i quiz.",
+      "titolo_maiuscoletto": true,
+      "centrato": true,
+      "titolo_colore": "#BA0A30",
+      "titolo_size": 21,
+      "descrizione": "Cartoline, Grafîa Ofiçiâ, voci reali, quiz, geografia ligure, storia, modi di dire e ricette della tradizione.",
+      "descrizione_size": 13.2,
+      "riquadri_per_riga": 2,
+      "riquadri_altezza": 124,
+      "riquadri_raggio": 18,
+      "nav_torna_testo": "Torna",
+      "nav_altro_testo": "Altro",
       "riquadri": [
         {
           "id": "cards",
           "titolo": "Cards",
           "sottotitolo": "Proverbi, frasi e cartoline",
-          "colore": "#EFF6FF",
-          "bordo": "#3B82F6",
-          "colore_testo": "#1E3A8A",
-          "colore_icona": "#2563EB",
-          "icona": "style"
+          "colore": "#FFEFD5",
+          "bordo": "#D49547",
+          "colore_testo": "#6B3E11",
+          "colore_icona": "#B46918",
+          "icona": "style",
+          "attivo": true
         },
         {
           "id": "grafia",
           "titolo": "Grafîa",
           "sottotitolo": "Controlla testo, foto o file",
-          "colore": "#FFF7ED",
-          "bordo": "#F97316",
-          "colore_testo": "#9A3412",
-          "colore_icona": "#EA580C",
-          "icona": "edit"
+          "colore": "#FFF1F1",
+          "bordo": "#F08080",
+          "colore_testo": "#8E1B1B",
+          "colore_icona": "#D64545",
+          "icona": "edit",
+          "attivo": true
         },
         {
           "id": "ascolta",
           "titolo": "Ascolta",
           "sottotitolo": "Voci reali in Zenéize",
-          "colore": "#FEF3C7",
-          "bordo": "#D99B16",
-          "colore_testo": "#854D0E",
-          "colore_icona": "#CA8A04",
-          "icona": "headphones"
+          "colore": "#EFF8FC",
+          "bordo": "#6FB5CE",
+          "colore_testo": "#154360",
+          "colore_icona": "#2471A3",
+          "icona": "headphones",
+          "attivo": true
         },
         {
           "id": "quiz",
           "titolo": "Quiz",
           "sottotitolo": "Accenti, suoni ed errori",
-          "colore": "#ECFDF5",
-          "bordo": "#2E6F40",
-          "colore_testo": "#166534",
-          "colore_icona": "#2E6F40",
-          "icona": "quiz"
+          "colore": "#F3EFFE",
+          "bordo": "#9575CD",
+          "colore_testo": "#4527A0",
+          "colore_icona": "#7E57C2",
+          "icona": "quiz",
+          "attivo": true
+        },
+        {
+          "id": "spazio",
+          "titolo": "Spazio",
+          "sottotitolo": "Genova, Liguria e luoghi",
+          "colore": "#F0FFF0",
+          "bordo": "#8FBC8F",
+          "colore_testo": "#244D29",
+          "colore_icona": "#3B7A45",
+          "icona": "map",
+          "attivo": true
+        },
+        {
+          "id": "tempo",
+          "titolo": "Tempo",
+          "sottotitolo": "Storia, autori e testi",
+          "colore": "#F5E6C8",
+          "bordo": "#A67C37",
+          "colore_testo": "#3B2313",
+          "colore_icona": "#8A611C",
+          "icona": "history_edu",
+          "attivo": true
+        },
+        {
+          "id": "modi",
+          "titolo": "Modi di dire",
+          "sottotitolo": "Detti, metafore e proverbi",
+          "colore": "#E6FAF5",
+          "bordo": "#38B2A6",
+          "colore_testo": "#115E59",
+          "colore_icona": "#0D9488",
+          "icona": "auto_awesome",
+          "attivo": true
+        },
+        {
+          "id": "cuciniera",
+          "titolo": "Cuciniera",
+          "sottotitolo": "Ricette liguri in ze / it",
+          "colore": "#F5EDE4",
+          "bordo": "#D4BAA1",
+          "colore_testo": "#4A3728",
+          "colore_icona": "#8C6A4E",
+          "icona": "restaurant_menu",
+          "attivo": true
         }
       ]
+    },
+    "moduli_ui": {
+      "spazio": {
+        "titolo": "Spazio — Geografia de Zêna e da Ligùria",
+        "descrizione": "Toponimi ufficiali in Grafîa Ofiçiâ, quartieri, riviere e parole locali del territorio.",
+        "colore_sfondo": "#F0FFF0",
+        "colore_bordo": "#8FBC8F",
+        "colore_testo": "#244D29",
+        "colore_accento": "#3B7A45",
+        "hint_ricerca": "Cerca un luogo o termine (es. Bocadâze, crêuza, Arbénga...)",
+        "mostra_sottosezioni": true
+      },
+      "tempo": {
+        "titolo": "Tempo — Stöia do Zenéize",
+        "descrizione": "Percorso cronologico tra poeti, prosatori, vocabolari storici e protagonisti della lingua.",
+        "colore_sfondo": "#F5E6C8",
+        "colore_bordo": "#A67C37",
+        "colore_testo": "#3B2313",
+        "colore_accento": "#8A611C",
+        "hint_ricerca": "Cerca un autore, opera o anno (es. Casaccia, Anonimo, 1876...)",
+        "mostra_sottosezioni": true
+      },
+      "modi": {
+        "titolo": "Modi de dî e Proverbi",
+        "descrizione": "Esplora le espressioni popolari e le metafore genovesi per tema, oppure scoprine una a caso.",
+        "colore_sfondo": "#E6FAF5",
+        "colore_bordo": "#38B2A6",
+        "colore_testo": "#115E59",
+        "colore_accento": "#0D9488",
+        "hint_ricerca": "Cerca una parola o concetto (es. mâ, gatto, tenpo, palànche...)",
+        "btn_casuale": "Modo di dire a caso",
+        "btn_card": "Crea Card",
+        "mostra_sottosezioni": true
+      },
+      "cuciniera": {
+        "titolo": "Cuxìnn-a e Ricètte Lìguri",
+        "descrizione": "Tocca una ricetta per aprirla: gli ingredienti sono bilingui e la preparazione passa in italiano tenendo il dito sopra.",
+        "colore_sfondo": "#F5EDE4",
+        "colore_bordo": "#D4BAA1",
+        "colore_testo": "#4A3728",
+        "colore_accento": "#8C6A4E",
+        "hint_ricerca": "Cerca una ricetta o ingrediente (es. pésto, fugàssa, fainâ...)",
+        "label_ingredienti": "Ingrediénti",
+        "label_preparazione": "Preparaçión",
+        "hint_tieni_dito": "Tieni il dito sul testo per leggere in italiano",
+        "badge_ze": "ZENÉIZE",
+        "badge_it": "ITALIANO",
+        "ingrediente_ze_grassetto": true,
+        "ingrediente_ze_size": 14.5,
+        "ingrediente_it_size": 12.8,
+        "ingrediente_it_rientro": 16,
+        "mostra_sottosezioni": true
+      }
     }
   },
   "condivisione": {

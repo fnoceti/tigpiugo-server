@@ -1,0 +1,359 @@
+{
+  "versione": 1,
+  "categorie": [
+    {
+      "id": "genova",
+      "titolo": "Zêna (Sestieri e Quartieri)",
+      "sottosezioni": [
+        "Centro Storico",
+        "Ponente",
+        "Levante",
+        "Colline e Valbisagno"
+      ]
+    },
+    {
+      "id": "levante",
+      "titolo": "Rivêa de Levànte",
+      "sottosezioni": [
+        "Golfo Paradiso e Tigullio",
+        "Spezzino e 5 Tære"
+      ]
+    },
+    {
+      "id": "ponente",
+      "titolo": "Rivêa de Ponénte",
+      "sottosezioni": [
+        "Savonese",
+        "Imperiese"
+      ]
+    },
+    {
+      "id": "entroterra",
+      "titolo": "Entrotæra e Monti",
+      "sottosezioni": [
+        "Apenìn e Valli"
+      ]
+    },
+    {
+      "id": "termini",
+      "titolo": "Tèrmini geogràfici locâli",
+      "sottosezioni": [
+        "Città e Vie",
+        "Mâ e Còsta",
+        "Campàgna e Mónti"
+      ]
+    }
+  ],
+  "voci": [
+    {
+      "id": "zena",
+      "ze": "Zêna",
+      "it": "Genova",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Capoluogo ligure; il nome storico in Grafîa Ofiçiâ."
+    },
+    {
+      "id": "bocadaze",
+      "ze": "Bocadâze",
+      "it": "Boccadasse",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Antico borgo marinaro di Genova tra Albaro e Sturla."
+    },
+    {
+      "id": "arba",
+      "ze": "Arbâ",
+      "it": "Albaro",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Storico quartiere collinare a levante del centro."
+    },
+    {
+      "id": "carignan",
+      "ze": "Carignàn",
+      "it": "Carignano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Collina affacciata sul porto antico, sede della basilica di S. Maria Assunta."
+    },
+    {
+      "id": "aegoaverde",
+      "ze": "Ægoavèrde",
+      "it": "Acquaverde",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Piazza storica davanti alla stazione di Genova Piazza Principe."
+    },
+    {
+      "id": "acaseua",
+      "ze": "Acasêua",
+      "it": "Acquasola",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Storica spianata e parco pubblico ottocentesco nel cuore di Genova."
+    },
+    {
+      "id": "cornigen",
+      "ze": "Cornigén",
+      "it": "Cornigliano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione del ponente genovese allo sbocco della Val Polcevera."
+    },
+    {
+      "id": "pegi",
+      "ze": "Pêgi",
+      "it": "Pegli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Delegazione costiera del ponente celebre per Villa Durazzo-Pallavicini."
+    },
+    {
+      "id": "votri",
+      "ze": "Vôtri",
+      "it": "Voltri",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Estremo ponente cittadino, antica tradizione cartaria e marinara."
+    },
+    {
+      "id": "nervi",
+      "ze": "Nèrvi",
+      "it": "Nervi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Estremo levante cittadino noto per la passeggiata Anita Garibaldi e i parchi."
+    },
+    {
+      "id": "camoggi",
+      "ze": "Camóggi",
+      "it": "Camogli",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Borgo marinaro del Golfo Paradiso celebre per le case alte e colorate."
+    },
+    {
+      "id": "portofin",
+      "ze": "Pòrtofìn",
+      "it": "Portofino",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Piazzetta e insenatura simbolo del promontorio omonimo."
+    },
+    {
+      "id": "rapallo",
+      "ze": "Rapàllo",
+      "it": "Rapallo",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Città principale del Tigullio occidentale."
+    },
+    {
+      "id": "ciavari",
+      "ze": "Ciàvari",
+      "it": "Chiavari",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Città dei portici alla foce del torrente Entella."
+    },
+    {
+      "id": "lavagna",
+      "ze": "Lavàgna",
+      "it": "Lavagna",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Località che dà il nome alla celebre pietra ardesia."
+    },
+    {
+      "id": "spezza",
+      "ze": "Spézza",
+      "it": "La Spezia",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Capoluogo del Levante ligure affacciato sul Golfo dei Poeti."
+    },
+    {
+      "id": "portovenere",
+      "ze": "Portovénere",
+      "it": "Portovenere",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Antico borgo fortificato all'imbocco del Golfo della Spezia."
+    },
+    {
+      "id": "sanna",
+      "ze": "Sànn-a",
+      "it": "Savona",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Capoluogo del Ponente centrale, celebre per la Torretta e la ceramica."
+    },
+    {
+      "id": "finale",
+      "ze": "Finâ",
+      "it": "Finale Ligure",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Borgo storico tra Finalborgo, Finalmarina e Finalpia."
+    },
+    {
+      "id": "arbenga",
+      "ze": "Arbénga",
+      "it": "Albenga",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Città delle torri nella piana omonima."
+    },
+    {
+      "id": "inperia",
+      "ze": "Inpéria",
+      "it": "Imperia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Capoluogo nato dall'unione di Porto Maurizio e Oneglia."
+    },
+    {
+      "id": "sanreummo",
+      "ze": "Sanréummo",
+      "it": "Sanremo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Città dei fiori nella Riviera di Ponente."
+    },
+    {
+      "id": "vintimiggia",
+      "ze": "Vintimìggia",
+      "it": "Ventimiglia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Città di confine alla foce del Roia."
+    },
+    {
+      "id": "antoa",
+      "ze": "Àntoa",
+      "it": "Monte Antola",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Vetta simbolo dell'Appennino ligure tra Val Trebbia, Scrivia e Brevenna."
+    },
+    {
+      "id": "caroggio",
+      "ze": "caróggio",
+      "it": "vicolo stretto",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Tipica viuzza stretta e ombrosa dei centri storici liguri."
+    },
+    {
+      "id": "creuza",
+      "ze": "crêuza",
+      "it": "viottola mattonata in salita",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Stradina pedonale acciottolata tra muretti a secco che scende verso il mare o sale in collina."
+    },
+    {
+      "id": "ciassa",
+      "ze": "ciàssa",
+      "it": "piazza",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Città e Vie",
+      "descrizione": "Spazio pubblico aperto tra le case o davanti alle chiese."
+    },
+    {
+      "id": "meu",
+      "ze": "méu",
+      "it": "molo",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Banchina o diga foranea a protezione del porto."
+    },
+    {
+      "id": "scheuggio",
+      "ze": "schéuggio",
+      "it": "scoglio",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Masso roccioso emergente dal mare lungo la costa ligure."
+    },
+    {
+      "id": "maenna",
+      "ze": "mænn-a",
+      "it": "marina, litorale, spiaggia",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Mâ e Còsta",
+      "descrizione": "Fascia costiera abitata o arenile affacciato sul mare."
+    },
+    {
+      "id": "bricco",
+      "ze": "brìcco",
+      "it": "altura, poggio, cima rocciosa",
+      "categorie": [
+        "termini"
+      ],
+      "sottosezione": "Campàgna e Mónti",
+      "descrizione": "Rilievo collinare o montuoso molto frequente nella toponomastica ligure."
+    }
+  ]
+}

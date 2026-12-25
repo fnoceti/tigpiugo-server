@@ -25,8 +25,8 @@
       "id": "cucina",
       "titolo": "Cucina, Tavola e Piante",
       "icona": "restaurant",
-      "colore": "#475569",
-      "sfondo": "#F1F5F9"
+      "colore": "#8C6A4E",
+      "sfondo": "#F5EDE4"
     },
     {
       "id": "mestieri",
@@ -39,8 +39,8 @@
       "id": "luoghi",
       "titolo": "Quartieri e Toponomastica",
       "icona": "location_city",
-      "colore": "#78350F",
-      "sfondo": "#F5EBE0"
+      "colore": "#3B7A45",
+      "sfondo": "#F0FFF0"
     },
     {
       "id": "saluti",
@@ -53,8 +53,8 @@
       "id": "modi",
       "titolo": "Modi di dire e Proverbi",
       "icona": "auto_awesome",
-      "colore": "#BA0A30",
-      "sfondo": "#FEE2E2"
+      "colore": "#0D9488",
+      "sfondo": "#E6FAF5"
     },
     {
       "id": "trasporti",
