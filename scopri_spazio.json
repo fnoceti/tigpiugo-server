@@ -57,7 +57,7 @@
       "titolo": "Pronunce e Suoni Locali",
       "sottosezioni": [
         "Vocali (å, æ → ai/ê)",
-        "Consonanti (ts/ź, ř, nn- → n, x → sc)"
+        "Consonanti (ts/ź, ř, š, nn- → n, x → sc)"
       ],
       "vista": "pronunce"
     }
@@ -1156,6 +1156,17 @@
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
       "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in francese «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»)."
+    },
+    {
+      "id": "pron_s_impura_entroterra",
+      "ze": "š (prima di consonante)  —  IPA /ʃ/",
+      "it": "Fricativa postalveolare sorda («sc» di «scemo») davanti a consonante",
+      "categorie": [
+        "pronunce"
+      ],
+      "sottosezione": "Consonanti (ts/ź, ř, š, nn- → n, x → sc)",
+      "descrizione": "Tipica di diverse parlate dell'Entroterra davanti a consonante (es. sp-/st-/sc- realizzati come /ʃp/, /ʃt/, /ʃk/). Proposta sperimentale: «š»; essendo una realizzazione automatica sempre nella stessa posizione davanti a consonante, potrebbe non richiedere un segno grafico distinto."
     }
-  ]
+  ],
+  "premessa_pronunce": "PREMESSA IMPORTANTE: La Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno è codificata per il genovese cittadino. I segni indicati in questa sezione (ts/ź, ř, å, š) NON sono segni convenzionali ufficiali, ma proposte sperimentali dell'autore per segnalare suoni presenti in parlate dell'Entroterra e del Ponente assenti a Genova.\n\nInoltre, in alcuni casi (come «š» davanti a consonante) si tratta di realizzazioni allofoniche prevedibili dello stesso fono sempre nella medesima posizione: in una scrittura fonologica rigorosa non sarebbe quindi neppure necessario usare un simbolo diverso."
 }

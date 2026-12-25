@@ -83,7 +83,8 @@
         }
       ],
       "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pignêu scìn a fâ 'na crémma. Mìssce e féugge de baxaicò pöco pe vòtta con moviménto circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi grattæ e in ùrtimo versâ l'êuio a fî scìn a ótegnî 'na sàrsa cremôza e omogènea.",
-      "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea."
+      "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea.",
+      "solo_pesto": true
     },
     {
       "id": "fugassa_zeneize",
@@ -120,7 +121,8 @@
         }
       ],
       "preparazione_ze": "Fâ deslenguâ o crescénte inte l'ægoa tîa. Inpastâ a fænn-a con l'ægoa, mêza parte de l'êuio e a sâ fìnn-a scìn a avéi 'na pàsta lìscia e mòrbia. Lasciâ crésce pe 'n'ôa, pöi sténde inta téggia ben ónta d'êuio. Dòppo 'n'âtra meza ôa de ripöso, fâ e fòsse co-i dîi, versâghe sorvia a salamuîa de ægoa e êuio e o sâ gròsso, e cheuxe in fórno ben câdo a 230° pe 15-18 menûti.",
-      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida. Impastare la farina con l'acqua, metà dell'olio e il sale fino fino a ottenere un impasto liscio ed elastico. Far lievitare per circa un'ora, poi stendere nella teglia ben unta d'olio. Dopo un'altra mezz'ora di riposo, premere con i polpastrelli per formare le tipiche fossette, versare sopra l'emulsione di acqua e olio con il sale grosso e cuocere in forno ben caldo a 230 °C per 15-18 minuti."
+      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida. Impastare la farina con l'acqua, metà dell'olio e il sale fino fino a ottenere un impasto liscio ed elastico. Far lievitare per circa un'ora, poi stendere nella teglia ben unta d'olio. Dopo un'altra mezz'ora di riposo, premere con i polpastrelli per formare le tipiche fossette, versare sopra l'emulsione di acqua e olio con il sale grosso e cuocere in forno ben caldo a 230 °C per 15-18 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "faina_cexi",
@@ -158,7 +160,8 @@
         }
       ],
       "preparazione_ze": "Versâ a fænn-a de çéxi inte l'ægoa mesciàndo bén pe no fâ di grùmmi. Lasciâ ripozâ l'inpàsto pe 4 ò 5 ôe, levàndo a scciùmma ch'a sàlle in çìmma. Azónze a sâ e metà de l'êuio. Ónze bén o tésto co-o rèsto de l'êuio, versâ l'inpàsto sotî e cheuxe in fórno a-o màscimo scìn ch'a no se fa dorâ e croccànte. Servî câda co-o péivie néigro.",
-      "preparazione_it": "Sciogliere la farina di ceci nell'acqua mescolando bene per evitare grumi. Lasciare riposare la pastella per 4 o 5 ore, eliminando la schiuma che affiora in superficie. Aggiungere il sale e metà dell'olio. Ungere bene la teglia (meglio di rame stagnato) con il resto dell'olio, versare il composto in strato sottile e cuocere in forno al massimo fino a doratura croccante. Servire caldissima con pepe nero."
+      "preparazione_it": "Sciogliere la farina di ceci nell'acqua mescolando bene per evitare grumi. Lasciare riposare la pastella per 4 o 5 ore, eliminando la schiuma che affiora in superficie. Aggiungere il sale e metà dell'olio. Ungere bene la teglia (meglio di rame stagnato) con il resto dell'olio, versare il composto in strato sottile e cuocere in forno al massimo fino a doratura croccante. Servire caldissima con pepe nero.",
+      "solo_pesto": false
     },
     {
       "id": "trenette_pesto",
@@ -195,7 +198,8 @@
         }
       ],
       "preparazione_ze": "Mètte a bógge l'ægoa salâ e calâghe e patàtte a tòcchi co-i faxolìn. Quànde e verdûe són quæxi chéutte, butâ e trenétte inta mæxima pignàtta. Prima de scolâ, tegnî da parte in cugiâ d'ægoa de cotûa pe stenpiâ o pésto. Condî tùtto insemme fêua do fêugo e servî sùbito.",
-      "preparazione_it": "Portare a bollore l'acqua salata e cuocere insieme le patate a cubetti e i fagiolini. Quando le verdure sono quasi cotte, calare le trenette nella stessa pentola. Prima di scolare, tenere da parte un paio di cucchiai di acqua di cottura per stemperare il pesto. Condire tutto lontano dal fuoco e servire subito."
+      "preparazione_it": "Portare a bollore l'acqua salata e cuocere insieme le patate a cubetti e i fagiolini. Quando le verdure sono quasi cotte, calare le trenette nella stessa pentola. Prima di scolare, tenere da parte un paio di cucchiai di acqua di cottura per stemperare il pesto. Condire tutto lontano dal fuoco e servire subito.",
+      "solo_pesto": false
     },
     {
       "id": "cima_zeneize",
@@ -232,7 +236,8 @@
         }
       ],
       "preparazione_ze": "Cuze a tàsca de càrne da trêi lâti lasciàndo avèrto in bàsso pe inpinîla. Preparâ o rîpin con e êuva sbattûe, formàggio, pèrsa, pignêu, pixélli e tòcchi de càrne sbolentæ. Inpinî sénsa sforzâ tròppo, sérâ co-o fî e cheuxe adâxo inte 'n bròddo tîo pe quæxi dôe ôe, sbusàndo co-in àgo se a s'infîa. Lasciâ frèida sótta 'n péizo prima de tagiâ a fétte.",
-      "preparazione_it": "Cucire la tasca di vitello su tre lati lasciando un'apertura per farcirla. Preparare il ripieno con uova sbattute, formaggio, maggiorana, pinoli, piselli e animelle/carni sbollentate. Riempire senza forzare troppo, cucire l'apertura e cuocere dolcemente in acqua o brodo tiepido per quasi due ore, pungendo con uno spillo se tende a gonfiarsi. Lasciar raffreddare sotto un peso prima di affettare."
+      "preparazione_it": "Cucire la tasca di vitello su tre lati lasciando un'apertura per farcirla. Preparare il ripieno con uova sbattute, formaggio, maggiorana, pinoli, piselli e animelle/carni sbollentate. Riempire senza forzare troppo, cucire l'apertura e cuocere dolcemente in acqua o brodo tiepido per quasi due ore, pungendo con uno spillo se tende a gonfiarsi. Lasciar raffreddare sotto un peso prima di affettare.",
+      "solo_pesto": false
     },
     {
       "id": "pandolce_basso",
@@ -272,7 +277,8 @@
         }
       ],
       "preparazione_ze": "Lavorâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de scióe de çetrón e o crescénte. Incorporâ l'ûa sécca amollâ e sciugâ, i candîi a dadìn e i pignêu. Fâ 'na pàlla léggia e schiciâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe çìrca 45-50 menûti scìn ch'o l'é ben doròu.",
-      "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura."
+      "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura.",
+      "solo_pesto": false
     },
     {
       "id": "torta_pasqualina",
@@ -317,7 +323,8 @@
         }
       ],
       "preparazione_ze": "Fâ bógge e giæe inte pòca ægoa, struchîle bén e tagiâle fìnn-e, pöi passâle in poêla co-a çigólla inte l'êuio. Unî int'ina terìnn-a a prescinsêua, metà do parmixàn, dôe êuva sbattûe, a pèrsa, a sâ e o péivie. Tîâ e sféugge sotilìscime óngéndone ògnidùnn-a d'êuio prìmma de méttile inta téggia. Versâ o rîpin, scavâ 6 fòsse co-o cugiâ e métteghe drénto e êuva intrêghe. Crovî co-e âtre sféugge, sérâ o bórdo e cheuxe in fórno câdo pe 45-50 menûti.",
-      "preparazione_it": "Lessare le bietole in pochissima acqua, strizzarle bene e tritarle fini, quindi ripassarle in padella con la cipolla stufata nell'olio. Unire in una terrina la prescinsêua, metà del parmigiano, due uova sbattute, la maggiorana, il sale e il pepe. Tirare le sfoglie sottilissime ungendole una a una con l'olio prima di sovrapporle nella teglia. Versare il ripieno, scavare 6 fossette con il cucchiaio e sgusciarvi le uova intere. Coprire con le sfoglie superiori, sigillare il bordo e cuocere in forno ben caldo per 45-50 minuti."
+      "preparazione_it": "Lessare le bietole in pochissima acqua, strizzarle bene e tritarle fini, quindi ripassarle in padella con la cipolla stufata nell'olio. Unire in una terrina la prescinsêua, metà del parmigiano, due uova sbattute, la maggiorana, il sale e il pepe. Tirare le sfoglie sottilissime ungendole una a una con l'olio prima di sovrapporle nella teglia. Versare il ripieno, scavare 6 fossette con il cucchiaio e sgusciarvi le uova intere. Coprire con le sfoglie superiori, sigillare il bordo e cuocere in forno ben caldo per 45-50 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "pansoti_noci",
@@ -358,7 +365,8 @@
         }
       ],
       "preparazione_ze": "Fâ bógge e èrbe, struchîle bén, tagiâle fìnn-e e mesciâle co-a prescinsêua, l'êuvu, o parmixàn e a pèrsa. Tîâ a sféuggia, tagiâla a quadrâti e sérâ i pansöti a triàngolo co-e pónte unîe. Pestâ into mortâ e nôxe con l'àggio, a pèrsa e a molìcca strizzâ, azonzéndo o parmixàn e l'êuio a fî. Fâ bógge i pansöti e condî co-a sàrsa stenpiâ con in pò d'ægoa de cotûa.",
-      "preparazione_it": "Lessare le erbe, strizzarle perfettamente, tritarle finissime e amalgamarle con la prescinsêua, l'uovo, il parmigiano e la maggiorana. Tirare la sfoglia, tagliarla a quadrati e chiudere i pansoti a triangolo unendo le due punte opposte. Pestare nel mortaio le noci con aglio, maggiorana e mollica strizzata, aggiungendo parmigiano e olio a filo. Lessare i pansoti e condirli con la salsa diluita con poca acqua di cottura."
+      "preparazione_it": "Lessare le erbe, strizzarle perfettamente, tritarle finissime e amalgamarle con la prescinsêua, l'uovo, il parmigiano e la maggiorana. Tirare la sfoglia, tagliarla a quadrati e chiudere i pansoti a triangolo unendo le due punte opposte. Pestare nel mortaio le noci con aglio, maggiorana e mollica strizzata, aggiungendo parmigiano e olio a filo. Lessare i pansoti e condirli con la salsa diluita con poca acqua di cottura.",
+      "solo_pesto": false
     },
     {
       "id": "stoccafisso_accomodato",
@@ -399,7 +407,8 @@
         }
       ],
       "preparazione_ze": "Preparâ in batûo de çigólla, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'òiva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pignêu, i càperi e e òive. Dòppo vìnti menûti de cotûa lènta, mètte e patàtte a dadìn e crovî a fî con ægoa câda. Cheuxe adâxo pe âtri quarànta menûti sénsa mesciâ co-o cugiâ, scozéndo sôlo a pignàtta.",
-      "preparazione_it": "Preparare un battuto di cipolla, aglio, prezzemolo e acciughe e farlo appassire nell'olio d'oliva. Unire lo stoccafisso a pezzi e sfumare con il vino bianco. Aggiungere i pomodori, i pinoli, i capperi dissalati e le olive taggiasche. Dopo 20 minuti di cottura lenta, aggiungere le patate a tocchetti e coprire a filo con acqua calda. Cuocere dolcemente per altri 35-40 minuti senza mescolare con il cucchiaio, scuotendo solo il tegame."
+      "preparazione_it": "Preparare un battuto di cipolla, aglio, prezzemolo e acciughe e farlo appassire nell'olio d'oliva. Unire lo stoccafisso a pezzi e sfumare con il vino bianco. Aggiungere i pomodori, i pinoli, i capperi dissalati e le olive taggiasche. Dopo 20 minuti di cottura lenta, aggiungere le patate a tocchetti e coprire a filo con acqua calda. Cuocere dolcemente per altri 35-40 minuti senza mescolare con il cucchiaio, scuotendo solo il tegame.",
+      "solo_pesto": false
     },
     {
       "id": "tocco_zeneize",
@@ -441,7 +450,8 @@
         }
       ],
       "preparazione_ze": "Steccâ o tòcco de càrne con àggio, romanìn e pignêu, ligâlo co-o spâgo e rosolâlo da tùtte e parte inte l'êuio e bitîro. Unî o batûo fìn de çigólla, caròtta e séleno e sfumâ co-o vìn rósso. Azónze i fónzi tagiæ, i rèsti de pignêu, a pèrsa e a tomâta. Crovî e lasciâ bógge adâxo a fêugo bàsso pe ciù de trê ôe, scìn che a càrne a l'é tenerìscima e o sûgo scûo e velutòu.",
-      "preparazione_it": "Steccare il pezzo intero di carne con aglio, rosmarino e pinoli, legarlo con spago da cucina e rosolarlo su tutti i lati in olio e burro. Unire il trito fine di cipolla, carota e sedano, far imbiondire e sfumare con il vino rosso. Aggiungere i funghi tritati (con la loro acqua filtrata), i pinoli, la maggiorana e il pomodoro. Coprire e lasciar sobbollire a fuoco bassissimo per almeno 3 ore e mezza, finché la carne è tenerissima e il sugo scuro e vellutato."
+      "preparazione_it": "Steccare il pezzo intero di carne con aglio, rosmarino e pinoli, legarlo con spago da cucina e rosolarlo su tutti i lati in olio e burro. Unire il trito fine di cipolla, carota e sedano, far imbiondire e sfumare con il vino rosso. Aggiungere i funghi tritati (con la loro acqua filtrata), i pinoli, la maggiorana e il pomodoro. Coprire e lasciar sobbollire a fuoco bassissimo per almeno 3 ore e mezza, finché la carne è tenerissima e il sugo scuro e vellutato.",
+      "solo_pesto": false
     },
     {
       "id": "capon_magro",
@@ -482,7 +492,8 @@
         }
       ],
       "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, càperi, pignêu, òive, tórli d'êuvo sôdo, molìcca e àggio con tant'êuio d'òiva. Sistemâ e galétte in sciô piàtto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànberi, e êuva sôde, e òive e i càperi.",
-      "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi."
+      "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi.",
+      "solo_pesto": false
     },
     {
       "id": "pesto_storico_1863",
@@ -520,7 +531,8 @@
         }
       ],
       "preparazione_ze": "Mètte into mortâ i spìcchi d'àggio mondæ co-e féugge de baxaicò ben lavæ e sciugæ, i formàggi grattæ (Olànda e parmixàn) e, segóndo a riçètta do 1863, in pò de bitîro. Pestâ tùtto scìn a ótegnî 'na pàsta fìnn-a, pöi deslenguâla con abbondànte êuio d'òiva. Prìmma de condî e lasàgne, i tagiaìn ò i gnòcchi, stenpiâ con döi cugiæ d'ægoa câda da pignàtta.",
-      "preparazione_it": "Mettere nel mortaio gli spicchi d'aglio mondati con le foglie di basilico lavate e asciugate, i formaggi grattugiati (Olanda e parmigiano) e, secondo la ricetta del 1863, una piccola noce di burro. Pestare il tutto fino a ottenere una pasta fine, poi sciogliere con abbondante olio d'oliva. Prima di condire lasagne, taglierini o gnocchi, stemperare con due cucchiai d'acqua calda della pentola."
+      "preparazione_it": "Mettere nel mortaio gli spicchi d'aglio mondati con le foglie di basilico lavate e asciugate, i formaggi grattugiati (Olanda e parmigiano) e, secondo la ricetta del 1863, una piccola noce di burro. Pestare il tutto fino a ottenere una pasta fine, poi sciogliere con abbondante olio d'oliva. Prima di condire lasagne, taglierini o gnocchi, stemperare con due cucchiai d'acqua calda della pentola.",
+      "solo_pesto": true
     },
     {
       "id": "pesto_noci_disciplinare",
@@ -558,7 +570,8 @@
         }
       ],
       "preparazione_ze": "Pestâ into mortâ l'àggio co-a sâ gròssa, azónze e nôxe pellæ scìn ch'e fàn 'na crémma morbida. Incorporâ e féugge de baxaicò pöco pe vòtta sénsa schiciâle tròppo fòrte, pöi unî o parmixàn e o pecorìn. Finî versàndo l'êuio a fî scìn a 'na sàrsa spèssa e profumâ.",
-      "preparazione_it": "Pestare nel mortaio l'aglio con il sale grosso, aggiungere i gherigli di noce fino a ottenere una crema morbida. Incorporare le foglie di basilico poco alla volta senza scaldarle, poi unire parmigiano e pecorino. Terminare versando l'olio extravergine a filo fino a una salsa densa e profumata."
+      "preparazione_it": "Pestare nel mortaio l'aglio con il sale grosso, aggiungere i gherigli di noce fino a ottenere una crema morbida. Incorporare le foglie di basilico poco alla volta senza scaldarle, poi unire parmigiano e pecorino. Terminare versando l'olio extravergine a filo fino a una salsa densa e profumata.",
+      "solo_pesto": true
     },
     {
       "id": "pesto_maggiorana",
@@ -596,7 +609,8 @@
         }
       ],
       "preparazione_ze": "Mondâ e féugge de pèrsa e de porsémmo, sciugâle bén e pestâle into mortâ insemme a l'àggio, a sâ e i pignêu. Unî i formàggi grattæ e sciòggie tùtto con l'êuio d'òiva scìn a ótegnî in condiménto vèrde e aromàtico da dêuviâ sciù pàsta ò patàtte boggîe.",
-      "preparazione_it": "Mondare le foglie di maggiorana e prezzemolo, asciugarle bene e pestarle nel mortaio insieme ad aglio, sale e pinoli. Unire i formaggi grattugiati e sciogliere tutto con l'olio d'oliva fino a ottenere un condimento verde e aromatico ottimo su pasta o patate lesse."
+      "preparazione_it": "Mondare le foglie di maggiorana e prezzemolo, asciugarle bene e pestarle nel mortaio insieme ad aglio, sale e pinoli. Unire i formaggi grattugiati e sciogliere tutto con l'olio d'oliva fino a ottenere un condimento verde e aromatico ottimo su pasta o patate lesse.",
+      "solo_pesto": true
     },
     {
       "id": "maro_fave",
@@ -634,7 +648,8 @@
         }
       ],
       "preparazione_ze": "Levâ a pellìnn-a a-e fâve crûe e métte into mortâ con l'àggio, a ménta e in pò de sâ gròssa. Pestâ scìn a fâ 'na crémma gròssa, azónze o pecorìn grattòu, o péivie e l'êuio d'òiva a fî. Se spàrze in sciô pàn brustolîo ò con e trofie.",
-      "preparazione_it": "Togliere la pellicina alle fave crude e metterle nel mortaio con aglio, menta e sale grosso. Pestare fino a ottenere una crema rustica, aggiungere il pecorino grattugiato, il pepe e l'olio extravergine a filo. Ottimo su pane abbrustolito o per condire la pasta."
+      "preparazione_it": "Togliere la pellicina alle fave crude e metterle nel mortaio con aglio, menta e sale grosso. Pestare fino a ottenere una crema rustica, aggiungere il pecorino grattugiato, il pepe e l'olio extravergine a filo. Ottimo su pane abbrustolito o per condire la pasta.",
+      "solo_pesto": true
     },
     {
       "id": "frisieu_erbe",
@@ -671,7 +686,8 @@
         }
       ],
       "preparazione_ze": "Deslenguâ o crescénte inte l'ægoa tîa e mesciâ co-a fænn-a e a sâ pe fâ 'na pastélla lìscia. Lasciâ crésce pe 'n'ôa a-o câdo, pöi azónze e èrbe tagiæ fìnn-e ò i gianchétti. Caciâ a cugiæ inte l'êuio bogénte scìn ch'i són ben doræ e sgonfi.",
-      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida e mescolare con la farina e il sale fino a ottenere una pastella liscia. Far lievitare per un'ora al caldo, quindi unire il trito di erbe (prezzemolo, lattuga o borragine) oppure i bianchetti. Friggere a cucchiaiate in olio bollente fino a doratura croccante."
+      "preparazione_it": "Sciogliere il lievito nell'acqua tiepida e mescolare con la farina e il sale fino a ottenere una pastella liscia. Far lievitare per un'ora al caldo, quindi unire il trito di erbe (prezzemolo, lattuga o borragine) oppure i bianchetti. Friggere a cucchiaiate in olio bollente fino a doratura croccante.",
+      "solo_pesto": false
     },
     {
       "id": "fugassa_succa",
@@ -709,7 +725,8 @@
         }
       ],
       "preparazione_ze": "Preparâ 'n'inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pò d'êuio e lasciâ crésce. Sténde 'na sféuggia sotî inta téggia ónta. Grattugiâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sorvia in stròu regolâre con sâ, péivie, èrbe e êuio. Cheuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
-      "preparazione_it": "Preparare un impasto morbido con farina, acqua, lievito, sale e olio e lasciar riposare. Stendere una sfoglia sottile nella teglia unta. Grattugiare la zucca cruda (o passarla brevemente) e distribuirla sopra in strato uniforme con sale, pepe, aromi e olio d'oliva. Cuocere in forno caldo per 25-30 minuti fino a doratura."
+      "preparazione_it": "Preparare un impasto morbido con farina, acqua, lievito, sale e olio e lasciar riposare. Stendere una sfoglia sottile nella teglia unta. Grattugiare la zucca cruda (o passarla brevemente) e distribuirla sopra in strato uniforme con sale, pepe, aromi e olio d'oliva. Cuocere in forno caldo per 25-30 minuti fino a doratura.",
+      "solo_pesto": false
     },
     {
       "id": "fugassa_recco",
@@ -743,7 +760,8 @@
         }
       ],
       "preparazione_ze": "Inpastâ fænn-a, ægoa, êuio e sâ sénsa crescénte e lasciâ ripozâ meza ôa. Divìdde in dôe parte e tîâ dôe sféugge sotî che se ghe védda tra mêzo. Métte a prìmma inta téggia ónta, distribuî o stracchìn a fiorétti, crovî co-a segónda sféuggia e pizigâla in çìmma co-i dîi pe fâ i bûxi. Ónze d'êuio e cheuxe a fórno altìscimo pe 10 menûti.",
-      "preparazione_it": "Impastare farina, acqua, olio e sale senza lievito e far riposare 30 minuti. Dividere in due e tirare due sfoglie sottilissime quasi trasparenti. Adagiare la prima nella teglia unta, distribuire lo stracchino a fiocchi, coprire con la seconda sfoglia, pizzicare la pasta in alcuni punti formando piccoli fori, irrorare d'olio e cuocere in forno al massimo per circa 10 minuti."
+      "preparazione_it": "Impastare farina, acqua, olio e sale senza lievito e far riposare 30 minuti. Dividere in due e tirare due sfoglie sottilissime quasi trasparenti. Adagiare la prima nella teglia unta, distribuire lo stracchino a fiocchi, coprire con la seconda sfoglia, pizzicare la pasta in alcuni punti formando piccoli fori, irrorare d'olio e cuocere in forno al massimo per circa 10 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "bacala_zeneize",
@@ -780,7 +798,8 @@
         }
       ],
       "preparazione_ze": "Inbiondî inte l'êuio in batûo de çigólla, àggio e porsémmo. Adagiâ i tòcchi de bacalâ da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pignêu, e oîve e e patàtte. Cheuxe a fêugo dòçe pe quarànta menûti scozéndo a pignàtta sénsa mai tocâ o péscio co-o cugiâ.",
-      "preparazione_it": "Far appassire nell'olio un trito di cipolla, aglio e prezzemolo. Adagiare i tranci di baccalà dal lato della pelle, sfumare con vino bianco e unire pomodori, pinoli, olive taggiasche e patate. Cuocere dolcemente per circa 40 minuti scuotendo il tegame senza mescolare con il cucchiaio."
+      "preparazione_it": "Far appassire nell'olio un trito di cipolla, aglio e prezzemolo. Adagiare i tranci di baccalà dal lato della pelle, sfumare con vino bianco e unire pomodori, pinoli, olive taggiasche e patate. Cuocere dolcemente per circa 40 minuti scuotendo il tegame senza mescolare con il cucchiaio.",
+      "solo_pesto": false
     },
     {
       "id": "coniggio_ligure",
@@ -817,7 +836,8 @@
         }
       ],
       "preparazione_ze": "Rosolâ i tòcchi de conìggio inte l'êuio câdo con l'àggio, o romanìn e a sàrvia scìn ch'i són ben doræ. Bagnâ co-o vìn e lasciâ sfumâ, pöi azónze e oîve tagiàsche e i pignêu. Crovî e cheuxe a fêugo bàsso pe 'n'ôa scìn che o sûgo o s'arestrenze bén.",
-      "preparazione_it": "Rosolare i pezzi di coniglio in olio caldo con aglio, rosmarino e salvia fino a doratura. Sfumare con il vino ligure, poi unire le olive taggiasche e i pinoli. Coprire e cuocere dolcemente per circa un'ora finché la carne è tenera e il fondo ben ristretto."
+      "preparazione_it": "Rosolare i pezzi di coniglio in olio caldo con aglio, rosmarino e salvia fino a doratura. Sfumare con il vino ligure, poi unire le olive taggiasche e i pinoli. Coprire e cuocere dolcemente per circa un'ora finché la carne è tenera e il fondo ben ristretto.",
+      "solo_pesto": false
     },
     {
       "id": "tomaxelle_zeneixi",
@@ -854,7 +874,8 @@
         }
       ],
       "preparazione_ze": "Mesciâ a càrne trîta co-i fónzi rinvegnûi, a molìcca, l'êuvu, o parmixàn, i pignêu e a pèrsa. Sténde e fétte de vitéllo, méttighe o rîpin, invortigiâle e ligâle co-o fî. Rosolâle inte l'êuio, sfumâ co-o vìn e fâle cheuxe adâxo inta tomâta pe quæxi 'n'ôa.",
-      "preparazione_it": "Amalgamare la carne tritata con i funghi ammollati, la mollica, l'uovo, il parmigiano, i pinoli e la maggiorana. Distribuire il ripieno sulle fettine di vitello, arrotolarle a involtino e legarle con spago da cucina. Rosolare nell'olio, sfumare col vino e cuocere dolcemente nella passata di pomodoro per circa un'ora."
+      "preparazione_it": "Amalgamare la carne tritata con i funghi ammollati, la mollica, l'uovo, il parmigiano, i pinoli e la maggiorana. Distribuire il ripieno sulle fettine di vitello, arrotolarle a involtino e legarle con spago da cucina. Rosolare nell'olio, sfumare col vino e cuocere dolcemente nella passata di pomodoro per circa un'ora.",
+      "solo_pesto": false
     },
     {
       "id": "canestrelli_torriggia",
@@ -890,7 +911,8 @@
         }
       ],
       "preparazione_ze": "Passâ i tórli sôdi a-o setàccio e inpastâli a-a svèlta co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Cheuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a vêlo.",
-      "preparazione_it": "Setacciare i tuorli sodi e impastarli velocemente con burro, zucchero a velo, farina e scorza di limone fino a ottenere una frolla omogenea. Far riposare in frigorifero, stendere a circa 1 cm, tagliare a fiore con foro centrale e cuocere a 170 °C per 15 minuti mantenendoli chiari. Spolverare di zucchero a velo."
+      "preparazione_it": "Setacciare i tuorli sodi e impastarli velocemente con burro, zucchero a velo, farina e scorza di limone fino a ottenere una frolla omogenea. Far riposare in frigorifero, stendere a circa 1 cm, tagliare a fiore con foro centrale e cuocere a 170 °C per 15 minuti mantenendoli chiari. Spolverare di zucchero a velo.",
+      "solo_pesto": false
     },
     {
       "id": "panera_zeneize",
@@ -922,12 +944,13 @@
         }
       ],
       "preparazione_ze": "Lasciâ in infuxón o cafè inta pànna a-o fréido pe tùtta a néutte, pöi filtrâ bén co-ina téila. Montâ i tórli co-o sùcou scìn ch'i són giànco-ciæi, incorporâ a pànna a-o cafè montâ e mètte a zeâ into stànpo pe quattr'ôe.",
-      "preparazione_it": "Lasciare in infusione a freddo il caffè nella panna per tutta la notte in frigorifero, poi filtrare con un telo fine. Montare i tuorli con lo zucchero fino a renderli chiari e spumosi, incorporare delicatamente la panna al caffè montata e far rapprendere in freezer per almeno 4 ore."
+      "preparazione_it": "Lasciare in infusione a freddo il caffè nella panna per tutta la notte in frigorifero, poi filtrare con un telo fine. Montare i tuorli con lo zucchero fino a renderli chiari e spumosi, incorporare delicatamente la panna al caffè montata e far rapprendere in freezer per almeno 4 ore.",
+      "solo_pesto": false
     },
     {
       "id": "pesto_ratto_1893",
       "titolo_ze": "Pésto co-i pignêu, bitîro e formàggio sàrdo (Ratto 1893)",
-      "titolo_it": "Pesto di G.B. Ratto — edizione 1893 (svolta coi pinoli)",
+      "titolo_it": "Pesto di G.B. Ratto",
       "categorie": [
         "pesto",
         "salse",
@@ -960,7 +983,8 @@
         }
       ],
       "preparazione_ze": "Pestâ into mortâ o spìcchio d'àggio, o baxaicò, i formàggi sàrdo e parmixàn, i pignêu e in pò de bitîro scìn ch'o l'é ridûto in pàsta. Sciòggie co-in bón êuio in abbondànsa e, pe condî lasàgne, tagiaìn ò trofie, azónze 'n pò d'ægoa câda sénsa sâ.",
-      "preparazione_it": "Pestare nel mortaio lo spicchio d'aglio, il basilico, i formaggi sardo e parmigiano, i pinoli e poco burro finché sia ridotto in pasta. Sciogliere quindi con olio fino in abbondanza e, per condire lasagne, taglierini e gnocchi (trofie), unire poca acqua calda senza sale per renderlo più liquido."
+      "preparazione_it": "Pestare nel mortaio lo spicchio d'aglio, il basilico, i formaggi sardo e parmigiano, i pinoli e poco burro finché sia ridotto in pasta. Sciogliere quindi con olio fino in abbondanza e, per condire lasagne, taglierini e gnocchi (trofie), unire poca acqua calda senza sale per renderlo più liquido.",
+      "solo_pesto": true
     },
     {
       "id": "pesto_piaxentin_antico",
@@ -998,7 +1022,8 @@
         }
       ],
       "preparazione_ze": "Pestâ bén l'àggio into mortâ; lavâ a parte, spremmî e tritâ e féugge de baxaicò e de porsémmo con metà do formàggio. Pestâ tùtto into mortâ co-o rèsto do formàggio scìn a fâ 'na pàsta, unî o bitîro e crovî co-l'êuio. Pe condî a pàsta se stenpia co-in cugiarón d'ægoa de cotûa; in sciô menestrón, invecce, se mètte sénsa ægoa.",
-      "preparazione_it": "Pestare bene l'aglio nel mortaio; lavare, strizzare e tritare le foglie di basilico e prezzemolo con metà del formaggio grattugiato. Pestare tutto nel mortaio con il resto del formaggio fino a formare una pasta, incorporare il burro e coprire d'olio in una tazza. Per la pasta si allunga con un mestolino di acqua di cottura; per il minestrone si usa invece senza aggiungere acqua."
+      "preparazione_it": "Pestare bene l'aglio nel mortaio; lavare, strizzare e tritare le foglie di basilico e prezzemolo con metà del formaggio grattugiato. Pestare tutto nel mortaio con il resto del formaggio fino a formare una pasta, incorporare il burro e coprire d'olio in una tazza. Per la pasta si allunga con un mestolino di acqua di cottura; per il minestrone si usa invece senza aggiungere acqua.",
+      "solo_pesto": true
     },
     {
       "id": "croxetti_stanpae",
@@ -1027,7 +1052,8 @@
         }
       ],
       "preparazione_ze": "Inpastâ a fænn-a co-e êuva, o vìn giànco e a sâ scìn a avéi 'na pàsta sóda. Tîâ a sféuggia, tagiâ i dischétti co-o tagiapàsta de légno e stanpâ o dixégno in sce ògni croxétto co-a sò fórma. Fâ bógge inte l'ægoa salâ e condî con sàrsa de nôxe, pignêu ò pèrsa.",
-      "preparazione_it": "Impastare la farina con le uova, il vino bianco e il sale fino a ottenere una pasta soda. Tirare la sfoglia, ricavare i dischetti con il tagliapasta di legno e imprimere il decoro con lo stampo inciso. Cuocere in acqua salata e condire con salsa di noci, pinoli, pesto o burro e maggiorana."
+      "preparazione_it": "Impastare la farina con le uova, il vino bianco e il sale fino a ottenere una pasta soda. Tirare la sfoglia, ricavare i dischetti con il tagliapasta di legno e imprimere il decoro con lo stampo inciso. Cuocere in acqua salata e condire con salsa di noci, pinoli, pesto o burro e maggiorana.",
+      "solo_pesto": false
     },
     {
       "id": "buridda_zeneize",
@@ -1064,7 +1090,8 @@
         }
       ],
       "preparazione_ze": "Fâ amòrbidî inte l'êuio in batûo de çigólla, àggio, porsémmo, finòcchio e fónzi. Bagnâ co-o vìn giànco, azónze a tomâta e i càperi e fâ strénze o sûgo. Unî i tòcchi de péscio e cheuxe adâxo pe vìnti menûti sénsa mesciâ tròppo. Servî câda in sciô pàn brustolîo.",
-      "preparazione_it": "Far appassire nell'olio un battuto di cipolla, aglio, prezzemolo, finocchio e funghi ammollati. Sfumare con vino bianco, unire il pomodoro e i capperi e lasciar insaporire. Aggiungere il pesce a tocchetti e cuocere dolcemente per circa 20 minuti. Servire ben caldo sulle fette di pane abbrustolito."
+      "preparazione_it": "Far appassire nell'olio un battuto di cipolla, aglio, prezzemolo, finocchio e funghi ammollati. Sfumare con vino bianco, unire il pomodoro e i capperi e lasciar insaporire. Aggiungere il pesce a tocchetti e cuocere dolcemente per circa 20 minuti. Servire ben caldo sulle fette di pane abbrustolito.",
+      "solo_pesto": false
     },
     {
       "id": "panissa_zeneize",
@@ -1098,7 +1125,8 @@
         }
       ],
       "preparazione_ze": "Deslenguâ a fænn-a de çéxi inte l'ægoa fréida con a sâ sénsa lasciâ grùmmi. Mètte in sciô fêugo e mesciâ de contìnoo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piàtto bàgno e lasciâ frèida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
-      "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti)."
+      "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti).",
+      "solo_pesto": false
     },
     {
       "id": "latte_brusco_fritto",
@@ -1139,7 +1167,8 @@
         }
       ],
       "preparazione_ze": "Cheuxe a fêugo dòçe o læte co-a fænn-a, i tórli, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mesciàndo bén scìn a fâ 'na crémma ben spèssa. Sténde a 1,5 cm, lasciâ frèida do tùtto, tagiâ a rónbi, passâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
-      "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo."
+      "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo.",
+      "solo_pesto": false
     },
     {
       "id": "verdure_ripiene",
@@ -1177,7 +1206,8 @@
         }
       ],
       "preparazione_ze": "Fâ sbolentâ e scavâ i suchìn, e çigólle e i pevioìn. Stufâ a pórpa de drénto e mesciâla co-e giæe lésse, a prescinsêua, o parmixàn, a molìcca, e êuva e a pèrsa. Inpinî e verdûe, spolverâ co-o pàn gratòu e 'n fî d'êuio, e cheuxe in fórno a 180° pe 45 menûti.",
-      "preparazione_it": "Sbollentare e scavare zucchine, cipolle e peperoni. Stufare la polpa interna e mescolarla con bietole lessate, prescinsêua, parmigiano, mollica strizzata, uova e maggiorana. Farcire le verdure, cospargere di pangrattato e olio d'oliva e cuocere in forno a 180 °C per 45 minuti."
+      "preparazione_it": "Sbollentare e scavare zucchine, cipolle e peperoni. Stufare la polpa interna e mescolarla con bietole lessate, prescinsêua, parmigiano, mollica strizzata, uova e maggiorana. Farcire le verdure, cospargere di pangrattato e olio d'oliva e cuocere in forno a 180 °C per 45 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "polpettone_fagiolini",
@@ -1215,7 +1245,8 @@
         }
       ],
       "preparazione_ze": "Passâ i faxolìn in poêla co-a çigólla e unîli a-e patàtte scaciæ, a prescinsêua, o parmixàn, e êuva e a pèrsa. Sténde l'inpàsto inta téggia ónta e inpanâ, rigâ in çìmma co-a forchétta, spolverâ co-o pàn gratòu e l'êuio e cheuxe a 190° pe quarànta menûti.",
-      "preparazione_it": "Ripassare i fagiolini tritati con la cipolla e amalgamarli con patate schiacciate, prescinsêua, parmigiano, uova e maggiorana. Stendere in teglia unta e cosparsa di pangrattato, rigare la superficie con una forchetta, condire con altro pangrattato e olio e cuocere a 190 °C per 40 minuti."
+      "preparazione_it": "Ripassare i fagiolini tritati con la cipolla e amalgamarli con patate schiacciate, prescinsêua, parmigiano, uova e maggiorana. Stendere in teglia unta e cosparsa di pangrattato, rigare la superficie con una forchetta, condire con altro pangrattato e olio e cuocere a 190 °C per 40 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "trippa_sbira",
@@ -1252,7 +1283,8 @@
         }
       ],
       "preparazione_ze": "Soffrìzze çigólla, caròtta, séleno e romanìn inte l'êuio d'òiva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi trîti, i pignêu e a tomâta. Cheuxe pe 'n'ôa e mêza co-o bròddo, unéndo a metà cotûa e patàtte a dadìn. Servî câda co-o parmixàn.",
-      "preparazione_it": "Soffriggere cipolla, carota, sedano e rosmarino in olio EVO; unire la trippa, sfumare con vino bianco e aggiungere funghi ammollati tritati, pinoli e pomodori. Cuocere circa 90 minuti con brodo caldo, unendo a metà cottura le patate a cubetti. Servire calda con parmigiano."
+      "preparazione_it": "Soffriggere cipolla, carota, sedano e rosmarino in olio EVO; unire la trippa, sfumare con vino bianco e aggiungere funghi ammollati tritati, pinoli e pomodori. Cuocere circa 90 minuti con brodo caldo, unendo a metà cottura le patate a cubetti. Servire calda con parmigiano.",
+      "solo_pesto": false
     },
     {
       "id": "pandolce_alto",
@@ -1288,12 +1320,13 @@
         }
       ],
       "preparazione_ze": "Inpastâ a fænn-a co-o crescénte, o bitîro, o sùcou, o læte, l'ægoa de scióe de çetrón e a sâ. Lasciâ crésce pe quattr'ôe, incorporâ l'ûa sécca, i candîi, i pignêu e e sménse de finòcchio. Fâ a pagnòtta, incìdde a triàngolo, lasciâ crésce âtre dôe ôe e cheuxe a 180° pe quæxi 'n'ôa.",
-      "preparazione_it": "Impastare farina, pasta madre, burro, zucchero, latte tiepido, acqua di fiori d'arancio e sale. Far lievitare 4-5 ore, incorporare uvetta, canditi, pinoli e semi di finocchio. Formare la pagnotta, incidere a triangolo, far lievitare altre 2 ore e cuocere a 180 °C per 55-60 minuti."
+      "preparazione_it": "Impastare farina, pasta madre, burro, zucchero, latte tiepido, acqua di fiori d'arancio e sale. Far lievitare 4-5 ore, incorporare uvetta, canditi, pinoli e semi di finocchio. Formare la pagnotta, incidere a triangolo, far lievitare altre 2 ore e cuocere a 180 °C per 55-60 minuti.",
+      "solo_pesto": false
     },
     {
       "id": "bescheutti_lagasso",
       "titolo_ze": "I Beschéutti do Lagàsso",
-      "titolo_it": "Biscotti del Lagaccio (tradizione Ratto / Rossi)",
+      "titolo_it": "Biscotti del Lagaccio",
       "categorie": [
         "dolci",
         "focacce"
@@ -1321,7 +1354,8 @@
         }
       ],
       "preparazione_ze": "Inpastâ a fænn-a co-o crescénte deslenguòu inte l'ægoa, o sùcou, o bitîro, a sâ e e sménse d'ànexi. Formâ dôi filóni e lasciâ crésce pe dôe ôe, pöi cheuxe a 180° pe mêz'ôa. Dòppo in giórno de ripöso, tagiâ a fétte diagonâli e tostâ in fórno a 150° pe 15-20 menûti.",
-      "preparazione_it": "Impastare la farina con il lievito sciolto nell'acqua tiepida, zucchero, burro, sale e semi di anice. Formare due filoni e far lievitare 2 ore, poi cuocere a 180 °C per 30 minuti. Dopo 24 ore di riposo, tagliare a fette diagonali e biscottare in forno a 150 °C per 15-20 minuti."
+      "preparazione_it": "Impastare la farina con il lievito sciolto nell'acqua tiepida, zucchero, burro, sale e semi di anice. Formare due filoni e far lievitare 2 ore, poi cuocere a 180 °C per 30 minuti. Dopo 24 ore di riposo, tagliare a fette diagonali e biscottare in forno a 150 °C per 15-20 minuti.",
+      "solo_pesto": false
     }
   ],
   "timeline_pesto": [

@@ -799,7 +799,10 @@
         "nota_pronunce": "Nota: la Grafîa Ofiçiâ è codificata per il genovese cittadino. Per i suoni non presenti a Genova si segnalano proposte sperimentali dell'autore (ts / ź, ř, å).",
         "mostra_intestazione": false,
         "mostra_sottotitolo": false,
-        "label_categorie": "Tutte"
+        "label_categorie": "Tutte",
+        "btn_tutti": "Tutti",
+        "btn_cerca": "Cerca",
+        "btn_pronunce": "Nomi locali"
       },
       "tempo": {
         "titolo": "Tempo — Stöia do Zenéize",
@@ -815,7 +818,10 @@
         "label_categorie": "Sezione",
         "label_orig": "Originale",
         "label_grafia": "Grafîa Ofiçiâ",
-        "label_ipa": "IPA"
+        "label_ipa": "IPA",
+        "btn_cronologico": "Cronologico",
+        "btn_cerca": "Cerca",
+        "btn_tematico": "Tematico"
       },
       "modi": {
         "titolo": "Modi de dî e Proverbi",
@@ -852,7 +858,8 @@
         "mostra_sottosezioni": true,
         "mostra_intestazione": false,
         "mostra_sottotitolo": false,
-        "label_categorie": "Tutte"
+        "label_categorie": "Tutte",
+        "titoli_bilingui": true
       }
     }
   },

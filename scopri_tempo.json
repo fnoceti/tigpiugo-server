@@ -1,35 +1,43 @@
 {
-  "versione": 2,
-  "categorie": [
+  "versione": 3,
+  "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali. I titoli in lingua genovese riportano la trascrizione in Grafîa Ofiçiâ con pronuncia IPA.",
+  "categorie_cronologiche": [
     {
       "id": "tutte",
-      "titolo": "Storia (Tutte)",
-      "vista": "timeline"
+      "titolo": "Tutte (1290–Oggi)"
     },
     {
       "id": "medioevo",
-      "titolo": "Medioevo (XIII–XIV)",
-      "vista": "timeline"
+      "titolo": "Medioevo (XIII–XIV)"
     },
     {
       "id": "cinque_sette",
-      "titolo": "'500–'700",
-      "vista": "timeline"
+      "titolo": "'500–'700"
     },
     {
       "id": "ottocento",
-      "titolo": "'800",
-      "vista": "timeline"
+      "titolo": "'800"
     },
     {
       "id": "novecento",
-      "titolo": "'900",
-      "vista": "timeline"
+      "titolo": "'900 (1900–1969)"
     },
     {
-      "id": "oggi",
-      "titolo": "Oggi (Grafîa Ofiçiâ)",
-      "vista": "timeline"
+      "id": "contemporaneo",
+      "titolo": "Dal 1970 a oggi"
+    }
+  ],
+  "categorie_tematiche": [
+    {
+      "id": "pubblicazioni",
+      "titolo": "Libri & Pubblicazioni",
+      "vista": "pubblicazioni"
+    },
+    {
+      "id": "teatro",
+      "titolo": "Teatro e Commedie",
+      "vista": "righe",
+      "fonte_lista": "opere_teatro"
     },
     {
       "id": "album",
@@ -43,22 +51,21 @@
       "fonte_lista": "canzoni"
     },
     {
-      "id": "teatro",
-      "titolo": "Teatro e Commedie",
+      "id": "cinema",
+      "titolo": "Cinema (con genovese)",
       "vista": "righe",
-      "fonte_lista": "opere_teatro"
+      "fonte_lista": "film_cinema"
     },
     {
       "id": "comici_tv",
-      "titolo": "Comici, Cabaret & TV",
+      "titolo": "Comici & Attori (genovese)",
       "vista": "righe",
       "fonte_lista": "gruppi_comici"
     },
     {
-      "id": "cinema",
-      "titolo": "Cinema e Filmati",
-      "vista": "righe",
-      "fonte_lista": "film_cinema"
+      "id": "storia_lingua",
+      "titolo": "Storia della Lingua (Tappe)",
+      "vista": "timeline"
     }
   ],
   "tappe": [
@@ -103,6 +110,21 @@
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1636
+    },
+    {
+      "id": "brignole_sale_1637",
+      "ordine_anno": 1637,
+      "anno": "1637 (ed. 1669–1671)",
+      "epoca": "Teatro del Seicento",
+      "categorie": [
+        "cinque_sette",
+        "teatro"
+      ],
+      "titolo": "«I due anelli simili» e la maschera del Caporale",
+      "autore": "Anton Giulio Brignole Sale (1605–1665)",
+      "descrizione": "Commedia plurilingue recitata a Genova nel Carnevale del 1637 (edita postuma nel 1669–1671), seguita da «Li comici schiavi» (1666): porta in scena in genovese la maschera locale del Caporale (Caporale Berodo), fondando la tradizione della maschera teatrale ligure.",
+      "citazione_ze": "",
+      "citazione_it": ""
     },
     {
       "id": "defranchi_balilla",
@@ -217,9 +239,9 @@
         "oggi",
         "musica"
       ],
-      "titolo": "Il Trallalero: polifonia a 5 parti, Alan Lomax, Besagno e le Squadre",
-      "autore": "Repertorio orale anonimo · Elaborazioni: Paolo Besagno (1919–2008), Carbone/Margutti · Studi: Edward Neill, Laura Parodi",
-      "descrizione": "Canto polifonico a cappella a 5 voci (Tenore, Contralto/Bagascetta, Chitarra vocale, Baritono, Basso), documentato anche da Alan Lomax nel 1954 (Cultural Equity). Squadre storiche e attive: I Giovani Canterini di Sant'Olcese, Squadra Valpolcevera, Canterini della Vecchia Sturla, La Squadra, La Concordia Valbisagno, Balilla Portoria. Nota: il repertorio orale anonimo va distinto dagli arrangiamenti moderni.",
+      "titolo": "Il Trallalero genovese: polifonia vocale a 5 parti e le Squadre",
+      "autore": "Repertorio orale anonimo · Documentazione: Alan Lomax (1954), Edward Neill, Laura Parodi · Squadre storiche",
+      "descrizione": "Canto polifonico a cappella a 5 voci (Tenore, Contralto/Bagascetta, Chitarra vocale, Baritono, Basso), documentato anche da Alan Lomax nel 1954 (Cultural Equity). Squadre storiche e attive: I Giovani Canterini di Sant'Olcese, Squadra Valpolcevera, Canterini della Vecchia Sturla, La Squadra, La Concordia Valbisagno, Balilla Portoria.",
       "citazione_ze": "Quando son stæto in mëzo a-o mâ, / me son voltòu inderê a guardâ: / ho visto Zena tutta illuminâ, / e me son misso a cianze e a sospirâ.",
       "citazione_it": "Quando sono stato in mezzo al mare, mi sono voltato indietro a guardare: ho visto Genova tutta illuminata e mi sono messo a piangere e sospirare (da «La partenza»).",
       "ordine_anno": 1919
@@ -423,10 +445,610 @@
       ],
       "titolo": "Archivi digitali, biblioteche e discografie di riferimento",
       "autore": "Regione Liguria, Università & Archivi nazionali",
-      "descrizione": "Archivi open source e ufficiali verificati: zeneize.net (Académia), acompagna.org, conseggio-ligure.org/it/antologia, consultaligure.org, compagniastabilesanremo.com, bibliotecadigitale.regione.liguria.it, bibliocat.regione.liguria.it, lij.wikisource.org, gutenberg.org/ebooks/51857 (Rossi 1865), liberliber.it, flippingbooks.comune.parma.it (Ratto 1893), parconaturalealpiliguri.it (Cucina Bianca), culturalequity.org (Lomax 1954), discografia.dds.it, teatrodialettaleligure.it, archivio.teatrodigenova.org, glfc.it (Film Commission).",
+      "descrizione": "Archivi open source e ufficiali verificati: zeneize.net (Académia Ligùstica do Brénno), acompagna.org, consultaligure.org, compagniastabilesanremo.com, bibliotecadigitale.regione.liguria.it, bibliocat.regione.liguria.it, lij.wikisource.org, gutenberg.org/ebooks/51857 (Rossi 1865), liberliber.it, flippingbooks.comune.parma.it (Ratto 1893), parconaturalealpiliguri.it, culturalequity.org (Lomax 1954), discografia.dds.it, teatrodialettaleligure.it, archivio.teatrodigenova.org.",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 2025
+    }
+  ],
+  "pubblicazioni": [
+    {
+      "anno": 1598,
+      "titolo": "Rime diverse in lingua genovese",
+      "titolo_grafia": "",
+      "autori": "Paolo Foglietta",
+      "editore": "Pavia (ed. Bartoli)",
+      "grafia_ufficiale": false,
+      "nota": "Prima raccolta a stampa che rivendica la dignità della lingua genovese."
+    },
+    {
+      "anno": 1636,
+      "titolo": "Çìttara zenéize",
+      "titolo_grafia": "Çìtara zenéize",
+      "autori": "Gian Giacomo Cavalli",
+      "editore": "Genova (poi 1745, 1823)",
+      "grafia_ufficiale": false,
+      "nota": "Capolavoro lirico del Barocco genovese.",
+      "ipa": "/ˈsitara zeˈnejze/"
+    },
+    {
+      "anno": 1669,
+      "titolo": "I due anelli simili (recitata 1637) & Li comici schiavi (1666)",
+      "titolo_grafia": "",
+      "autori": "Anton Giulio Brignole Sale",
+      "editore": "Genova / Macerata (ed. postuma; rist. Sagep 1980)",
+      "grafia_ufficiale": false,
+      "nota": "Commedie plurilingui con ampie parti in genovese della maschera del Caporale."
+    },
+    {
+      "anno": 1772,
+      "titolo": "Ro Chitarrin o sae strologamento & Commedie genovesi",
+      "titolo_grafia": "O Chitarìn ò sæ strologaménto",
+      "autori": "Stefano De Franchi",
+      "editore": "Genova (Franchelli)",
+      "grafia_ufficiale": false,
+      "nota": "Adattamenti teatrali da Molière e versi in genovese.",
+      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/"
+    },
+    {
+      "anno": 1815,
+      "titolo": "Esopo zenéize & Lunâio do Sciô Reginn-a",
+      "titolo_grafia": "Ezöpo zenéize e Lunâio do Sciô Regìnn-a",
+      "autori": "Martin Piaggio",
+      "editore": "Genova",
+      "grafia_ufficiale": false,
+      "nota": "Favole e almanacchi popolari in versi genovesi.",
+      "ipa": "/eˈzɔːpu zeˈnejze e lyˈnaːju du ʃuː reˈdʒiŋŋa/"
+    },
+    {
+      "anno": 1841,
+      "titolo": "Dizionario Genovese-Italiano (1ª e 2ª ed. 1851)",
+      "titolo_grafia": "",
+      "autori": "Giuseppe Olivieri",
+      "editore": "Genova (Ferrando)",
+      "grafia_ufficiale": false,
+      "nota": "Consultabile nei Dizionari Storici di tIG+."
+    },
+    {
+      "anno": 1851,
+      "titolo": "Vocabolario Genovese-Italiano (1ª ed. 1851, 2ª ed. 1876)",
+      "titolo_grafia": "",
+      "autori": "Giovanni Casaccia",
+      "editore": "Genova (Pagano / Schenone)",
+      "grafia_ufficiale": false,
+      "nota": "Consultabile integralmente nei Dizionari Storici di tIG+."
+    },
+    {
+      "anno": 1857,
+      "titolo": "Vocabolario Domestico Genovese-Italiano",
+      "titolo_grafia": "",
+      "autori": "Angelo Paganini",
+      "editore": "Genova (Schenone)",
+      "grafia_ufficiale": false,
+      "nota": "Ricchissimo di termini di cucina e mestieri; incluso in tIG+."
+    },
+    {
+      "anno": 1863,
+      "titolo": "La cuciniera genovese (poi VIII ed. 1893)",
+      "titolo_grafia": "",
+      "autori": "Giovanni Battista Ratto & Giovanni Ratto",
+      "editore": "Genova (Pagano)",
+      "grafia_ufficiale": false,
+      "nota": "Primo celebre ricettario della cucina genovese con lessico locale."
+    },
+    {
+      "anno": 1865,
+      "titolo": "La vera cuciniera genovese facile ed economica",
+      "titolo_grafia": "",
+      "autori": "Emanuele Rossi",
+      "editore": "Genova (Arneodo / altri)",
+      "grafia_ufficiale": false,
+      "nota": "Include dizionarietto italiano-genovese di cucina in apertura."
+    },
+    {
+      "anno": 1873,
+      "titolo": "Dizionario Genovese-Italiano (P.F.B.)",
+      "titolo_grafia": "",
+      "autori": "Padre Francesco B. (P.F.B.)",
+      "editore": "Genova",
+      "grafia_ufficiale": false,
+      "nota": "14.781 voci ricercabili nei Dizionari Storici di tIG+."
+    },
+    {
+      "anno": 1894,
+      "titolo": "Dell'idioma e della letteratura genovese",
+      "titolo_grafia": "",
+      "autori": "Carlo Randaccio",
+      "editore": "Roma (Forzani)",
+      "grafia_ufficiale": false,
+      "nota": "Studio storico sulla lingua e letteratura di Genova."
+    },
+    {
+      "anno": 1895,
+      "titolo": "L'Eneide in zeneize & O Papagàllo de Móneghe (1884)",
+      "titolo_grafia": "O Papagàllo de Móneghe",
+      "autori": "Nicolò Bacigalupo",
+      "editore": "Genova",
+      "grafia_ufficiale": false,
+      "nota": "Grafia ottocentesca originale (poi trascritti in Grafîa Ofiçiâ da Giorgio Oddone).",
+      "ipa": "/u papaˈgallu de ˈmunege/"
+    },
+    {
+      "anno": 1910,
+      "titolo": "Dizionario Moderno Genovese-Italiano e Italiano-Genovese",
+      "titolo_grafia": "",
+      "autori": "Gaetano Frisoni (con rimario di P. A. F. Gazzo)",
+      "editore": "Genova (Donath)",
+      "grafia_ufficiale": false,
+      "nota": "Include 1000 proverbi liguri."
+    },
+    {
+      "anno": 1921,
+      "titolo": "Due brócche de viovétta (1908) & Bólle de savón (1921)",
+      "titolo_grafia": "Dôe brócche de viovétta · Bólle de savón",
+      "autori": "Carlo Malinverni",
+      "editore": "Genova",
+      "grafia_ufficiale": false,
+      "nota": "Raccolte liriche in genovese.",
+      "ipa": "/ˈduːe ˈbrukke de vjuˈvetta ˈbulle de saˈvuŋ/"
+    },
+    {
+      "anno": 1931,
+      "titolo": "O fiore in sce-o rian e altre raccolte poetiche",
+      "titolo_grafia": "O sciô in sciô rìan",
+      "autori": "Edoardo Firpo",
+      "editore": "Genova (poi Tutte le poesie, San Marco dei Giustiniani)",
+      "grafia_ufficiale": false,
+      "nota": "Grafia d'autore novecentesca.",
+      "ipa": "/u ʃuː iŋ ʃuː ˈriaŋ/"
+    },
+    {
+      "anno": 1955,
+      "titolo": "Nuovo Vocabolario Genovese-Italiano",
+      "titolo_grafia": "",
+      "autori": "Alfredo Gismondi",
+      "editore": "Torino (S.E.I.)",
+      "grafia_ufficiale": false,
+      "nota": "Ricostruisce anche le forme storiche del passato remoto."
+    },
+    {
+      "anno": 1980,
+      "titolo": "Bibliografia dialettale ligure",
+      "titolo_grafia": "",
+      "autori": "William Piastra (e Académia Ligùstica do Brénno)",
+      "editore": "Genova (A Compagna)",
+      "grafia_ufficiale": false,
+      "nota": "Opera fondamentale di censimento bibliografico ligure."
+    },
+    {
+      "anno": 1984,
+      "titolo": "Grammatica sgrammaticata della lingua genovese",
+      "titolo_grafia": "",
+      "autori": "Vito Elio Petrucci",
+      "editore": "Genova (Sagep, rist. 2002)",
+      "grafia_ufficiale": false,
+      "nota": "Celebre guida pratica e divulgativa alle regole del genovese."
+    },
+    {
+      "anno": 1997,
+      "titolo": "Grammatica del genovese (1997) & Piccolo Dizionario (1998)",
+      "titolo_grafia": "",
+      "autori": "Fiorenzo Toso",
+      "editore": "Recco (Le Mani) / Vallardi",
+      "grafia_ufficiale": false,
+      "nota": "Descrizione scientifica di fonetica, morfologia e sintassi."
+    },
+    {
+      "anno": 2002,
+      "titolo": "Favole senza tempo raccontate da Vito Elio Petrucci e Maria Vietz",
+      "titolo_grafia": "",
+      "autori": "Vito Elio Petrucci & Maria Vietz",
+      "editore": "Genova",
+      "grafia_ufficiale": false,
+      "nota": "Racconti e divulgazione della parlata genovese."
+    },
+    {
+      "anno": 2006,
+      "titolo": "Zeneise Riso Ræo — Vocabolario Genovese-Italiano",
+      "titolo_grafia": "Zenéize Rîzo Ræo",
+      "autori": "Carlo Olivari",
+      "editore": "Genova (Liberodiscrivere)",
+      "grafia_ufficiale": false,
+      "nota": "Con prefazione di Franco Bampi.",
+      "ipa": "/zeˈnejze ˈriːzu ˈrɛːu/"
+    },
+    {
+      "anno": 2009,
+      "titolo": "Grafîa Ofiçiâ",
+      "titolo_grafia": "Grafîa Ofiçiâ",
+      "autori": "Franco Bampi (Académia Ligùstica do Brénno)",
+      "editore": "Genova (S.E.S.)",
+      "grafia_ufficiale": true,
+      "nota": "Codifica ufficiale di riferimento adottata da tIG+.",
+      "ipa": "/graˈfiːa ufisˈjaː/"
+    },
+    {
+      "anno": 2011,
+      "titolo": "Verbi zenéixi · Parólle de Zêna · O natâle do sciô Nicòlla",
+      "titolo_grafia": "Vèrbi zenéixi · Paròlle de Zêna",
+      "autori": "Franco Bampi (e coll.)",
+      "editore": "Genova (S.E.S.)",
+      "grafia_ufficiale": true,
+      "nota": "Manualetti pratici sulla lingua e la coniugazione.",
+      "ipa": "/ˈvɛrbi zeˈnejʒi paˈrɔlle de ˈzeːna/"
+    },
+    {
+      "anno": 2013,
+      "titolo": "I Spozoéi Inpromìssi (trad. integrale de I Promessi Sposi)",
+      "titolo_grafia": "I Spozoéi Inpromìssi",
+      "autori": "Enrico Carlini (cur. Franco Bampi)",
+      "editore": "Genova (Erga Edizioni)",
+      "grafia_ufficiale": true,
+      "nota": "Prima traduzione integrale in prosa in Grafîa Ofiçiâ.",
+      "ipa": "/i spuzuˈej iŋpruˈmissi/"
+    },
+    {
+      "anno": 2013,
+      "titolo": "Barzelétte in zenéize (2013) & E nêuve barzelétte (2014)",
+      "titolo_grafia": "Barzelétte in zenéize",
+      "autori": "Franco Bampi, Guido Pallotti (appendici di Filippo Noceti)",
+      "editore": "Genova",
+      "grafia_ufficiale": true,
+      "nota": "Testi in prosa umoristica in Grafîa Ofiçiâ con traduzione.",
+      "ipa": "/barzeˈlette iŋ zeˈnejze/"
+    },
+    {
+      "anno": 2015,
+      "titolo": "Modi di dire genovesi (1233 espressioni con pronuncia e scioglilingua)",
+      "titolo_grafia": "",
+      "autori": "Franco Bampi (appendice scioglilingua di Filippo Noceti)",
+      "editore": "Genova (Ligurpress)",
+      "grafia_ufficiale": true,
+      "nota": "Raccolta commentata con pronuncia e traduzione."
+    },
+    {
+      "anno": 2022,
+      "titolo": "Il genovese facile. Manuale del genovese moderno",
+      "titolo_grafia": "",
+      "autori": "Franco Bampi, Enrico Carlini, Giorgio Oddone",
+      "editore": "Genova (Ligurpress)",
+      "grafia_ufficiale": true,
+      "nota": "Grammatica moderna, verbi e regole complete in Grafîa Ofiçiâ."
+    },
+    {
+      "anno": 2022,
+      "titolo": "L'Eneide di Nicolò Bacigalupo riscritta in Grafîa Ofiçiâ",
+      "titolo_grafia": "L'Enêide in zenéize",
+      "autori": "Giorgio Oddone (da Nicolò Bacigalupo)",
+      "editore": "Genova (Erga Edizioni)",
+      "grafia_ufficiale": true,
+      "nota": "Edizione polisensoriale in Grafîa Ofiçiâ con oltre 1200 note e audio.",
+      "ipa": "/leˈneːide iŋ zeˈnejze/"
+    },
+    {
+      "anno": 2023,
+      "titolo": "O Papagàllo de Móneghe — ed. bilingue in Grafîa Ofiçiâ",
+      "titolo_grafia": "O Papagàllo de Móneghe",
+      "autori": "Giorgio Oddone (da Nicolò Bacigalupo)",
+      "editore": "Genova (Erga Edizioni)",
+      "grafia_ufficiale": true,
+      "nota": "Testo ottocentesco trascritto e letto integralmente in Grafîa Ofiçiâ.",
+      "ipa": "/u papaˈgallu de ˈmunege/"
+    },
+    {
+      "anno": 2024,
+      "titolo": "Belìn. Manuale per l'utilizzatore",
+      "titolo_grafia": "Belìn",
+      "autori": "Filippo Noceti (con contributo di Marco Rinaldi)",
+      "editore": "Genova (De Ferrari Editore)",
+      "grafia_ufficiale": true,
+      "nota": "Saggio storico-linguistico sull'origine e gli usi del termine genovese.",
+      "ipa": "/beˈliŋ/"
+    },
+    {
+      "anno": 2024,
+      "titolo": "Traduzioni teatrali e letterarie in genovese (Casa di bambola e altri testi)",
+      "titolo_grafia": "",
+      "autori": "Fabio Farina",
+      "editore": "traduttoregenovese.it / Edizioni teatrali",
+      "grafia_ufficiale": true,
+      "nota": "Traduzioni moderne di classici letterari e copioni teatrali in Grafîa Ofiçiâ."
+    }
+  ],
+  "opere_teatro": [
+    {
+      "anno": 1637,
+      "titolo": "I due anelli simili (ed. 1669–1671) & Li comici schiavi (1666)",
+      "titolo_grafia": "I doî anélli scìmili",
+      "autori": "Anton Giulio Brignole Sale",
+      "esecutori": "Maschera genovese del Caporale Berodo (teatro del Seicento)",
+      "grafia_ufficiale": false,
+      "nota": "Commedia plurilingue con le celebri tirate in genovese del Caporale",
+      "ipa": "/i duˈiː aˈnelli ˈʃimili/"
+    },
+    {
+      "anno": 1772,
+      "titolo": "Ro Chitarrin o sae strologamento",
+      "titolo_grafia": "O Chitarìn ò sæ strologaménto",
+      "autori": "Stefano De Franchi",
+      "esecutori": "Teatro genovese del '700",
+      "nota": "Con adattamenti genovesi da Molière",
+      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1874,
+      "titolo": "Omego pe forza",
+      "titolo_grafia": "Òmego pe fòrsa",
+      "autori": "Nicolò Bacigalupo (libretto), Michele Novaro (musica)",
+      "esecutori": "Opera lirica comica in genovese",
+      "nota": "Prima 1874",
+      "ipa": "/ˈɔmegu pe ˈfɔrsa/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1880,
+      "titolo": "I manezzi pe maiâ unn-a figgia",
+      "titolo_grafia": "I manézzi pe majâ 'na fìggia",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Franca Maresa, Alberto Sorrentino; regie moderne di Tullio Solenghi",
+      "nota": "Ripresa TV RAI 10/02/1959 (Tutto Govi)",
+      "ipa": "/i maˈnezzi pe maˈaː na ˈfidʒa/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1885,
+      "titolo": "O bello de Zena / O dente do giudissio",
+      "titolo_grafia": "O bèllo de Zêna",
+      "autori": "Nicolò Bacigalupo (O bello de Zena); Ugo Palmerini (Il dente del giudizio)",
+      "esecutori": "Repertorio classico e riprese TV RAI di Gilberto Govi",
+      "nota": "Attribuzioni distinte secondo Teatro Dialettale Ligure",
+      "ipa": "/u ˈbɛllu de ˈzeːna/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1890,
+      "titolo": "Piggiâse o mâ do Ròsso o cartâ",
+      "titolo_grafia": "Pigiâse o mâ do Rósso o cartâ",
+      "autori": "Nicolò Bacigalupo (con rielab. di Emanuele Canesi)",
+      "esecutori": "Compagnie dialettali storiche",
+      "nota": "Documentata in Teatro Dialettale Ligure",
+      "ipa": "/pidʒˈjaːse u maː du ˈrussu u karˈtaː/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1895,
+      "titolo": "A balla de fumme / Un bel caxo / A filosofia do peruché",
+      "titolo_grafia": "A bàlla de fùmme",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "Repertorio ottocentesco genovese",
+      "nota": "Anche «Ciù a puïa che o mâ» (Teatro inedito)",
+      "ipa": "/a ˈballa de ˈfymme/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1910,
+      "titolo": "I Guastavino e i Passalacqua / Trotto d'ase",
+      "titolo_grafia": "Tròtto d'âze",
+      "autori": "Emanuele Canesi",
+      "esecutori": "Gilberto Govi e compagnie genovesi",
+      "nota": "",
+      "ipa": "/ˈtrɔttu dˈaːze/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1923,
+      "titolo": "Si chiude / Quando a rôcca a cerca o fûso",
+      "titolo_grafia": "Quànde a rócca a çèrca o fûzo",
+      "autori": "Sabatino Lopez (Si chiude); Alessandro Varaldo (Quando a rôcca...)",
+      "esecutori": "Rassegna storica teatrale del 1923",
+      "nota": "",
+      "ipa": "/ˈkwande a ˈrukka a ˈsɛrka u ˈfyːzu/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1927,
+      "titolo": "Pignasecca e Pignaverde",
+      "titolo_grafia": "Pignasécca e Pignavèrde",
+      "autori": "Emerico Valentinetti (rielab. Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Franco Sportelli; ripresa moderna Tullio Solenghi",
+      "nota": "Ripresa TV RAI 10/02/1959",
+      "ipa": "/piɲaˈsekka e piɲaˈvɛrde/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1929,
+      "titolo": "Quande o gatto o no gh'è (Sotto a chi tocca)",
+      "titolo_grafia": "Quànde o gàtto o no gh'é",
+      "autori": "Orengo (adattamento Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni",
+      "nota": "Ripresa TV RAI 27/01/1959",
+      "ipa": "/ˈkwande u ˈgattu u nu ge/",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1930,
+      "titolo": "Metallurgiche Tiscornia / Impresa trasporti",
+      "titolo_grafia": "",
+      "autori": "Umberto Morucchio (Metallurgiche Tiscornia); repertorio RAI (Impresa trasporti)",
+      "esecutori": "Gilberto Govi e compagnia",
+      "nota": "Impresa trasporti registrata RAI 28/03/1958 (1 atto superstite)",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1934,
+      "titolo": "Colpi di timone",
+      "titolo_grafia": "",
+      "autori": "Enzo La Rosa (adattamento Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Lina Volonghi",
+      "nota": "Ripresa TV RAI 14/03/1958",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1936,
+      "titolo": "Gildo Peragallo, ingegnere",
+      "titolo_grafia": "",
+      "autori": "Emerico Valentinetti / repertorio goviano",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Luigi Dameri, Anna Bolens",
+      "nota": "Ripresa TV RAI 10/07/1960",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1940,
+      "titolo": "Articolo quinto / Bocce",
+      "titolo_grafia": "",
+      "autori": "Ugo Palmerini (Articolo quinto); Aldo Acquarone (Bocce)",
+      "esecutori": "Repertorio dialettale genovese",
+      "nota": "Pubblicate in antologie del teatro goviano",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1958,
+      "titolo": "Quello bonanima",
+      "titolo_grafia": "",
+      "autori": "Repertorio televisivo di Gilberto Govi",
+      "esecutori": "Gilberto Govi, Sergio Fosco, Jole Lorena, Enrico Ardizzone (regia TV Vito Molinari)",
+      "nota": "Registrazione RAI 30/12/1958 (Fondo Govi)",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1960,
+      "titolo": "Il porto di casa mia",
+      "titolo_grafia": "",
+      "autori": "Enrico Bassano",
+      "esecutori": "Gilberto Govi, Rina Gaioni",
+      "nota": "Ultima celebre interpretazione drammatico-crepuscolare di Govi",
+      "grafia_ufficiale": false
+    }
+  ],
+  "film_cinema": [
+    {
+      "anno": 1942,
+      "titolo": "Colpi di timone",
+      "autori": "Regia: Gennaro Righelli (da Enzo La Rosa)",
+      "esecutori": "Gilberto Govi, Dina Sassoli, Paolo Stoppa",
+      "nota": "Commedia tratta dal repertorio goviano con cadenza e modi genovesi di Govi"
+    },
+    {
+      "anno": 1948,
+      "titolo": "Che tempi!",
+      "autori": "Regia: Giorgio Bianchi (da Pignasecca e Pignaverde)",
+      "esecutori": "Gilberto Govi, Lea Padovani, Alberto Sordi, Walter Chiari",
+      "nota": "Dialoghi in italiano con frequenti inflessioni, modi e battute genovesi di Govi"
+    },
+    {
+      "anno": 1949,
+      "titolo": "Le mura di Malapaga (Au-delà des grilles)",
+      "autori": "Regia: René Clément",
+      "esecutori": "Jean Gabin, Isa Miranda, Vera Talchi",
+      "nota": "Film franco-italiano, ma con autentiche voci in genovese dal vivo: il canto delle bambine nei vicoli («In to móndo gh'é a dònna biónda...») e le grida della pescivendola in stradone Sant'Agostino"
+    },
+    {
+      "anno": 1950,
+      "titolo": "Il diavolo in convento",
+      "autori": "Regia: Nunzio Malasomma",
+      "esecutori": "Gilberto Govi, Carlo Ninchi, Ave Ninchi",
+      "nota": "Commedia con cadenza ed espressioni genovesi del personaggio di Govi"
+    },
+    {
+      "anno": 2004,
+      "titolo": "InvaXön - Alieni in Liguria",
+      "autori": "Regia: Massimo Morini, Enzo Pirrone",
+      "esecutori": "Massimo Morini, Buio Pesto, Dario Vergassola",
+      "nota": "Dialoghi ampiamente recitati in genovese e italiano regionale"
+    },
+    {
+      "anno": 2008,
+      "titolo": "Capitan Basilico (e seguito Capitan Basilico 2, 2011)",
+      "autori": "Regia: Massimo Morini",
+      "esecutori": "Massimo Bosso, Buio Pesto, Maurizio Crozza, Andrea Di Marco, Carlo Denei",
+      "nota": "Commedia ligure con frequenti dialoghi e battute in genovese"
+    },
+    {
+      "anno": 2009,
+      "titolo": "La bocca del lupo",
+      "autori": "Regia: Pietro Marcello",
+      "esecutori": "Vincenzo Motta, Mary Monaco",
+      "nota": "Docufilm nei caruggi di Genova con dialoghi originali parlati in genovese"
+    },
+    {
+      "anno": 2021,
+      "titolo": "Luca",
+      "autori": "Regia: Enrico Casarosa (Disney-Pixar)",
+      "esecutori": "Film d'animazione ispirato alla Riviera Ligure",
+      "nota": "Inserite esclamazioni e modi di dire liguri («Santa mozzarella!», «Silenzio Bruno!» e intercalari locali)"
+    },
+    {
+      "anno": 2021,
+      "titolo": "La nuova scuola genovese",
+      "autori": "Regia: Yuri Dellacasa, Paolo Fossati",
+      "esecutori": "Gino Paoli, Vittorio De Scalzi, Cristiano De André, Max Manfredi",
+      "nota": "Documentario musicale con interventi e citazioni in lingua genovese"
+    }
+  ],
+  "gruppi_comici": [
+    {
+      "anno": 1913,
+      "titolo": "La Dialettale & Compagnia Goliardica Mario Baistrocchi",
+      "autori": "Gilberto Govi & Achille Chiarella (La Dialettale); Compagnia Baistrocchi",
+      "esecutori": "Compagnie storiche genovesi (la Baistrocchi attiva dal 1913)",
+      "nota": "Rivista satirica con quadri e battute ricorrenti in genovese"
+    },
+    {
+      "anno": 1930,
+      "titolo": "Macchiette comiche di Giuseppe Marzari",
+      "autori": "Giuseppe Marzari, Gigio Anselmi, Angelo Luigi Fiorita, Piero Bozzo",
+      "esecutori": "Giuseppe Marzari",
+      "nota": "Interamente in genovese (es. Aténti a-o Brêuxo, Agenzia Pacciugo)"
+    },
+    {
+      "anno": 1968,
+      "titolo": "Paolo Villaggio (cabaret e TV)",
+      "autori": "Paolo Villaggio",
+      "esecutori": "Paolo Villaggio",
+      "nota": "Uso documentato di cadenza, termini e modi genovesi negli esordi TV e in sketch su Genova"
+    },
+    {
+      "anno": 1977,
+      "titolo": "Beppe Grillo (cabaret e spettacoli)",
+      "autori": "Beppe Grillo",
+      "esecutori": "Beppe Grillo",
+      "nota": "Inserimenti frequenti di proverbi, imprecazioni e battute in genovese"
+    },
+    {
+      "anno": 1989,
+      "titolo": "Broncoviz (TV RAI e teatro)",
+      "autori": "Maurizio Crozza, Ugo Dighero, Marcello Cesena, Mauro Pirovano, Carla Signoris",
+      "esecutori": "Broncoviz",
+      "nota": "Parodie celebri e personaggi con uso diretto del genovese (es. gli sketch cittadini di Crozza/Dighero)"
+    },
+    {
+      "anno": 2002,
+      "titolo": "I Pirati dei Caruggi & Balbontin / Ceccon",
+      "autori": "Enrique Balbontin, Andrea Ceccon, Alessandro Bianchi, Fabrizio Casalino",
+      "esecutori": "I Pirati dei Caruggi",
+      "nota": "Satira ligure e interventi in genovese (Zelig, Colorado, teatri liguri)"
+    },
+    {
+      "anno": 2005,
+      "titolo": "Andrea Di Marco (Movimento Estremista Ligure)",
+      "autori": "Andrea Di Marco",
+      "esecutori": "Andrea Di Marco",
+      "nota": "Canzoni comiche e monologhi bilingui italiano/genovese"
+    },
+    {
+      "anno": 2009,
+      "titolo": "Maurizio Lastrico, Antonio Ornano, Enzo Paci & Bruciabaracche",
+      "autori": "Maurizio Lastrico, Antonio Ornano, Enzo Paci, Andrea Possa, Marco Rinaldi, Carlo Denei",
+      "esecutori": "Teatri liguri e TV (incluso Enzo Paci in «Blanca»)",
+      "nota": "Uso teatrale/TV di cadenza, lessico e battute in genovese"
+    },
+    {
+      "anno": 2010,
+      "titolo": "Compagnie dialettali stabili di Genova e Riviere",
+      "autori": "Teatro Govi (Ivaldo Castellani), Tullio Solenghi, Jurij Ferrini, San Fruttuoso, Sanremo (Nini Sappia), Savona (La Torretta), Carasco, Chiavari",
+      "esecutori": "Compagnie stabili in lingua genovese e ligure",
+      "nota": "Stagioni interamente recitate in dialetto genovese e ligure"
     }
   ],
   "canzoni": [
@@ -635,360 +1257,6 @@
       "esecutori": "Buio Pesto"
     }
   ],
-  "opere_teatro": [
-    {
-      "anno": 1772,
-      "titolo": "Ro Chitarrin o sae strologamento",
-      "titolo_grafia": "O Chitarìn ò sæ strologaménto",
-      "autori": "Stefano De Franchi",
-      "esecutori": "Teatro genovese del '700",
-      "nota": "Con adattamenti genovesi da Molière",
-      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/"
-    },
-    {
-      "anno": 1874,
-      "titolo": "Omego pe forza",
-      "titolo_grafia": "Òmego pe fòrsa",
-      "autori": "Nicolò Bacigalupo (libretto), Michele Novaro (musica)",
-      "esecutori": "Opera lirica comica in genovese",
-      "nota": "Prima 1874",
-      "ipa": "/ˈɔmegu pe ˈfɔrsa/"
-    },
-    {
-      "anno": 1880,
-      "titolo": "I manezzi pe maiâ unn-a figgia",
-      "titolo_grafia": "I manézzi pe majâ 'na fìggia",
-      "autori": "Nicolò Bacigalupo",
-      "esecutori": "Gilberto Govi, Rina Gaioni, Franca Maresa, Alberto Sorrentino; regie moderne di Tullio Solenghi",
-      "nota": "Ripresa TV RAI 10/02/1959 (Tutto Govi)",
-      "ipa": "/i maˈnezzi pe maˈaː na ˈfidʒa/"
-    },
-    {
-      "anno": 1885,
-      "titolo": "O bello de Zena / O dente do giudissio",
-      "titolo_grafia": "O bèllo de Zêna",
-      "autori": "Nicolò Bacigalupo (O bello de Zena); Ugo Palmerini (Il dente del giudizio)",
-      "esecutori": "Repertorio classico e riprese TV RAI di Gilberto Govi",
-      "nota": "Attribuzioni distinte secondo Teatro Dialettale Ligure",
-      "ipa": "/u ˈbɛllu de ˈzeːna/"
-    },
-    {
-      "anno": 1890,
-      "titolo": "Piggiâse o mâ do Ròsso o cartâ",
-      "titolo_grafia": "Pigiâse o mâ do Rósso o cartâ",
-      "autori": "Nicolò Bacigalupo (con rielab. di Emanuele Canesi)",
-      "esecutori": "Compagnie dialettali storiche",
-      "nota": "Documentata in Teatro Dialettale Ligure",
-      "ipa": "/pidʒˈjaːse u maː du ˈrussu u karˈtaː/"
-    },
-    {
-      "anno": 1895,
-      "titolo": "A balla de fumme / Un bel caxo / A filosofia do peruché",
-      "titolo_grafia": "A bàlla de fùmme",
-      "autori": "Nicolò Bacigalupo",
-      "esecutori": "Repertorio ottocentesco genovese",
-      "nota": "Anche «Ciù a puïa che o mâ» (Teatro inedito)",
-      "ipa": "/a ˈballa de ˈfymme/"
-    },
-    {
-      "anno": 1910,
-      "titolo": "I Guastavino e i Passalacqua / Trotto d'ase",
-      "titolo_grafia": "Tròtto d'âze",
-      "autori": "Emanuele Canesi",
-      "esecutori": "Gilberto Govi e compagnie genovesi",
-      "nota": "",
-      "ipa": "/ˈtrɔttu dˈaːze/"
-    },
-    {
-      "anno": 1923,
-      "titolo": "Si chiude / Quando a rôcca a cerca o fûso",
-      "titolo_grafia": "Quànde a rócca a çèrca o fûzo",
-      "autori": "Sabatino Lopez (Si chiude); Alessandro Varaldo (Quando a rôcca...)",
-      "esecutori": "Rassegna storica teatrale del 1923",
-      "nota": "",
-      "ipa": "/ˈkwande a ˈrukka a ˈsɛrka u ˈfyːzu/"
-    },
-    {
-      "anno": 1927,
-      "titolo": "Pignasecca e Pignaverde",
-      "titolo_grafia": "Pignasécca e Pignavèrde",
-      "autori": "Emerico Valentinetti (rielab. Gilberto Govi)",
-      "esecutori": "Gilberto Govi, Rina Gaioni, Franco Sportelli; ripresa moderna Tullio Solenghi",
-      "nota": "Ripresa TV RAI 10/02/1959",
-      "ipa": "/piɲaˈsekka e piɲaˈvɛrde/"
-    },
-    {
-      "anno": 1929,
-      "titolo": "Quande o gatto o no gh'è (Sotto a chi tocca)",
-      "titolo_grafia": "Quànde o gàtto o no gh'é",
-      "autori": "Orengo (adattamento Gilberto Govi)",
-      "esecutori": "Gilberto Govi, Rina Gaioni",
-      "nota": "Ripresa TV RAI 27/01/1959",
-      "ipa": "/ˈkwande u ˈgattu u nu ge/"
-    },
-    {
-      "anno": 1930,
-      "titolo": "Metallurgiche Tiscornia / Impresa trasporti",
-      "titolo_grafia": "",
-      "autori": "Umberto Morucchio (Metallurgiche Tiscornia); repertorio RAI (Impresa trasporti)",
-      "esecutori": "Gilberto Govi e compagnia",
-      "nota": "Impresa trasporti registrata RAI 28/03/1958 (1 atto superstite)"
-    },
-    {
-      "anno": 1934,
-      "titolo": "Colpi di timone",
-      "titolo_grafia": "",
-      "autori": "Enzo La Rosa (adattamento Gilberto Govi)",
-      "esecutori": "Gilberto Govi, Rina Gaioni, Lina Volonghi",
-      "nota": "Ripresa TV RAI 14/03/1958"
-    },
-    {
-      "anno": 1936,
-      "titolo": "Gildo Peragallo, ingegnere",
-      "titolo_grafia": "",
-      "autori": "Emerico Valentinetti / repertorio goviano",
-      "esecutori": "Gilberto Govi, Rina Gaioni, Luigi Dameri, Anna Bolens",
-      "nota": "Ripresa TV RAI 10/07/1960"
-    },
-    {
-      "anno": 1940,
-      "titolo": "Articolo quinto / Bocce",
-      "titolo_grafia": "",
-      "autori": "Ugo Palmerini (Articolo quinto); Aldo Acquarone (Bocce)",
-      "esecutori": "Repertorio dialettale genovese",
-      "nota": "Pubblicate in antologie del teatro goviano"
-    },
-    {
-      "anno": 1958,
-      "titolo": "Quello bonanima",
-      "titolo_grafia": "",
-      "autori": "Repertorio televisivo di Gilberto Govi",
-      "esecutori": "Gilberto Govi, Sergio Fosco, Jole Lorena, Enrico Ardizzone (regia TV Vito Molinari)",
-      "nota": "Registrazione RAI 30/12/1958 (Fondo Govi)"
-    },
-    {
-      "anno": 1960,
-      "titolo": "Il porto di casa mia",
-      "titolo_grafia": "",
-      "autori": "Enrico Bassano",
-      "esecutori": "Gilberto Govi, Rina Gaioni",
-      "nota": "Ultima celebre interpretazione drammatico-crepuscolare di Govi"
-    }
-  ],
-  "film_cinema": [
-    {
-      "anno": 1942,
-      "titolo": "Colpi di timone",
-      "autori": "Regia: Gennaro Righelli (da Enzo La Rosa)",
-      "esecutori": "Gilberto Govi, Dina Sassoli, Paolo Stoppa, Vera Carmi",
-      "nota": "Ambientazione genovese; lingua prevalente da verificare su copia"
-    },
-    {
-      "anno": 1948,
-      "titolo": "Che tempi!",
-      "autori": "Regia: Giorgio Bianchi (da Pignasecca e Pignaverde di E. Valentinetti)",
-      "esecutori": "Gilberto Govi, Lea Padovani, Paolo Stoppa, Alberto Sordi, Walter Chiari",
-      "nota": "Lingua catalogata italiano (non integralmente in genovese)"
-    },
-    {
-      "anno": 1949,
-      "titolo": "Le mura di Malapaga (Au-delà des grilles)",
-      "autori": "Regia: René Clément",
-      "esecutori": "Jean Gabin, Isa Miranda, Vera Talchi",
-      "nota": "Premio Oscar; girato a Genova (lingua franco-italiana)"
-    },
-    {
-      "anno": 1950,
-      "titolo": "Il diavolo in convento",
-      "autori": "Regia: Nunzio Malasomma",
-      "esecutori": "Gilberto Govi, Carlo Ninchi, Mariella Lotti, Ave Ninchi",
-      "nota": "Commedia legata a Govi (non integralmente in genovese)"
-    },
-    {
-      "anno": 1959,
-      "titolo": "Lui, lei e il nonno",
-      "autori": "Regia: Anton Giulio Majano",
-      "esecutori": "Gilberto Govi, Walter Chiari, Lauretta Masiero",
-      "nota": "Commedia con Govi nel cast"
-    },
-    {
-      "anno": 1959,
-      "titolo": "Il generale Della Rovere",
-      "autori": "Regia: Roberto Rossellini",
-      "esecutori": "Vittorio De Sica, Hannes Messemer, Sandra Milo",
-      "nota": "Leone d'Oro a Venezia; girato a Genova (lingua italiana)"
-    },
-    {
-      "anno": 1963,
-      "titolo": "Mare matto",
-      "autori": "Regia: Renato Castellani",
-      "esecutori": "Gina Lollobrigida, Jean-Paul Belmondo, Tomas Milian",
-      "nota": "Ambientato a Genova (lingua italiana)"
-    },
-    {
-      "anno": 1974,
-      "titolo": "Profumo di donna",
-      "autori": "Regia: Dino Risi",
-      "esecutori": "Vittorio Gassman, Agostina Belli, Alessandro Momo",
-      "nota": "Ambientato tra Torino, Genova e Napoli (italiano)"
-    },
-    {
-      "anno": 1975,
-      "titolo": "Di che segno sei? (episodio genovese) & Mark il poliziotto",
-      "autori": "Regia: Sergio Corbucci / Stelvio Massi",
-      "esecutori": "Paolo Villaggio, Franco Gasparri, Massimo Girotti",
-      "nota": "Episodi e poliziotteschi girati a Genova con cadenze locali"
-    },
-    {
-      "anno": 2004,
-      "titolo": "InvaXön - Alieni in Liguria",
-      "autori": "Regia: Massimo Morini, Enzo Pirrone",
-      "esecutori": "Massimo Morini, Buio Pesto, Dario Vergassola, Marco Berry",
-      "nota": "Cult indipendente con ampi dialoghi in genovese"
-    },
-    {
-      "anno": 2007,
-      "titolo": "Giorni e nuvole",
-      "autori": "Regia: Silvio Soldini",
-      "esecutori": "Margherita Buy, Antonio Albanese, Giuseppe Battiston, Alba Rohrwacher",
-      "nota": "Girato a Genova (lingua italiana)"
-    },
-    {
-      "anno": 2008,
-      "titolo": "Amore che vieni, amore che vai",
-      "autori": "Regia: Daniele Costantini (da De André & Gennari)",
-      "esecutori": "Fausto Paravidino, Filippo Nigro, Donatella Finocchiaro",
-      "nota": "Ambientato nei caruggi di Genova"
-    },
-    {
-      "anno": 2008,
-      "titolo": "Capitan Basilico (e seguito 2011)",
-      "autori": "Regia: Massimo Morini",
-      "esecutori": "Massimo Bosso, Buio Pesto, Giorgia Würth, Andrea Di Marco, Maurizio Crozza, Carlo Denei",
-      "nota": "Commedia ligure con forte presenza di genovese e italiano"
-    },
-    {
-      "anno": 2009,
-      "titolo": "La bocca del lupo",
-      "autori": "Regia: Pietro Marcello",
-      "esecutori": "Vincenzo Motta, Mary Monaco",
-      "nota": "Docufilm poetico nei caruggi con dialoghi originali in genovese"
-    },
-    {
-      "anno": 2018,
-      "titolo": "Fabrizio De André - Principe libero",
-      "autori": "Regia: Luca Facchini",
-      "esecutori": "Luca Marinelli, Valentina Bellè, Elena Radonicich",
-      "nota": "Biopic ambientato anche a Genova"
-    },
-    {
-      "anno": 2021,
-      "titolo": "La nuova scuola genovese",
-      "autori": "Regia: Yuri Dellacasa, Paolo Fossati",
-      "esecutori": "Gino Paoli, Vittorio De Scalzi, Cristiano De André, Max Manfredi, Federico Sirianni",
-      "nota": "Documentario musicale su Genova"
-    },
-    {
-      "anno": 2021,
-      "titolo": "Luca",
-      "autori": "Regia: Enrico Casarosa (Disney-Pixar)",
-      "esecutori": "Animazione ispirata alle Cinque Terre e Riviera Ligure",
-      "nota": "Inseriti alcuni modi di dire ed esclamazioni liguri"
-    },
-    {
-      "anno": 2024,
-      "titolo": "Parthenope",
-      "autori": "Regia: Paolo Sorrentino",
-      "esecutori": "Celeste Dalla Porta, Gary Oldman, Silvio Orlando",
-      "nota": "Alcune riprese effettuate a Genova (italiano)"
-    }
-  ],
-  "gruppi_comici": [
-    {
-      "anno": 1913,
-      "titolo": "La Dialettale & Compagnia Goliardica Mario Baistrocchi",
-      "autori": "Fondatori: Gilberto Govi e Achille Chiarella (La Dialettale); studenti universitari genovesi (Baistrocchi)",
-      "esecutori": "Compagnie storiche genovesi (la Baistrocchi tuttora attiva dal 1913)",
-      "nota": "Rivista satirica universitaria con frequenti numeri in genovese"
-    },
-    {
-      "anno": 1930,
-      "titolo": "Macchiette e scenette radio/dischi di Giuseppe Marzari",
-      "autori": "Giuseppe Marzari, Gigio Anselmi, Angelo Luigi Fiorita, Piero Bozzo",
-      "esecutori": "Giuseppe Marzari (con Trio Universal)",
-      "nota": "Brani comici: Aténti a-o Brêuxo, Radio cronaca, Agenzia Pacciugo, O dente do giudissio"
-    },
-    {
-      "anno": 1968,
-      "titolo": "Cabaret e TV di Paolo Villaggio",
-      "autori": "Paolo Villaggio (1932–2017)",
-      "esecutori": "Paolo Villaggio (monologhi TV, Fantozzi, Fracchia)",
-      "nota": "Uso frequente di cadenza, ironia e termini genovesi negli esordi e in alcuni sketch"
-    },
-    {
-      "anno": 1970,
-      "titolo": "Compagnie dialettali del Ponente e del Levante ligure",
-      "autori": "Francesco «Nini» Sappia, Lorenzo Morena, Adriana Campodonico, autori locali",
-      "esecutori": "Compagnia Stabile Città di Sanremo, Cumpagnia d'u Teatru Ventemegliusu, Riemughe Surve, La Torretta (Savona), Quelli de 'na votta (Carasco), I Ruspanti (Chiavari), Pullecenella & C. (La Spezia)",
-      "nota": "Rassegne e stagioni teatrali attive nelle parlate liguri da Ventimiglia alla Spezia"
-    },
-    {
-      "anno": 1977,
-      "titolo": "Cabaret e spettacoli di Beppe Grillo",
-      "autori": "Beppe Grillo",
-      "esecutori": "Beppe Grillo",
-      "nota": "Uso frequente di inflessioni, proverbi e battute in genovese fin dagli esordi TV"
-    },
-    {
-      "anno": 1989,
-      "titolo": "Gruppo Broncoviz (Avanzi, Tunnel, Hollywood Party)",
-      "autori": "Maurizio Crozza, Ugo Dighero, Marcello Cesena, Mauro Pirovano, Carla Signoris",
-      "esecutori": "Broncoviz (TV RAI e teatro)",
-      "nota": "Sketch comici e parodie con frequente uso del genovese e della cadenza ligure"
-    },
-    {
-      "anno": 1995,
-      "titolo": "Cavalli Marci (Ciro, il figlio di Target)",
-      "autori": "Claudio Nocera «Rufus» e laboratorio comico genovese",
-      "esecutori": "Luca Bizzarri, Paolo Kessisoglu, Alessandro Bianchi, Michelangelo Pulci, Andrea Di Marco, Fabrizio Casalino, Enrique Balbontin, Carlo Denei",
-      "nota": "Collettivo storico di Italia 1; molti membri usano espressioni genovesi nei propri spettacoli"
-    },
-    {
-      "anno": 2000,
-      "titolo": "Luca e Paolo",
-      "autori": "Luca Bizzarri, Paolo Kessisoglu",
-      "esecutori": "Luca & Paolo (TV e teatro)",
-      "nota": "Uso occasionale di battute e caratterizzazioni genovesi"
-    },
-    {
-      "anno": 2002,
-      "titolo": "I Pirati dei Caruggi & Balbontin / Ceccon",
-      "autori": "Enrique Balbontin, Andrea Ceccon, Alessandro Bianchi, Fabrizio Casalino",
-      "esecutori": "I Pirati dei Caruggi (Zelig, Colorado, Bulldozer, teatri liguri)",
-      "nota": "Satira celebre sull'ospitalità ligure e uso comico del genovese"
-    },
-    {
-      "anno": 2005,
-      "titolo": "Andrea Di Marco (Movimento Estremista Ligure)",
-      "autori": "Andrea Di Marco",
-      "esecutori": "Andrea Di Marco (Zelig, Mai dire Martedì, cabaret musicale)",
-      "nota": "Parodie musicali e monologhi bilingui italiano/genovese"
-    },
-    {
-      "anno": 2009,
-      "titolo": "Maurizio Lastrico, Antonio Ornano, Enzo Paci & Bruciabaracche",
-      "autori": "Maurizio Lastrico, Antonio Ornano, Enzo Paci, Andrea Possa, Marco Rinaldi, Daniele Raco, Andrea Bottesini, Carlo Denei",
-      "esecutori": "Spettacoli individuali, Zelig, Bruciabaracche, serie TV «Blanca» (Enzo Paci)",
-      "nota": "Uso teatrale e televisivo di cadenza e intercalari genovesi"
-    },
-    {
-      "anno": 2010,
-      "titolo": "Compagnie dialettali contemporanee e riprese goviane",
-      "autori": "Teatro Rina e Gilberto Govi (dir. Ivaldo Castellani), Teatro Nazionale di Genova",
-      "esecutori": "Tullio Solenghi, Jurij Ferrini, Compagnia San Fruttuoso (Arnaldo Rossi), Nuova Compagnia Comica Genovese, Compagnia La Torretta (Savona)",
-      "nota": "Allestimenti stabili di commedie in genovese"
-    }
-  ],
   "album": [
     {
       "id": "alb_canzoni_genovesi_1969",
@@ -1109,7 +1377,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_parodi_genova1_1972",
@@ -1214,7 +1484,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_parodi_genova3_1973",
@@ -1319,7 +1591,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_genova_vol6_1973",
@@ -1424,7 +1698,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_paoli_1975",
@@ -1457,7 +1733,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_creuza_de_ma_1984",
@@ -1522,7 +1800,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_le_nuvole_1990",
@@ -1547,7 +1827,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_valpolcevera_1992",
@@ -1652,7 +1934,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_liguria_folk_2008",
@@ -1813,7 +2097,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_mandilli_2008",
@@ -1846,7 +2132,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     },
     {
       "id": "alb_janua_2011",
@@ -1903,7 +2191,9 @@
           "lingua": "zen",
           "note": ""
         }
-      ]
+      ],
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
     }
   ]
 }
