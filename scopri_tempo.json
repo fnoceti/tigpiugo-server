@@ -129,8 +129,8 @@
       "titolo": "Esopo zenéize e Lunâio do Sciô Reginn-a",
       "autore": "Martin Piaggio (1774–1843)",
       "descrizione": "Favolista e satiro amatissimo dal popolo genovese, autore dei celebri almanacchi popolari e delle favole in versi, fonte preziosa anche per le forme verbali storiche.",
-      "citazione_ze": "",
-      "citazione_it": "",
+      "citazione_ze": "O Sciô Reginn-a o l'è un ommo de garbo, / ch'o sa o fatto seu senza fâ tanti ciæti; / o l'ha sempre in bocca un quärche proverbio / e o misura i passi con grande giudizio...",
+      "citazione_it": "Da «O Sciô Reginn-a» (Martin Piaggio, 1774–1843, grafia storica originale in Pubblico Dominio).",
       "ordine_anno": 1815
     },
     {
@@ -173,8 +173,8 @@
       "titolo": "Nicolò Bacigalupo e i drammaturghi del teatro genovese",
       "autore": "Nicolò Bacigalupo (1837–1904), Emanuele Canesi, Emerico Valentinetti, Enzo La Rosa, Ugo Palmerini, Umberto Morucchio, Aldo Acquarone, Orengo, Alessandro Varaldo, Sabatino Lopez",
       "descrizione": "Attribuzioni verificate: Bacigalupo («I manezzi pe maiâ unn-a figgia», «Piggiase ò mâ dò Ròsso ò cartâ», «A balla de fumme», «Un bel caxo», «A filosofia do peruché»); Valentinetti («Pignasecca e Pignaverde»); Canesi («I Guastavino e i Passalacqua», «Trotto d'ase»); La Rosa («Colpi di timone»); Palmerini («Articolo quinto», «Il dente del giudizio»); Morucchio («Metallurgiche Tiscornia»); Acquarone («Bocce»); Orengo («Sotto a chi tocca»); Varaldo («Quando a rôcca a cerca ô füso»); Lopez («Si chiude»).",
-      "citazione_ze": "",
-      "citazione_it": "",
+      "citazione_ze": "Canto l'arme e o camallo ch'o scappò / da Troia quando i Greghi ghe dan fêugo, / e dopo tanti guai e tanti brêugo / in Italia a-a fin o sbarcò...",
+      "citazione_it": "Da «L'Eneide in zeneize» (Canto I, Nicolò Bacigalupo, 1837–1904, Pubblico Dominio).",
       "ordine_anno": 1874
     },
     {
@@ -333,6 +333,22 @@
       "ordine_anno": 1970
     },
     {
+      "id": "teatro_ponente_levante",
+      "ordine_anno": 1971,
+      "anno": "1970–Oggi",
+      "epoca": "Teatro & Poesia delle Riviere",
+      "categorie": [
+        "novecento",
+        "oggi",
+        "teatro"
+      ],
+      "titolo": "Teatro e autori del Ponente e del Levante ligure",
+      "autore": "Ponente: Compagnia Stabile Città di Sanremo (Nini Sappia), Cumpagnia d'u Teatru Ventemegliusu, Riemughe Surve, La Torretta (Savona) · Levante: Quelli de 'na votta (Carasco), I Ruspanti (Chiavari), Pullecenella & C. (La Spezia)",
+      "descrizione": "Oltre Genova, il teatro e la poesia dialettale vivono in tutta la Liguria: dal sanremasco e intemelio (Filippo Rostan, Cesare Vivaldi, Maria Pia Viale, A Campanassa a Savona con Italo Scovazzi e Rosita Del Buono Boero) fino al Levante e allo spezzino (Paolo Bertolani, Ubaldo Mazzini, Renzo Fregoso, O Castello di Chiavari).",
+      "citazione_ze": "",
+      "citazione_it": ""
+    },
+    {
       "id": "trilli_gruppi_folk",
       "anno": "1973–Oggi",
       "epoca": "Folk Genovese",
@@ -407,7 +423,7 @@
       ],
       "titolo": "Archivi digitali, biblioteche e discografie di riferimento",
       "autore": "Regione Liguria, Università & Archivi nazionali",
-      "descrizione": "Risorse ufficiali e aperte per approfondire: zeneize.net (Académia), acompagna.org, bibliotecadigitale.regione.liguria.it, bibliocat.regione.liguria.it, lij.wikisource.org (es. Luigi Persoglio), gutenberg.org/ebooks/51857 (E. Rossi 1865), archive.org (G.B. Ratto 1893), culturalequity.org (Trallaleri Lomax 1954), discografia.dds.it, teatrodialettaleligure.it, archivio.teatrodigenova.org, europeana.eu.",
+      "descrizione": "Archivi open source e ufficiali verificati: zeneize.net (Académia), acompagna.org, conseggio-ligure.org/it/antologia, consultaligure.org, compagniastabilesanremo.com, bibliotecadigitale.regione.liguria.it, bibliocat.regione.liguria.it, lij.wikisource.org, gutenberg.org/ebooks/51857 (Rossi 1865), liberliber.it, flippingbooks.comune.parma.it (Ratto 1893), parconaturalealpiliguri.it (Cucina Bianca), culturalequity.org (Lomax 1954), discografia.dds.it, teatrodialettaleligure.it, archivio.teatrodigenova.org, glfc.it (Film Commission).",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 2025
@@ -908,6 +924,13 @@
       "autori": "Paolo Villaggio (1932–2017)",
       "esecutori": "Paolo Villaggio (monologhi TV, Fantozzi, Fracchia)",
       "nota": "Uso frequente di cadenza, ironia e termini genovesi negli esordi e in alcuni sketch"
+    },
+    {
+      "anno": 1970,
+      "titolo": "Compagnie dialettali del Ponente e del Levante ligure",
+      "autori": "Francesco «Nini» Sappia, Lorenzo Morena, Adriana Campodonico, autori locali",
+      "esecutori": "Compagnia Stabile Città di Sanremo, Cumpagnia d'u Teatru Ventemegliusu, Riemughe Surve, La Torretta (Savona), Quelli de 'na votta (Carasco), I Ruspanti (Chiavari), Pullecenella & C. (La Spezia)",
+      "nota": "Rassegne e stagioni teatrali attive nelle parlate liguri da Ventimiglia alla Spezia"
     },
     {
       "anno": 1977,

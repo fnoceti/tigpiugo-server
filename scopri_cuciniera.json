@@ -1099,6 +1099,229 @@
       ],
       "preparazione_ze": "Deslenguâ a fænn-a de çéxi inte l'ægoa fréida con a sâ sénsa lasciâ grùmmi. Mètte in sciô fêugo e mesciâ de contìnoo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piàtto bàgno e lasciâ frèida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
       "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti)."
+    },
+    {
+      "id": "latte_brusco_fritto",
+      "titolo_ze": "Læte brùsco frìto",
+      "titolo_it": "Latte brusco fritto (G.B. Ratto, 1863)",
+      "categorie": [
+        "dolci",
+        "secondi"
+      ],
+      "sottosezione": "Fritti storici (Ratto 1863)",
+      "tempo": "50 min + raffreddamento",
+      "difficolta": "Media",
+      "nota_storica": "Piatto storico del fritto misto alla genovese descritto da G.B. Ratto (1863): crema salata e speziata tagliata a losanghe, impanata e fritta.",
+      "ingredienti": [
+        {
+          "ze": "Læte intrêgo",
+          "it": "500 ml di latte intero"
+        },
+        {
+          "ze": "Fænn-a giànca",
+          "it": "100 g di farina 00"
+        },
+        {
+          "ze": "Tórli d'êuvo",
+          "it": "4 tuorli d'uovo"
+        },
+        {
+          "ze": "Formàggio parmixàn grattòu",
+          "it": "50 g di Parmigiano grattugiato"
+        },
+        {
+          "ze": "Nôxe moscâ, scòrsa de limón e sâ",
+          "it": "Un pizzico di noce moscata, scorza di limone e sale"
+        },
+        {
+          "ze": "Êuvo, pàn gratòu e êuio pe frìzze",
+          "it": "1 uovo, pangrattato e olio per friggere"
+        }
+      ],
+      "preparazione_ze": "Cheuxe a fêugo dòçe o læte co-a fænn-a, i tórli, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mesciàndo bén scìn a fâ 'na crémma ben spèssa. Sténde a 1,5 cm, lasciâ frèida do tùtto, tagiâ a rónbi, passâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
+      "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo."
+    },
+    {
+      "id": "verdure_ripiene",
+      "titolo_ze": "Verdûe ripìnn-e a-a zenéize (Ripìn)",
+      "titolo_it": "Verdure ripiene alla genovese (G.B. Ratto, 1863)",
+      "categorie": [
+        "secondi",
+        "torte",
+        "magro"
+      ],
+      "sottosezione": "Piatti estivi (Ratto 1863)",
+      "tempo": "1 ora e 10 min",
+      "difficolta": "Facile",
+      "nota_storica": "Classico piatto di magro codificato da G.B. Ratto (1863): zucchine, cipolle e peperoni scavati e cotti al forno.",
+      "ingredienti": [
+        {
+          "ze": "Suchìn, çigólle e pevioìn",
+          "it": "6 zucchine, 4 cipolle e 2 peperoni"
+        },
+        {
+          "ze": "Giæe lésse",
+          "it": "300 g di bietole lessate e strizzate"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta e parmixàn",
+          "it": "150 g di prescinsêua (o ricotta) e 80 g di parmigiano"
+        },
+        {
+          "ze": "Molìcca de pàn into læte e êuva",
+          "it": "Mollica di pane ammollata nel latte e 2 uova"
+        },
+        {
+          "ze": "Pèrsa, pàn gratòu e êuio d'òiva",
+          "it": "Maggiorana fresca, pangrattato, sale e olio EVO"
+        }
+      ],
+      "preparazione_ze": "Fâ sbolentâ e scavâ i suchìn, e çigólle e i pevioìn. Stufâ a pórpa de drénto e mesciâla co-e giæe lésse, a prescinsêua, o parmixàn, a molìcca, e êuva e a pèrsa. Inpinî e verdûe, spolverâ co-o pàn gratòu e 'n fî d'êuio, e cheuxe in fórno a 180° pe 45 menûti.",
+      "preparazione_it": "Sbollentare e scavare zucchine, cipolle e peperoni. Stufare la polpa interna e mescolarla con bietole lessate, prescinsêua, parmigiano, mollica strizzata, uova e maggiorana. Farcire le verdure, cospargere di pangrattato e olio d'oliva e cuocere in forno a 180 °C per 45 minuti."
+    },
+    {
+      "id": "polpettone_fagiolini",
+      "titolo_ze": "O Porpetón zenéize de faxolìn e patàtte",
+      "titolo_it": "Polpettone genovese di fagiolini e patate (E. Rossi, 1865)",
+      "categorie": [
+        "secondi",
+        "torte",
+        "magro"
+      ],
+      "sottosezione": "Piatti di terra (Rossi 1865)",
+      "tempo": "1 ora",
+      "difficolta": "Facile",
+      "nota_storica": "Sformato estivo tradizionale descritto nei ricettari ottocenteschi (E. Rossi, 1865): ottimo sia caldo sia tiepido.",
+      "ingredienti": [
+        {
+          "ze": "Faxolìn léssi e trîti",
+          "it": "500 g di fagiolini lessati e tritati"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e scaciæ",
+          "it": "400 g di patate lessate e schiacciate"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta e parmixàn",
+          "it": "150 g di prescinsêua (o ricotta) e 80 g di parmigiano"
+        },
+        {
+          "ze": "Êuva e çigólla",
+          "it": "2 uova e 1 cipolla soffritta"
+        },
+        {
+          "ze": "Pèrsa, pàn gratòu e êuio d'òiva",
+          "it": "Maggiorana fresca, pangrattato e olio EVO"
+        }
+      ],
+      "preparazione_ze": "Passâ i faxolìn in poêla co-a çigólla e unîli a-e patàtte scaciæ, a prescinsêua, o parmixàn, e êuva e a pèrsa. Sténde l'inpàsto inta téggia ónta e inpanâ, rigâ in çìmma co-a forchétta, spolverâ co-o pàn gratòu e l'êuio e cheuxe a 190° pe quarànta menûti.",
+      "preparazione_it": "Ripassare i fagiolini tritati con la cipolla e amalgamarli con patate schiacciate, prescinsêua, parmigiano, uova e maggiorana. Stendere in teglia unta e cosparsa di pangrattato, rigare la superficie con una forchetta, condire con altro pangrattato e olio e cuocere a 190 °C per 40 minuti."
+    },
+    {
+      "id": "trippa_sbira",
+      "titolo_ze": "A Sbîra (Trìppa accomodâ a-a zenéize)",
+      "titolo_it": "Trippa accomodata alla genovese (G.B. Ratto, 1863)",
+      "categorie": [
+        "secondi",
+        "carne"
+      ],
+      "sottosezione": "Osterie storiche (Ratto 1863)",
+      "tempo": "1 ora e 45 min",
+      "difficolta": "Media",
+      "nota_storica": "Piatto popolarissimo delle antiche tripperie e osterie genovesi («sbîra» nel lessico tradizionale), arricchito da pinoli, funghi e patate.",
+      "ingredienti": [
+        {
+          "ze": "Trìppa de vitéllo a listélle",
+          "it": "1 kg di trippa di vitello pulita e tagliata a striscioline"
+        },
+        {
+          "ze": "Patàtte a dadìn",
+          "it": "300 g di patate (o fagioli bianchi)"
+        },
+        {
+          "ze": "Fónzi sécchi e pignêu",
+          "it": "30 g di funghi porcini secchi e 30 g di pinoli"
+        },
+        {
+          "ze": "Çigólla, caròtta, séleno e romanìn",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e rosmarino"
+        },
+        {
+          "ze": "Vìn giànco, tomâta e parmixàn",
+          "it": "1 bicchiere di vino bianco, 300 g di pomodori, brodo e parmigiano"
+        }
+      ],
+      "preparazione_ze": "Soffrìzze çigólla, caròtta, séleno e romanìn inte l'êuio d'òiva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi trîti, i pignêu e a tomâta. Cheuxe pe 'n'ôa e mêza co-o bròddo, unéndo a metà cotûa e patàtte a dadìn. Servî câda co-o parmixàn.",
+      "preparazione_it": "Soffriggere cipolla, carota, sedano e rosmarino in olio EVO; unire la trippa, sfumare con vino bianco e aggiungere funghi ammollati tritati, pinoli e pomodori. Cuocere circa 90 minuti con brodo caldo, unendo a metà cottura le patate a cubetti. Servire calda con parmigiano."
+    },
+    {
+      "id": "pandolce_alto",
+      "titolo_ze": "O Pandôçe zenéize (àlto, co-o crescénte de moæ)",
+      "titolo_it": "Pandolce genovese alto lievitato (G.B. Ratto, 1863)",
+      "categorie": [
+        "dolci"
+      ],
+      "sottosezione": "Dolci delle feste (Ratto 1863)",
+      "tempo": "7 ore (con doppia lievitazione)",
+      "difficolta": "Impegnativa",
+      "nota_storica": "La versione originale alta e soffice con lievito madre, anticamente benedetta a Natale portando un rametto d'alloro in cima.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a fòrte",
+          "it": "1 kg di farina forte"
+        },
+        {
+          "ze": "Crescénte de moæ (pàsta moæ)",
+          "it": "250 g di lievito madre"
+        },
+        {
+          "ze": "Bitîro e sùcou",
+          "it": "250 g di burro morbido e 250 g di zucchero"
+        },
+        {
+          "ze": "Læte tîo e ægoa de scióe de çetrón",
+          "it": "300 ml di latte tiepido, 3 cucchiai di acqua di fiori d'arancio e sale"
+        },
+        {
+          "ze": "Ûa sécca, çetrón candîo e pignêu",
+          "it": "350 g di uvetta, 150 g di canditi, 100 g di pinoli e 1 cucchiaio di semi di finocchio"
+        }
+      ],
+      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte, o bitîro, o sùcou, o læte, l'ægoa de scióe de çetrón e a sâ. Lasciâ crésce pe quattr'ôe, incorporâ l'ûa sécca, i candîi, i pignêu e e sménse de finòcchio. Fâ a pagnòtta, incìdde a triàngolo, lasciâ crésce âtre dôe ôe e cheuxe a 180° pe quæxi 'n'ôa.",
+      "preparazione_it": "Impastare farina, pasta madre, burro, zucchero, latte tiepido, acqua di fiori d'arancio e sale. Far lievitare 4-5 ore, incorporare uvetta, canditi, pinoli e semi di finocchio. Formare la pagnotta, incidere a triangolo, far lievitare altre 2 ore e cuocere a 180 °C per 55-60 minuti."
+    },
+    {
+      "id": "bescheutti_lagasso",
+      "titolo_ze": "I Beschéutti do Lagàsso",
+      "titolo_it": "Biscotti del Lagaccio (tradizione Ratto / Rossi)",
+      "categorie": [
+        "dolci",
+        "focacce"
+      ],
+      "sottosezione": "Forni e pasticceria storica",
+      "tempo": "2 ore + riposo 24h",
+      "difficolta": "Media",
+      "nota_storica": "Nati nel '500 nel quartiere genovese del Lagaccio, fette biscottate dolci e leggere perfette per colazione o viaggi in mare.",
+      "ingredienti": [
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina 00"
+        },
+        {
+          "ze": "Sùcou e bitîro",
+          "it": "150 g di zucchero e 120 g di burro morbido"
+        },
+        {
+          "ze": "Crescénte de bîra e ægoa tîa",
+          "it": "15 g di lievito di birra e 150 ml di acqua tiepida"
+        },
+        {
+          "ze": "Sménse d'ànexi (ò finòcchio) e sâ",
+          "it": "1 cucchiaio di semi di anice o finocchio e un pizzico di sale"
+        }
+      ],
+      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte deslenguòu inte l'ægoa, o sùcou, o bitîro, a sâ e e sménse d'ànexi. Formâ dôi filóni e lasciâ crésce pe dôe ôe, pöi cheuxe a 180° pe mêz'ôa. Dòppo in giórno de ripöso, tagiâ a fétte diagonâli e tostâ in fórno a 150° pe 15-20 menûti.",
+      "preparazione_it": "Impastare la farina con il lievito sciolto nell'acqua tiepida, zucchero, burro, sale e semi di anice. Formare due filoni e far lievitare 2 ore, poi cuocere a 180 °C per 30 minuti. Dopo 24 ore di riposo, tagliare a fette diagonali e biscottare in forno a 150 °C per 15-20 minuti."
     }
   ],
   "timeline_pesto": [
