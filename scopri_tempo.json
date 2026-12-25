@@ -2,40 +2,63 @@
   "versione": 2,
   "categorie": [
     {
+      "id": "tutte",
+      "titolo": "Storia (Tutte)",
+      "vista": "timeline"
+    },
+    {
       "id": "medioevo",
-      "titolo": "Medioevo (XIII–XIV)"
+      "titolo": "Medioevo (XIII–XIV)",
+      "vista": "timeline"
     },
     {
       "id": "cinque_sette",
-      "titolo": "'500–'700"
+      "titolo": "'500–'700",
+      "vista": "timeline"
     },
     {
       "id": "ottocento",
-      "titolo": "'800"
+      "titolo": "'800",
+      "vista": "timeline"
     },
     {
       "id": "novecento",
-      "titolo": "'900"
+      "titolo": "'900",
+      "vista": "timeline"
     },
     {
       "id": "oggi",
-      "titolo": "Oggi"
+      "titolo": "Oggi (Grafîa Ofiçiâ)",
+      "vista": "timeline"
     },
     {
-      "id": "teatro",
-      "titolo": "Teatro e Commedie"
-    },
-    {
-      "id": "musica",
-      "titolo": "Musica (Storia)"
+      "id": "album",
+      "titolo": "Album & Tracce (IPA)",
+      "vista": "album"
     },
     {
       "id": "canzoni",
-      "titolo": "Canzoni (per anno)"
+      "titolo": "Canzoni (cronologia)",
+      "vista": "righe",
+      "fonte_lista": "canzoni"
+    },
+    {
+      "id": "teatro",
+      "titolo": "Teatro e Commedie",
+      "vista": "righe",
+      "fonte_lista": "opere_teatro"
+    },
+    {
+      "id": "comici_tv",
+      "titolo": "Comici, Cabaret & TV",
+      "vista": "righe",
+      "fonte_lista": "gruppi_comici"
     },
     {
       "id": "cinema",
-      "titolo": "Cinema"
+      "titolo": "Cinema e Filmati",
+      "vista": "righe",
+      "fonte_lista": "film_cinema"
     }
   ],
   "tappe": [
@@ -594,6 +617,1270 @@
       "titolo": "Verde (singolo)",
       "autori": "Massimo Morini, Massimo Bosso",
       "esecutori": "Buio Pesto"
+    }
+  ],
+  "opere_teatro": [
+    {
+      "anno": 1772,
+      "titolo": "Ro Chitarrin o sae strologamento",
+      "titolo_grafia": "O Chitarìn ò sæ strologaménto",
+      "autori": "Stefano De Franchi",
+      "esecutori": "Teatro genovese del '700",
+      "nota": "Con adattamenti genovesi da Molière",
+      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/"
+    },
+    {
+      "anno": 1874,
+      "titolo": "Omego pe forza",
+      "titolo_grafia": "Òmego pe fòrsa",
+      "autori": "Nicolò Bacigalupo (libretto), Michele Novaro (musica)",
+      "esecutori": "Opera lirica comica in genovese",
+      "nota": "Prima 1874",
+      "ipa": "/ˈɔmegu pe ˈfɔrsa/"
+    },
+    {
+      "anno": 1880,
+      "titolo": "I manezzi pe maiâ unn-a figgia",
+      "titolo_grafia": "I manézzi pe majâ 'na fìggia",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Franca Maresa, Alberto Sorrentino; regie moderne di Tullio Solenghi",
+      "nota": "Ripresa TV RAI 10/02/1959 (Tutto Govi)",
+      "ipa": "/i maˈnezzi pe maˈaː na ˈfidʒa/"
+    },
+    {
+      "anno": 1885,
+      "titolo": "O bello de Zena / O dente do giudissio",
+      "titolo_grafia": "O bèllo de Zêna",
+      "autori": "Nicolò Bacigalupo (O bello de Zena); Ugo Palmerini (Il dente del giudizio)",
+      "esecutori": "Repertorio classico e riprese TV RAI di Gilberto Govi",
+      "nota": "Attribuzioni distinte secondo Teatro Dialettale Ligure",
+      "ipa": "/u ˈbɛllu de ˈzeːna/"
+    },
+    {
+      "anno": 1890,
+      "titolo": "Piggiâse o mâ do Ròsso o cartâ",
+      "titolo_grafia": "Pigiâse o mâ do Rósso o cartâ",
+      "autori": "Nicolò Bacigalupo (con rielab. di Emanuele Canesi)",
+      "esecutori": "Compagnie dialettali storiche",
+      "nota": "Documentata in Teatro Dialettale Ligure",
+      "ipa": "/pidʒˈjaːse u maː du ˈrussu u karˈtaː/"
+    },
+    {
+      "anno": 1895,
+      "titolo": "A balla de fumme / Un bel caxo / A filosofia do peruché",
+      "titolo_grafia": "A bàlla de fùmme",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "Repertorio ottocentesco genovese",
+      "nota": "Anche «Ciù a puïa che o mâ» (Teatro inedito)",
+      "ipa": "/a ˈballa de ˈfymme/"
+    },
+    {
+      "anno": 1910,
+      "titolo": "I Guastavino e i Passalacqua / Trotto d'ase",
+      "titolo_grafia": "Tròtto d'âze",
+      "autori": "Emanuele Canesi",
+      "esecutori": "Gilberto Govi e compagnie genovesi",
+      "nota": "",
+      "ipa": "/ˈtrɔttu dˈaːze/"
+    },
+    {
+      "anno": 1923,
+      "titolo": "Si chiude / Quando a rôcca a cerca o fûso",
+      "titolo_grafia": "Quànde a rócca a çèrca o fûzo",
+      "autori": "Sabatino Lopez (Si chiude); Alessandro Varaldo (Quando a rôcca...)",
+      "esecutori": "Rassegna storica teatrale del 1923",
+      "nota": "",
+      "ipa": "/ˈkwande a ˈrukka a ˈsɛrka u ˈfyːzu/"
+    },
+    {
+      "anno": 1927,
+      "titolo": "Pignasecca e Pignaverde",
+      "titolo_grafia": "Pignasécca e Pignavèrde",
+      "autori": "Emerico Valentinetti (rielab. Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Franco Sportelli; ripresa moderna Tullio Solenghi",
+      "nota": "Ripresa TV RAI 10/02/1959",
+      "ipa": "/piɲaˈsekka e piɲaˈvɛrde/"
+    },
+    {
+      "anno": 1929,
+      "titolo": "Quande o gatto o no gh'è (Sotto a chi tocca)",
+      "titolo_grafia": "Quànde o gàtto o no gh'é",
+      "autori": "Orengo (adattamento Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni",
+      "nota": "Ripresa TV RAI 27/01/1959",
+      "ipa": "/ˈkwande u ˈgattu u nu ge/"
+    },
+    {
+      "anno": 1930,
+      "titolo": "Metallurgiche Tiscornia / Impresa trasporti",
+      "titolo_grafia": "",
+      "autori": "Umberto Morucchio (Metallurgiche Tiscornia); repertorio RAI (Impresa trasporti)",
+      "esecutori": "Gilberto Govi e compagnia",
+      "nota": "Impresa trasporti registrata RAI 28/03/1958 (1 atto superstite)"
+    },
+    {
+      "anno": 1934,
+      "titolo": "Colpi di timone",
+      "titolo_grafia": "",
+      "autori": "Enzo La Rosa (adattamento Gilberto Govi)",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Lina Volonghi",
+      "nota": "Ripresa TV RAI 14/03/1958"
+    },
+    {
+      "anno": 1936,
+      "titolo": "Gildo Peragallo, ingegnere",
+      "titolo_grafia": "",
+      "autori": "Emerico Valentinetti / repertorio goviano",
+      "esecutori": "Gilberto Govi, Rina Gaioni, Luigi Dameri, Anna Bolens",
+      "nota": "Ripresa TV RAI 10/07/1960"
+    },
+    {
+      "anno": 1940,
+      "titolo": "Articolo quinto / Bocce",
+      "titolo_grafia": "",
+      "autori": "Ugo Palmerini (Articolo quinto); Aldo Acquarone (Bocce)",
+      "esecutori": "Repertorio dialettale genovese",
+      "nota": "Pubblicate in antologie del teatro goviano"
+    },
+    {
+      "anno": 1958,
+      "titolo": "Quello bonanima",
+      "titolo_grafia": "",
+      "autori": "Repertorio televisivo di Gilberto Govi",
+      "esecutori": "Gilberto Govi, Sergio Fosco, Jole Lorena, Enrico Ardizzone (regia TV Vito Molinari)",
+      "nota": "Registrazione RAI 30/12/1958 (Fondo Govi)"
+    },
+    {
+      "anno": 1960,
+      "titolo": "Il porto di casa mia",
+      "titolo_grafia": "",
+      "autori": "Enrico Bassano",
+      "esecutori": "Gilberto Govi, Rina Gaioni",
+      "nota": "Ultima celebre interpretazione drammatico-crepuscolare di Govi"
+    }
+  ],
+  "film_cinema": [
+    {
+      "anno": 1942,
+      "titolo": "Colpi di timone",
+      "autori": "Regia: Gennaro Righelli (da Enzo La Rosa)",
+      "esecutori": "Gilberto Govi, Dina Sassoli, Paolo Stoppa, Vera Carmi",
+      "nota": "Ambientazione genovese; lingua prevalente da verificare su copia"
+    },
+    {
+      "anno": 1948,
+      "titolo": "Che tempi!",
+      "autori": "Regia: Giorgio Bianchi (da Pignasecca e Pignaverde di E. Valentinetti)",
+      "esecutori": "Gilberto Govi, Lea Padovani, Paolo Stoppa, Alberto Sordi, Walter Chiari",
+      "nota": "Lingua catalogata italiano (non integralmente in genovese)"
+    },
+    {
+      "anno": 1949,
+      "titolo": "Le mura di Malapaga (Au-delà des grilles)",
+      "autori": "Regia: René Clément",
+      "esecutori": "Jean Gabin, Isa Miranda, Vera Talchi",
+      "nota": "Premio Oscar; girato a Genova (lingua franco-italiana)"
+    },
+    {
+      "anno": 1950,
+      "titolo": "Il diavolo in convento",
+      "autori": "Regia: Nunzio Malasomma",
+      "esecutori": "Gilberto Govi, Carlo Ninchi, Mariella Lotti, Ave Ninchi",
+      "nota": "Commedia legata a Govi (non integralmente in genovese)"
+    },
+    {
+      "anno": 1959,
+      "titolo": "Lui, lei e il nonno",
+      "autori": "Regia: Anton Giulio Majano",
+      "esecutori": "Gilberto Govi, Walter Chiari, Lauretta Masiero",
+      "nota": "Commedia con Govi nel cast"
+    },
+    {
+      "anno": 1959,
+      "titolo": "Il generale Della Rovere",
+      "autori": "Regia: Roberto Rossellini",
+      "esecutori": "Vittorio De Sica, Hannes Messemer, Sandra Milo",
+      "nota": "Leone d'Oro a Venezia; girato a Genova (lingua italiana)"
+    },
+    {
+      "anno": 1963,
+      "titolo": "Mare matto",
+      "autori": "Regia: Renato Castellani",
+      "esecutori": "Gina Lollobrigida, Jean-Paul Belmondo, Tomas Milian",
+      "nota": "Ambientato a Genova (lingua italiana)"
+    },
+    {
+      "anno": 1974,
+      "titolo": "Profumo di donna",
+      "autori": "Regia: Dino Risi",
+      "esecutori": "Vittorio Gassman, Agostina Belli, Alessandro Momo",
+      "nota": "Ambientato tra Torino, Genova e Napoli (italiano)"
+    },
+    {
+      "anno": 1975,
+      "titolo": "Di che segno sei? (episodio genovese) & Mark il poliziotto",
+      "autori": "Regia: Sergio Corbucci / Stelvio Massi",
+      "esecutori": "Paolo Villaggio, Franco Gasparri, Massimo Girotti",
+      "nota": "Episodi e poliziotteschi girati a Genova con cadenze locali"
+    },
+    {
+      "anno": 2004,
+      "titolo": "InvaXön - Alieni in Liguria",
+      "autori": "Regia: Massimo Morini, Enzo Pirrone",
+      "esecutori": "Massimo Morini, Buio Pesto, Dario Vergassola, Marco Berry",
+      "nota": "Cult indipendente con ampi dialoghi in genovese"
+    },
+    {
+      "anno": 2007,
+      "titolo": "Giorni e nuvole",
+      "autori": "Regia: Silvio Soldini",
+      "esecutori": "Margherita Buy, Antonio Albanese, Giuseppe Battiston, Alba Rohrwacher",
+      "nota": "Girato a Genova (lingua italiana)"
+    },
+    {
+      "anno": 2008,
+      "titolo": "Amore che vieni, amore che vai",
+      "autori": "Regia: Daniele Costantini (da De André & Gennari)",
+      "esecutori": "Fausto Paravidino, Filippo Nigro, Donatella Finocchiaro",
+      "nota": "Ambientato nei caruggi di Genova"
+    },
+    {
+      "anno": 2008,
+      "titolo": "Capitan Basilico (e seguito 2011)",
+      "autori": "Regia: Massimo Morini",
+      "esecutori": "Massimo Bosso, Buio Pesto, Giorgia Würth, Andrea Di Marco, Maurizio Crozza, Carlo Denei",
+      "nota": "Commedia ligure con forte presenza di genovese e italiano"
+    },
+    {
+      "anno": 2009,
+      "titolo": "La bocca del lupo",
+      "autori": "Regia: Pietro Marcello",
+      "esecutori": "Vincenzo Motta, Mary Monaco",
+      "nota": "Docufilm poetico nei caruggi con dialoghi originali in genovese"
+    },
+    {
+      "anno": 2018,
+      "titolo": "Fabrizio De André - Principe libero",
+      "autori": "Regia: Luca Facchini",
+      "esecutori": "Luca Marinelli, Valentina Bellè, Elena Radonicich",
+      "nota": "Biopic ambientato anche a Genova"
+    },
+    {
+      "anno": 2021,
+      "titolo": "La nuova scuola genovese",
+      "autori": "Regia: Yuri Dellacasa, Paolo Fossati",
+      "esecutori": "Gino Paoli, Vittorio De Scalzi, Cristiano De André, Max Manfredi, Federico Sirianni",
+      "nota": "Documentario musicale su Genova"
+    },
+    {
+      "anno": 2021,
+      "titolo": "Luca",
+      "autori": "Regia: Enrico Casarosa (Disney-Pixar)",
+      "esecutori": "Animazione ispirata alle Cinque Terre e Riviera Ligure",
+      "nota": "Inseriti alcuni modi di dire ed esclamazioni liguri"
+    },
+    {
+      "anno": 2024,
+      "titolo": "Parthenope",
+      "autori": "Regia: Paolo Sorrentino",
+      "esecutori": "Celeste Dalla Porta, Gary Oldman, Silvio Orlando",
+      "nota": "Alcune riprese effettuate a Genova (italiano)"
+    }
+  ],
+  "gruppi_comici": [
+    {
+      "anno": 1913,
+      "titolo": "La Dialettale & Compagnia Goliardica Mario Baistrocchi",
+      "autori": "Fondatori: Gilberto Govi e Achille Chiarella (La Dialettale); studenti universitari genovesi (Baistrocchi)",
+      "esecutori": "Compagnie storiche genovesi (la Baistrocchi tuttora attiva dal 1913)",
+      "nota": "Rivista satirica universitaria con frequenti numeri in genovese"
+    },
+    {
+      "anno": 1930,
+      "titolo": "Macchiette e scenette radio/dischi di Giuseppe Marzari",
+      "autori": "Giuseppe Marzari, Gigio Anselmi, Angelo Luigi Fiorita, Piero Bozzo",
+      "esecutori": "Giuseppe Marzari (con Trio Universal)",
+      "nota": "Brani comici: Aténti a-o Brêuxo, Radio cronaca, Agenzia Pacciugo, O dente do giudissio"
+    },
+    {
+      "anno": 1968,
+      "titolo": "Cabaret e TV di Paolo Villaggio",
+      "autori": "Paolo Villaggio (1932–2017)",
+      "esecutori": "Paolo Villaggio (monologhi TV, Fantozzi, Fracchia)",
+      "nota": "Uso frequente di cadenza, ironia e termini genovesi negli esordi e in alcuni sketch"
+    },
+    {
+      "anno": 1977,
+      "titolo": "Cabaret e spettacoli di Beppe Grillo",
+      "autori": "Beppe Grillo",
+      "esecutori": "Beppe Grillo",
+      "nota": "Uso frequente di inflessioni, proverbi e battute in genovese fin dagli esordi TV"
+    },
+    {
+      "anno": 1989,
+      "titolo": "Gruppo Broncoviz (Avanzi, Tunnel, Hollywood Party)",
+      "autori": "Maurizio Crozza, Ugo Dighero, Marcello Cesena, Mauro Pirovano, Carla Signoris",
+      "esecutori": "Broncoviz (TV RAI e teatro)",
+      "nota": "Sketch comici e parodie con frequente uso del genovese e della cadenza ligure"
+    },
+    {
+      "anno": 1995,
+      "titolo": "Cavalli Marci (Ciro, il figlio di Target)",
+      "autori": "Claudio Nocera «Rufus» e laboratorio comico genovese",
+      "esecutori": "Luca Bizzarri, Paolo Kessisoglu, Alessandro Bianchi, Michelangelo Pulci, Andrea Di Marco, Fabrizio Casalino, Enrique Balbontin, Carlo Denei",
+      "nota": "Collettivo storico di Italia 1; molti membri usano espressioni genovesi nei propri spettacoli"
+    },
+    {
+      "anno": 2000,
+      "titolo": "Luca e Paolo",
+      "autori": "Luca Bizzarri, Paolo Kessisoglu",
+      "esecutori": "Luca & Paolo (TV e teatro)",
+      "nota": "Uso occasionale di battute e caratterizzazioni genovesi"
+    },
+    {
+      "anno": 2002,
+      "titolo": "I Pirati dei Caruggi & Balbontin / Ceccon",
+      "autori": "Enrique Balbontin, Andrea Ceccon, Alessandro Bianchi, Fabrizio Casalino",
+      "esecutori": "I Pirati dei Caruggi (Zelig, Colorado, Bulldozer, teatri liguri)",
+      "nota": "Satira celebre sull'ospitalità ligure e uso comico del genovese"
+    },
+    {
+      "anno": 2005,
+      "titolo": "Andrea Di Marco (Movimento Estremista Ligure)",
+      "autori": "Andrea Di Marco",
+      "esecutori": "Andrea Di Marco (Zelig, Mai dire Martedì, cabaret musicale)",
+      "nota": "Parodie musicali e monologhi bilingui italiano/genovese"
+    },
+    {
+      "anno": 2009,
+      "titolo": "Maurizio Lastrico, Antonio Ornano, Enzo Paci & Bruciabaracche",
+      "autori": "Maurizio Lastrico, Antonio Ornano, Enzo Paci, Andrea Possa, Marco Rinaldi, Daniele Raco, Andrea Bottesini, Carlo Denei",
+      "esecutori": "Spettacoli individuali, Zelig, Bruciabaracche, serie TV «Blanca» (Enzo Paci)",
+      "nota": "Uso teatrale e televisivo di cadenza e intercalari genovesi"
+    },
+    {
+      "anno": 2010,
+      "titolo": "Compagnie dialettali contemporanee e riprese goviane",
+      "autori": "Teatro Rina e Gilberto Govi (dir. Ivaldo Castellani), Teatro Nazionale di Genova",
+      "esecutori": "Tullio Solenghi, Jurij Ferrini, Compagnia San Fruttuoso (Arnaldo Rossi), Nuova Compagnia Comica Genovese, Compagnia La Torretta (Savona)",
+      "nota": "Allestimenti stabili di commedie in genovese"
+    }
+  ],
+  "album": [
+    {
+      "id": "alb_canzoni_genovesi_1969",
+      "anno": 1969,
+      "titolo": "Canzoni Genovesi (Ricordi)",
+      "esecutori": "Corale Vecchia Sturla (dir. Agostino Dodero), Gruppo Folcloristico Genovese",
+      "note": "Storico LP antologico di canti genovesi tradizionali e del repertorio cittadino.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Ma se ghe penso",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Strazzetti d'Arba",
+          "titolo_grafia": "Strassétti d'Arbâ",
+          "ipa": "/strasˈsetti darˈbaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Quarto a-o ma",
+          "titolo_grafia": "Quàrto a-o mâ",
+          "ipa": "/ˈkwartu a-u maː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "Neutte de lunn-a",
+          "titolo_grafia": "Néutte de lùnn-a",
+          "ipa": "/ˈneytte de ˈlyŋŋa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Cattainin no besiggiate",
+          "titolo_grafia": "Catainìn no bezigiâte",
+          "ipa": "/kataiˈniŋ nu bezidʒˈjaːte/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "Neutte a Boccadaze",
+          "titolo_grafia": "Néutte a Bocadâze",
+          "ipa": "/ˈneytte a bukaˈdaːze/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "Ave Maria Zeneize",
+          "titolo_grafia": "Àve Marîa Zenéize",
+          "ipa": "/ˈave maˈriːa zeˈnejze/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "Boccadaze",
+          "titolo_grafia": "Bocadâze",
+          "ipa": "/bukaˈdaːze/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "Travajetti da Doia",
+          "titolo_grafia": "Tranvaiétti da Dòia",
+          "ipa": "/tranvaˈjetti da ˈdɔja/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "Tutta bella a nostra Zena",
+          "titolo_grafia": "Tùtta bèlla a nòstra Zêna",
+          "ipa": "/ˈtytta ˈbɛlla a ˈnɔstra ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "Valzer de Portofin",
+          "titolo_grafia": "Vàlzer de Pòrtofìn",
+          "ipa": "/ˈvalzer de pɔrtuˈfiŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "O barco in ta bottigia",
+          "titolo_grafia": "O bàrco inta botìggia",
+          "ipa": "/u ˈbarku ˈinta buˈtidʒa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "titolo_orig": "Tutto sciù pe Monte Mou",
+          "titolo_grafia": "Tùtto sciù pe Mónte Möo",
+          "ipa": "/ˈtyttu ʃy pe ˈmunte ˈmɔːu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "titolo_orig": "Forza Sturla",
+          "titolo_grafia": "Fòrsa Stùrla",
+          "ipa": "/ˈfɔrsa ˈstyrla/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_parodi_genova1_1972",
+      "anno": 1972,
+      "titolo": "Piero Parodi Canta Zena — Genova 1",
+      "esecutori": "Piero Parodi (cur. Sergio Balloni)",
+      "note": "Primo celebre LP della serie «Canta Zena».",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Ma se ghe pensô",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "A seissento",
+          "titolo_grafia": "A Seicénto",
+          "ipa": "/a seiˈtʃentu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Strazzetti d'Arbà",
+          "titolo_grafia": "Strassétti d'Arbâ",
+          "ipa": "/strasˈsetti darˈbaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "A famiggia di Lippe",
+          "titolo_grafia": "A famìggia di Lìppe",
+          "ipa": "/a faˈmidʒa di ˈlippe/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Che tempi",
+          "titolo_grafia": "Che ténpi",
+          "ipa": "/ke ˈteŋpi/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "Quande va sotta ô sô",
+          "titolo_grafia": "Quànde va sótta o sô",
+          "ipa": "/ˈkwande va ˈsutta u suː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "Pierin ô peruccâe",
+          "titolo_grafia": "Pierìn o peruchê",
+          "ipa": "/pjeˈriŋ u peryˈkeː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "Maria Teresa",
+          "titolo_grafia": "Marîa Terêza",
+          "ipa": "/maˈriːa teˈreːza/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "A serenata do Frisciola",
+          "titolo_grafia": "A serenâta do Frisciêua",
+          "ipa": "/a sereˈnaːta du friʃˈjøːa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "A canzon da Maddaenn-a",
+          "titolo_grafia": "A cansón da Madæn-a",
+          "ipa": "/a kanˈsuŋ da maˈdɛːŋa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "U Don Giovanni",
+          "titolo_grafia": "O Dòn Gioànni",
+          "ipa": "/u dɔŋ dʒuˈanni/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "Ballata triste (A cancon do Balilla)",
+          "titolo_grafia": "A cansón do Balìlla",
+          "ipa": "/a kanˈsuŋ du baˈlilla/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_parodi_genova3_1973",
+      "anno": 1973,
+      "titolo": "Piero Parodi Canta Zena — Genova 3",
+      "esecutori": "Piero Parodi",
+      "note": "Terzo volume della serie discografica.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "O lidin o lidin o lidena",
+          "titolo_grafia": "Olidìn olidìn olidêna",
+          "ipa": "/uliˈdiŋ uliˈdiŋ uliˈdeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "I tre negozi",
+          "titolo_grafia": "I trêi negòççi",
+          "ipa": "/i ˈtreːi neˈgɔssi/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "U sturnellu du pescou",
+          "titolo_grafia": "O stornéllo do pescóu",
+          "ipa": "/u sturˈnellu du pesˈkuy/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "L'ôsciellô",
+          "titolo_grafia": "L'öxéllo",
+          "ipa": "/lɔːˈʒellu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Sensa maûê",
+          "titolo_grafia": "Sénsa moæ",
+          "ipa": "/ˈsensa muˈɛː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "Nôstalgia",
+          "titolo_grafia": "Nostalgîa",
+          "ipa": "/nustalˈdʒiːa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "A ballata do cacciou",
+          "titolo_grafia": "A balâta do caciòu",
+          "ipa": "/a baˈlaːta du kaˈtʃɔw/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "Serenata imbriâegonn-a",
+          "titolo_grafia": "Serenâta inbægonn-a",
+          "ipa": "/sereˈnaːta iŋˈbɛːguŋŋa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "E donne",
+          "titolo_grafia": "E dònne",
+          "ipa": "/e ˈdɔnne/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "A guâera",
+          "titolo_grafia": "A goæra",
+          "ipa": "/a ˈgwɛːra/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "Bocca de rêusa",
+          "titolo_grafia": "Bócca de rêuza",
+          "ipa": "/ˈbukka de ˈrøːza/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "O maio liberou",
+          "titolo_grafia": "O màio liberòu",
+          "ipa": "/u ˈmaju libeˈrɔw/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_genova_vol6_1973",
+      "anno": 1973,
+      "titolo": "Genova vol. 6",
+      "esecutori": "Piero Parodi, Giuseppe Marzari, Giuanin du Righi, Vecchia Sturla, I Condor",
+      "note": "Raccolta storica con brani di Marzari, Parodi e gruppi cittadini.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Rimpianto da Foxe",
+          "titolo_grafia": "Rimpiànto da Fôxe",
+          "ipa": "/rimpˈjantu da ˈfuːʒe/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Zena addiu",
+          "titolo_grafia": "Zêna adîo",
+          "ipa": "/ˈzeːna aˈdiːu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Trallalero antigo",
+          "titolo_grafia": "Tralalêro antîgo",
+          "ipa": "/tralaˈleːru anˈtiːgu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "Radio cronaca",
+          "titolo_grafia": "Ràdio crònaca",
+          "ipa": "/ˈradju ˈkrɔnaka/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Sôsta vietâ",
+          "titolo_grafia": "Sòsta vietâ",
+          "ipa": "/ˈsɔsta vjeˈtaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "U povou miliu",
+          "titolo_grafia": "O pövo mìggio",
+          "ipa": "/u ˈpɔːvu ˈmidʒu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "Ave Maria Zeneize",
+          "titolo_grafia": "Àve Marîa Zenéize",
+          "ipa": "/ˈave maˈriːa zeˈnejze/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "Un zeneise e un napolitan",
+          "titolo_grafia": "In zenéize e in napolitàn",
+          "ipa": "/iŋ zeˈnejze e iŋ napuliˈtaŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "Rouse d'Arba'",
+          "titolo_grafia": "Rêuze d'Arbâ",
+          "ipa": "/ˈrøːze darˈbaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "Agenzia Pacciugo",
+          "titolo_grafia": "Agensîa Paciûgo",
+          "ipa": "/adʒenˈsiːa paˈtʃyːgu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "A prima notte",
+          "titolo_grafia": "A prìmma néutte",
+          "ipa": "/a ˈprimma ˈneytte/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "Arvi u barcun Rusin",
+          "titolo_grafia": "Àrvi o barcón Roxìn",
+          "ipa": "/ˈarvi u barˈkuŋ ruˈʒiŋ/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_paoli_1975",
+      "anno": 1975,
+      "titolo": "Ciao, salutime un po' Zena",
+      "esecutori": "Gino Paoli",
+      "note": "Album di Gino Paoli dedicato a Genova (tracce principali in genovese).",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Ciao, salutime un po' Zena",
+          "titolo_grafia": "Ciào, salûtime in pò Zêna",
+          "ipa": "/ˈtʃau saˈlyːtime iŋ pɔ ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Zena",
+          "titolo_grafia": "Zêna",
+          "ipa": "/ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "O pescou",
+          "titolo_grafia": "O pescóu",
+          "ipa": "/u pesˈkuy/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_creuza_de_ma_1984",
+      "anno": 1984,
+      "titolo": "Crêuza de mä",
+      "esecutori": "Fabrizio De André & Mauro Pagani (con F. Mussida, W. Calloni, M. Arcari, Domna Samiou)",
+      "note": "Album completo (7 tracce) in genovese con grafia d'autore originale di De André/Pagani affiancata alla Grafîa Ofiçiâ.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Crêuza de mä",
+          "titolo_grafia": "Crêuza de mâ",
+          "ipa": "/ˈkrøːza de maː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Jamin-a",
+          "titolo_grafia": "Gianìnn-a / Jamin-a",
+          "ipa": "/dʒaˈniŋŋa aˈmiŋa/",
+          "lingua": "zen",
+          "note": "Titolo proprio di figura orientale adattato"
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Sidún",
+          "titolo_grafia": "Sidón",
+          "ipa": "/siˈduŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "Sinàn Capudàn Pascià",
+          "titolo_grafia": "Sinàn Capudàn Pascià",
+          "ipa": "/siˈnaŋ kapyˈdaŋ paˈʃa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "'A pittima",
+          "titolo_grafia": "A pìtima",
+          "ipa": "/a ˈpitima/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "'Â duménega",
+          "titolo_grafia": "A doménega",
+          "ipa": "/a duˈmenega/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "D'ä mæ riva",
+          "titolo_grafia": "Da-a mæ rîva",
+          "ipa": "/da-a mɛː ˈriːva/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_le_nuvole_1990",
+      "anno": 1990,
+      "titolo": "Le nuvole (brani in genovese)",
+      "esecutori": "Fabrizio De André (testi con Ivano Fossati, musiche Mauro Pagani)",
+      "note": "Le due celebri tracce in lingua genovese dall'album «Le nuvole».",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "'Â çimma",
+          "titolo_grafia": "A cìma",
+          "ipa": "/a ˈtʃima/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Mégu megùn",
+          "titolo_grafia": "Mêgo megón",
+          "ipa": "/ˈmeːgu meˈguŋ/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_valpolcevera_1992",
+      "anno": 1992,
+      "titolo": "Squadra di Canto Popolare Valpolcevera",
+      "esecutori": "Squadra di Canto Popolare Valpolcevera (L. Cosso, R. Chierico, G. Merlo e squadra)",
+      "note": "Repertorio tradizionale tra genovese e italiano/misto.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Catainin a fa u pisettu",
+          "titolo_grafia": "Catainìn a fà o pixétto",
+          "ipa": "/kataiˈniŋ a fa u piˈʒettu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "A mè muè ghe l'ho ditu",
+          "titolo_grafia": "A mæ moæ ghe l'ò dîto",
+          "ipa": "/a mɛː muˈɛː ge lɔ ˈdiːtu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Strassétti d'Arbà",
+          "titolo_grafia": "Strassétti d'Arbâ",
+          "ipa": "/strasˈsetti darˈbaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "Cavallo bianco",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Dammi la man biondina",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "Facciati alla finestra",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "La partenza / Partirò farò partenza",
+          "titolo_grafia": "A parténsa",
+          "ipa": "/a parˈtensa/",
+          "lingua": "misto",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "Madunin-a di pescuéi",
+          "titolo_grafia": "Madonìnn-a di pescoéi",
+          "ipa": "/maduˈniŋŋa di peskuˈej/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "Ma che figura",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "misto",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "U cittu",
+          "titolo_grafia": "O cìtto",
+          "ipa": "/u ˈtʃittu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "Quell'uccellin del bosco",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "No ta lagnà",
+          "titolo_grafia": "No te lagnâ",
+          "ipa": "/nu te laˈɲaː/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_liguria_folk_2008",
+      "anno": 2008,
+      "titolo": "Liguria Folk",
+      "esecutori": "Gruppo Folclorico Città di Genova",
+      "note": "Antologia di 28 brani della tradizione genovese.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Popon de pessa",
+          "titolo_grafia": "Popón de péssa",
+          "ipa": "/puˈpuŋ de ˈpessa/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Carreghetta d'ôu",
+          "titolo_grafia": "Careghétta d'öo",
+          "ipa": "/kareˈgetta dˈɔːu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Lanterna de Zena",
+          "titolo_grafia": "Lantèrna de Zêna",
+          "ipa": "/lanˈtɛrna de ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "A mae moae mi ghe l'ho dito",
+          "titolo_grafia": "A mæ moæ mi ghe l'ò dîto",
+          "ipa": "/a mɛː muˈɛː mi ge lɔ ˈdiːtu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 5,
+          "titolo_orig": "Cose dixeiva a nonna",
+          "titolo_grafia": "Cöse dixéiva a nònna",
+          "ipa": "/ˈkɔːse diˈʒejva a ˈnɔnna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "O sposalissio",
+          "titolo_grafia": "O spozalìçio",
+          "ipa": "/u spuzaˈlisju/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 7,
+          "titolo_orig": "A bella Marinin",
+          "titolo_grafia": "A bèlla Mainìn",
+          "ipa": "/a ˈbɛlla maiˈniŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 8,
+          "titolo_orig": "O baccicin",
+          "titolo_grafia": "O Baçicìn",
+          "ipa": "/u basiˈtʃiŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 9,
+          "titolo_orig": "Quarto a-o mâ",
+          "titolo_grafia": "Quàrto a-o mâ",
+          "ipa": "/ˈkwartu a-u maː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 10,
+          "titolo_orig": "Ma se ghe penso",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 11,
+          "titolo_orig": "Strazetti d'Arvâ",
+          "titolo_grafia": "Strassétti d'Arbâ",
+          "ipa": "/strasˈsetti darˈbaː/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 12,
+          "titolo_orig": "Mà de Zena",
+          "titolo_grafia": "Mâ de Zêna",
+          "ipa": "/maː de ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 13,
+          "titolo_orig": "Canson da Chèulla",
+          "titolo_grafia": "Cansón da Chéulia",
+          "ipa": "/kanˈsuŋ da ˈkeylja/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 14,
+          "titolo_orig": "Foxe de Zena",
+          "titolo_grafia": "Fôxe de Zêna",
+          "ipa": "/ˈfuːʒe de ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 15,
+          "titolo_orig": "Piccon dagghe cianin",
+          "titolo_grafia": "Picón dàgghe cianìn",
+          "ipa": "/piˈkuŋ ˈdagge tʃaˈniŋ/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 16,
+          "titolo_orig": "Mi povia Lanterna",
+          "titolo_grafia": "Mi pövia Lantèrna",
+          "ipa": "/mi ˈpɔːvja lanˈtɛrna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 17,
+          "titolo_orig": "Ave Maria Zeneize",
+          "titolo_grafia": "Àve Marîa Zenéize",
+          "ipa": "/ˈave maˈriːa zeˈnejze/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 18,
+          "titolo_orig": "Saluta Zena",
+          "titolo_grafia": "Salûa Zêna",
+          "ipa": "/saˈlyːa ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 19,
+          "titolo_orig": "Comme t'è bella Zena",
+          "titolo_grafia": "Cómme t'ê bèlla Zêna",
+          "ipa": "/ˈkumme teː ˈbɛlla ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_mandilli_2008",
+      "anno": 2008,
+      "titolo": "Mandilli",
+      "esecutori": "Vittorio De Scalzi & Aldo De Scalzi (con Paolo Cogorno e coll.)",
+      "note": "Album in lingua genovese dei fratelli De Scalzi.",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Mandilli",
+          "titolo_grafia": "Mandìlli",
+          "ipa": "/manˈdilli/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Comme t'è bella Zena",
+          "titolo_grafia": "Cómme t'ê bèlla Zêna",
+          "ipa": "/ˈkumme teː ˈbɛlla ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Górfo de Zêna",
+          "titolo_grafia": "Górfo de Zêna",
+          "ipa": "/ˈgurfu de ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "alb_janua_2011",
+      "anno": 2011,
+      "titolo": "Janua (Targa Tenco)",
+      "esecutori": "Roberta Alloisio (con V. e A. De Scalzi, Paolo Cogorno, G.P. Alloisio)",
+      "note": "Vincitore Targa Tenco 2011 miglior album in dialetto (include anche brani in italiano).",
+      "tracce": [
+        {
+          "num": 1,
+          "titolo_orig": "Canson da Chéulia",
+          "titolo_grafia": "Cansón da Chéulia",
+          "ipa": "/kanˈsuŋ da ˈkeylja/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 2,
+          "titolo_orig": "Gente",
+          "titolo_grafia": "Zénte",
+          "ipa": "/ˈzente/",
+          "lingua": "misto",
+          "note": ""
+        },
+        {
+          "num": 3,
+          "titolo_orig": "Un canto pe' Zena",
+          "titolo_grafia": "In cànto pe Zêna",
+          "ipa": "/iŋ ˈkantu pe ˈzeːna/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 4,
+          "titolo_orig": "Gli occhi della mia bella",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "it",
+          "note": "Brano in italiano nell'album"
+        },
+        {
+          "num": 5,
+          "titolo_orig": "A canson de 'na vitta",
+          "titolo_grafia": "A cansón de 'na vìtta",
+          "ipa": "/a kanˈsuŋ de na ˈvitta/",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": 6,
+          "titolo_orig": "Janua",
+          "titolo_grafia": "Jànua",
+          "ipa": "/ˈanya/",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
     }
   ]
 }

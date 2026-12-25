@@ -690,7 +690,7 @@
       "riquadri_per_riga": 2,
       "riquadri_altezza": 124,
       "riquadri_raggio": 18,
-      "nav_torna_testo": "Torna",
+      "nav_torna_testo": "Indietro",
       "nav_altro_testo": "Altro",
       "riquadri": [
         {
@@ -796,7 +796,10 @@
         "mostra_sottosezioni": true,
         "btn_proponi": "Suggerisci località o pronuncia locale",
         "titolo_proponi": "Segnala località, nome o pronuncia locale",
-        "nota_pronunce": "Nota: la Grafîa Ofiçiâ è codificata per il genovese cittadino. Per i suoni non presenti a Genova si segnalano proposte sperimentali dell'autore (ts / ź, ř, å)."
+        "nota_pronunce": "Nota: la Grafîa Ofiçiâ è codificata per il genovese cittadino. Per i suoni non presenti a Genova si segnalano proposte sperimentali dell'autore (ts / ź, ř, å).",
+        "mostra_intestazione": false,
+        "mostra_sottotitolo": false,
+        "label_categorie": "Tutte"
       },
       "tempo": {
         "titolo": "Tempo — Stöia do Zenéize",
@@ -806,7 +809,13 @@
         "colore_testo": "#3B2313",
         "colore_accento": "#8A611C",
         "hint_ricerca": "Cerca un autore, opera o anno (es. Casaccia, Anonimo, 1876...)",
-        "mostra_sottosezioni": true
+        "mostra_sottosezioni": true,
+        "mostra_intestazione": false,
+        "mostra_sottotitolo": false,
+        "label_categorie": "Sezione",
+        "label_orig": "Originale",
+        "label_grafia": "Grafîa Ofiçiâ",
+        "label_ipa": "IPA"
       },
       "modi": {
         "titolo": "Modi de dî e Proverbi",
@@ -818,7 +827,10 @@
         "hint_ricerca": "Cerca una parola o concetto (es. mâ, gatto, tenpo, palànche...)",
         "btn_casuale": "Modo di dire a caso",
         "btn_card": "Crea Card",
-        "mostra_sottosezioni": true
+        "mostra_sottosezioni": true,
+        "mostra_intestazione": false,
+        "mostra_sottotitolo": false,
+        "label_categorie": "Tema"
       },
       "cuciniera": {
         "titolo": "Cuxìnn-a e Ricètte Lìguri",
@@ -837,7 +849,10 @@
         "ingrediente_ze_size": 14.5,
         "ingrediente_it_size": 12.8,
         "ingrediente_it_rientro": 16,
-        "mostra_sottosezioni": true
+        "mostra_sottosezioni": true,
+        "mostra_intestazione": false,
+        "mostra_sottotitolo": false,
+        "label_categorie": "Tutte"
       }
     }
   },
