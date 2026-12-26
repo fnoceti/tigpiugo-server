@@ -1,10 +1,10 @@
 {
   "versione": 3,
-  "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali. I titoli in lingua genovese riportano la trascrizione in Grafîa Ofiçiâ con pronuncia IPA.",
+  "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali.",
   "categorie_cronologiche": [
     {
       "id": "tutte",
-      "titolo": "Tutte (1290–Oggi)"
+      "titolo": "Tutti i periodi"
     },
     {
       "id": "medioevo",
@@ -29,9 +29,25 @@
   ],
   "categorie_tematiche": [
     {
+      "id": "storia_lingua",
+      "titolo": "Storia della Lingua",
+      "vista": "timeline"
+    },
+    {
+      "id": "tutto",
+      "titolo": "Tutto (Cronologia)",
+      "vista": "tutto"
+    },
+    {
       "id": "pubblicazioni",
       "titolo": "Libri & Pubblicazioni",
       "vista": "pubblicazioni"
+    },
+    {
+      "id": "poesia_prosa",
+      "titolo": "Poesia & Prosa",
+      "vista": "righe",
+      "fonte_lista": "poesia_prosa"
     },
     {
       "id": "teatro",
@@ -61,11 +77,6 @@
       "titolo": "Comici & Attori (genovese)",
       "vista": "righe",
       "fonte_lista": "gruppi_comici"
-    },
-    {
-      "id": "storia_lingua",
-      "titolo": "Storia della Lingua (Tappe)",
-      "vista": "timeline"
     }
   ],
   "tappe": [
@@ -2389,6 +2400,157 @@
       ],
       "grafia_ufficiale": false,
       "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA."
+    }
+  ],
+  "poesia_prosa": [
+    {
+      "anno": 1290,
+      "titolo": "Rime genovesi e latine (Poesia medievale)",
+      "titolo_grafia": "",
+      "autori": "Anonimo Genovese (1290–1311 ca.)",
+      "nota": "Poesia: il più vasto monumento poetico medievale in lingua genovese (Codice Molfino, grafia medievale d'epoca)",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1537,
+      "titolo": "Castigatissimi annali della Repubblica di Genova (Prosa storica)",
+      "titolo_grafia": "",
+      "autori": "Mons. Agostino Giustiniani",
+      "nota": "Prosa storica cinquecentesca con preziose testimonianze, formule e toponimi in volgare genovese",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1598,
+      "titolo": "Rime diverse in lingua genovese (Poesia)",
+      "titolo_grafia": "",
+      "autori": "Paolo Foglietta (e poeti genovesi del '500)",
+      "editore": "Pavia, Bartoli",
+      "nota": "Poesia: prima raccolta a stampa che rivendica esplicitamente la dignità letteraria del genovese",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1636,
+      "titolo": "Çìttara zenéize (Poesia barocca)",
+      "titolo_grafia": "Çìttara zenéize",
+      "autori": "Gian Giacomo Cavalli",
+      "editore": "Genova (poi 1745, 1823)",
+      "nota": "Poesia: capolavoro lirico del Barocco genovese",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1646,
+      "titolo": "Poesie satiriche e giocose (A fêa de San Zorzo)",
+      "titolo_grafia": "A fêa de San Zòrzo",
+      "autori": "Giuliano Rossi",
+      "nota": "Poesia seicentesca d'osservazione cittadina e costume genovese",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1772,
+      "titolo": "Ro Chitarrin o sae strologamento (Poesie e prose)",
+      "titolo_grafia": "O Chitarìn ò sæ strologaménto",
+      "autori": "Stefano De Franchi",
+      "nota": "Poesia & Prosa: versi, prologhi e testi settecenteschi in genovese",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1815,
+      "titolo": "Esopo zenéize & Lunâio do Sciô Reginn-a (Poesia & Prosa)",
+      "titolo_grafia": "Ezöpo zenéize",
+      "autori": "Martin Piaggio",
+      "nota": "Poesia & Prosa: favole morali in versi e almanacchi popolari in genovese (1815–1842)",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1873,
+      "titolo": "Scritti religiosi, traduzioni e prose popolari (Prosa)",
+      "titolo_grafia": "",
+      "autori": "Luigi Persoglio",
+      "nota": "Prosa ottocentesca di larga diffusione popolare in genovese",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1884,
+      "titolo": "O Papagàllo de Móneghe (1884) & L'Eneide in zeneize (1895)",
+      "titolo_grafia": "O Papagàllo de Móneghe",
+      "autori": "Nicolò Bacigalupo",
+      "nota": "Poesia eroicomica e satirica dell'Ottocento (poi trascritta in Grafîa Ofiçiâ da Giorgio Oddone)",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1908,
+      "titolo": "Due brócche de viovétta (1908) & Bólle de savón (1921)",
+      "titolo_grafia": "Dôe bròcche de viovétta",
+      "autori": "Carlo Malinverni",
+      "nota": "Poesia lirica genovese del primo Novecento",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1931,
+      "titolo": "O fiore in sce-o rian, Ciamma o mâ, Cigàe (Poesia)",
+      "titolo_grafia": "O sciô in sciô rian",
+      "autori": "Edoardo Firpo",
+      "nota": "Poesia: tra le voci liriche più alte del Novecento genovese (1931–1957)",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "Poesie, prose e articoli in genovese (L'artìcolo do giòrno)",
+      "titolo_grafia": "L'artìcolo do giórno",
+      "autori": "Vito Elio Petrucci",
+      "nota": "Poesia & Prosa giornalistica e narrativa genovese dal secondo Novecento",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 2002,
+      "titolo": "Favole senza tempo raccontate da Vito Elio Petrucci e Maria Vietz",
+      "titolo_grafia": "",
+      "autori": "Vito Elio Petrucci & Maria Vietz",
+      "nota": "Prosa narrativa e divulgazione della lingua genovese",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 2013,
+      "titolo": "I Spozoéi Inpromìssi (traduzione integrale de I Promessi Sposi)",
+      "titolo_grafia": "I Spozoéi Inpromìssi",
+      "autori": "Enrico Carlini (cur. Franco Bampi)",
+      "nota": "Prosa: prima traduzione integrale del romanzo manzoniano in Grafîa Ofiçiâ",
+      "ipa": "",
+      "grafia_ufficiale": true
+    },
+    {
+      "anno": 2014,
+      "titolo": "Barzelétte in zenéize (2013) & E nêuve barzelétte (2014)",
+      "titolo_grafia": "Barzelétte in zenéize",
+      "autori": "Franco Bampi, Guido Pallotti (appendici di Filippo Noceti)",
+      "nota": "Prosa umoristica contemporanea in Grafîa Ofiçiâ con traduzione italiana",
+      "ipa": "",
+      "grafia_ufficiale": true
+    },
+    {
+      "anno": 2022,
+      "titolo": "L'Eneide (2022) & O Papagàllo de Móneghe (2023) in Grafîa Ofiçiâ",
+      "titolo_grafia": "O Papagàllo de Móneghe",
+      "autori": "Giorgio Oddone (da Nicolò Bacigalupo)",
+      "nota": "Poesia: trascrizione integrale commentata in Grafîa Ofiçiâ con audio",
+      "ipa": "",
+      "grafia_ufficiale": true
+    },
+    {
+      "anno": 2024,
+      "titolo": "Traduzioni teatrali e letterarie in genovese (Prosa & Teatro)",
+      "titolo_grafia": "",
+      "autori": "Fabio Farina",
+      "nota": "Prosa e testi letterari contemporanei tradotti in Grafîa Ofiçiâ",
+      "grafia_ufficiale": true
     }
   ]
 }

@@ -3616,10 +3616,204 @@ def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: i
     return {"totale": totale, "categorie": cats, "items": items}
 
 
+
+def _estrai_persone_verbo(testo_tempo: str, is_cong: bool = False) -> list:
+    if not testo_tempo:
+        return []
+    txt = re.sub(r"\s+", " ", testo_tempo.strip())
+    marcatori = [
+        ("1ª sing.", "mi",       r"(?:^|\s)(?:che\s+)?mi\s+"),
+        ("2ª sing.", "ti",       r"\s+(?:che\s+)?ti(?:\s+ti)?\s+"),
+        ("3ª sing.", "lê o/a",   r"\s+(?:che\s+)?lê\s+o/a\s+"),
+        ("1ª plur.", "noî",      r"\s+(?:che\s+)?noî\s+"),
+        ("2ª plur.", "voî",      r"\s+(?:che\s+)?voî\s+"),
+        ("3ª plur.", "lô",       r"\s+(?:che\s+)?lô\s+"),
+    ]
+    pos = []
+    cur = 0
+    for lbl, pron, pat in marcatori:
+        m = re.search(pat, txt[cur:])
+        if not m:
+            return []
+        pos.append((lbl, pron, cur + m.start(), cur + m.end()))
+        cur = cur + m.end()
+    out = []
+    for i, (lbl, pron, _, v_start) in enumerate(pos):
+        v_end = pos[i + 1][2] if i + 1 < len(pos) else len(txt)
+        raw_val = txt[v_start:v_end].strip()
+        # Prima variante principale se ci sono alternative con '-' o doppio spazio
+        raw_val = raw_val.replace("//", "/")
+        prima = re.split(r"\s+-\s*|-\s+", raw_val)[0].strip()
+        if not prima or len(prima) > 28:
+            return []
+        pron_show = f"che {pron}" if is_cong else ( "ti ti" if pron == "ti" and not prima.startswith(("t'", "t’")) else pron )
+        out.append((lbl, pron_show, prima))
+    return out
+
+
+def _genera_quiz_verbi(n: int = 5) -> list:
+    if not TABELLE_VERBI:
+        return []
+    verbi_ok = [v for v in TABELLE_VERBI.values() if isinstance(v, dict) and v.get("zen") and v.get("it")]
+    if len(verbi_ok) < 6:
+        return []
+    domande = []
+    tentativi = 0
+    usate = set()
+    tutti_inf = [(v["zen"], (v["it"][0] if isinstance(v["it"], list) and v["it"] else str(v["it"]))) for v in verbi_ok]
+    tutti_part = []
+    for v in verbi_ok:
+        pm = re.search(r"Passato:\s*(.+)$", str(v.get("participio") or ""))
+        if pm:
+            pp = pm.group(1).replace("//", "/").strip()
+            if pp and len(pp) <= 26:
+                tutti_part.append((v["zen"], pp))
+
+    while len(domande) < n and tentativi < 120:
+        tentativi += 1
+        v = random.choice(verbi_ok)
+        zen = v["zen"].strip()
+        it_list = v["it"] if isinstance(v["it"], list) else [str(v["it"])]
+        it_main = it_list[0].strip()
+        tipo_q = random.choice(["coniug", "coniug", "riconosci", "infinito", "participio"])
+
+        if tipo_q in ("coniug", "riconosci"):
+            candidati_tempi = []
+            for tname, tstr in (v.get("indicativo") or {}).items():
+                candidati_tempi.append(("Indicativo", tname, tstr, False))
+            for tname, tstr in (v.get("congiuntivo") or {}).items():
+                candidati_tempi.append(("Congiuntivo", tname, tstr, True))
+            if not candidati_tempi:
+                continue
+            modo, tempo, tstr, is_cong = random.choice(candidati_tempi)
+            persone = _estrai_persone_verbo(tstr, is_cong=is_cong)
+            if len(persone) != 6:
+                continue
+            lbl, pron, forma_ok = random.choice(persone)
+
+            if tipo_q == "coniug":
+                q_key = ("c", zen, modo, tempo, lbl)
+                if q_key in usate:
+                    continue
+                # Distrattori dalle altre forme dello stesso verbo (tempi/persone diverse)
+                altre = []
+                for _, _, f_alt in persone:
+                    if f_alt.lower() != forma_ok.lower():
+                        altre.append(f_alt)
+                for m2_dict, is_c2 in ((v.get("indicativo") or {}, False), (v.get("congiuntivo") or {}, True)):
+                    for ts2 in m2_dict.values():
+                        for _, _, f_alt in _estrai_persone_verbo(ts2, is_cong=is_c2):
+                            if f_alt.lower() != forma_ok.lower():
+                                altre.append(f_alt)
+                distr = []
+                visti = {forma_ok.lower()}
+                random.shuffle(altre)
+                for a in altre:
+                    if a.lower() not in visti:
+                        visti.add(a.lower())
+                        distr.append(a)
+                    if len(distr) == 3:
+                        break
+                if len(distr) < 3:
+                    continue
+                opzioni = [forma_ok] + distr
+                random.shuffle(opzioni)
+                riep_tempi = " · ".join(f"{pr} {fm}" for _, pr, fm in persone)
+                domande.append({
+                    "domanda": f"Completa il {tempo} {modo} di «{zen}» ({it_main}): {pron} _____",
+                    "opzioni": opzioni,
+                    "corretta": opzioni.index(forma_ok),
+                    "spiegazione": f"«{zen}» ({it_main}) — {modo} {tempo}: {riep_tempi}.",
+                })
+                usate.add(q_key)
+            else:
+                q_key = ("r", zen, forma_ok.lower())
+                if q_key in usate:
+                    continue
+                risp_ok = f"{modo} {tempo} ({lbl})"
+                altri_slot = []
+                for m_alt in ("Indicativo Presente", "Indicativo Imperfetto", "Indicativo Futuro", "Congiuntivo Presente", "Congiuntivo Imperfetto"):
+                    for l_alt in ("1ª sing.", "2ª sing.", "3ª sing.", "1ª plur.", "2ª plur.", "3ª plur."):
+                        cand = f"{m_alt} ({l_alt})"
+                        if cand != risp_ok:
+                            altri_slot.append(cand)
+                distr = random.sample(altri_slot, 3)
+                opzioni = [risp_ok] + distr
+                random.shuffle(opzioni)
+                domande.append({
+                    "domanda": f"Che modo, tempo e persona è «{pron} {forma_ok}» (verbo «{zen}», {it_main})?",
+                    "opzioni": opzioni,
+                    "corretta": opzioni.index(risp_ok),
+                    "spiegazione": f"«{pron} {forma_ok}» è {risp_ok} di «{zen}» ({it_main}).",
+                })
+                usate.add(q_key)
+
+        elif tipo_q == "infinito":
+            q_key = ("i", zen)
+            if q_key in usate:
+                continue
+            altri = [z for z, _ in random.sample(tutti_inf, min(15, len(tutti_inf))) if z.lower() != zen.lower()]
+            distr = []
+            visti = {zen.lower()}
+            for a in altri:
+                if a.lower() not in visti:
+                    visti.add(a.lower())
+                    distr.append(a)
+                if len(distr) == 3:
+                    break
+            if len(distr) < 3:
+                continue
+            opzioni = [zen] + distr
+            random.shuffle(opzioni)
+            ger = (v.get("gerundio") or "").strip()
+            extra_ger = f" (gerundio: {ger})" if ger else ""
+            domande.append({
+                "domanda": f"Come si dice all'infinito in genovese «{it_main}»?",
+                "opzioni": opzioni,
+                "corretta": opzioni.index(zen),
+                "spiegazione": f"«{zen}» significa «{', '.join(it_list)}»{extra_ger}.",
+            })
+            usate.add(q_key)
+
+        elif tipo_q == "participio":
+            pm = re.search(r"Passato:\s*(.+)$", str(v.get("participio") or ""))
+            if not pm or len(tutti_part) < 6:
+                continue
+            pp_ok = pm.group(1).replace("//", "/").strip()
+            if not pp_ok or len(pp_ok) > 26:
+                continue
+            q_key = ("p", zen)
+            if q_key in usate:
+                continue
+            altri = [p for z, p in random.sample(tutti_part, min(15, len(tutti_part))) if p.lower() != pp_ok.lower()]
+            distr = []
+            visti = {pp_ok.lower()}
+            for a in altri:
+                if a.lower() not in visti:
+                    visti.add(a.lower())
+                    distr.append(a)
+                if len(distr) == 3:
+                    break
+            if len(distr) < 3:
+                continue
+            opzioni = [pp_ok] + distr
+            random.shuffle(opzioni)
+            domande.append({
+                "domanda": f"Qual è il Participio Passato di «{zen}» ({it_main})?",
+                "opzioni": opzioni,
+                "corretta": opzioni.index(pp_ok),
+                "spiegazione": f"Il Participio Passato di «{zen}» ({it_main}) è «{pp_ok}».",
+            })
+            usate.add(q_key)
+    return domande
+
+
 @app.get("/api/scopri/quiz")
 def api_scopri_quiz(request: Request, tipo: str = "misto"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     t_norm = (tipo or "misto").strip().lower()
+    if t_norm == "verbi":
+        return {"tipo": "verbi", "domande": _genera_quiz_verbi(5)}
     if t_norm in _QUIZ_ERRORI_TIPICI:
         banca = list(_QUIZ_ERRORI_TIPICI[t_norm])
         scelte = random.sample(banca, min(5, len(banca)))
