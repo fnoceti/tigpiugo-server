@@ -293,7 +293,7 @@
     },
     {
       "id": "cinema_genovese_e_teatro",
-      "anno": "1942–2021",
+      "anno": "1942–2022",
       "epoca": "Cinema in Genovese & Teatro filmato",
       "categorie": [
         "novecento",
@@ -302,7 +302,7 @@
       ],
       "titolo": "Film legati al genovese: da Govi a Buio Pesto e La bocca del lupo",
       "autore": "Registi: Gennaro Righelli, Giorgio Bianchi, Nunzio Malasomma, Anton Giulio Majano, Massimo Morini, Pietro Marcello, Daniele Costantini, Yuri Dellacasa & Paolo Fossati",
-      "descrizione": "Distinzione rigorosa: film con Govi («Colpi di timone» 1942; «Che tempi!» 1948 in italiano; «Il diavolo in convento» 1950; «Lui, lei e il nonno» 1959); film dei Buio Pesto («InvaXön» 2004, «Capitan Basilico» 2008 e 2011); il docufilm nei caruggi con dialoghi originali in genovese «La bocca del lupo» (2009); «Amore che vieni, amore che vai» (2008); il documentario «La nuova scuola genovese» (2021).",
+      "descrizione": "Distinzione rigorosa: film con Govi («Colpi di timone» 1942; «Che tempi!» 1948; «Il diavolo in convento» 1950); film dei Buio Pesto («InvaXön» 2004, «Capitan Basilico» 2008 e 2011 con Maria Vietz e Piero Parodi); il docufilm nei caruggi con dialoghi originali in genovese «La bocca del lupo» (2009); «Amore che vieni, amore che vai» (2008); il documentario «La nuova scuola genovese» (2022, con Cristiano De André e Bresh che cantano Crêuza de mä).",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1942
@@ -318,7 +318,7 @@
       ],
       "titolo": "Grandi film ambientati a Genova e in Liguria (in italiano o altre lingue)",
       "autore": "Registi: René Clément, Roberto Rossellini, Renato Castellani, Dino Risi, Fred Zinnemann, Stelvio Massi, Silvio Soldini, Enrico Casarosa, Paolo Sorrentino",
-      "descrizione": "Nota metodologica: «girato a Genova» non equivale a «in lingua genovese». Tra i grandi titoli ambientati sul territorio: «Le mura di Malapaga» (1949, Oscar), «Il generale Della Rovere» (1959, Leone d'Oro), «Mare matto» (1963), «Profumo di donna» (1974), «Mark il poliziotto» / «Genova a mano armata» (1975–76), «Giorni e nuvole» (2007), «Fabrizio De André - Principe libero» (2018), «Luca» (Disney-Pixar, 2021) e «Parthenope» (2024).",
+      "descrizione": "Nota metodologica: «girato o ambientato a Genova e in Liguria» non equivale a «in lingua genovese». Tra i grandi titoli ambientati sul territorio in italiano o altre lingue: «Le mura di Malapaga» (1949, che però contiene autentico canto e voci genovesi nei vicoli), «Il generale Della Rovere» (1959, Leone d'Oro), «Mare matto» (1963), «Profumo di donna» (1974), «Giorni e nuvole» (2007), «Fabrizio De André - Principe libero» (2018), «Luca» (2021, nessun dialogo in genovese) e «Parthenope» (2024).",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1949
@@ -396,8 +396,8 @@
         "teatro"
       ],
       "titolo": "Teatri, compagnie attive e interpreti contemporanei",
-      "autore": "Tullio Solenghi, Jurij Ferrini, Broncoviz (Crozza, Dighero, Cesena, Pirovano, Signoris), Teatro Rina e Gilberto Govi, Teatro Nazionale di Genova, Compagnie dialettali",
-      "descrizione": "Sulle scene moderne proseguono le compagnie storiche (San Fruttuoso, Goliardica Mario Baistrocchi dal 1913, Nuova Compagnia Comica Genovese, La Torretta di Savona, Teatro Govi di Bolzaneto diretto da Ivaldo Castellani) e le produzioni di Tullio Solenghi dai classici di Govi. Repertorio storico censito su teatrodialettaleligure.it e archivio.teatrodigenova.org.",
+      "autore": "Tullio Solenghi, Jurij Ferrini, Mauro Pirovano, Maurizio Lastrico, Marco Rinaldi, Teatro Rina e Gilberto Govi, Teatro Nazionale di Genova, Compagnie dialettali",
+      "descrizione": "Sulle scene moderne proseguono le compagnie storiche (San Fruttuoso, Goliardica Mario Baistrocchi dal 1913 per i singoli quadri in genovese, I Villezzanti, La Torretta di Savona, Teatro Govi di Bolzaneto diretto da Ivaldo Castellani) accanto a Mauro Pirovano («Bacci Musso u cunta...»), Maurizio Lastrico, Marco Rinaldi («Eroi Superbi» 2020–21), Jurij Ferrini e Tullio Solenghi sui classici di Govi. Repertorio storico censito su teatrodialettaleligure.it e archivio.teatrodigenova.org.",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1980
@@ -777,6 +777,16 @@
       "grafia_ufficiale": false
     },
     {
+      "anno": 1781,
+      "titolo": "Re furbarie de Monodda",
+      "titolo_grafia": "Re furbarîe de Monòdda",
+      "autori": "Stefano De Franchi (da Molière, Les Fourberies de Scapin)",
+      "esecutori": "Teatro genovese del '700 (ripresa TDSRL 1972, regia Gianni Orsetti)",
+      "nota": "Pubblicata nelle Comeddie (1781); rappresentazione censita nel 1972 in Teatro Dialettale Ligure",
+      "ipa": "",
+      "grafia_ufficiale": false
+    },
+    {
       "anno": 1874,
       "titolo": "Omego pe forza",
       "titolo_grafia": "Òmego pe fòrsa",
@@ -919,6 +929,159 @@
       "esecutori": "Gilberto Govi, Rina Gaioni",
       "nota": "Ultima celebre interpretazione drammatico-crepuscolare di Govi",
       "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "Serafino Lemmi, applicou",
+      "titolo_grafia": "",
+      "autori": "Umberto Morucchio",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (commedia originale del 1932); grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "Barudda e Pipia",
+      "titolo_grafia": "",
+      "autori": "Carlo Bocca",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "Na quaterna pe Torin",
+      "titolo_grafia": "",
+      "autori": "Riccardo G. Mirabello",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "E risorse do Maurizio",
+      "titolo_grafia": "",
+      "autori": "Alberto Grimaudo",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1970,
+      "titolo": "O barba Gioxe",
+      "titolo_grafia": "",
+      "autori": "Pietro Valle",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1971,
+      "titolo": "Quande o diao o ghe mette a coa",
+      "titolo_grafia": "",
+      "autori": "A. Marra",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1971,
+      "titolo": "O testamento do scio Lumeti",
+      "titolo_grafia": "",
+      "autori": "Davide Castelli",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1971,
+      "titolo": "O regio de dina",
+      "titolo_grafia": "",
+      "autori": "Pietro Valle",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (anche «Regïo de dinâ»); grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1971,
+      "titolo": "Beniamin profeta",
+      "titolo_grafia": "",
+      "autori": "Emilio Del Maestro",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1972,
+      "titolo": "A vendi fumme",
+      "titolo_grafia": "",
+      "autori": "Pasquale Senno",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1972,
+      "titolo": "A son de vende reste e canestrelli",
+      "titolo_grafia": "",
+      "autori": "Michelangelo Dolcino",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1972,
+      "titolo": "L'ûrtima illûxion",
+      "titolo_grafia": "",
+      "autori": "Luciano Caprile",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1972,
+      "titolo": "Ûn pesciocan in ti schêuggi",
+      "titolo_grafia": "",
+      "autori": "Jacopo Franchi",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1972,
+      "titolo": "I miracoli de san Pancrazio",
+      "titolo_grafia": "",
+      "autori": "Pietro Valle",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1976,
+      "titolo": "Ettore Resasco & C. - Armatore",
+      "titolo_grafia": "",
+      "autori": "Vito Elio Petrucci",
+      "esecutori": "TDSRL (regia Mario Dighero; con Ernesto G. Oppicelli e Santa Grattarola)",
+      "nota": "Rappresentazione censita 1976 su teatrodialettaleligure.it",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1977,
+      "titolo": "Quarta generazion in vista",
+      "titolo_grafia": "",
+      "autori": "Piero Campodonico",
+      "esecutori": "TDSRL (regia Roberto Pastorino)",
+      "nota": "Rappresentazione censita 1977 su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 1978,
+      "titolo": "I fratelli Badaracco",
+      "titolo_grafia": "",
+      "autori": "Vito Elio Petrucci",
+      "esecutori": "TDSRL (regia Giancarlo Migliorini; con Santa Grattarola, Carla Lauro, Maria Riccobono)",
+      "nota": "Rappresentazione censita 1978 su teatrodialettaleligure.it",
+      "grafia_ufficiale": false
     }
   ],
   "film_cinema": [
@@ -961,8 +1124,8 @@
       "anno": 2008,
       "titolo": "Capitan Basilico (e seguito Capitan Basilico 2, 2011)",
       "autori": "Regia: Massimo Morini",
-      "esecutori": "Massimo Bosso, Buio Pesto, Maurizio Crozza, Andrea Di Marco, Carlo Denei",
-      "nota": "Commedia ligure con frequenti dialoghi e battute in genovese"
+      "esecutori": "Massimo Bosso, Buio Pesto, Maria Vietz, Piero Parodi, Andrea Di Marco, Carlo Denei",
+      "nota": "Commedia ligure con dialoghi/battute in genovese e Maria Vietz e Piero Parodi accreditati nei ruoli di «Genovese»"
     },
     {
       "anno": 2009,
@@ -972,83 +1135,104 @@
       "nota": "Docufilm nei caruggi di Genova con dialoghi originali parlati in genovese"
     },
     {
-      "anno": 2021,
-      "titolo": "Luca",
-      "autori": "Regia: Enrico Casarosa (Disney-Pixar)",
-      "esecutori": "Film d'animazione ispirato alla Riviera Ligure",
-      "nota": "Inserite esclamazioni e modi di dire liguri («Santa mozzarella!», «Silenzio Bruno!» e intercalari locali)"
-    },
-    {
-      "anno": 2021,
+      "anno": 2022,
       "titolo": "La nuova scuola genovese",
       "autori": "Regia: Yuri Dellacasa, Paolo Fossati",
-      "esecutori": "Gino Paoli, Vittorio De Scalzi, Cristiano De André, Max Manfredi",
-      "nota": "Documentario musicale con interventi e citazioni in lingua genovese"
+      "esecutori": "Cristiano De André, Bresh, Gino Paoli, Vittorio De Scalzi, Max Manfredi",
+      "nota": "Documentario musicale (uscita cinema maggio 2022) con scena in cui Cristiano De André e Bresh cantano in genovese «Crêuza de mä» in Via del Campo"
     }
   ],
   "gruppi_comici": [
     {
       "anno": 1913,
-      "titolo": "La Dialettale & Compagnia Goliardica Mario Baistrocchi",
-      "autori": "Gilberto Govi & Achille Chiarella (La Dialettale); Compagnia Baistrocchi",
-      "esecutori": "Compagnie storiche genovesi (la Baistrocchi attiva dal 1913)",
-      "nota": "Rivista satirica con quadri e battute ricorrenti in genovese"
+      "titolo": "La Dialettale (Gilberto Govi & Achille Chiarella)",
+      "autori": "Gilberto Govi, Achille Chiarella (repertorio di N. Bacigalupo, E. Valentinetti, E. La Rosa, E. Bassano)",
+      "esecutori": "Gilberto Govi, Rina Gaioni e Compagnia La Dialettale",
+      "nota": "Dal 1913 (e compagnia stabile dal 1923): teatro nel caratteristico genovese mescidato con l'italiano (registrazioni RAI 1958–1960)"
+    },
+    {
+      "anno": 1913,
+      "titolo": "Compagnia Goliardica Mario Baistrocchi",
+      "autori": "Autori vari della Baistrocchi",
+      "esecutori": "Compagnia Goliardica Mario Baistrocchi",
+      "nota": "Riviste in italiano con quadri, strofe e canzoni parodistiche in genovese documentate (es. parodia in genovese di «Okinawa» nei primi anni '70; brano «La Baistrocchi» 2019 con i Buio Pesto)"
     },
     {
       "anno": 1930,
       "titolo": "Macchiette comiche di Giuseppe Marzari",
       "autori": "Giuseppe Marzari, Gigio Anselmi, Angelo Luigi Fiorita, Piero Bozzo",
       "esecutori": "Giuseppe Marzari",
-      "nota": "Interamente in genovese (es. Aténti a-o Brêuxo, Agenzia Pacciugo)"
+      "nota": "Monologhi e macchiette interamente in genovese urbano (es. «Aténti a-o Brêuxo», «Agenzia Pacciugo»)"
     },
     {
-      "anno": 1968,
-      "titolo": "Paolo Villaggio (cabaret e TV)",
-      "autori": "Paolo Villaggio",
-      "esecutori": "Paolo Villaggio",
-      "nota": "Uso documentato di cadenza, termini e modi genovesi negli esordi TV e in sketch su Genova"
+      "anno": 1994,
+      "titolo": "Ugo Dighero (sketch TV «Tunnel» e fiction «Rossella»)",
+      "autori": "Ugo Dighero / autori RAI",
+      "esecutori": "Ugo Dighero",
+      "nota": "Uso documentato del genovese nel ruolo del cantante ambulante nella serie RAI «Rossella» (2011) e in singoli sketch di «Tunnel» (Rai 3, 1994); «Mistero Buffo» a teatro è invece nel grammelot padano-ligure di Dario Fo"
     },
     {
-      "anno": 1977,
-      "titolo": "Beppe Grillo (cabaret e spettacoli)",
-      "autori": "Beppe Grillo",
-      "esecutori": "Beppe Grillo",
-      "nota": "Inserimenti frequenti di proverbi, imprecazioni e battute in genovese"
-    },
-    {
-      "anno": 1989,
-      "titolo": "Broncoviz (TV RAI e teatro)",
-      "autori": "Maurizio Crozza, Ugo Dighero, Marcello Cesena, Mauro Pirovano, Carla Signoris",
-      "esecutori": "Broncoviz",
-      "nota": "Parodie celebri e personaggi con uso diretto del genovese (es. gli sketch cittadini di Crozza/Dighero)"
+      "anno": 1998,
+      "titolo": "Mauro Pirovano («Bacci Musso u cunta...» e repertorio goviano)",
+      "autori": "Mauro Pirovano, Pino Petruzzelli (regia); E. Valentinetti",
+      "esecutori": "Mauro Pirovano",
+      "nota": "Dalla fine degli anni '90 al 2021 interpreta interamente in genovese «Bacci Musso u cunta...» (Amleto, Romeo e Giulietta, Pierino e il lupo, l'Inferno 2021; Premio Marzari 2004, Premio Govi 2008) e nel 2025 affianca Tullio Solenghi in «Pignasecca e Pignaverde»"
     },
     {
       "anno": 2002,
-      "titolo": "I Pirati dei Caruggi & Balbontin / Ceccon",
+      "titolo": "I Pirati dei Caruggi (Balbontin, Ceccon, Bianchi, Casalino)",
       "autori": "Enrique Balbontin, Andrea Ceccon, Alessandro Bianchi, Fabrizio Casalino",
       "esecutori": "I Pirati dei Caruggi",
-      "nota": "Satira ligure e interventi in genovese (Zelig, Colorado, teatri liguri)"
-    },
-    {
-      "anno": 2005,
-      "titolo": "Andrea Di Marco (Movimento Estremista Ligure)",
-      "autori": "Andrea Di Marco",
-      "esecutori": "Andrea Di Marco",
-      "nota": "Canzoni comiche e monologhi bilingui italiano/genovese"
+      "nota": "Cabaret in italiano regionale con inserti, prose, titoli e parodie in genovese («Toulì», «Ti veddiæ che rie!» 2025, doppiaggio parodistico in genovese del trailer di «Luca» 2021)"
     },
     {
       "anno": 2009,
-      "titolo": "Maurizio Lastrico, Antonio Ornano, Enzo Paci & Bruciabaracche",
-      "autori": "Maurizio Lastrico, Antonio Ornano, Enzo Paci, Andrea Possa, Marco Rinaldi, Carlo Denei",
-      "esecutori": "Teatri liguri e TV (incluso Enzo Paci in «Blanca»)",
-      "nota": "Uso teatrale/TV di cadenza, lessico e battute in genovese"
+      "titolo": "Maurizio Lastrico (monologhi in dialetto genovese)",
+      "autori": "Maurizio Lastrico",
+      "esecutori": "Maurizio Lastrico",
+      "nota": "Oltre alle terzine in italiano, recita sketch interamente in genovese a Zelig (dal 2009) e nei recital al Politeama («Il Titanic in genovese», «Camogli e buoi dei paesi tuoi», «Lastriconto a-a reversa» 2015, spot AMT 2021)"
     },
     {
       "anno": 2010,
       "titolo": "Compagnie dialettali stabili di Genova e Riviere",
-      "autori": "Teatro Govi (Ivaldo Castellani), Tullio Solenghi, Jurij Ferrini, San Fruttuoso, Sanremo (Nini Sappia), Savona (La Torretta), Carasco, Chiavari",
-      "esecutori": "Compagnie stabili in lingua genovese e ligure",
-      "nota": "Stagioni interamente recitate in dialetto genovese e ligure"
+      "autori": "Teatro Govi (Ivaldo Castellani), Compagnia San Fruttuoso, I Villezzanti, Carasco, Chiavari; Nini Sappia (Sanremo), La Torretta (Savona)",
+      "esecutori": "Compagnie stabili in lingua genovese e varietà liguri",
+      "nota": "Stagioni interamente recitate in genovese (Genova) o nelle rispettive varietà liguri di Riviera (Savona, Sanremo)"
+    },
+    {
+      "anno": 2014,
+      "titolo": "Jurij Ferrini (repertorio goviano)",
+      "autori": "Enzo La Rosa, Nicolò Bacigalupo (adattamenti di Gilberto Govi)",
+      "esecutori": "Jurij Ferrini (con Orietta Notari)",
+      "nota": "Dal 2014 («Colpi di timone» a Borgio Verezzi e Politeama Genovese) e 2016–2017 («I manezzi pe majâ 'na figgia» al Teatro della Corte) nel dialetto scenico goviano"
+    },
+    {
+      "anno": 2020,
+      "titolo": "Carlo Denei («Sciacca e gia», 2020)",
+      "autori": "Carlo Denei, Davide De Muro",
+      "esecutori": "Carlo Denei e Davide De Muro (I Trilli)",
+      "nota": "Autore e interprete del brano in genovese «Sciacca e gia» (2020, per il Basilico Genovese Day)"
+    },
+    {
+      "anno": 2020,
+      "titolo": "Marco Rinaldi («Eroi Superbi», 2020–2021)",
+      "autori": "Marco Rinaldi (consulenza linguistica di Franco Bampi)",
+      "esecutori": "Marco Rinaldi",
+      "nota": "Spettacolo teatrale interamente recitato in dialetto genovese con supervisione linguistica di Franco Bampi"
+    },
+    {
+      "anno": 2022,
+      "titolo": "Tullio Solenghi (Govi al Teatro Sociale di Camogli / Rai 5)",
+      "autori": "Nicolò Bacigalupo, Emerico Valentinetti (rielab. Gilberto Govi)",
+      "esecutori": "Tullio Solenghi (con Elisabetta Pozzi nel 2022–2024; con Mauro Pirovano nel 2025)",
+      "nota": "Dal 2022–2024 porta in teatro e su Rai 5 «I maneggi per maritare una figlia» e dal 2025 «Pignasecca e Pignaverde» nel dialetto mescidato goviano"
+    },
+    {
+      "anno": 2023,
+      "titolo": "Andrea Di Marco (brani musicali in genovese)",
+      "autori": "Andrea Di Marco, Mike fC e coll.",
+      "esecutori": "Andrea Di Marco (con Mike fC e Franca Lai)",
+      "nota": "Interventi cantati in genovese nei brani «Mâ Fêua» (2023, parodia in genovese di Mare Fuori) e «In Liguria» (2024)"
     }
   ],
   "canzoni": [
@@ -1069,6 +1253,15 @@
       "titolo": "Piccon, dagghe cianin!",
       "autori": "Costanzo Carbone (testo), Attilio Margutti & Mario Cappello (musica)",
       "esecutori": "Mario Cappello, Giuseppe Marzari, Piero Parodi, I Trilli"
+    },
+    {
+      "anno": 1935,
+      "titolo": "A stràdda bónn-a",
+      "titolo_grafia": "A stràdda bónn-a",
+      "autori": "Domenico Bancalari (testo), Giuseppe Marzari (repertorio anni '30)",
+      "esecutori": "Giuseppe Marzari",
+      "nota": "Trascrizione in Grafîa Ofiçiâ nella Mediatêca di zeneize.net (anno indicativo del repertorio anni '30; data di prima incisione non indicata nella fonte)",
+      "grafia_ufficiale": true
     },
     {
       "anno": 1944,
@@ -1139,8 +1332,10 @@
     {
       "anno": 1972,
       "titolo": "Strazzetti d'Arbà / Ballata triste (LP Genova 1)",
-      "autori": "Repertorio cittadino / vari",
-      "esecutori": "Piero Parodi"
+      "autori": "Costanzo Carbone (testo), Attilio Margutti (musica)",
+      "esecutori": "Piero Parodi",
+      "titolo_grafia": "Strazétti d'Arbâ",
+      "nota": "Testo pubblicato nel giugno 1926 in «Zena a canta» (trascrizione ufficiale su zeneize.net); incisa da Piero Parodi nel 1972 (LP Genova 1)"
     },
     {
       "anno": 1973,

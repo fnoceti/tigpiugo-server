@@ -1,0 +1,2091 @@
+[
+    {
+        "id":  1,
+        "genovese_originale":  "A bella de Torriggia | con sento galanti a l\u0027e morta figgia. o | tûtti â voean e nisciun â piggia.",
+        "grafia_oficia":  "A bèlla de Torrigia, con sento galànti a l\u0027é môrta fìggia; tûtti â vōean e niisciùn â pìggia.",
+        "traduzione_letterale":  "La bella di Torriglia, con cento galanti è morta figlia (vergine/nubile); tutti la vogliono e nessuno la piglia.",
+        "traduzione_senso":  "Detto popolare riferito a una donna che vanta molti corteggiatori ma che, per troppa scelta o per eccessive pretese, finisce per non sposarsi con nessuno.",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  2,
+        "genovese_originale":  "Chi no cianze no tetta.",
+        "grafia_oficia":  "Chi no ciànze no tètta.",
+        "traduzione_letterale":  "Chi non piange non poppa.",
+        "traduzione_senso":  "Chi non si lamenta o non chiede apertamente non ottiene nulla.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  3,
+        "genovese_originale":  "Chi vêu vedde un cattivo fasse arraggiâ un bon.",
+        "grafia_oficia":  "Chi vêu vedde un catîvo, fâce aragiâ un bon.",
+        "traduzione_letterale":  "Chi vuole vedere un cattivo, faccia arrabbiare un buono.",
+        "traduzione_senso":  "La pazienza dei buoni ha un limite; quando si superano i confini, la loro reazione può essere peggiore di quella di una persona malvagia.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  4,
+        "genovese_originale":  "Dovve i Zeneixi vàn, \u0027n\u0027ätra Zena fan.",
+        "grafia_oficia":  "Dovve i Zeneixi vàn, \u0027n\u0027âtra Zena fan.",
+        "traduzione_letterale":  "Dove i Genovesi vanno, un\u0027altra Genova fanno.",
+        "traduzione_senso":  "I genovesi, ovunque vadano a vivere o lavorare, ricreano l\u0027atmosfera, le abitudini e lo spirito della loro terra d\u0027origine.",
+        "categoria":  "Luoghi e identità",
+        "tags":  [
+                     "Luoghi e identità"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  5,
+        "genovese_originale":  "L\u0027amâu tegnitou câu.",
+        "grafia_oficia":  "L\u0027amâo tegnyto câo",
+        "traduzione_letterale":  "L\u0027amato tenuto caro",
+        "traduzione_senso":  "Una persona cara tenuta in grande considerazione",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  6,
+        "genovese_originale":  "Il vino amaro tienitelo caro.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  7,
+        "genovese_originale":  "Læte e vin fan sunnâ u campanin.",
+        "grafia_oficia":  "Læte e vin fan sunnâ o campanin.",
+        "traduzione_letterale":  "Latte e vino fanno suonare il campanellino.",
+        "traduzione_senso":  "Il troppo cibo o l\u0027abbinamento pesante di latte e vino stordiscono e fanno girare la testa.",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  8,
+        "genovese_originale":  "Mainà, mai ninte.",
+        "grafia_oficia":  "Mainæ, mai ninte.",
+        "traduzione_letterale":  "Marinai, mai niente.",
+        "traduzione_senso":  "Non c\u0027è niente da fare, non si caverà un ragno dal buco.",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  9,
+        "genovese_originale":  "No ghé bella roeuza chi no divente un grattacû.",
+        "grafia_oficia":  "No gh\u0027é bèlla rœuza chi no divénte un grattacû.",
+        "traduzione_letterale":  "Non c\u0027è bella rosa che non diventi un grattaculo (cinorrodo).",
+        "traduzione_senso":  "Non c\u0027è grande bellezza o giovinezza che non sfiorisca e invecchi.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  10,
+        "genovese_originale":  "U vin l\u0027è u tettin di vêgi.",
+        "grafia_oficia":  "O vin l\u0027é o tettin di vêgi",
+        "traduzione_letterale":  "Il vino è il tettino dei vecchi",
+        "traduzione_senso":  "Il vino è il nutrimento e il conforto dei vecchi",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino",
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_genovesi"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  11,
+        "genovese_originale":  "A bellessa a nö fa boggî a pûgnatta.",
+        "grafia_oficia":  "A bellesciâ a no fa boggî a pûgnatta.",
+        "traduzione_letterale":  "La bellezza non fa bollire la pentola.",
+        "traduzione_senso":  "La bellezza esteriore o le apparenze non danno da mangiare e non risolvono i problemi pratici della vita.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  12,
+        "genovese_originale":  "A barba canûa, a fantinetta a ghe stâ dûa.",
+        "grafia_oficia":  "A barba canûa, a fantinetta a ghe stâ dûa.",
+        "traduzione_letterale":  "Alla barba canuta, la ragazzina ci sta dura.",
+        "traduzione_senso":  "Allo spasimante con la barba bianca la ragazzina non cede, non si fa convincere.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  13,
+        "genovese_originale":  "A bella de Torriggia, a g\u0027aveiva 36 galanti, a l\u0027è restâ figgia.",
+        "grafia_oficia":  "A bella de Torriggia, a g\u0027aveiva trentasëe galanti, a l\u0027è restâ figgia.",
+        "traduzione_letterale":  "La bella di Torriglia, lei ci aveva trentasei galanti, lei è rimasta figlia (nubile).",
+        "traduzione_senso":  "La bella di Torriglia aveva trentasei corteggiatori, ed è rimasta zitella (Chi troppo vuole e non si accontenta, non ottiene nulla).",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  14,
+        "genovese_originale":  "A bella de Torriggia tutti a vêuan, ma nesciûn a piggia.",
+        "grafia_oficia":  "A bella de Torriggia tûtti a vêuan, ma nesciûn a piggia.",
+        "traduzione_letterale":  "La bella di Torrigia tutti la vogliono, ma nessuno la prende.",
+        "traduzione_senso":  "Si dice di una persona (spesso altezzosa o molto corteggiata) che tutti sembrano desiderare o apprezzare a parole, ma che alla fine nessuno vuole sposare o assumere come impegno serio.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  15,
+        "genovese_originale":  "A borsa pinn-a a fâ da passaporto.",
+        "grafia_oficia":  "A borsa pinn-a a fâ da passaporto.",
+        "traduzione_letterale":  "La borsa piena fa da passaporto.",
+        "traduzione_senso":  "Il denaro apre tutte le porte e permette di superare qualsiasi ostacolo.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  16,
+        "genovese_originale":  "A cavallo giastemmôu, ghe lûxe o peì.",
+        "grafia_oficia":  "A cavallo giastemmôu, ghe lûxe o peì.",
+        "traduzione_letterale":  "Al cavallo bestemmiato, gli luccica il pelo.",
+        "traduzione_senso":  "Le maldicenze e le cattiverie ingiuste spesso non scalfiscono la vittima, ma col tempo si ritorcono contro chi le ha fatte o non producono il male sperato.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  17,
+        "genovese_originale":  "A Natale, grasso o piccin, tutti portan in töa o sêu bibin.",
+        "grafia_oficia":  "A Natâle, gràsso o picìn, tùtti portan in töa o sêu bibìn.",
+        "traduzione_letterale":  "A Natale, grasso o piccolo, tutti portano in tavola il proprio tacchino.",
+        "traduzione_senso":  "A Natale, ricco o povero, ognuno fa del proprio meglio per imbandire la tavola.",
+        "categoria":  "Denaro e affari",
+        "tags":  [
+                     "Denaro e affari",
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "CC BY-SA 4.0",
+        "stato_verifica":  "elaborato_ai"
+    },
+    {
+        "id":  18,
+        "genovese_originale":  "A fænna do diao a va tutta in brenno.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La farina del diavolo va tutta in crusca. {{Spiegazione|Le azioni del diavolo vanno a finire tutte in malora, le cose fatte per far del male finiscono sempre male per chi le fa.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  19,
+        "genovese_originale":  "A fin do ratto a l\u0027è d\u0027èse mangiôu da-o gatto.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La fine del topo è di essere mangiato dal gatto. {{Spiegazione|Destino ineluttabile, alla lunga il più forte vince sul più debole.}}",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  20,
+        "genovese_originale":  "A gëxa a domanda limöxina a l\u0027öatoiö.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La chiesa domanda l\u0027elemosina all\u0027oratorio. {{Spiegazione|Il ricco che chiede soldi al povero.}}",
+        "categoria":  "Denaro e affari",
+        "tags":  [
+                     "Denaro e affari"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  21,
+        "genovese_originale":  "A mëgio mëxinn-a l\u0027è o dechêutto de cantinn-a.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La migliore medicina è il decotto di cantina. {{Spiegazione|Il vino è la migliore medicina.}}",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  22,
+        "genovese_originale":  "A moî e a pagâ gh\u0027è de longu tempo.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A morire a pagare c\u0027è sempre tempo.",
+        "categoria":  "Denaro e affari",
+        "tags":  [
+                     "Denaro e affari",
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  23,
+        "genovese_originale":  "A moœ pietosa a fâ i figgiêu rognosi.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La madre pietosa fa i figli rognosi. {{Spiegazione|La madre che usa pietà per educare i figli li fa crescere senza educazione.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  24,
+        "genovese_originale":  "A o contadin lè pëgio sûnnaghe o corno che o violin.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Al contadino è peggio suonare il corno che il violino. {{Spiegazione|Non fa differenza per l\u0027incolto suonare il corno o il violino.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  25,
+        "genovese_originale":  "A Pasquëta, n\u0027oëta.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A pasquetta, un\u0027oretta. {{Spiegazione|Il giorno di pasquetta la luce aumenta di un\u0027oretta. Stranamente pasquetta in ligure indica il 6 gennaio, a differenza dell\u0027italiano che indica il giorno dopo Pasqua.}}",
+        "categoria":  "Luoghi e identità",
+        "tags":  [
+                     "Luoghi e identità"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  26,
+        "genovese_originale":  "A pignatta agguitâ a no bogge mai.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La pentola guardata non bolle mai.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  27,
+        "genovese_originale":  "A rondaninn-a a teito a teito, porta l\u0027êujo a San Beneito.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A rondinella a tetto a tetto, porta l\u0027olio a San Benedetto. {{Spiegazione|La rondine annuncia l\u0027arrivo della Primavera, dove la rondinella porta l\u0027omaggio della primavera il 21 aprile, giorno di San Benedetto.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  28,
+        "genovese_originale":  "A salûte a ghè, la scaggiêua a me manca.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La salute c\u0027è, la grana mi manca. {{Spiegazione|Il rilievo della parola scaggiêua che deriva dal grano ed indica quelle scorzzete di grano che si staccano dal chicco durante la trebbiatura e ricadono tutt\u0027intorno come una polvere dorata.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  29,
+        "genovese_originale":  "A salûte senza dinæ a l\u0027è unn-a mëza malattïa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "La salute senza soldi è una mezza malattia.",
+        "categoria":  "Denaro e affari",
+        "tags":  [
+                     "Denaro e affari"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  30,
+        "genovese_originale":  "A San Miché træ castagne pè sentë.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A San Michele {{NDR|29 settembre}} tre castagne per sentiero.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  31,
+        "genovese_originale":  "A San Martin mettite o feriôlin.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A San Martino, mettiti la mantellina.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  32,
+        "genovese_originale":  "A tôa no se ven vëgi.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A tavola non si diventa vecchi.",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  33,
+        "genovese_originale":  "A unn-a donna ben maiä sciûga fito a o sêu bugâ.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "A una donna ben sposata asciuga presto il suo bucato.",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  34,
+        "genovese_originale":  "A vegnâ a settemann-a dè tre zêuggie",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Lei verrà la settimana dei tre giovedì {{Spiegazione|Lei non verrà mai}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  35,
+        "genovese_originale":  "Adaxo barbé, che l\u0027ægua a s\u0027ascäda",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Adagio barbiere, che l\u0027acqua di scalda {{Spiegazione|Nei vari passaggi di un lavoro occorre procedere con cautela; in questo caso, usato anche con senso minaccioso ad avvertire che sta aumentando la rabbia}}",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  36,
+        "genovese_originale":  "Addio do fantin",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Addio dello scapolo {{Spiegazione|L\u0027origine di tale detto risale al 1245, alle nozze tra il nobile Opizzo Fieschi e Bianca dei Bianchi, dove venne data una festa sul sagrato della basilica dei Fieschi a Lavagna, dov\u0027era presente Papa Innocenzo IV, cugino dello sposo che era di passaggio per andare a Lione. Venne fatta una splendida torta, con una particolarità, che doveva essere mangiata in coppia tra un uomo e una donna; è una delle prime testimonianze di festa per l\u0027addio al celibato, che si ripete ancora oggi il 14 agosto a Lavagna}}",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino",
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  37,
+        "genovese_originale":  "Aggiuttâ a barca",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Aiuta la barca {{Spiegazione|Dare una mano}}",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  38,
+        "genovese_originale":  "Aggiuttâ i tô e i atru se ti pô",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Aiuti i tuoi e gli altri se puoi",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  39,
+        "genovese_originale":  "A-i morti, bacilli e stocchefisce no gh\u0027è casa che no i condisce",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Ai morti, fave secchi e stoccafisso non c\u0027è casa che non li condisce",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  40,
+        "genovese_originale":  "A-i Santi se veste i fantin, a San Martin grandi e piccin.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Ai santi si vestono i giovani, a San Martino grandi e piccolini. {{Spiegazione|Il 1º novembre, ricorrenza di Ognissanti, inizia ad arrivare il fresco, e si deve iniziare a coprire i più giovani, mentre a San Martino, l\u002711 novembre, dove arriva il freddo più pesante, anche i grandi e i piccolini. Da notare come la stagionalità è legata al calendario liturgico.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  41,
+        "genovese_originale":  "Amö vëgio o no fâ rûzze",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Amore vecchio non fa ruggine",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  42,
+        "genovese_originale":  "Andà a piggià o mâ da-o Rosso o Cartà",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare a prendere il male dal Rosso il Cartaio {{Spiegazione|Leggenda vuole che tale Rosso il cartaio fosse un napoletano, che mentre veniva portato alla ghigliottina, si preoccupava per la strada sconnessa e chiese carta e penna per scrivere un reclamo. In altre parole, non pensare ai proprio mali ma quelli degli altri.}}",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  43,
+        "genovese_originale":  "Andâ a sentì cantâ e bügaixe",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare a sentire cantare le lavandaie {{Spiegazione|Le lavandaie andavano a lavare nel Bisagno, e tendevano cantare. Vicino al fiume sorge il cimitero di Staglieno, pertanto tale modo di dire è relativo a chi è venuto a mancare}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  44,
+        "genovese_originale":  "Andâ de ramma in sambûgo",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare in ramo di sambuco {{Spiegazione|Saltare di palo in frasca}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  45,
+        "genovese_originale":  "Andâ in brodo de taggioin",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare in brodo di tagliolini {{Spiegazione|Essere felicissimo, gongolare come davanti a un piatto di tagliolini}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  46,
+        "genovese_originale":  "Andâ in Ciambelin pè scïgoe",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare in Pianbellino per zufoli {{Spiegazione|Andare a zonzo senza concludere nulla}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  47,
+        "genovese_originale":  "A-o primmo d\u0027Arvi tûtti i scemmi se fan corrì",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Al primo di aprile, tutti gli scemi si fanno correre",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  48,
+        "genovese_originale":  "Arrancâ o passo",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  49,
+        "genovese_originale":  "Arrëzise in scë molle",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Reggersi sulle molle {{Spiegazione|Si dici di una persona di salute cagionevole}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  50,
+        "genovese_originale":  "Arrigoeläze o gozzo",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Dare un\u0027aggiustatina al gozzo",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  51,
+        "genovese_originale":  "Aspëtâ a balla a-o botto",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Aspettare la palla al colpo {{Spiegazione|Aspettare l\u0027occasione giusta e prenderla al volo}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  52,
+        "genovese_originale":  "Avèi ciû balle che o sciû Giæe",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere più balle del signor Bietola {{Spiegazione|Nei proverbi liguri si utilizza la figura del signor Bietola per indicare un tizio un pò tonto, facilone, che in questo proverbio ha delle pretese ingiustificate}}",
+        "categoria":  "Luoghi e identità",
+        "tags":  [
+                     "Luoghi e identità"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  53,
+        "genovese_originale":  "Avèi ciû corna che cavelli",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere più corna che capelli",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  54,
+        "genovese_originale":  "Avèi ciû corna che unn-a cavagna de lûmasse",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere più corna che una cesta di lumache",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  55,
+        "genovese_originale":  "Avèi ciû cû che tre bagasce",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere più culo che tre bagasce {{Spiegazione|Avere molta fortuna}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  56,
+        "genovese_originale":  "Avèi ciû famme che o lö rango",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere più fame che un lupo zoppo",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  57,
+        "genovese_originale":  "Avèi o verme scimonin addosso",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere il verme scimunino addosso {{Spiegazione|Dicesi di un bambino irrequieto, mai calmo}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  58,
+        "genovese_originale":  "Avèi un e voxi e l\u0027altro e noxi",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Avere uno le voci e l\u0027altro le noci {{Spiegazione|Che chi si prende la fama di fare le cose, e poi c\u0027è chi ne guadagna i frutti}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  59,
+        "genovese_originale":  "Aveine e stacche pinn-e",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Averne le tasche piene {{Spiegazione|Essere stufo di qualcosa}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  60,
+        "genovese_originale":  "Avverdite da-i segnæ da Cristo, che te ghe o mettan in t\u0027un visto e non visto",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Guardati dai segnati di Cristo, che te lo mettono in un visto e non visto {{Spiegazione|I segnati da Cristo sono per tradizione chi soffre di malattie, come i gobbi, i zoppi, i non vedenti. Un atteggiamento triste e infelice, molto diffuso nel medioevo, dove chi era segnato era dovuto alla giustizia divina che ha visto in questo individuo qualcosa per punirlo.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  61,
+        "genovese_originale":  "Bäsigâ unn-a personn-a",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Altalenare una persona {{Spiegazione|Tenere sull\u0027altalena una persona, tenerla in ballo}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  62,
+        "genovese_originale":  "Beive comme unn-a terrazza",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Bere come una terrazza {{Spiegazione|Bere in maniera esagerata}}",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  63,
+        "genovese_originale":  "Buffâ e scriorbì non se pêu",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Sbuffare e succhiare non si può",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  64,
+        "genovese_originale":  "Caläse e braghe",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Calarsi i pantaloni {{Spiegazione|Significatto allegorico di chi perde una causa e viene sottomesso, usato nel gergo popolare}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  65,
+        "genovese_originale":  "Cangiâ e carte in t a",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Cambiare le carte in tavola",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  66,
+        "genovese_originale":  "Cantâ e portâ a croxe",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Cantare e portare la croce {{Spiegazione|Non si possono fare due cose nello stesso tempo, come appunto cantare, cioè gioire, e portare la croce, cioè soffrire}}",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  67,
+        "genovese_originale":  "Cäo costa l\u0027aggio",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Caro costa l\u0027aglio {{Spiegazione|Quando qualcosa costa molto cara, o che si ottiene solo a carissimo prezzo}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  68,
+        "genovese_originale":  "Carne che cresce",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  69,
+        "genovese_originale":  "Cattivo segnu quando a barca vëgia refûa peixe e stoppa",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Cattivo segno quando la barca vecchia rifiuta pece e stoppa {{Spiegazione|Riferito a chi non ce la fa più, che non regge nemmeno più gli aiuti}}",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  70,
+        "genovese_originale":  "Çento mezûa e un taggio solo",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Cento misure e un taglio solo {{Spiegazione|Prendere bene le misure, essere sicuro di quello che si fa prima di agire}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  71,
+        "genovese_originale":  "Cercâ o mâ comme i mëghi",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "{{Spiegazione|Cercare il male come i medici, cioè andarsi a cercare il male e i danni}}",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  72,
+        "genovese_originale":  "Chi à di çeppi pêu fä buscagge.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi ha dei ceppi può fare delle schegge {{Spiegazione|Chi ha molto può distruggere tutto e restargli molto poco}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  73,
+        "genovese_originale":  "Cha à a mussa à pan, cha à o belin stende a man",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "{{Spiegazione|Proverbio piccante e popolare che riveste una forma di saggezza popolare, che constata una situazione più facile nei confronti del gentil sesso, che nei confronti del sesso forte.}}",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  74,
+        "genovese_originale":  "Chi a tempo n\u0027aspëte tempo",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  75,
+        "genovese_originale":  "Chi arröba a un ladron, ha çent\u0027anni de perdon.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi ruba ad un ladrone – ha cento anni di perdono.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  76,
+        "genovese_originale":  "Chi aspëta l\u0027aggiûtto di parenti i ghe n\u0027à scinn-a che no ghe cazze i denti",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi aspetta l\u0027aiuto dei parenti ne ha fino a che non gli cadono i denti",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  77,
+        "genovese_originale":  "Chi ben særa, ben arve",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi ben chiude ben apre",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  78,
+        "genovese_originale":  "Chi dâ a mento a tûtte e niuë, no se mette in viaggio",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi guarda tutte le nuvole non si mette in viaggio",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  79,
+        "genovese_originale":  "Chi de vinti no sa, de trenta no n\u0027à",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "",
+        "categoria":  "Cibo e vino",
+        "tags":  [
+                     "Cibo e vino"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  80,
+        "genovese_originale":  "Chi vêu vive e stâ san da-i parenti stagghe lontan.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi vuole vivere e stare sano dai parenti stia lontano.",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  81,
+        "genovese_originale":  "Frevâ o cûrto e l\u0027è pezo che un tûrco.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Febbraio il corto è peggio di un turco.",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  82,
+        "genovese_originale":  "In bocca sarà n\u0027intran de mosche, chi no se fa avanti nisciun o conosce.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "In bocca chiusa non entrano mosche, chi non si fa avanti nessuno lo conosce. {{spiegazione|Tacere, restare defilati può risultare vantaggioso.}}",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  83,
+        "genovese_originale":  "L\u0027è megio avei e {{sic|braghe}} sgoarœ \u0027nto cû, che o cû sgoaròu inte {{sic|brâghe}}.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "È Meglio avere le braghe rotte al sedere, che il sedere rotto nelle braghe.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  84,
+        "genovese_originale":  "Natale a-o barco, Pasqua a-o tisson.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Natale al balcone, Pasqua al tizzone.",
+        "categoria":  "Meteo e stagioni",
+        "tags":  [
+                     "Meteo e stagioni"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  85,
+        "genovese_originale":  "O parroco de Nasche: i câsci in to cû i piggiava pe frasche.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Il parroco di Nasche: i calci nel sedere li prendeva per frasche.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  86,
+        "genovese_originale":  "Pe conosce un bôxardo bezêugna fâlo parlà trae votte.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Per conoscere un bugiardo bisogna farlo parlare tre volte.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  87,
+        "genovese_originale":  "Se Zena a l\u0027avesse a cianûa, de Milan ne faievan unn-a seportûa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Se Genova avesse una pianura, di Milano avrebbero fatto (facevano) una sepoltura.",
+        "categoria":  "Luoghi e identità",
+        "tags":  [
+                     "Luoghi e identità"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  88,
+        "genovese_originale":  "Voto da mainâ presto o se scorda, passâ a buriann-a ciû o no se ricorda.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Voto di marinaio: se lo dimentica presto, passata la buriana non se lo ricorda più.",
+        "categoria":  "Mare e navigazione",
+        "tags":  [
+                     "Mare e navigazione"
+                 ],
+        "fonte":  "Wikiquote (Proverbi liguri)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Proverbi_liguri"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  89,
+        "genovese_originale":  "Essere nella bratta.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Trovarsi nei guai o avere grossi problemi.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  90,
+        "genovese_originale":  "Essere miscio.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Essere senza soldi.",
+        "categoria":  "Denaro e affari",
+        "tags":  [
+                     "Denaro e affari"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  91,
+        "genovese_originale":  "Leggere la vita.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Sgridare, riprendere verbalmente una persona.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  92,
+        "genovese_originale":  "Magasin da legna curta.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Donna di malaffare.",
+        "categoria":  "Relazioni e famiglia",
+        "tags":  [
+                     "Relazioni e famiglia"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  93,
+        "genovese_originale":  "T\u0027e ciù scemmu de trei che piscian cuntruventu.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Sei più scemo di tre persone che fanno pipì controvento.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  94,
+        "genovese_originale":  "Anda a fase na vasca.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Andare a farsi un giro.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Modi di dire genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Modi_di_dire_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  95,
+        "genovese_originale":  "Se ti ti m\u0027irriti mi, ti ti t\u0027irriti ti; ti ti irriti l\u0027ê, e ti ti irriti tutti.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Se tu mi irriti, tu ti irriti, tu irriti lui (o lei), e tu irriti tutti.",
+        "categoria":  "Saggezza popolare",
+        "tags":  [
+                     "tradizione",
+                     "detti"
+                 ],
+        "fonte":  "Wikiquote (Scioglilingua genovesi)",
+        "fonti":  [
+                      "https://it.wikiquote.org/wiki/Scioglilingua_genovesi"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  96,
+        "genovese_originale":  "L\u0027é mêgio vîve da âxi che moî da lioìn.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "È meglio vivere da asini che morire da leoni.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "PAOLIN",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/proverbi.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  97,
+        "genovese_originale":  "O tenpo o passa e a mòrte a ven, biâti quelli ch\u0027àn fæto do ben.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Il tempo passa e la morte viene, beati coloro che hanno fatto del bene.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "PAOLIN",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/proverbi.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  98,
+        "genovese_originale":  "Scinn-a a-a mòrte se gh\u0027ariva vivi.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Fino alla morte ci si arriva vivi.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "PAOLIN",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/proverbi.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  99,
+        "genovese_originale":  "Figeu e gòtti no son mâi tròppi.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Figli e bicchieri non sono mai troppi.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "PAOLIN",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/proverbi.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  100,
+        "genovese_originale":  "Vâ ciù \u0027n amîgo che çento parenti.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Vale più un amico che cento parenti.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "PAOLIN",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/proverbi.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  101,
+        "genovese_originale":  "Chi no sappa no lappa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Chi non zappa non mangia.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  102,
+        "genovese_originale":  "Dio t\u0027avvarde da chi lëze un libbro solo.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Dio ti guardi da chi legge un libro solo.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  103,
+        "genovese_originale":  "I parenti en comme e scarpe, ciù son streiti ciù fan mä.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "I parenti sono come le scarpe: più sono stretti, più fanno male.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  104,
+        "genovese_originale":  "O cù e i dinê no se mostran a nisciun.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Il sedere e i soldi non si mostrano a nessuno.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  105,
+        "genovese_originale":  "Pestâ l\u0027ægua in to mortä.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Pestare l\u0027acqua nel mortaio, ossia perdere tempo.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  106,
+        "genovese_originale":  "Sbaglia finn-a o præve in to dî messa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Sbaglia perfino il prete nel dire messa.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  107,
+        "genovese_originale":  "Se i disonesti foissan nuvie, ghe saieiva de longo o diluvio.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Se i disonesti fossero nuvole, ci sarebbe sempre il diluvio.",
+        "tipo":  "proverbio",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "DAIMON",
+        "fonti":  [
+                      "https://www.daimon.org/lib/proverbi_genovesi_liguri.htm"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  108,
+        "genovese_originale":  "Fâ \u0027na figûa da cicolatê.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Fare una brutta figura.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MODI",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/modidire.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  109,
+        "genovese_originale":  "Êse inte sbigge.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Essere in difficoltà, al verde o rovinato.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MODI",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/modidire.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  110,
+        "genovese_originale":  "Êse pin de vento.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Essere molto ricco.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MODI",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/modidire.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  111,
+        "genovese_originale":  "Êse in trappa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Essere in gamba, forte e coraggioso.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MODI",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/modidire.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  112,
+        "genovese_originale":  "Me ven o magón.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Mi viene da piangere; sono commosso.",
+        "tipo":  "modo_di_dire",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MODI",
+        "fonti":  [
+                      "https://paolin.altervista.org/cult_tradiz/modidire.html"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  113,
+        "genovese_originale":  "Cieue cian cian ma cieue.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Piove piano piano, ma piove.",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MUGUGNO",
+        "fonti":  [
+                      "https://www.ilmugugnogenovese.it/scioglilingua-genovesi-prima-parte/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  114,
+        "genovese_originale":  "A-o meu neo, ghe neu nae noe, unn-a de neu nae noe a no veu anâ.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Al molo nuovo ci sono nove navi nuove; una non vuole partire.",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MUGUGNO",
+        "fonti":  [
+                      "https://www.ilmugugnogenovese.it/scioglilingua-genovesi-prima-parte/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  115,
+        "genovese_originale":  "Sò asæ s\u0027a sâ a sâ asæ pe sâ a sâsissa.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Non so se il sale basterà per salare la salsiccia.",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MUGUGNO",
+        "fonti":  [
+                      "https://www.ilmugugnogenovese.it/scioglilingua-genovesi-prima-parte/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  116,
+        "genovese_originale":  "G\u0027àngiei gh\u0027àn gi\u0027euggi e gi\u0027oege e gi\u0027unge cómme gi\u0027atri?",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Gli angeli hanno occhi, orecchie e unghie come gli altri?",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MUGUGNO",
+        "fonti":  [
+                      "https://www.ilmugugnogenovese.it/scioglilingua-genovesi-prima-parte/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  117,
+        "genovese_originale":  "Son zeneise, riso ræo, strenzo i denti e parlo ciæo.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Sono genovese, rido raramente, stringo i denti e parlo chiaro.",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "FRIENDS",
+        "fonti":  [
+                      "https://friendsofgenoa.org/dialetto-zeneize/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    },
+    {
+        "id":  118,
+        "genovese_originale":  "Scià scie scignoa, sciando scià xeua \u0027n scî sci.",
+        "grafia_oficia":  "",
+        "traduzione_letterale":  "",
+        "traduzione_senso":  "Signora, sciando si vola sugli sci.",
+        "tipo":  "scioglilingua",
+        "categoria":  "Da classificare",
+        "tags":  [
+
+                 ],
+        "fonte":  "MUGUGNO",
+        "fonti":  [
+                      "https://www.ilmugugnogenovese.it/scioglilingua-genovesi-prima-parte/"
+                  ],
+        "licenza":  "DA_VERIFICARE",
+        "stato_verifica":  "da_verificare"
+    }
+]
