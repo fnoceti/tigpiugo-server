@@ -86,20 +86,23 @@
     "font_size_tasto": 16,
     "righe": [
       [
-        "æ",
-        "ç",
-        "é",
-        "è",
-        "ê",
-        "ô"
-      ],
-      [
-        "ö",
-        "û",
-        "ü",
         "à",
+        "â",
+        "é",
+        "ê",
+        "è",
+        "æ",
         "ì",
         "î"
+      ],
+      [
+        "ò",
+        "ö",
+        "ó",
+        "ô",
+        "ù",
+        "û",
+        "ç"
       ]
     ]
   },
@@ -197,7 +200,7 @@
       "quiz": "🎯 Quiz",
       "spazio": "🗺️ Spazio",
       "tempo": "⏳ Tempo",
-      "modi": "💬 Modi di dire",
+      "modi": "💬 Proverbi e modi",
       "cuciniera": "🍲 Cuciniera"
     },
     "cards_hint": "Tocca l'immagine per scaricare o condividere",
@@ -685,7 +688,7 @@
       "centrato": true,
       "titolo_colore": "#BA0A30",
       "titolo_size": 21,
-      "descrizione": "Cartoline, Grafîa Ofiçiâ, voci reali, quiz, geografia ligure, storia, modi di dire e ricette della tradizione.",
+      "descrizione": "Cartoline, Grafîa Ofiçiâ, voci reali, quiz, geografia ligure, storia, proverbi, modi di dire e ricette della tradizione.",
       "descrizione_size": 13.2,
       "riquadri_per_riga": 2,
       "riquadri_altezza": 124,
@@ -696,7 +699,7 @@
         {
           "id": "cards",
           "titolo": "Cards",
-          "sottotitolo": "Proverbi, frasi e cartoline",
+          "sottotitolo": "Frasi, letture e cartoline",
           "colore": "#FFF5EE",
           "bordo": "#E09F7D",
           "colore_testo": "#5C2812",
@@ -761,8 +764,8 @@
         },
         {
           "id": "modi",
-          "titolo": "Modi di dire",
-          "sottotitolo": "Detti, metafore e proverbi",
+          "titolo": "Proverbi e modi di dire",
+          "sottotitolo": "Proverbi (Frisoni), detti e metafore",
           "colore": "#DCDCDC",
           "bordo": "#9E9E9E",
           "colore_testo": "#212121",

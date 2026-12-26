@@ -117,6 +117,15 @@ if os.path.exists("metafore.json"):
     except Exception as e:
         print(f">>> Avviso metafore.json: {e}", flush=True)
 
+PROVERBI_FRISONI = []
+if os.path.exists("proverbi_frisoni.json"):
+    try:
+        with open("proverbi_frisoni.json", "r", encoding="utf-8") as f:
+            PROVERBI_FRISONI = json.load(f)
+        print(f">>> Caricati {len(PROVERBI_FRISONI)} proverbi Frisoni (1910).", flush=True)
+    except Exception as e:
+        print(f">>> Avviso proverbi_frisoni.json: {e}", flush=True)
+
 PAROLE_GATTO = ["belìn", "móssa", "mossa", "mèrda", "càsso", "casso", "cû", "balle", "cogge", "cógge"]
 if os.path.exists("parole_del_gatto.json"):
     try:
@@ -3572,20 +3581,36 @@ def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: i
             kw = [str(k).strip().lower() for k in (c.get("keywords") or []) if str(k).strip()]
             break
     pool = []
-    src_m = METAFORE if "METAFORE" in globals() and METAFORE else []
-    for m in src_m:
-        if not isinstance(m, dict):
+    src_p = PROVERBI_FRISONI if "PROVERBI_FRISONI" in globals() and PROVERBI_FRISONI else []
+    for p in src_p:
+        if not isinstance(p, dict):
             continue
-        lij = str(m.get("lij") or "").strip()
-        it = str(m.get("it") or "").strip()
-        tit = str(m.get("titolo") or "").strip()
+        lij = str(p.get("lij") or "").strip()
+        it = str(p.get("it") or "").strip()
+        tema = str(p.get("tema") or "").strip()
+        tit = f"Proverbio · {tema} (Frisoni 1910)" if tema else "Proverbio (Frisoni 1910)"
         if not lij or not it:
             continue
-        if kw:
-            blob = f"{lij} {it} {tit}".lower()
+        if cat_clean != "proverbi" and kw:
+            blob = f"{lij} {it} {tema}".lower()
             if not any(k in blob for k in kw):
                 continue
         pool.append({"lij": lij, "it": it, "titolo": tit})
+    if cat_clean != "proverbi":
+        src_m = METAFORE if "METAFORE" in globals() and METAFORE else []
+        for m in src_m:
+            if not isinstance(m, dict):
+                continue
+            lij = str(m.get("lij") or "").strip()
+            it = str(m.get("it") or "").strip()
+            tit = str(m.get("titolo") or "").strip()
+            if not lij or not it:
+                continue
+            if kw:
+                blob = f"{lij} {it} {tit}".lower()
+                if not any(k in blob for k in kw):
+                    continue
+            pool.append({"lij": lij, "it": it, "titolo": tit})
 
     q_clean = (q or "").strip()
     if q_clean:
