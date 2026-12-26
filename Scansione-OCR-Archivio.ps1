@@ -2,7 +2,7 @@
 [CmdletBinding()]
 param(
     [string]$Cartella = 'F:\OneDrive\Immagini\Genovesate',
-    [string]$CartellaRisultati = 'Q:\Programmi\App\server_zeneize\OCR_Genovesate',
+    [string]$CartellaRisultati = 'Q:\Programmi\App\Archivio_Documenti\OCR',
     [string]$Tesseract = '',
     [string]$Lingue = 'ita+eng',
     [int]$TimeoutSecondi = 120,
