@@ -3,7 +3,7 @@
   "categorie": [
     {
       "id": "pesto",
-      "titolo": "Pésto"
+      "titolo": "Pesto"
     },
     {
       "id": "primi",
@@ -23,7 +23,7 @@
     },
     {
       "id": "focacce",
-      "titolo": "Fugàsse e Pàn"
+      "titolo": "Lievitati"
     },
     {
       "id": "dolci",
@@ -31,23 +31,23 @@
     },
     {
       "id": "magro",
-      "titolo": "De mâgro"
+      "titolo": "Di magro"
     },
     {
       "id": "carne",
-      "titolo": "De càrne"
+      "titolo": "Di carne"
     }
   ],
   "ricette": [
     {
       "id": "agiada_ligure",
-      "titolo_ze": "Agiâ (Agiâda lìgure)",
-      "titolo_it": "Aggiadda (Agliata ligure)",
+      "titolo_ze": "Agiàdda",
+      "titolo_it": "Agliata ligure",
       "categorie": [
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Antica salsa cotta a base d'aglio, mollica di pane e aceto della tradizione marinara e contadina ligure.",
@@ -81,7 +81,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Media",
       "nota_storica": "Tipica salsa emulsionata dell'entroterra imperiese preparata nel mortaio con l'aglio dolce di Vessalico.",
@@ -864,7 +864,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "2 mesi (maturazione)",
       "difficolta": "Media",
       "nota_storica": "Antica pasta fermentata di acciughe o sarde sotto sale, affine al garum mediterraneo, tipica del Ponente ligure.",
@@ -1275,7 +1275,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "10 min",
       "difficolta": "Facile",
       "nota_storica": "Crema spalmabile tradizionale della Riviera di Ponente ottenuta dalle olive della cultivar taggiasca.",
@@ -1473,7 +1473,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Salsa contadina del recupero che valorizza i ciuffi più teneri delle carote fresche dell'orto.",
@@ -1511,7 +1511,7 @@
         "salse",
         "carne"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "20 min",
       "difficolta": "Facile",
       "nota_storica": "Condimento rustico dell'Appennino ligure-savonese usato per insaporire minestroni, polenta e crostini caldi.",
@@ -1541,7 +1541,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Variante aromatica ligure interamente dedicata alla maggiorana («pèrsa»), erba regina della cucina genovese.",
@@ -1790,7 +1790,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Battuto marino dei portuali genovesi addetti alla zavorra delle navi, ottimo su pane bruscato e gallette.",
@@ -1978,7 +1978,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "20 min",
       "difficolta": "Facile",
       "nota_storica": "Salsa vellutata del Tigullio e dell'entroterra chiavarese a base di nocciole «Misto Chiavari».",
@@ -2012,7 +2012,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "20 min",
       "difficolta": "Media",
       "nota_storica": "Salsa simbolo della cucina di magro genovese, compagna tradizionale di pansoti, corzetti e lasagnette di castagne.",
@@ -2050,7 +2050,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Antica salsa bianca genovese in agrodolce leggero per verdure lesse, carni bianche e pesci.",
@@ -2084,7 +2084,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "10 min",
       "difficolta": "Facile",
       "nota_storica": "Citronette aromatica ligure pensata per esaltare il pesce bianco lesso senza coprirne la delicatezza.",
@@ -2118,7 +2118,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "15 min",
       "difficolta": "Facile",
       "nota_storica": "Salsa verde tradizionale di Genova per bolliti, cappon magro, uova sode e pesci lessi.",
@@ -2369,7 +2369,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "20 min",
       "difficolta": "Facile",
       "nota_storica": "Sugo veloce e saporito di magro, perfetto per condire spaghetti, piccagge o verdure lesse.",
@@ -2403,7 +2403,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "30 min",
       "difficolta": "Facile",
       "nota_storica": "Condimento primaverile classico con i carciofi spinosi della piana d'Albenga.",
@@ -2433,7 +2433,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "40 min",
       "difficolta": "Facile",
       "nota_storica": "Sugo boschivo tradizionale dell'entroterra ligure con funghi porcini («fónzi néigri») e pomodoro.",
@@ -2467,7 +2467,7 @@
         "salse",
         "magro"
       ],
-      "sottosezione": "Salse e Tócci",
+      "sottosezione": "Salse e tocchi",
       "tempo": "1 ora 15 min",
       "difficolta": "Media",
       "nota_storica": "Classico della cucina genovese dei giorni di vigilia: riproduce la ricchezza del tócco di carne usando porcini secchi, pinoli e odori.",
