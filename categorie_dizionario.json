@@ -23,7 +23,7 @@
     },
     {
       "id": "cucina",
-      "titolo": "Cucina, Tavola e Piante",
+      "titolo": "Cucina e Tavola",
       "icona": "restaurant",
       "colore": "#7A583B",
       "sfondo": "#EADCCF"
@@ -36,25 +36,11 @@
       "sfondo": "#FFEDD5"
     },
     {
-      "id": "luoghi",
-      "titolo": "Quartieri e Toponomastica",
-      "icona": "location_city",
-      "colore": "#3B7A45",
-      "sfondo": "#F0FFF0"
-    },
-    {
       "id": "saluti",
       "titolo": "Saluti e Frasario Rapido",
       "icona": "chat",
       "colore": "#B45309",
       "sfondo": "#FEF9C3"
-    },
-    {
-      "id": "modi",
-      "titolo": "Modi di dire e Proverbi",
-      "icona": "auto_awesome",
-      "colore": "#424242",
-      "sfondo": "#DCDCDC"
     },
     {
       "id": "trasporti",
@@ -69,170 +55,23 @@
       "icona": "smartphone",
       "colore": "#0F766E",
       "sfondo": "#CCFBF1"
+    },
+    {
+      "id": "piante",
+      "titolo": "Piante",
+      "icona": "local_florist",
+      "colore": "#166534",
+      "sfondo": "#DCFCE7"
+    },
+    {
+      "id": "piante_commestibili",
+      "titolo": "Piante commestibili",
+      "icona": "eco",
+      "colore": "#4D7C0F",
+      "sfondo": "#ECFCCB"
     }
   ],
   "voci": [
-    {
-      "it": "a bizzeffe",
-      "lij": "a bezèffe, abrétio, a mùggi, a sgoàsso",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a bruciapelo",
-      "lij": "tùtt’asémme, a-a chéita",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a capo chino",
-      "lij": "co-a tésta bàssa, co-a tésta chéutta",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a capofitto",
-      "lij": "a tésta in zu, con inpégno",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a carponi",
-      "lij": "in gatón, a quàttro gànbe",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a casaccio",
-      "lij": "abrétio, asbæra",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a catafascio",
-      "lij": "a catafàscio, a mùggio, abrétio",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a catinelle",
-      "lij": "a masétte, a ségge, a derûo, a rótta de còllo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a cavalluccio",
-      "lij": "a cavalìn, in camalétta, in spalétta",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a credito",
-      "lij": "a crédito, in crénsa, a póffo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a crepapelle",
-      "lij": "a scciatapànsa, a crepapànsa, a quàttro ganàsce",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a dispetto",
-      "lij": "a despêto, a so màrso despêto, pe fìcca",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a distesa",
-      "lij": "a-a destéiza",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a fianco",
-      "lij": "a fiànco, da-a vixìn, da-arénte",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a fiotti",
-      "lij": "a mùggi, a mòuxi",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a folate",
-      "lij": "a ràfeghe, a bolæ",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a frotte",
-      "lij": "a stréuppe, a stréppe",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a garganella",
-      "lij": "a-a catalànn-a",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a malapena",
-      "lij": "a malapénn-a",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a memoria",
-      "lij": "a memöia, a ménte",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a orologeria",
-      "lij": "a ténpo, a relêuio",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a pennello",
-      "lij": "a penéllo, a fî, ingoâ",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a poco a poco",
-      "lij": "a pitìn a pitìn",
-      "tags": [
-        "modi"
-      ]
-    },
     {
       "it": "a presto",
       "lij": "a tra no goæi",
@@ -241,80 +80,17 @@
       ]
     },
     {
-      "it": "a ridosso",
-      "lij": "a redòsso, a-o redòsso",
+      "it": "abete",
+      "lij": "abêto",
       "tags": [
-        "modi"
+        "piante"
       ]
     },
     {
-      "it": "a rischio",
-      "lij": "a réizego, a rìschio",
+      "it": "acacia",
+      "lij": "acàccia",
       "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a ruffa raffa",
-      "lij": "a bæra a bæra",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a scavezzacollo",
-      "lij": "a ronpicòllo, a rubatón",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a scrocco",
-      "lij": "a giàbba, a ùffo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a spizzico",
-      "lij": "a panchéutto e menuétti, a pitìn a pitìn",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a squarciagola",
-      "lij": "a squarsagôa",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a strati",
-      "lij": "a seu pe seu",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a tastone",
-      "lij": "a tastón, a l’atàsto",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a tracolla",
-      "lij": "a stracòlla, a tracòlla",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "a un dipresso",
-      "lij": "a un diprèsso",
-      "tags": [
-        "modi"
+        "piante"
       ]
     },
     {
@@ -333,10 +109,24 @@
       ]
     },
     {
+      "it": "acero campestre",
+      "lij": "éubio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "aceto",
       "lij": "axòu",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "acetosa",
+      "lij": "agrétta",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -347,34 +137,6 @@
       ]
     },
     {
-      "it": "acqua battesimale",
-      "lij": "ægoa do batæximo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "acqua della pasta",
-      "lij": "ægoa de viànda",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "acqua di colonia",
-      "lij": "ægoa de Colònia",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "acqua di fiori d’arancio",
-      "lij": "ægoa de sciô de çetrón",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "acqua di mare",
       "lij": "ægoa de mâ, ægoa sâ",
       "tags": [
@@ -382,24 +144,9 @@
       ]
     },
     {
-      "it": "acqua piovana",
-      "lij": "ægoa ciuvànn-a",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "acqua potabile",
-      "lij": "ægoa da béive",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "Acquario",
       "lij": "acquâio, acquàrio",
       "tags": [
-        "luoghi",
         "moderno"
       ]
     },
@@ -441,10 +188,25 @@
       ]
     },
     {
+      "it": "agave",
+      "lij": "èrba spâ",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "aglio",
       "lij": "àggio",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "aglio maschio",
+      "lij": "àggio sénsa spîghi",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -462,6 +224,13 @@
       ]
     },
     {
+      "it": "agretto",
+      "lij": "agrétto",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "aguglia",
       "lij": "àgogia",
       "tags": [
@@ -473,13 +242,6 @@
       "lij": "pèrdigiórni",
       "tags": [
         "uccelli"
-      ]
-    },
-    {
-      "it": "al sorgere del sole",
-      "lij": "a-o levâ do sô",
-      "tags": [
-        "modi"
       ]
     },
     {
@@ -498,31 +260,17 @@
       ]
     },
     {
-      "it": "Alassio",
-      "lij": "Aràsce, Aràsci",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Albaro",
-      "lij": "Arbâ",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Albenga",
-      "lij": "Arbénga",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "albergo",
       "lij": "albèrgo, abèrgo",
       "tags": [
         "moderno"
+      ]
+    },
+    {
+      "it": "albero",
+      "lij": "èrbo",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -534,10 +282,24 @@
       ]
     },
     {
+      "it": "albero di giuda",
+      "lij": "èrbo de Giùdda",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "albicocca",
       "lij": "bricòcalo (sm), armognìn (sm)",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "alga",
+      "lij": "æga",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -558,14 +320,15 @@
       "it": "alloro",
       "lij": "öféuggio",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
-      "it": "alone intorno alla luna",
-      "lij": "çèrcio da lùnn-a",
+      "it": "aloe",
+      "lij": "aloè",
       "tags": [
-        "modi"
+        "piante"
       ]
     },
     {
@@ -600,62 +363,6 @@
       ]
     },
     {
-      "it": "andare a letto",
-      "lij": "andâ/anâ in létto, andâ/anâ a cóccio",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare a monte",
-      "lij": "andâ/anâ a mónte",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare con le gambe aperte",
-      "lij": "andâ/anâ sciaròu",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare in galera",
-      "lij": "andâ/anâ in galêa, in prexón, into lòcche, inte l’öca",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare in prigione",
-      "lij": "andâ/anâ in prexón, in galêa, into lòcche, inte l’öca",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare in visibilio",
-      "lij": "andâ/anâ in bròddo de tagiæn, mâvegiâse fêua de mòddo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare molto veloce",
-      "lij": "andâ/anâ cómme o scénto",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
-      "it": "andare per le lunghe",
-      "lij": "dâghe de ciàtto",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "anguilla",
       "lij": "anghìlla",
       "tags": [
@@ -677,13 +384,6 @@
       ]
     },
     {
-      "it": "aquila di mare",
-      "lij": "àquila de mâ",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "aragosta",
       "lij": "aragósta",
       "tags": [
@@ -698,13 +398,6 @@
       ]
     },
     {
-      "it": "Arenzano",
-      "lij": "Rensén, Insén",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "armadio",
       "lij": "armâio",
       "tags": [
@@ -712,24 +405,10 @@
       ]
     },
     {
-      "it": "arricciare il naso",
-      "lij": "arufâ o nâzo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "arrivederci",
       "lij": "a revéise",
       "tags": [
         "saluti"
-      ]
-    },
-    {
-      "it": "arrossamento della pelle per sudore",
-      "lij": "câdànn-e, câdànie",
-      "tags": [
-        "modi"
       ]
     },
     {
@@ -748,17 +427,24 @@
       ]
     },
     {
-      "it": "artiglio del diavolo",
-      "lij": "ciöta do diâo",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "asino",
       "lij": "âze",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "asparago",
+      "lij": "spægo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "asparago selvatico",
+      "lij": "spægo sarvægo",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -806,17 +492,17 @@
       ]
     },
     {
-      "it": "avere le traveggole",
-      "lij": "avéi i éuggi che fàn ci æbèlle",
-      "tags": [
-        "modi"
-      ]
-    },
-    {
       "it": "avvocato",
       "lij": "avocâto",
       "tags": [
         "mestieri"
+      ]
+    },
+    {
+      "it": "azalea",
+      "lij": "azalêa",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -838,6 +524,13 @@
       "lij": "pogiölo, terasìn",
       "tags": [
         "mestieri"
+      ]
+    },
+    {
+      "it": "bambù",
+      "lij": "banbù",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -874,7 +567,8 @@
       "it": "basilico",
       "lij": "baxaicò, baxeicò",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -923,10 +617,24 @@
       ]
     },
     {
+      "it": "betulla",
+      "lij": "betólla",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "bianchetti",
       "lij": "gianchétti",
       "tags": [
         "pesci"
+      ]
+    },
+    {
+      "it": "biancospino",
+      "lij": "giancospìn",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -945,10 +653,18 @@
       ]
     },
     {
+      "it": "bieta",
+      "lij": "giæa",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "bietola",
       "lij": "giæa",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -973,24 +689,10 @@
       ]
     },
     {
-      "it": "Bisagno",
-      "lij": "Bezàgno",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "biscia",
       "lij": "bìscia",
       "tags": [
         "animali"
-      ]
-    },
-    {
-      "it": "Boccadasse",
-      "lij": "Bocadâze",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -1001,17 +703,17 @@
       ]
     },
     {
-      "it": "Bolzaneto",
-      "lij": "Bösanæo, Borsanæo",
+      "it": "boraggine",
+      "lij": "borâxa",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
       ]
     },
     {
-      "it": "Bordighera",
-      "lij": "Bordighêa",
+      "it": "borragine",
+      "lij": "borâxa",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
       ]
     },
     {
@@ -1019,6 +721,13 @@
       "lij": "bórsa",
       "tags": [
         "mestieri"
+      ]
+    },
+    {
+      "it": "bosso",
+      "lij": "bùscio",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1043,6 +752,13 @@
       ]
     },
     {
+      "it": "broccolo",
+      "lij": "bròcolo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "brodo",
       "lij": "bròddo",
       "tags": [
@@ -1054,6 +770,13 @@
       "lij": "gàtta",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "brugo",
+      "lij": "brûgo",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1164,6 +887,13 @@
       ]
     },
     {
+      "it": "camelia",
+      "lij": "camélia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "camera",
       "lij": "stànsia, stànsa, càmia",
       "tags": [
@@ -1189,13 +919,6 @@
       "lij": "caméllo",
       "tags": [
         "animali"
-      ]
-    },
-    {
-      "it": "Camogli",
-      "lij": "Camóggi",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -1228,6 +951,20 @@
       ]
     },
     {
+      "it": "canna",
+      "lij": "cànn-a",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "canna d'India",
+      "lij": "cànn-a d’Índia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "canoa",
       "lij": "canöa",
       "tags": [
@@ -1247,6 +984,13 @@
       "lij": "cansón",
       "tags": [
         "moderno"
+      ]
+    },
+    {
+      "it": "capelvenere",
+      "lij": "capovénere",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1281,7 +1025,8 @@
       "it": "carciofo",
       "lij": "articiòcca (sf), ardiciòcca (sf)",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -1292,10 +1037,31 @@
       ]
     },
     {
-      "it": "Carignano",
-      "lij": "Caignàn, Carignàn, Cavignàn",
+      "it": "cardo",
+      "lij": "gàrdo",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cardo benedetto",
+      "lij": "gàrdo sànto",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cardo mariano",
+      "lij": "gàrdo mariàn",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cardo selvatico",
+      "lij": "spinón",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -1309,7 +1075,8 @@
       "it": "carota",
       "lij": "caròtoa, caròtta",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -1378,13 +1145,6 @@
       ]
     },
     {
-      "it": "Castelletto",
-      "lij": "castelétto",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "catena",
       "lij": "cadénn-a",
       "tags": [
@@ -1407,17 +1167,68 @@
       ]
     },
     {
+      "it": "cavolfiore",
+      "lij": "cousciô",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "cavolo",
       "lij": "cöo",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo cappuccio",
+      "lij": "cöo garbûxo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo lombardo",
+      "lij": "cöo lonbàrdo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo navone",
+      "lij": "navón",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo nero",
+      "lij": "cöo néigro",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo rapa",
+      "lij": "ravacöo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cavolo romano",
+      "lij": "cöo bròcolo",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
       "it": "cece",
       "lij": "çéixou",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -1425,13 +1236,6 @@
       "lij": "mûzou",
       "tags": [
         "pesci"
-      ]
-    },
-    {
-      "it": "Celle",
-      "lij": "Çélle",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -1456,13 +1260,6 @@
       ]
     },
     {
-      "it": "Certosa",
-      "lij": "certôza",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "cervo",
       "lij": "çèrvo",
       "tags": [
@@ -1470,17 +1267,17 @@
       ]
     },
     {
+      "it": "cetriolo",
+      "lij": "chighéumou",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "chi",
       "lij": "chi (pron)",
       "tags": [
         "saluti"
-      ]
-    },
-    {
-      "it": "Chiavari",
-      "lij": "Ciâvai",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -1524,6 +1321,34 @@
       "lij": "ciâo",
       "tags": [
         "saluti"
+      ]
+    },
+    {
+      "it": "cicerbita",
+      "lij": "scixèrboa",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "ciclamino",
+      "lij": "ciclamìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "cicoria",
+      "lij": "radición",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cicoria di campo",
+      "lij": "costétto",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -1580,7 +1405,22 @@
       "it": "cipolla",
       "lij": "çiòula, çevólla (arc)",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "cipresso",
+      "lij": "çiprèsso",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "cipresso femmina",
+      "lij": "çipresìnn-a",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1609,13 +1449,6 @@
       "lij": "còfano",
       "tags": [
         "trasporti"
-      ]
-    },
-    {
-      "it": "Cogoleto",
-      "lij": "Coghêuo, Cogoêuo",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -1684,13 +1517,6 @@
       ]
     },
     {
-      "it": "Cornigliano",
-      "lij": "Cornigén",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "corriera",
       "lij": "corêa, coriêra (it)",
       "tags": [
@@ -1711,6 +1537,13 @@
       "tags": [
         "pesci",
         "cucina"
+      ]
+    },
+    {
+      "it": "crescione",
+      "lij": "cresción",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -1746,6 +1579,20 @@
       "lij": "dàino",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "dalia",
+      "lij": "dàlia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "dente di leone",
+      "lij": "dénte de lión",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -1805,6 +1652,20 @@
       ]
     },
     {
+      "it": "edera",
+      "lij": "léloa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "elce",
+      "lij": "èrxo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "elefante",
       "lij": "elefànte, lionfànte, liofànte",
       "tags": [
@@ -1828,10 +1689,213 @@
       ]
     },
     {
+      "it": "erba",
+      "lij": "èrba",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba biscia",
+      "lij": "èrba bìscia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba buonenrico",
+      "lij": "spinàsso sarvægo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "erba canfora",
+      "lij": "èrba cànfora",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba cardellina",
+      "lij": "èrba cardænn-a",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba cedrina",
+      "lij": "èrba loîza",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba cipollina",
+      "lij": "çioulétta sarvæga",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "erba colombina",
+      "lij": "èrba minsæa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba cotognina",
+      "lij": "camamìlla româna",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba cristallina",
+      "lij": "èrba giàssa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba fetida",
+      "lij": "èrba chi spùssa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba gatta",
+      "lij": "èrba gàtta",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba ghiaccio",
+      "lij": "èrba giàssa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba limona",
+      "lij": "èrba çetronæa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba luisa",
+      "lij": "èrba loîza",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba marcorella",
+      "lij": "èrba marcaiêua",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba medica",
+      "lij": "èrba mêga",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba melissa",
+      "lij": "èrba çetronêa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba sanguinaria",
+      "lij": "èrba fumaiêua",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba santamaria",
+      "lij": "èrba santamàia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba sensitiva",
+      "lij": "èrba sensitîva",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba serpentina",
+      "lij": "èrba serpentìnn-a",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba seta selvatica",
+      "lij": "sæa sarvæga",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erba stella",
+      "lij": "èrba stélla",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "erica",
+      "lij": "brûgo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erica arborea",
+      "lij": "brûgo da pìppe",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "erica scoparia",
+      "lij": "brûgo da spasoîe",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "eucalipto",
+      "lij": "oucalìtto",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "fabbro",
       "lij": "ferâ",
       "tags": [
         "mestieri"
+      ]
+    },
+    {
+      "it": "faggio",
+      "lij": "fò",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1845,14 +1909,30 @@
       "it": "fagiolino",
       "lij": "faxolìn",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
       "it": "fagiolo",
       "lij": "faxeu",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "fagiolo borlotto",
+      "lij": "faxeu lumê",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "fagiolo rampicante",
+      "lij": "faxeu in ràmma",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -1920,10 +2000,31 @@
       ]
     },
     {
+      "it": "fava fresca",
+      "lij": "bazànn-a",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "fava secca",
+      "lij": "bacìllo",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "fazzoletto",
       "lij": "mandìllo",
       "tags": [
         "mestieri"
+      ]
+    },
+    {
+      "it": "felce",
+      "lij": "frêxa",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -1948,13 +2049,6 @@
       ]
     },
     {
-      "it": "Finale",
-      "lij": "finâle",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "finestra",
       "lij": "barcón (sm)",
       "tags": [
@@ -1969,17 +2063,122 @@
       ]
     },
     {
+      "it": "finocchietto",
+      "lij": "fenogétto",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio",
+      "lij": "fenóggio",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio agro",
+      "lij": "fenóggio âgro",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio di mare",
+      "lij": "basìggia",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio dolce",
+      "lij": "fenóggio dôçe",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio marino",
+      "lij": "basìggia",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "finocchio selvatico",
+      "lij": "fenogiæa",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "fiordaliso",
+      "lij": "batisêuxoa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore",
+      "lij": "sciô",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore d'arancio",
+      "lij": "sciô de çetrón",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore da morto",
+      "lij": "velutìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore dei cappuccini",
+      "lij": "sciô di capuçìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore di ginestra",
+      "lij": "galétto",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore di melograno",
+      "lij": "sciô de meigranâ",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "fiore di zucca",
+      "lij": "sciô de sùcca",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "fiore di zucchina",
+      "lij": "sciô de suchìn",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "focaccia",
       "lij": "fugàssa",
       "tags": [
         "cucina"
-      ]
-    },
-    {
-      "it": "Foce",
-      "lij": "fôxe",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -2039,6 +2238,13 @@
       ]
     },
     {
+      "it": "frassino",
+      "lij": "fràscio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "freno",
       "lij": "frén",
       "tags": [
@@ -2089,6 +2295,13 @@
       ]
     },
     {
+      "it": "gaggia",
+      "lij": "gazîa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "galea / galera",
       "lij": "galêa",
       "tags": [
@@ -2119,6 +2332,20 @@
       ]
     },
     {
+      "it": "garofano",
+      "lij": "ganéufano",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "garofano indiano",
+      "lij": "velutìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "gatto",
       "lij": "gàtto, mìgno",
       "tags": [
@@ -2133,10 +2360,38 @@
       ]
     },
     {
-      "it": "Genova",
-      "lij": "Zêna",
+      "it": "gelsomino",
+      "lij": "giâsemìn",
       "tags": [
-        "luoghi"
+        "piante"
+      ]
+    },
+    {
+      "it": "gelsomino d'Arabia",
+      "lij": "giamélla",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "gelsomino di Spagna",
+      "lij": "giâsemìn de Spàgna",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "gelsomino selvatico",
+      "lij": "giâsemìn sarvægo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "geranio",
+      "lij": "girànio",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2154,10 +2409,66 @@
       ]
     },
     {
+      "it": "giglio",
+      "lij": "lilìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "giglio delle valli",
+      "lij": "lìvio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "ginepro",
+      "lij": "zenéivio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "ginepro di Virginia",
+      "lij": "ginêpro rósso",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "ginestra",
+      "lij": "zenèstra",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "ginestra dei carbonai",
+      "lij": "scanabécco",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "giornale",
       "lij": "giornâle",
       "tags": [
         "moderno"
+      ]
+    },
+    {
+      "it": "giunchiglia",
+      "lij": "zonchìggia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "giunco da stuoie",
+      "lij": "sàgna",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2233,17 +2544,32 @@
       ]
     },
     {
-      "it": "Imperia",
-      "lij": "Inpéria, Inpêia",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "insalata",
       "lij": "insalàtta",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "insalata mista",
+      "lij": "mescolànsa",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "insalata novella",
+      "lij": "insalàtta noêla",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "insalata tenera",
+      "lij": "insalatìnn-a",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2254,17 +2580,17 @@
       ]
     },
     {
-      "it": "Italia",
-      "lij": "Itàlia",
+      "it": "ippocastano",
+      "lij": "castàgno d’Ìndia",
       "tags": [
-        "luoghi"
+        "piante"
       ]
     },
     {
-      "it": "là",
-      "lij": "la (avv)",
+      "it": "iris",
+      "lij": "îris",
       "tags": [
-        "saluti"
+        "piante"
       ]
     },
     {
@@ -2286,8 +2612,14 @@
       "it": "lanterna",
       "lij": "lantèrna",
       "tags": [
-        "mestieri",
-        "luoghi"
+        "mestieri"
+      ]
+    },
+    {
+      "it": "larice",
+      "lij": "lèrxo",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2301,14 +2633,57 @@
       "it": "lattuga",
       "lij": "leitûga",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
-      "it": "Lavagna",
-      "lij": "ciàppa, lavàgna",
+      "it": "lattuga cappuccina",
+      "lij": "leitûga capuçìnn-a",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "lattuga crespa",
+      "lij": "risétto",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "lattuga romana",
+      "lij": "leitûga françéize",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "lauro rosso",
+      "lij": "baxapræve",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "lavanda",
+      "lij": "spîgo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "leccio",
+      "lij": "èrxo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "lenticchia",
+      "lij": "lentìggia",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2333,13 +2708,6 @@
       ]
     },
     {
-      "it": "Lerici",
-      "lij": "Lèrxi, Lèrze",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "letto",
       "lij": "létto",
       "tags": [
@@ -2354,10 +2722,10 @@
       ]
     },
     {
-      "it": "Liguria",
-      "lij": "Ligùria",
+      "it": "lillà",
+      "lij": "lilà",
       "tags": [
-        "luoghi"
+        "piante"
       ]
     },
     {
@@ -2365,13 +2733,6 @@
       "lij": "limón",
       "tags": [
         "cucina"
-      ]
-    },
-    {
-      "it": "Loano",
-      "lij": "Lêua, Loàn (it)",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -2410,6 +2771,13 @@
       ]
     },
     {
+      "it": "là",
+      "lij": "la (avv)",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
       "it": "macchina",
       "lij": "màchina",
       "tags": [
@@ -2442,7 +2810,15 @@
       "it": "maggiorana",
       "lij": "pèrsa",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "magnolia",
+      "lij": "magnòlia",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2457,6 +2833,13 @@
       "lij": "pòrco, maiâle (it)",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "malva",
+      "lij": "vàrma",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2481,13 +2864,6 @@
       ]
     },
     {
-      "it": "Marassi",
-      "lij": "Maràsci",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "marcia",
       "lij": "màrcia",
       "tags": [
@@ -2506,6 +2882,13 @@
       "lij": "marêa, flùsso e riflùsso do mâ",
       "tags": [
         "pesci"
+      ]
+    },
+    {
+      "it": "margherita",
+      "lij": "margàita",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2555,14 +2938,30 @@
       "it": "melanzana",
       "lij": "meizànn-a",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
       "it": "menta",
       "lij": "ménta",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "menta peperita",
+      "lij": "ménta peperîta",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "menta selvatica",
+      "lij": "mentàsso",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2617,10 +3016,10 @@
       ]
     },
     {
-      "it": "Milano",
-      "lij": "Milàn",
+      "it": "mimosa",
+      "lij": "mimôza",
       "tags": [
-        "luoghi"
+        "piante"
       ]
     },
     {
@@ -2631,10 +3030,17 @@
       ]
     },
     {
-      "it": "Molassana",
-      "lij": "Moâsànn-a",
+      "it": "mirto",
+      "lij": "mortìn",
       "tags": [
-        "luoghi"
+        "piante"
+      ]
+    },
+    {
+      "it": "misto di erbe spontanee commestibili",
+      "lij": "preboggión",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2729,6 +3135,13 @@
       ]
     },
     {
+      "it": "mughetto",
+      "lij": "lîvio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "mulo",
       "lij": "mû",
       "tags": [
@@ -2750,6 +3163,13 @@
       ]
     },
     {
+      "it": "muschio",
+      "lij": "mósco",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "museo",
       "lij": "musêo",
       "tags": [
@@ -2761,6 +3181,20 @@
       "lij": "mûxica",
       "tags": [
         "moderno"
+      ]
+    },
+    {
+      "it": "narciso",
+      "lij": "cantêgoa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "narciso trombone",
+      "lij": "batisêuxoa",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2786,17 +3220,17 @@
       ]
     },
     {
-      "it": "Nervi",
-      "lij": "Nèrvi",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "nido",
       "lij": "nîo",
       "tags": [
         "uccelli"
+      ]
+    },
+    {
+      "it": "ninfea",
+      "lij": "ninfêa",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2857,6 +3291,13 @@
       ]
     },
     {
+      "it": "oleandro",
+      "lij": "bèlladònna",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "olio",
       "lij": "êuio",
       "tags": [
@@ -2871,6 +3312,13 @@
       ]
     },
     {
+      "it": "olmo",
+      "lij": "órmo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "ombrello",
       "lij": "pægoa, parægoa",
       "tags": [
@@ -2882,6 +3330,13 @@
       "lij": "ónda",
       "tags": [
         "pesci"
+      ]
+    },
+    {
+      "it": "ontano",
+      "lij": "öna",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -2900,6 +3355,13 @@
       ]
     },
     {
+      "it": "orchidea",
+      "lij": "orchidêa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "orefice",
       "lij": "fràvego",
       "tags": [
@@ -2907,17 +3369,11 @@
       ]
     },
     {
-      "it": "Oregina",
-      "lij": "Oêgìnn-a",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "origano",
       "lij": "còrnabùggia",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -2932,6 +3388,20 @@
       "lij": "órso",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "ortensia",
+      "lij": "òrténsia",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "ortica",
+      "lij": "òrtîga",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -2971,6 +3441,13 @@
       ]
     },
     {
+      "it": "palma",
+      "lij": "pàrma",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "palombo",
       "lij": "colàsso",
       "tags": [
@@ -3004,6 +3481,13 @@
       "lij": "pànna, crémma",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "papavero",
+      "lij": "papâvou",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3074,7 +3558,15 @@
       "it": "patata",
       "lij": "patàtta",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "patata quarantina",
+      "lij": "patàtta quarantìnn-a",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3096,13 +3588,6 @@
       "lij": "pedâle",
       "tags": [
         "trasporti"
-      ]
-    },
-    {
-      "it": "Pegli",
-      "lij": "Pêgi",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -3133,6 +3618,20 @@
       "lij": "péivie",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "peperoncino",
+      "lij": "pevionétto",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "peperone",
+      "lij": "pevión",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3244,13 +3743,6 @@
       ]
     },
     {
-      "it": "Piazza",
-      "lij": "ciàssa",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "piccione",
       "lij": "pición, conbìn",
       "tags": [
@@ -3265,10 +3757,17 @@
       ]
     },
     {
-      "it": "Piemonte",
-      "lij": "Piemónte",
+      "it": "pimpinella",
+      "lij": "pinpinélla",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "pino",
+      "lij": "pìn",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3276,6 +3775,20 @@
       "lij": "pigneu",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "pioppo",
+      "lij": "àrboa",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "pioppo bianco",
+      "lij": "àrboa",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3297,7 +3810,15 @@
       "it": "pisello",
       "lij": "poîscio",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "pisello selvatico",
+      "lij": "erbégge",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3315,17 +3836,17 @@
       ]
     },
     {
+      "it": "platano",
+      "lij": "plâtano",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "poiana",
       "lij": "àgogia néigra",
       "tags": [
         "uccelli"
-      ]
-    },
-    {
-      "it": "Polcevera",
-      "lij": "Ponçéivia, Porçéivia",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -3355,21 +3876,8 @@
       "it": "pomodoro",
       "lij": "tomâta (sf)",
       "tags": [
-        "cucina"
-      ]
-    },
-    {
-      "it": "Ponte",
-      "lij": "pónte",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Pontedecimo",
-      "lij": "Pontedêximo",
-      "tags": [
-        "luoghi"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -3385,6 +3893,20 @@
       "lij": "pòrco",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "porro",
+      "lij": "pöro",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "porro selvatico",
+      "lij": "pöro sarvægo",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3405,22 +3927,7 @@
       "it": "porto",
       "lij": "pòrto",
       "tags": [
-        "pesci",
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Portofino",
-      "lij": "Pòrtofìn",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Portovenere",
-      "lij": "Pòrtovénere",
-      "tags": [
-        "luoghi"
+        "pesci"
       ]
     },
     {
@@ -3428,13 +3935,6 @@
       "lij": "pòsta",
       "tags": [
         "moderno"
-      ]
-    },
-    {
-      "it": "Pra",
-      "lij": "Pra",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -3455,7 +3955,22 @@
       "it": "prezzemolo",
       "lij": "porsémmo",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "primula",
+      "lij": "brâghe de cùcco",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "primula alpina",
+      "lij": "oêge d’órso",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3517,10 +4032,17 @@
       ]
     },
     {
-      "it": "Quarto",
-      "lij": "quàrto",
+      "it": "quercia",
+      "lij": "rôe",
       "tags": [
-        "luoghi"
+        "piante"
+      ]
+    },
+    {
+      "it": "quercia da sughero",
+      "lij": "sûgou",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3531,17 +4053,25 @@
       ]
     },
     {
-      "it": "Quinto",
-      "lij": "quìnto",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "radicchio",
       "lij": "radición",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "radicchio bianco",
+      "lij": "costétti",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "radicchio selvatico",
+      "lij": "tagiainétto",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3573,10 +4103,10 @@
       ]
     },
     {
-      "it": "Rapallo",
-      "lij": "Rapàllo",
+      "it": "rapa",
+      "lij": "râva",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
       ]
     },
     {
@@ -3584,6 +4114,13 @@
       "lij": "ràtto",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "ravanello",
+      "lij": "ravanétto",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3653,13 +4190,6 @@
       ]
     },
     {
-      "it": "Rivarolo",
-      "lij": "Róieu, Rîeu",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "rivista",
       "lij": "revìsta",
       "tags": [
@@ -3667,10 +4197,10 @@
       ]
     },
     {
-      "it": "Roma",
-      "lij": "Rómma",
+      "it": "rododendro",
+      "lij": "rododéndro",
       "tags": [
-        "luoghi"
+        "piante"
       ]
     },
     {
@@ -3695,10 +4225,67 @@
       ]
     },
     {
+      "it": "rosa",
+      "lij": "rêuza",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa bianca",
+      "lij": "rêuza giànca",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa bianca e rossa",
+      "lij": "rêuza incarnàtta",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa boraccina",
+      "lij": "rêuza moscôza",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa canina",
+      "lij": "rêuza sarvæga",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa muschiata",
+      "lij": "rêuza moscaiàtta",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa selvatica",
+      "lij": "rêuza sarvæga",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rosa tea",
+      "lij": "rêuza tê",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "rosmarino",
       "lij": "romanìn",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -3716,6 +4303,20 @@
       ]
     },
     {
+      "it": "rovo",
+      "lij": "bùschi",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "rucola",
+      "lij": "rîcoa",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "ruota",
       "lij": "rêua",
       "tags": [
@@ -3727,6 +4328,34 @@
       "lij": "sâ (sf) (sm)",
       "tags": [
         "cucina"
+      ]
+    },
+    {
+      "it": "salice",
+      "lij": "sàrxo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "salice bianco",
+      "lij": "gàbba",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "salice da vimini",
+      "lij": "gorìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "salice piangente",
+      "lij": "sàrxo",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -3747,21 +4376,29 @@
       "it": "salvia",
       "lij": "sàrvia",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
-      "it": "San pier d’arena",
-      "lij": "Sàn Pê d’Ænn-a",
+      "it": "salvia ormino",
+      "lij": "bozòmmo",
       "tags": [
-        "luoghi"
+        "piante_commestibili"
       ]
     },
     {
-      "it": "Sanremo",
-      "lij": "Sanrémmo",
+      "it": "sambuco",
+      "lij": "sanbûgo",
       "tags": [
-        "luoghi"
+        "piante"
+      ]
+    },
+    {
+      "it": "sanguisorba",
+      "lij": "pinpinélla",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3787,20 +4424,6 @@
       ]
     },
     {
-      "it": "Sarzana",
-      "lij": "Sarzànn-a",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Savona",
-      "lij": "Sànn-a, Savónn-a",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "scafo",
       "lij": "scàffo",
       "tags": [
@@ -3821,6 +4444,13 @@
       "tags": [
         "trasporti",
         "pesci"
+      ]
+    },
+    {
+      "it": "scalogno",
+      "lij": "scialòtta",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -3856,8 +4486,7 @@
       "it": "scoglio",
       "lij": "schéuggio",
       "tags": [
-        "pesci",
-        "luoghi"
+        "pesci"
       ]
     },
     {
@@ -3920,7 +4549,8 @@
       "it": "sedano",
       "lij": "sélou",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -3960,6 +4590,13 @@
       ]
     },
     {
+      "it": "senape",
+      "lij": "sénape",
+      "tags": [
+        "piante_commestibili"
+      ]
+    },
+    {
       "it": "seppia",
       "lij": "sépia",
       "tags": [
@@ -3989,20 +4626,6 @@
       ]
     },
     {
-      "it": "Sestri levante",
-      "lij": "Séstri Levànte",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Sestri ponente",
-      "lij": "Séstri Ponénte",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "sgombro",
       "lij": "vêuo",
       "tags": [
@@ -4010,10 +4633,10 @@
       ]
     },
     {
-      "it": "sì",
-      "lij": "sci, scîe (avv)",
+      "it": "silene",
+      "lij": "èrba do cùcco",
       "tags": [
-        "saluti"
+        "piante_commestibili"
       ]
     },
     {
@@ -4089,18 +4712,10 @@
       ]
     },
     {
-      "it": "Spezia",
-      "lij": "Spézza",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "spiaggia",
       "lij": "mænn-a, spiâgia, rîva do mâ, ciàzza",
       "tags": [
-        "pesci",
-        "luoghi"
+        "pesci"
       ]
     },
     {
@@ -4114,7 +4729,15 @@
       "it": "spinacio",
       "lij": "spinàsso",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
+      ]
+    },
+    {
+      "it": "spino cervino",
+      "lij": "péi çervìn",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -4129,13 +4752,6 @@
       "lij": "cantâ (sm)",
       "tags": [
         "mestieri"
-      ]
-    },
-    {
-      "it": "Staglieno",
-      "lij": "Stagén",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -4189,20 +4805,6 @@
       ]
     },
     {
-      "it": "Struppa",
-      "lij": "Strùppa",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Sturla",
-      "lij": "Stùrla",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "subito",
       "lij": "sùbito (avv)",
       "tags": [
@@ -4224,6 +4826,13 @@
       ]
     },
     {
+      "it": "sì",
+      "lij": "sci, scîe (avv)",
+      "tags": [
+        "saluti"
+      ]
+    },
+    {
       "it": "tacchino",
       "lij": "bibìn",
       "tags": [
@@ -4235,6 +4844,13 @@
       "lij": "tàrpa, töpo",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "tarassaco",
+      "lij": "piscialétto",
+      "tags": [
+        "piante_commestibili"
       ]
     },
     {
@@ -4358,10 +4974,18 @@
       ]
     },
     {
+      "it": "tiglio",
+      "lij": "tìggio",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "timo",
       "lij": "tùmou, tùmmo",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -4392,13 +5016,6 @@
       "lij": "tórdo",
       "tags": [
         "uccelli"
-      ]
-    },
-    {
-      "it": "Torino",
-      "lij": "Torìn",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -4491,6 +5108,20 @@
       ]
     },
     {
+      "it": "tulipano",
+      "lij": "tolipâno",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "tulipano selvatico",
+      "lij": "perscianìn",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "uccello",
       "lij": "öxéllo",
       "tags": [
@@ -4555,17 +5186,10 @@
       ]
     },
     {
-      "it": "Val bisagno",
-      "lij": "Valàdda do Bezàgno",
+      "it": "valeriana",
+      "lij": "valeriànn-a",
       "tags": [
-        "luoghi"
-      ]
-    },
-    {
-      "it": "Val polcevera",
-      "lij": "Valàdda do Ponçéivia",
-      "tags": [
-        "luoghi"
+        "piante_commestibili"
       ]
     },
     {
@@ -4573,13 +5197,6 @@
       "lij": "valîxe, valîxa",
       "tags": [
         "mestieri"
-      ]
-    },
-    {
-      "it": "Varazze",
-      "lij": "Vâze, Varàzze (it)",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -4596,13 +5213,6 @@
       "tags": [
         "trasporti",
         "pesci"
-      ]
-    },
-    {
-      "it": "Ventimiglia",
-      "lij": "Vintimìggia",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -4627,13 +5237,6 @@
       ]
     },
     {
-      "it": "Vicolo",
-      "lij": "caróggio",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "vino",
       "lij": "vìn, catràn, scàbio",
       "tags": [
@@ -4641,10 +5244,59 @@
       ]
     },
     {
+      "it": "viola",
+      "lij": "viöla",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "viola ciocca",
+      "lij": "bàico",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "viola del pensiero",
+      "lij": "penscêo",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "viola gialla",
+      "lij": "baichèlla",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "viola mammola",
+      "lij": "viovétta",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
+      "it": "violetta",
+      "lij": "viovétta",
+      "tags": [
+        "piante"
+      ]
+    },
+    {
       "it": "vipera",
       "lij": "vìpera",
       "tags": [
         "animali"
+      ]
+    },
+    {
+      "it": "vischio",
+      "lij": "vìsco",
+      "tags": [
+        "piante"
       ]
     },
     {
@@ -4673,13 +5325,6 @@
       "lij": "vórpe, órpe",
       "tags": [
         "animali"
-      ]
-    },
-    {
-      "it": "Voltri",
-      "lij": "Ôtri, Vôtri",
-      "tags": [
-        "luoghi"
       ]
     },
     {
@@ -4712,17 +5357,11 @@
       ]
     },
     {
-      "it": "Zoagli",
-      "lij": "Zoâgi",
-      "tags": [
-        "luoghi"
-      ]
-    },
-    {
       "it": "zucca",
       "lij": "sùcca",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     },
     {
@@ -4736,7 +5375,8 @@
       "it": "zucchina",
       "lij": "suchìn",
       "tags": [
-        "cucina"
+        "cucina",
+        "piante_commestibili"
       ]
     }
   ]

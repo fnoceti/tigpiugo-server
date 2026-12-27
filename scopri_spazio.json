@@ -1094,6 +1094,2146 @@
       ],
       "sottosezione": "Zêna e Quartieri (TIG)",
       "descrizione": "Voce ufficiale dal lessico geografico TIG."
+    },
+    {
+      "id": "fris_via_001",
+      "ze": "Abærgo",
+      "it": "Via Albergo dei Poveri",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Abærgo (dall'–)»."
+    },
+    {
+      "id": "fris_via_002",
+      "ze": "Ærco",
+      "it": "Ponte Monumentale",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ærco (dall'–)»."
+    },
+    {
+      "id": "fris_via_003",
+      "ze": "Àngei",
+      "it": "Mura degli Angeli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Anġei (da-i –)»."
+    },
+    {
+      "id": "fris_via_004",
+      "ze": "Montâ de l'Angonîa",
+      "it": "Salita Emanuele Cavallo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Angonïa (Montâ dell'–)»."
+    },
+    {
+      "id": "fris_via_005",
+      "ze": "Ciàssa de Animétte",
+      "it": "Piazza Ivrea",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Animette (ciassa de –)»."
+    },
+    {
+      "id": "fris_via_006",
+      "ze": "Arçivescovâdo",
+      "it": "Via Tomaso Reggio",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Arcivescovado (dall'–)»."
+    },
+    {
+      "id": "fris_via_007",
+      "ze": "Bànchi",
+      "it": "Piazza Banchi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Banchi (in to chêu de –)»."
+    },
+    {
+      "id": "fris_via_008",
+      "ze": "Baràcche",
+      "it": "Baracche del Poino",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Baracche (a-e –)»."
+    },
+    {
+      "id": "fris_via_009",
+      "ze": "Basción",
+      "it": "Via del Bascione",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Bascion (da-o –)»."
+    },
+    {
+      "id": "fris_via_010",
+      "ze": "Beviòu",
+      "it": "Via Beverato",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Beviôu (a-o –)»."
+    },
+    {
+      "id": "fris_via_011",
+      "ze": "Bórgo",
+      "it": "Borgo Incrociati",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Borgo (in to –)»."
+    },
+    {
+      "id": "fris_via_012",
+      "ze": "Bórgo di Lanê",
+      "it": "Borgo Lanaiuoli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Borgo di Lanê (in to –)»."
+    },
+    {
+      "id": "fris_via_013",
+      "ze": "Bræa",
+      "it": "Via Brera",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Bræa (in-ne –)»."
+    },
+    {
+      "id": "fris_via_014",
+      "ze": "Vîco Càbraghe",
+      "it": "Vico Carabaghe",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Cäbraghe (vico –)»."
+    },
+    {
+      "id": "fris_via_015",
+      "ze": "Ciàssa Caregaménto",
+      "it": "Piazza del Banco S. Giorgio",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Caregamento (Ciassa –)»."
+    },
+    {
+      "id": "fris_via_016",
+      "ze": "Càrmo",
+      "it": "Piazza e Salita del Carmine",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Carmo (in sciö –)»."
+    },
+    {
+      "id": "fris_via_017",
+      "ze": "Pónte de Caræ",
+      "it": "Ponte Carrega",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Carræ (ponte de –)»."
+    },
+    {
+      "id": "fris_via_018",
+      "ze": "Cianberlìn",
+      "it": "Pianderlino",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ciamberlin»."
+    },
+    {
+      "id": "fris_via_019",
+      "ze": "Ciàn",
+      "it": "Piano di S. Andrea",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Cian (in sciö –)»."
+    },
+    {
+      "id": "fris_via_020",
+      "ze": "Ciàppa",
+      "it": "Via Pescheria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ciappa (in –)»."
+    },
+    {
+      "id": "fris_via_021",
+      "ze": "Ciàppe",
+      "it": "Mura delle Chiappe",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ciappe (in-ne –)»."
+    },
+    {
+      "id": "fris_via_022",
+      "ze": "Ciàssa Nêuva",
+      "it": "Piazza Umberto I",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ciassa Nêuva»."
+    },
+    {
+      "id": "fris_via_023",
+      "ze": "Ciàssa Nêuva da bàsso",
+      "it": "Piazza delle Erbe",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ciassa Nêuva da basso»."
+    },
+    {
+      "id": "fris_via_024",
+      "ze": "Caróggio di Cravetæ",
+      "it": "Vico dei Caprettari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Cravettæ (Carrogio di –)»."
+    },
+    {
+      "id": "fris_via_025",
+      "ze": "Ciàssa Damæn",
+      "it": "Piazza Demarini",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Damæn (Ciassa –)»."
+    },
+    {
+      "id": "fris_via_026",
+      "ze": "Caróggio Drîto",
+      "it": "Vico Dritto di Ponticello",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Drito (carrogio —)»."
+    },
+    {
+      "id": "fris_via_027",
+      "ze": "Færi da Pòsta",
+      "it": "ringhiera della Discesa di Via Luccoli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Færi da Posta (dai —)»."
+    },
+    {
+      "id": "fris_via_028",
+      "ze": "Giustignén",
+      "it": "Via Giustiniani",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Giustignen (dai —)»."
+    },
+    {
+      "id": "fris_via_029",
+      "ze": "Into Cànpo",
+      "it": "Via del Campo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «In-no Campo»."
+    },
+    {
+      "id": "fris_via_030",
+      "ze": "Into Prión",
+      "it": "Salita del Prione",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «In-no Prion»."
+    },
+    {
+      "id": "fris_via_031",
+      "ze": "Ciassétta derê a-a Lòggia",
+      "it": "Piazza Senarega",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Loggia (ciassetta derrê ä —)»."
+    },
+    {
+      "id": "fris_via_032",
+      "ze": "Madænn-a",
+      "it": "Via e Piazza della Maddalena",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Maddænn-a (dä —)»."
+    },
+    {
+      "id": "fris_via_034",
+      "ze": "Mapàga",
+      "it": "Mura della Malapaga",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Mäpaga (dä —)»."
+    },
+    {
+      "id": "fris_via_035",
+      "ze": "Mascónn-a",
+      "it": "Via Mascherona",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Masconn-a (in —)»."
+    },
+    {
+      "id": "fris_via_036",
+      "ze": "Vìa Minèrva",
+      "it": "Corso Buenos Aires",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Minerva (Via —)»."
+    },
+    {
+      "id": "fris_via_037",
+      "ze": "Montâ da Mòrte",
+      "it": "Salita Accinelli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Morte (Montâ da —)»."
+    },
+    {
+      "id": "fris_via_038",
+      "ze": "Muàgge de Sànta Ciæa",
+      "it": "Corso Andrea Podestà",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Mûagie de Santa Ciæa»."
+    },
+    {
+      "id": "fris_via_039",
+      "ze": "Picaprîa",
+      "it": "Salita e Piano di Piccapietra",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Piccapria (in —)»."
+    },
+    {
+      "id": "fris_via_040",
+      "ze": "Pìlla",
+      "it": "Borgo Pilla",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Pilla (ä —)»."
+    },
+    {
+      "id": "fris_via_041",
+      "ze": "Pontexèllo",
+      "it": "Piazza Ponticello",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Pontexello (in —)»."
+    },
+    {
+      "id": "fris_via_042",
+      "ze": "Ciàssa da Pòsta",
+      "it": "Piazza Fontane Marose",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Posta (ciassa da —)»."
+    },
+    {
+      "id": "fris_via_043",
+      "ze": "Pròu",
+      "it": "Piazza d'Armi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Prôu (in sciö —)»."
+    },
+    {
+      "id": "fris_via_044",
+      "ze": "Ravécca",
+      "it": "Via Ravecca",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Ravecca (in —)»."
+    },
+    {
+      "id": "fris_via_045",
+      "ze": "Caróggio de Rivàta",
+      "it": "Salita Ripalta",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Riväta (Carrogio de —)»."
+    },
+    {
+      "id": "fris_via_046",
+      "ze": "Montâ do Ronpicòllo",
+      "it": "Salita del Colle",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Rompicollo (Montâ do —)»."
+    },
+    {
+      "id": "fris_via_047",
+      "ze": "Sàn Doménego",
+      "it": "Piazza De Ferrari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «San Domenego (da —)»."
+    },
+    {
+      "id": "fris_via_048",
+      "ze": "Montâ de Sàn Nichiôzo",
+      "it": "Salita San Nicolosio",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «San Nicchioso (Montâ de —)»."
+    },
+    {
+      "id": "fris_via_049",
+      "ze": "Sarzàn",
+      "it": "Piazza Sarzano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Sarzan (in —)»."
+    },
+    {
+      "id": "fris_via_050",
+      "ze": "Montâ do Sciancapétti",
+      "it": "Salita Schiantapetti",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Sciancapetti (in ta montâ do —)»."
+    },
+    {
+      "id": "fris_via_051",
+      "ze": "Caróggio di Scrivén",
+      "it": "Vico Notari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Scriven (Carrogio di —)»."
+    },
+    {
+      "id": "fris_via_052",
+      "ze": "Scuàia",
+      "it": "Via Scurreria",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Scûaia (in —)»."
+    },
+    {
+      "id": "fris_via_053",
+      "ze": "Sèrvi",
+      "it": "Via dei Servi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Servi (da-i)»."
+    },
+    {
+      "id": "fris_via_054",
+      "ze": "Sìngai",
+      "it": "Calata degli Zingari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Singai (da basso a-i —)»."
+    },
+    {
+      "id": "fris_via_055",
+      "ze": "Sozêla",
+      "it": "Piazza Soziglia",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Sozéla (in —)»."
+    },
+    {
+      "id": "fris_via_056",
+      "ze": "Stràdde Nêuve",
+      "it": "Via Garibaldi e Via Cairoli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Stradne Nêuve (in te —)»."
+    },
+    {
+      "id": "fris_via_057",
+      "ze": "Valiciæa",
+      "it": "Via di Vallechiara",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Valliciæa (in —)»."
+    },
+    {
+      "id": "fris_via_058",
+      "ze": "Viovâ",
+      "it": "Via S. Maria in Via Lata",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Centro Storico",
+      "descrizione": "Toponimo storico genovese (Frisoni 1910): «Vîovâ (in —)»."
+    },
+    {
+      "id": "fris_loc_001",
+      "ze": "Amégia",
+      "it": "Ameglia",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_002",
+      "ze": "Andêua",
+      "it": "Andora",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_003",
+      "ze": "Arbisêua",
+      "it": "Albissola",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_004",
+      "ze": "Arcoa",
+      "it": "Arcola",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_005",
+      "ze": "Artâ",
+      "it": "Altare",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_006",
+      "ze": "Aosci",
+      "it": "Uscio",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_007",
+      "ze": "Avégno",
+      "it": "Avegno",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_008",
+      "ze": "Balestrìn",
+      "it": "Balestrino",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_009",
+      "ze": "Bardinêo",
+      "it": "Bardineto",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_010",
+      "ze": "Bâvai",
+      "it": "Bavari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_011",
+      "ze": "Beghæ",
+      "it": "Begato",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_012",
+      "ze": "Berzézzi",
+      "it": "Bergeggi",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_013",
+      "ze": "Beverìn",
+      "it": "Beverino",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_014",
+      "ze": "Bogiàsco",
+      "it": "Bogliasco",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_015",
+      "ze": "Boissàn",
+      "it": "Boissano",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_016",
+      "ze": "Bolàn",
+      "it": "Bolano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_017",
+      "ze": "Bonasêua",
+      "it": "Bonassola",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_019",
+      "ze": "Borgomâ",
+      "it": "Borgomaro",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_020",
+      "ze": "Bòrzoi",
+      "it": "Borzoli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_021",
+      "ze": "Borzonàsca",
+      "it": "Borzonasca",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_022",
+      "ze": "Brignæ",
+      "it": "Brugnato",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_023",
+      "ze": "Busànn-a",
+      "it": "Bussana",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_024",
+      "ze": "Cademâ",
+      "it": "Cadimare",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_025",
+      "ze": "Caî",
+      "it": "Cairo Montenotte",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_026",
+      "ze": "Calisàn",
+      "it": "Calizzano",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_028",
+      "ze": "Campogêxa",
+      "it": "Campochiesa",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_029",
+      "ze": "Caolùngo",
+      "it": "Capolungo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_030",
+      "ze": "Caràsco",
+      "it": "Carasco",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_031",
+      "ze": "Cârcae",
+      "it": "Carcare",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_032",
+      "ze": "Câro",
+      "it": "Carro",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_033",
+      "ze": "Carêu",
+      "it": "Carrodano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_034",
+      "ze": "Casàrsa",
+      "it": "Casarza Ligure",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_035",
+      "ze": "Castiggión",
+      "it": "Castiglione Chiavarese",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_036",
+      "ze": "Çeànexi",
+      "it": "Ceranesi",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_037",
+      "ze": "Çeiâ",
+      "it": "Ceriale",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_038",
+      "ze": "Çéie",
+      "it": "Pieve di Teco",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_039",
+      "ze": "Çéive de Söi",
+      "it": "Pieve Ligure",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_040",
+      "ze": "Çengio",
+      "it": "Cengio",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_041",
+      "ze": "Çervo",
+      "it": "Cervo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_042",
+      "ze": "Chinto",
+      "it": "Quinto al Mare",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_043",
+      "ze": "Çexin",
+      "it": "Cesino",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_044",
+      "ze": "A Ciàppa",
+      "it": "La Chiappa",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_045",
+      "ze": "Cicagna",
+      "it": "Cicagna",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_046",
+      "ze": "Cisàn",
+      "it": "Cisano sul Neva",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_047",
+      "ze": "Ciùgiaveia",
+      "it": "Chiusavecchia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_048",
+      "ze": "Coegia",
+      "it": "Coreglia Ligure",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_049",
+      "ze": "Cogòrno",
+      "it": "Cogorno",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_050",
+      "ze": "Cônâ",
+      "it": "Coronata",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_051",
+      "ze": "Corniggia",
+      "it": "Corniglia",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_052",
+      "ze": "Coxe",
+      "it": "Cosio d'Arroscia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_053",
+      "ze": "Crêvai",
+      "it": "Crevari",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_054",
+      "ze": "Cröxe di Fieschi",
+      "it": "Crocefieschi",
+      "categorie": [
+        "oltregiogo"
+      ],
+      "sottosezione": "Novese e Val Scrivia",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_055",
+      "ze": "Cuggen",
+      "it": "Quiliano",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_056",
+      "ze": "Davagna",
+      "it": "Davagna",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_057",
+      "ze": "Dé",
+      "it": "Dego",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_058",
+      "ze": "Deiva",
+      "it": "Deiva Marina",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_059",
+      "ze": "Desâigua",
+      "it": "Dolceacqua",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_060",
+      "ze": "Dian",
+      "it": "Diano Marina",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_061",
+      "ze": "Dolcéo",
+      "it": "Dolcedo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_062",
+      "ze": "Favâ",
+      "it": "Favale di Malvaro",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_063",
+      "ze": "Fegin",
+      "it": "Fegino",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_064",
+      "ze": "Fezan",
+      "it": "Fezzano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_065",
+      "ze": "Fontaneggi",
+      "it": "Fontanegli",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_066",
+      "ze": "Fontann-a bonn-a",
+      "it": "Fontanabuona",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_067",
+      "ze": "Framûa",
+      "it": "Framura",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_068",
+      "ze": "Gatòrna",
+      "it": "Gattorna",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_069",
+      "ze": "Godàn",
+      "it": "Sesta Godano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_070",
+      "ze": "Gorêio",
+      "it": "Gorreto",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_071",
+      "ze": "Îzoa do Cantón",
+      "it": "Isola del Cantone",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_072",
+      "ze": "Izovèrde",
+      "it": "Isoverde",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_073",
+      "ze": "Lavagnêua",
+      "it": "Lavagnola",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_074",
+      "ze": "Leivi",
+      "it": "Leivi",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_075",
+      "ze": "Lenguéggia",
+      "it": "Laigueglia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_076",
+      "ze": "Lêze",
+      "it": "Legino",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_077",
+      "ze": "Lòrsega",
+      "it": "Lorsica",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_078",
+      "ze": "Lûmarso",
+      "it": "Lumarzo",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_079",
+      "ze": "Magiêu",
+      "it": "Magliolo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_080",
+      "ze": "Màllae",
+      "it": "Mallare",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_081",
+      "ze": "Manesén",
+      "it": "Manesseno",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_082",
+      "ze": "Mascimìn",
+      "it": "Massimino",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_083",
+      "ze": "Mêgi",
+      "it": "Megli",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_084",
+      "ze": "Mendéga",
+      "it": "Mendatica",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_085",
+      "ze": "Mêurgo",
+      "it": "Morego",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_086",
+      "ze": "Mezânego",
+      "it": "Mezzanego",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_087",
+      "ze": "Mignànego",
+      "it": "Mignanego",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_088",
+      "ze": "Milêximo",
+      "it": "Millesimo",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_089",
+      "ze": "Mocônexi",
+      "it": "Moconesi",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_090",
+      "ze": "Moigàllo",
+      "it": "Morigallo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_091",
+      "ze": "Moìn de Triêua",
+      "it": "Molini di Triora",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_092",
+      "ze": "Monêgia",
+      "it": "Moneglia",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_093",
+      "ze": "Montâto",
+      "it": "Montalto Ligure",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_094",
+      "ze": "Montebrûn",
+      "it": "Montebruno",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_095",
+      "ze": "Monterósso",
+      "it": "Monterosso al Mare",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_096",
+      "ze": "Montesignàn",
+      "it": "Montesignano",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_097",
+      "ze": "Mùrta",
+      "it": "Murta",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_098",
+      "ze": "Murtiôu",
+      "it": "Multedo",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_099",
+      "ze": "Mùrtua",
+      "it": "Mortola",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_100",
+      "ze": "Nàsche",
+      "it": "Nasche",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_101",
+      "ze": "Né",
+      "it": "Ne",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_102",
+      "ze": "Neión",
+      "it": "Neirone",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_103",
+      "ze": "Nöi",
+      "it": "Noli",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_104",
+      "ze": "Noxægo",
+      "it": "Nozarego",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_105",
+      "ze": "Oê",
+      "it": "Orero",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_106",
+      "ze": "Onêgia",
+      "it": "Oneglia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_107",
+      "ze": "Ortoæ",
+      "it": "Ortovero",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_108",
+      "ze": "Ortonêuvo",
+      "it": "Ortonovo",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_109",
+      "ze": "Paixón",
+      "it": "Apparizione",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_110",
+      "ze": "Pàllae",
+      "it": "Pallare",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_111",
+      "ze": "Panigàggia",
+      "it": "Panigaglia",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_112",
+      "ze": "Pànnexi",
+      "it": "Pannesi",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_113",
+      "ze": "Parmâ",
+      "it": "Palmaro",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_114",
+      "ze": "Pedemónte",
+      "it": "Pedemonte",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_115",
+      "ze": "Pegasàn",
+      "it": "Pegazzano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_116",
+      "ze": "Pignón",
+      "it": "Pignone",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_117",
+      "ze": "Ponsàn",
+      "it": "Ponzano",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_119",
+      "ze": "Prementón",
+      "it": "Promontorio",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_120",
+      "ze": "A Prîa",
+      "it": "Pietra Ligure",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_121",
+      "ze": "Propâ",
+      "it": "Propata",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_123",
+      "ze": "Quèssi",
+      "it": "Quezzi",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_125",
+      "ze": "Ramaión",
+      "it": "Romairone",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Località ligure attestata in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_126",
+      "ze": "Rècco",
+      "it": "Recco",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_127",
+      "ze": "Rezoàggi",
+      "it": "Rezoagli",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_128",
+      "ze": "Ricò",
+      "it": "Riccò del Golfo",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_129",
+      "ze": "Rimazô",
+      "it": "Riomaggiore",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_130",
+      "ze": "Rondanìnn-a",
+      "it": "Rondanina",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_131",
+      "ze": "Rûa",
+      "it": "Ruta",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_132",
+      "ze": "A Særa",
+      "it": "La Serra",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_133",
+      "ze": "San Çepriàn",
+      "it": "San Cipriano",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_134",
+      "ze": "San Chìgo",
+      "it": "San Quirico",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_135",
+      "ze": "San Françésco d'Arbâ",
+      "it": "San Francesco d'Albaro",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_136",
+      "ze": "San Martìn d'Arbâ",
+      "it": "San Martino d'Albaro",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_137",
+      "ze": "Sànta Giustìnn-a",
+      "it": "Santa Giustina",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_138",
+      "ze": "San Pê de Vâ",
+      "it": "San Pietro di Vara",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_139",
+      "ze": "San Stêva d'Àveto",
+      "it": "Santo Stefano d'Aveto",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Apenìn e Valli",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_140",
+      "ze": "Santa Margaìta",
+      "it": "Santa Margherita",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_141",
+      "ze": "Sant'Ilâio",
+      "it": "Sant'Ilario",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_142",
+      "ze": "Santo Zêuggio",
+      "it": "Sant'Eusebio",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_143",
+      "ze": "Sascéllo",
+      "it": "Sassello",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_144",
+      "ze": "Söi",
+      "it": "Sori",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Golfo Paradiso e Tigullio",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_145",
+      "ze": "Spötùrno",
+      "it": "Spotorno",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_146",
+      "ze": "Stéia",
+      "it": "Stella",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_147",
+      "ze": "Sucâelo",
+      "it": "Zuccarello",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_148",
+      "ze": "Tàggia",
+      "it": "Taggia",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_149",
+      "ze": "Téggia",
+      "it": "Teglia",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_150",
+      "ze": "Teràlba",
+      "it": "Terralba",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Levante",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_151",
+      "ze": "Tribêugna",
+      "it": "Tribogna",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_152",
+      "ze": "Triêua",
+      "it": "Triora",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Imperiese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_153",
+      "ze": "Tuián",
+      "it": "Toirano",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_154",
+      "ze": "Vaìze",
+      "it": "Varese Ligure",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_155",
+      "ze": "Varigòtti",
+      "it": "Varigotti",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_157",
+      "ze": "Vernàssa",
+      "it": "Vernazza",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_158",
+      "ze": "Vesán",
+      "it": "Vezzano Ligure",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_159",
+      "ze": "Véxima",
+      "it": "Vesima",
+      "categorie": [
+        "genova"
+      ],
+      "sottosezione": "Ponente",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_160",
+      "ze": "Voæ",
+      "it": "Vado Ligure",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_161",
+      "ze": "Zignægo",
+      "it": "Zignago",
+      "categorie": [
+        "levante"
+      ],
+      "sottosezione": "Spezzino e 5 Tære",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_162",
+      "ze": "Zinóa",
+      "it": "Zinola",
+      "categorie": [
+        "ponente"
+      ],
+      "sottosezione": "Savonese",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
+    },
+    {
+      "id": "fris_loc_163",
+      "ze": "Zùvi",
+      "it": "Giovi",
+      "categorie": [
+        "entroterra"
+      ],
+      "sottosezione": "Valli del Genovesato",
+      "descrizione": "Comune/località ligure attestato in Frisoni (1910)."
     }
   ],
   "pronunce": [

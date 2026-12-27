@@ -3,12 +3,17 @@
   "categorie": [
     {
       "id": "tutti",
-      "titolo": "Tutti (4.451+)",
+      "titolo": "Tutti (5.478)",
+      "keywords": []
+    },
+    {
+      "id": "proverbi",
+      "titolo": "Proverbi (Frisoni 1910 · 1.029)",
       "keywords": []
     },
     {
       "id": "mare",
-      "titolo": "Mâ e Témpо",
+      "titolo": "Mâ e Ténpo",
       "keywords": [
         "mare",
         "mâ",
