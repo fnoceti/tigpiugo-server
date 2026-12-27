@@ -134,37 +134,172 @@
           "titolo": "Ere",
           "icona": "history_edu",
           "colore": "#854D0E",
-          "sfondo": "#FEF9C3"
+          "sfondo": "#FEF9C3",
+          "ordine": "naturale"
         },
         {
           "id": "tempo_mesi",
           "titolo": "Mesi",
           "icona": "calendar_month",
           "colore": "#A67C37",
-          "sfondo": "#F5E6C8"
+          "sfondo": "#F5E6C8",
+          "ordine": "naturale"
         },
         {
           "id": "tempo_giorni",
           "titolo": "Giorni",
           "icona": "today",
           "colore": "#9A3412",
-          "sfondo": "#FFEDD5"
+          "sfondo": "#FFEDD5",
+          "ordine": "naturale"
         },
         {
           "id": "tempo_fasi",
           "titolo": "Fasi del giorno",
           "icona": "wb_sunny",
           "colore": "#B45309",
-          "sfondo": "#FEF3C7"
+          "sfondo": "#FEF3C7",
+          "ordine": "naturale"
         },
         {
           "id": "tempo_term",
           "titolo": "Terminologia",
           "icona": "schedule",
           "colore": "#3B2313",
-          "sfondo": "#F5E6C8"
+          "sfondo": "#F5E6C8",
+          "ordine": "naturale"
         }
       ]
+    },
+    {
+      "id": "numeri_gruppo",
+      "titolo": "Numeri",
+      "icona": "pin",
+      "colore": "#1D4ED8",
+      "sfondo": "#DBEAFE",
+      "sottocategorie": [
+        {
+          "id": "numeri_cardinali_gruppo",
+          "titolo": "Cardinali",
+          "icona": "pin",
+          "colore": "#1D4ED8",
+          "sfondo": "#DBEAFE",
+          "sottocategorie": [
+            {
+              "id": "num_card_frazioni",
+              "titolo": "Frazioni",
+              "icona": "pie_chart",
+              "colore": "#1E40AF",
+              "sfondo": "#DBEAFE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_card_unita",
+              "titolo": "Unità",
+              "icona": "pin",
+              "colore": "#1D4ED8",
+              "sfondo": "#DBEAFE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_card_decine",
+              "titolo": "Decine",
+              "icona": "pin",
+              "colore": "#2563EB",
+              "sfondo": "#DBEAFE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_card_centinaia",
+              "titolo": "Centinaia",
+              "icona": "pin",
+              "colore": "#0284C7",
+              "sfondo": "#E0F2FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_card_migliaia",
+              "titolo": "Migliaia",
+              "icona": "pin",
+              "colore": "#0369A1",
+              "sfondo": "#E0F2FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_card_oltre",
+              "titolo": "Oltre le migliaia",
+              "icona": "pin",
+              "colore": "#0F2942",
+              "sfondo": "#EDF2F8",
+              "ordine": "naturale"
+            }
+          ]
+        },
+        {
+          "id": "numeri_ordinali_gruppo",
+          "titolo": "Ordinali",
+          "icona": "format_list_numbered",
+          "colore": "#6D28D9",
+          "sfondo": "#EDE9FE",
+          "sottocategorie": [
+            {
+              "id": "num_ord_frazioni",
+              "titolo": "Frazioni",
+              "icona": "pie_chart",
+              "colore": "#5B21B6",
+              "sfondo": "#EDE9FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_ord_unita",
+              "titolo": "Unità",
+              "icona": "format_list_numbered",
+              "colore": "#6D28D9",
+              "sfondo": "#EDE9FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_ord_decine",
+              "titolo": "Decine",
+              "icona": "format_list_numbered",
+              "colore": "#7C3AED",
+              "sfondo": "#EDE9FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_ord_centinaia",
+              "titolo": "Centinaia",
+              "icona": "format_list_numbered",
+              "colore": "#6D28D9",
+              "sfondo": "#F3E8FF",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_ord_migliaia",
+              "titolo": "Migliaia",
+              "icona": "format_list_numbered",
+              "colore": "#4C1D95",
+              "sfondo": "#EDE9FE",
+              "ordine": "naturale"
+            },
+            {
+              "id": "num_ord_oltre",
+              "titolo": "Oltre le migliaia",
+              "icona": "format_list_numbered",
+              "colore": "#3B0764",
+              "sfondo": "#F3E8FF",
+              "ordine": "naturale"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parentela",
+      "titolo": "Parenti e Gradi di Parentela",
+      "icona": "family_restroom",
+      "colore": "#BE123C",
+      "sfondo": "#FFE4E6"
     },
     {
       "id": "mestieri",
@@ -1748,8 +1883,7 @@
       "it": "dopodomani",
       "lij": "dòppo domàn",
       "tags": [
-        "saluti",
-        "tempo_term"
+        "saluti"
       ]
     },
     {
@@ -3480,8 +3614,7 @@
       "it": "orologio",
       "lij": "relêuio",
       "tags": [
-        "moderno",
-        "tempo_term"
+        "moderno"
       ]
     },
     {
@@ -4674,8 +4807,7 @@
       "it": "sempre",
       "lij": "sénpre, de lóngo",
       "tags": [
-        "saluti",
-        "tempo_term"
+        "saluti"
       ]
     },
     {
@@ -5923,6 +6055,13 @@
       ]
     },
     {
+      "it": "preistoria",
+      "lij": "preistöia",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
       "it": "antichità",
       "lij": "antighitæ",
       "tags": [
@@ -5932,13 +6071,6 @@
     {
       "it": "tarda antichità",
       "lij": "tàrda antighitæ",
-      "tags": [
-        "tempo_ere"
-      ]
-    },
-    {
-      "it": "preistoria",
-      "lij": "preistöia",
       "tags": [
         "tempo_ere"
       ]
@@ -5972,67 +6104,28 @@
       ]
     },
     {
-      "it": "quattrocento",
-      "lij": "quatroçénto",
+      "it": "epoca",
+      "lij": "época",
       "tags": [
         "tempo_ere"
-      ]
-    },
-    {
-      "it": "cinquecento",
-      "lij": "çinqueçénto",
-      "tags": [
-        "tempo_ere"
-      ]
-    },
-    {
-      "it": "seicento",
-      "lij": "seiçénto",
-      "tags": [
-        "tempo_ere"
-      ]
-    },
-    {
-      "it": "settecento",
-      "lij": "sèteçénto",
-      "tags": [
-        "tempo_ere"
-      ]
-    },
-    {
-      "it": "ottocento",
-      "lij": "eutoçénto",
-      "tags": [
-        "tempo_ere"
-      ]
-    },
-    {
-      "it": "novecento",
-      "lij": "nêuveçénto",
-      "tags": [
-        "tempo_ere"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "era",
       "lij": "êra",
       "tags": [
         "tempo_ere"
-      ]
-    },
-    {
-      "it": "epoca",
-      "lij": "época",
-      "tags": [
-        "tempo_ere"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "età",
       "lij": "etæ",
       "tags": [
         "tempo_ere"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "gennaio",
@@ -6172,14 +6265,16 @@
       "lij": "giórno d’êuvéi",
       "tags": [
         "tempo_giorni"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "giorno festivo",
       "lij": "giórno de fèsta",
       "tags": [
         "tempo_giorni"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "alba",
@@ -6270,6 +6365,27 @@
       "lij": "mêzanéutte",
       "tags": [
         "tempo_fasi"
+      ]
+    },
+    {
+      "it": "attimo",
+      "lij": "àtimo",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "istante",
+      "lij": "istànte",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "momento",
+      "lij": "moménto",
+      "tags": [
+        "tempo_term"
       ]
     },
     {
@@ -6413,36 +6529,36 @@
       ]
     },
     {
-      "it": "attimo",
-      "lij": "àtimo",
+      "it": "ieri l'altro",
+      "lij": "avantêi, vantêi",
       "tags": [
         "tempo_term"
       ]
     },
     {
-      "it": "istante",
-      "lij": "istànte",
+      "it": "ieri",
+      "lij": "vêi",
       "tags": [
         "tempo_term"
       ]
     },
     {
-      "it": "momento",
-      "lij": "moménto",
+      "it": "oggi",
+      "lij": "ancheu",
       "tags": [
         "tempo_term"
       ]
     },
     {
-      "it": "tempo",
-      "lij": "ténpo",
+      "it": "domani",
+      "lij": "domàn",
       "tags": [
         "tempo_term"
       ]
     },
     {
-      "it": "durata",
-      "lij": "duâta",
+      "it": "dopodomani",
+      "lij": "dòppo domàn",
       "tags": [
         "tempo_term"
       ]
@@ -6469,59 +6585,1571 @@
       ]
     },
     {
-      "it": "oggi",
-      "lij": "ancheu",
+      "it": "calendario",
+      "lij": "calendâio, lunâio",
       "tags": [
         "tempo_term"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
-      "it": "ieri",
-      "lij": "vêi",
+      "it": "durata",
+      "lij": "duâta",
       "tags": [
         "tempo_term"
-      ]
-    },
-    {
-      "it": "ieri l'altro",
-      "lij": "avantêi, vantêi",
-      "tags": [
-        "tempo_term"
-      ]
-    },
-    {
-      "it": "domani",
-      "lij": "domàn",
-      "tags": [
-        "tempo_term"
-      ]
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "mai",
       "lij": "mâi",
       "tags": [
         "tempo_term"
-      ]
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "orologio",
+      "lij": "relêuio",
+      "tags": [
+        "tempo_term"
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "presto",
       "lij": "fîto",
       "tags": [
         "tempo_term"
-      ]
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "sempre",
+      "lij": "sénpre, de lóngo",
+      "tags": [
+        "tempo_term"
+      ],
+      "nota": "Termine tecnico"
     },
     {
       "it": "tardi",
       "lij": "tàrdi",
       "tags": [
         "tempo_term"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "tempo",
+      "lij": "ténpo",
+      "tags": [
+        "tempo_term"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "1/2 (un mezzo / metà)",
+      "lij": "mézzo, meitæ",
+      "tags": [
+        "num_card_frazioni"
       ]
     },
     {
-      "it": "calendario",
-      "lij": "calendâio, lunâio",
+      "it": "1/3 (un terzo)",
+      "lij": "un tèrso",
       "tags": [
-        "tempo_term"
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/4 (un quarto)",
+      "lij": "un quàrto",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "2/3 (due terzi)",
+      "lij": "doî tèrsi",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "3/4 (tre quarti)",
+      "lij": "tréi quàrti",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/5 (un quinto)",
+      "lij": "un quìnto",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/6 (un sesto)",
+      "lij": "un sèsto",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/7 (un settimo)",
+      "lij": "un sètimo",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/8 (un ottavo)",
+      "lij": "un òtâvo",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/9 (un nono)",
+      "lij": "un nöno",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/10 (un decimo)",
+      "lij": "un décimo",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/100 (un centesimo)",
+      "lij": "un çentêximo",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "1/1000 (un millesimo)",
+      "lij": "un milêximo",
+      "tags": [
+        "num_card_frazioni"
+      ]
+    },
+    {
+      "it": "frazione",
+      "lij": "fraçión",
+      "tags": [
+        "num_card_frazioni"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "paio / coppia",
+      "lij": "pâ, cóbia",
+      "tags": [
+        "num_card_frazioni"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "dozzina",
+      "lij": "dozénn-a",
+      "tags": [
+        "num_card_frazioni"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "0 — zero",
+      "lij": "zêro",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "1 — uno / una",
+      "lij": "un (m), unn-a (f)",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "2 — due",
+      "lij": "doî (m), dôe (f)",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "3 — tre",
+      "lij": "tréi (m), træ (f)",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "4 — quattro",
+      "lij": "quàttro",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "5 — cinque",
+      "lij": "çìnque",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "6 — sei",
+      "lij": "sêi",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "7 — sette",
+      "lij": "sètte",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "8 — otto",
+      "lij": "éutto",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "9 — nove",
+      "lij": "nêuve",
+      "tags": [
+        "num_card_unita"
+      ]
+    },
+    {
+      "it": "10 — dieci",
+      "lij": "dêxe",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "11 — undici",
+      "lij": "ùnze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "12 — dodici",
+      "lij": "dózze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "13 — tredici",
+      "lij": "trézze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "14 — quattordici",
+      "lij": "quatòrze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "15 — quindici",
+      "lij": "chìnze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "16 — sedici",
+      "lij": "sézze",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "17 — diciassette",
+      "lij": "dîsètte",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "18 — diciotto",
+      "lij": "dixéutto",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "19 — diciannove",
+      "lij": "dixinêuve",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "20 — venti",
+      "lij": "vìnti",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "21 — ventuno",
+      "lij": "vintùn",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "22 — ventidue",
+      "lij": "vintidoî (m), vintidôe (f)",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "23 — ventitré",
+      "lij": "vintitréi (m), vintitræ (f)",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "24 — ventiquattro",
+      "lij": "vintiquàttro",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "25 — venticinque",
+      "lij": "vintiçìnque",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "26 — ventisei",
+      "lij": "vìnti sêi",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Con vìnti l'unità si accosta senza «e»"
+    },
+    {
+      "it": "27 — ventisette",
+      "lij": "vintisètte",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "28 — ventotto",
+      "lij": "vintieutto",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "29 — ventinove",
+      "lij": "vintinêuve",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio unità in decina"
+    },
+    {
+      "it": "30 — trenta",
+      "lij": "trénta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "31 — trentuno (es. con «e»/elisione)",
+      "lij": "trént'un",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "30-90 con un/eutto elidono la finale"
+    },
+    {
+      "it": "40 — quaranta",
+      "lij": "quarànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "47 — quarantasette (esempio)",
+      "lij": "quarànt'e sètte",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "30-90 con 2-7,9 usano «'e»"
+    },
+    {
+      "it": "50 — cinquanta",
+      "lij": "çinquànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "58 — cinquantotto (esempio)",
+      "lij": "çinquànt'eutto",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Con eutto la vocale finale si elide"
+    },
+    {
+      "it": "60 — sessanta",
+      "lij": "sciusciànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "63 — sessantatré (esempio)",
+      "lij": "sciusciànt'e tréi",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Esempio con «'e»"
+    },
+    {
+      "it": "70 — settanta",
+      "lij": "setànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "80 — ottanta",
+      "lij": "òtànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "90 — novanta",
+      "lij": "novànta",
+      "tags": [
+        "num_card_decine"
+      ]
+    },
+    {
+      "it": "decina",
+      "lij": "dêxénn-a",
+      "tags": [
+        "num_card_decine"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "100 — cento",
+      "lij": "çénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "200 — duecento",
+      "lij": "duxénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "300 — trecento",
+      "lij": "trexénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "400 — quattrocento",
+      "lij": "quatroçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "500 — cinquecento",
+      "lij": "çinqueçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "600 — seicento",
+      "lij": "seiçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "700 — settecento",
+      "lij": "sèteçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "800 — ottocento",
+      "lij": "eutoçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "900 — novecento",
+      "lij": "nêuveçénto",
+      "tags": [
+        "num_card_centinaia"
+      ]
+    },
+    {
+      "it": "centinaio",
+      "lij": "çentanâ",
+      "tags": [
+        "num_card_centinaia"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "1.000 — mille",
+      "lij": "mìlle",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "2.000 — duemila",
+      "lij": "doîmìlla, doîmîa",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "3.000 — tremila",
+      "lij": "tréimìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "4.000 — quattromila",
+      "lij": "quàttromìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "5.000 — cinquemila",
+      "lij": "çìnquemìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "6.000 — seimila",
+      "lij": "sêimìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "7.000 — settemila",
+      "lij": "sèttemìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "8.000 — ottomila",
+      "lij": "éuttomìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "9.000 — novemila",
+      "lij": "nêuvemìlla",
+      "tags": [
+        "num_card_migliaia"
+      ]
+    },
+    {
+      "it": "migliaio / migliaia",
+      "lij": "migiâ (pl. migiæa)",
+      "tags": [
+        "num_card_migliaia"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "10.000 — diecimila (decine di migliaia)",
+      "lij": "dêxemìlla",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "20.000 — ventimila",
+      "lij": "vìntimìlla",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "100.000 — centomila (centinaia di migliaia)",
+      "lij": "çentomìlla",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000 — un milione",
+      "lij": "un milión",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "10.000.000 — dieci milioni (decine di milioni)",
+      "lij": "dêxe milioìn",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "100.000.000 — cento milioni (centinaia di milioni)",
+      "lij": "çénto milioìn",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000.000 — un miliardo",
+      "lij": "un miliàrdo",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "10.000.000.000 — dieci miliardi (decine di miliardi)",
+      "lij": "dêxe miliàrdi",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "100.000.000.000 — cento miliardi (centinaia di miliardi)",
+      "lij": "çénto miliàrdi",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000.000.000 — mille miliardi (bilione)",
+      "lij": "mìlle miliàrdi (bilión)",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000.000.000.000.000 — miliardo di miliardi",
+      "lij": "miliàrdo de miliàrdi",
+      "tags": [
+        "num_card_oltre"
+      ]
+    },
+    {
+      "it": "1/2 — la metà (prima metà)",
+      "lij": "a meitæ (prìmma meitæ)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/3 — un terzo (terza parte)",
+      "lij": "un tèrso (tèrsa pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/4 — un quarto (quarta parte)",
+      "lij": "un quàrto (quàrta pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/5 — un quinto (quinta parte)",
+      "lij": "un quìnto (quìnta pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/6 — un sesto (sesta parte)",
+      "lij": "un sèsto (sèsta pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/7 — un settimo (settima parte)",
+      "lij": "un sètimo (sètima pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/8 — un ottavo (ottava parte)",
+      "lij": "un òtâvo (òtâva pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/9 — un nono (nona parte)",
+      "lij": "un nöno (nöna pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/10 — un decimo (decima parte)",
+      "lij": "un décimo (décima pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/100 — un centesimo (centesima parte)",
+      "lij": "un çentêximo (çentêxima pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1/1000 — un millesimo (millesima parte)",
+      "lij": "un milêximo (milêxima pàrte)",
+      "tags": [
+        "num_ord_frazioni"
+      ]
+    },
+    {
+      "it": "1° — primo / prima",
+      "lij": "prìmmo / prìmma",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "2° — secondo / seconda",
+      "lij": "segóndo / segónda",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "3° — terzo / terza",
+      "lij": "tèrso / tèrsa",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "4° — quarto / quarta",
+      "lij": "quàrto / quàrta",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "5° — quinto / quinta",
+      "lij": "quìnto / quìnta",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "6° — sesto / sesta",
+      "lij": "sèsto / sèsta",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "7° — settimo / settima",
+      "lij": "sètimo, setén",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "8° — ottavo / ottava",
+      "lij": "òtâvo, eutén",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "9° — nono / nona",
+      "lij": "nöno, novén",
+      "tags": [
+        "num_ord_unita"
+      ]
+    },
+    {
+      "it": "10° — decimo",
+      "lij": "décimo, dêxén, dêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "11° — undicesimo",
+      "lij": "undicêximo, unzén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "12° — dodicesimo",
+      "lij": "dodicêximo, dozén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "13° — tredicesimo",
+      "lij": "tredicêximo, trezén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "14° — quattordicesimo",
+      "lij": "quatòrdicêximo, quatòrzén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "15° — quindicesimo",
+      "lij": "chixêximo, chinzén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "16° — sedicesimo",
+      "lij": "sedicêximo, sezén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "17° — diciassettesimo",
+      "lij": "dîsetêximo, dîsetén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "18° — diciottesimo",
+      "lij": "dixeutêximo, dixeutén",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "19° — diciannovesimo",
+      "lij": "dixineuvêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "20° — ventesimo",
+      "lij": "vintêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "21° — ventunesimo (esempio)",
+      "lij": "vintunêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "22° — ventiduesimo (esempio)",
+      "lij": "vintidoêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "30° — trentesimo",
+      "lij": "trentêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "40° — quarantesimo",
+      "lij": "quarantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "50° — cinquantesimo",
+      "lij": "çinquantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "60° — sessantesimo",
+      "lij": "sciusciantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "70° — settantesimo",
+      "lij": "setantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "80° — ottantesimo",
+      "lij": "òtantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "90° — novantesimo",
+      "lij": "novantêximo",
+      "tags": [
+        "num_ord_decine"
+      ]
+    },
+    {
+      "it": "100° — centesimo",
+      "lij": "çentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "200° — duecentesimo",
+      "lij": "duxentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "300° — trecentesimo",
+      "lij": "trexentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "400° — quattrocentesimo",
+      "lij": "quatroçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "500° — cinquecentesimo",
+      "lij": "çinqueçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "600° — seicentesimo",
+      "lij": "seiçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "700° — settecentesimo",
+      "lij": "sèteçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "800° — ottocentesimo",
+      "lij": "eutoçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "900° — novecentesimo",
+      "lij": "nêuveçentêximo",
+      "tags": [
+        "num_ord_centinaia"
+      ]
+    },
+    {
+      "it": "1.000° — millesimo",
+      "lij": "milêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "2.000° — duemillesimo",
+      "lij": "doîmilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "3.000° — tremillesimo",
+      "lij": "tréimilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "4.000° — quattromillesimo",
+      "lij": "quàttromilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "5.000° — cinquemillesimo",
+      "lij": "çìnquemilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "6.000° — seimillesimo",
+      "lij": "sêimilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "7.000° — settemillesimo",
+      "lij": "sèttemilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "8.000° — ottomillesimo",
+      "lij": "éuttomilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "9.000° — novemillesimo",
+      "lij": "nêuvemilêximo",
+      "tags": [
+        "num_ord_migliaia"
+      ]
+    },
+    {
+      "it": "10.000° — diecimillesimo",
+      "lij": "dêxemilêximo",
+      "tags": [
+        "num_ord_oltre"
+      ]
+    },
+    {
+      "it": "100.000° — centomillesimo",
+      "lij": "çentomilêximo",
+      "tags": [
+        "num_ord_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000° — milionesimo",
+      "lij": "milionêximo",
+      "tags": [
+        "num_ord_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000.000° — miliardesimo",
+      "lij": "miliardêximo",
+      "tags": [
+        "num_ord_oltre"
+      ]
+    },
+    {
+      "it": "1.000.000.000.000.000.000° — miliardesimo di miliardesimo",
+      "lij": "miliardêximo de miliardêximo",
+      "tags": [
+        "num_ord_oltre"
+      ]
+    },
+    {
+      "it": "ultimo / penultimo",
+      "lij": "ùrtimo / penùrtimo",
+      "tags": [
+        "num_ord_oltre"
+      ],
+      "nota": "Termine tecnico"
+    },
+    {
+      "it": "antenato",
+      "lij": "antenòu",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "bisnonna",
+      "lij": "bezâva, bisnònna",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "bisnonno",
+      "lij": "bezâvo, bisnònno",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "cognata",
+      "lij": "cugnâ (pl. cugnæ)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "cognato",
+      "lij": "cugnòu (pl. cugnoéi)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "coniuge",
+      "lij": "cònioge",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "consuocera",
+      "lij": "consêuxoa",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "consuocero",
+      "lij": "consêuxo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "cugina",
+      "lij": "cuxìnn-a, côxa (pl. côxe)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "cugino",
+      "lij": "cuxìn, côxo (pl. côxi)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "famiglia",
+      "lij": "famìggia",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "fidanzato / fidanzata",
+      "lij": "galànte",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figlia",
+      "lij": "fìggia",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figliastra",
+      "lij": "figiàstra",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figliastro",
+      "lij": "figiàstro",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figlio",
+      "lij": "fìggio",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figlioccia",
+      "lij": "figiòssa (pl. figiòsse)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "figlioccio",
+      "lij": "figiòsso (pl. figiòsci)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "fratellastro",
+      "lij": "fræ de légno",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "fratello",
+      "lij": "fræ",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "gemello",
+      "lij": "binéllo, geméllo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "genero",
+      "lij": "zénou, zénne",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "genitore",
+      "lij": "genitô",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "madre",
+      "lij": "moæ, bacànn-a",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "madrina",
+      "lij": "moìnn-a",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "mamma",
+      "lij": "mamà",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "marito",
+      "lij": "màio, marîo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "matrigna",
+      "lij": "moiégna",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "moglie",
+      "lij": "mogê",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nipote (femmina)",
+      "lij": "néssa (pl. nésse)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nipote (maschio)",
+      "lij": "nêvo (pl. nêvi)",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nipotina",
+      "lij": "nesétta",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nipotino",
+      "lij": "nevétto",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nonna",
+      "lij": "nònna, madonâ, màmma grànde",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nonno",
+      "lij": "nònno, mesiâo, papà grànde",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "nuora",
+      "lij": "nêua",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "orfano",
+      "lij": "òrfano",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "padre",
+      "lij": "poæ, bacàn",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "padrino",
+      "lij": "poìn, padrìn",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "papà",
+      "lij": "papà",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "parente",
+      "lij": "parénte",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "parentela",
+      "lij": "parentêla",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "patrigno",
+      "lij": "poiégno",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "primogenito",
+      "lij": "primogénito",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "pronipote (femmina)",
+      "lij": "pronéssa",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "pronipote (maschio)",
+      "lij": "pronêvo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "prozia",
+      "lij": "làlla vêgia",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "prozio",
+      "lij": "bàrba vêgio",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "sorella",
+      "lij": "seu",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "sorellastra",
+      "lij": "seu de légno",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "sposa",
+      "lij": "spozâ",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "sposo",
+      "lij": "spozòu",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "suocera",
+      "lij": "sêuxoa",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "suocero",
+      "lij": "sêuxo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "trisavolo",
+      "lij": "rebecùcco",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "vedova",
+      "lij": "vìdoa",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "vedovo",
+      "lij": "vìdoo",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "zia",
+      "lij": "làlla, àmia",
+      "tags": [
+        "parentela"
+      ]
+    },
+    {
+      "it": "zio",
+      "lij": "bàrba",
+      "tags": [
+        "parentela"
       ]
     }
   ]
