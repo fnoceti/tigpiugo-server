@@ -90,7 +90,8 @@
       "link_scopri": {
         "modulo": "cuciniera",
         "titolo": "Apri la Cuciniera in Scopri (Ricette e Alimenti) →"
-      }
+      },
+      "solo_link_scopri": true
     },
     {
       "id": "muoversi_gruppo",
