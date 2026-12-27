@@ -23,7 +23,7 @@
     },
     {
       "id": "focacce",
-      "titolo": "Fugàsse e Pàn"
+      "titolo": "Fugàsse e Pan"
     },
     {
       "id": "dolci",
@@ -58,13 +58,13 @@
         "{'ze': 'Çigólla, àggio e porsémmo', 'it': \"1 cipolla, 1 spicchio d'aglio e prezzemolo\"}",
         "{'ze': \"Vìn giànco e êuio d'oîva\", 'it': '1/2 bicchiere di vino bianco secco, olio EVO e pepe'}"
       ],
-      "preparazione_ze": "Inbiondî inte l'êuio in batûo de çigólla, àggio e porsémmo. Adagiâ i tòcchi de bacalà da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pignêu, e oîve e e patàtte. Cheuxe a fêugo dòçe pe quarànta menûti scozéndo a pignàtta sénsa mai tocâ o péscio co-o cugiâ.",
+      "preparazione_ze": "Inbiondî inte l'êuio in batûo de çiòula, àggio e porsémmo. Adagiâ i tòcchi de bacalà da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pigneu, e oîve e e patàtte. Cheuxe a fêugo dòçe pe quarànta menûti scrolàndo o tiàn sénsa mai tocâ o péscio co-o cugiâ.",
       "preparazione_it": "Far appassire nell'olio un trito di cipolla, aglio e prezzemolo. Adagiare i tranci di baccalà dal lato della pelle, sfumare con vino bianco e unire pomodori, pinoli, olive taggiasche e patate. Cuocere dolcemente per circa 40 minuti scuotendo il tegame senza mescolare con il cucchiaio.",
       "solo_pesto": false
     },
     {
       "id": "batoli_castagne",
-      "titolo_ze": "Bàttoli (tagiaìn de fænn-a de castàgne)",
+      "titolo_ze": "Bàttoli (tagiæn de fænn-a de castàgne)",
       "titolo_it": "Battolli (pasta di grano e castagne)",
       "categorie": [
         "primi",
@@ -88,7 +88,7 @@
           "it": "160 g di pesto alla genovese oppure salsa di noci"
         }
       ],
-      "preparazione_ze": "Inpastâ e dôe fænn-e con ægoa tîa e sâ, lasciâ ripozâ e tîâ 'na sféuggia no tròppo sotî. Tagiâ a strìsce cómme tagiaìn, fâ bógge pe pöchi menûti e condî co-o pésto ò co-a sàrsa de nôxe.",
+      "preparazione_ze": "Inpastâ e dôe fænn-e con ægoa tîa e sâ, lasciâ ripozâ e tiâ 'na sféuggia no tròppo sotî. Tagiâ a strìsce cómme tagiæn, fâ bogî pe pöchi menûti e condî co-o pésto ò co-a sàrsa de nôxe.",
       "preparazione_it": "Impastare le farine con acqua e sale, riposare e tirare una sfoglia non troppo sottile. Tagliare in strisce tipo tagliatelle, lessare brevemente e condire con pesto o salsa di noci.",
       "solo_pesto": false
     },
@@ -110,13 +110,13 @@
         "{'ze': 'Crescénte de bîra e ægoa tîa', 'it': '15 g di lievito di birra e 150 ml di acqua tiepida'}",
         "{'ze': \"Sménse d'ànexi (ò fenóggio) e sâ\", 'it': '1 cucchiaio di semi di anice o finocchio e un pizzico di sale'}"
       ],
-      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte deslenguòu inte l'ægoa, o sùcou, o bitîro, a sâ e e sménse d'ànexi. Formâ dôi filóni e lasciâ crésce pe dôe ôe, pöi cheuxe a 180° pe mêz'ôa. Dòppo in giórno de ripöso, tagiâ a fétte diagonâli e tostâ in fórno a 150° pe 15-20 menûti.",
+      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte deslenguòu inte l'ægoa, o sùcou, o bitîro, a sâ e e seménse d'ànexi. Formâ doî filóni e lasciâ crésce pe dôe ôe, pöi chêuxe a 180° pe mêz'ôa. Dòppo in giórno de ripözo, tagiâ a fétte diagonâli e bescheutâ in fórno a 150° pe 15-20 menûti.",
       "preparazione_it": "Impastare la farina con il lievito sciolto nell'acqua tiepida, zucchero, burro, sale e semi di anice. Formare due filoni e far lievitare 2 ore, poi cuocere a 180 °C per 30 minuti. Dopo 24 ore di riposo, tagliare a fette diagonali e biscottare in forno a 150 °C per 15-20 minuti.",
       "solo_pesto": false
     },
     {
       "id": "buridda_zeneize",
-      "titolo_ze": "Burìdda a-a zenéize",
+      "titolo_ze": "Borìdda a-a zenéize",
       "titolo_it": "Buridda (pesce o stoccafisso in guazzetto)",
       "categorie": [
         "secondi",
@@ -133,7 +133,7 @@
         "{'ze': \"Tomâta, vìn giànco e êuio d'oîva\", 'it': '250 g di pomodori, mezzo bicchiere di vino bianco e olio EVO'}",
         "{'ze': 'Fétte de pàn brustolîo', 'it': \"Fette di pane raffermo abbrustolite e strofinate d'aglio\"}"
       ],
-      "preparazione_ze": "Fâ amòrbidî inte l'êuio in batûo de çigólla, àggio, porsémmo, fenóggio e fónzi. Bagnâ co-o vìn giànco, azónze a tomâta e i càperi e fâ strénze o sûgo. Unî i tòcchi de péscio e cheuxe adâxo pe vìnti menûti sénsa mescciâ tròppo. Servî câda in sciô pàn brustolîo.",
+      "preparazione_ze": "Fâ amòrbidî inte l'êuio in batûo de çiòula, àggio, porsémmo, fenóggio e fónzi. Bagnâ co-o vìn giànco, azónze a tomâta e i tàpani e fâ strénze o sûgo. Unî i tòcchi de péscio e chêuxe adâxo pe vìnti menûti sénsa mescciâ tròppo. Servî câda in sciô pàn brustolîo.",
       "preparazione_it": "Far appassire nell'olio un battuto di cipolla, aglio, prezzemolo, finocchio e funghi ammollati. Sfumare con vino bianco, unire il pomodoro e i capperi e lasciar insaporire. Aggiungere il pesce a tocchetti e cuocere dolcemente per circa 20 minuti. Servire ben caldo sulle fette di pane abbrustolito.",
       "solo_pesto": false
     },
@@ -170,7 +170,7 @@
           "it": "Scorza grattugiata di 1 limone non trattato"
         }
       ],
-      "preparazione_ze": "Pasâ i tórli sôdi a-o siàsso e inpastâli a-a svèlta co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Cheuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a vêlo.",
+      "preparazione_ze": "Pasâ i rósci d’êuvo sôdi a-o siàsso e inpastâli a-a spedîa co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Cheuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a véllo.",
       "preparazione_it": "Setacciare i tuorli sodi e impastarli velocemente con burro, zucchero a velo, farina e scorza di limone fino a ottenere una frolla omogenea. Far riposare in frigorifero, stendere a circa 1 cm, tagliare a fiore con foro centrale e cuocere a 170 °C per 15 minuti mantenendoli chiari. Spolverare di zucchero a velo.",
       "solo_pesto": false
     },
@@ -194,13 +194,13 @@
         "{'ze': 'Pignêu, òive e êuva sôde', 'it': \"50 g di pinoli, 30 g di olive verdi, 2 tuorli d'uovo sodo\"}",
         "{'ze': \"Molìcca inte l'axòu, àggio e êuio\", 'it': \"Mollica di pane bagnata nell'aceto, 1 spicchio d'aglio e olio EVO\"}"
       ],
-      "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, càperi, pignêu, òive, tórli d'êuvo sôdo, molìcca e àggio con tant'êuio d'oîva. Sistemâ e galétte in sciô piàtto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànbei, e êuva sôde, e òive e i càperi.",
+      "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, tàpani, pigneu, oîve, rósci d’êuvo d'êuvo sôdo, mòula e àggio con tant'êuio d'oîva. Sistemâ e galétte in sciô piâto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànboui, e êuve dûe, e oîve e i tàpani.",
       "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi.",
       "solo_pesto": false
     },
     {
       "id": "cima_zeneize",
-      "titolo_ze": "Cìma a-a zenéize",
+      "titolo_ze": "Çìmma a ûzo zenéize",
       "titolo_it": "Cima alla genovese",
       "categorie": [
         "secondi",
@@ -232,7 +232,7 @@
           "it": "Pinoli, piselli, animelle e dadini di magro"
         }
       ],
-      "preparazione_ze": "Cûxe a tàsca de càrne da trêi lâti lasciàndo avèrto in bàsso pe inpinîla. Preparâ o ripìn con e êuva sbatûe, formàggio, pèrsa, pignêu, pixélli e tòcchi de càrne sbolentæ. Inpinî sénsa sforzâ tròppo, sérâ co-o fî e cheuxe adâxo inte 'n bròddo tîo pe quæxi dôe ôe, sbusàndo co-in àgo se a s'infîa. Lasciâ frèida sótta 'n péizo prima de tagiâ a fétte.",
+      "preparazione_ze": "Cuxî a stàcca de càrne da tréi lâti lasciàndo avèrto in bàsso pe inpîla. Preparâ o pìn con e êuva sbatûe, formàggio, pèrsa, pigneu, poîsci e tòcchi de càrne sbolentæ. Inpinî sénsa sforsâ tròppo, sérâ co-o fî e chêuxe adâxo inte 'n bròddo tépido pe quæxi dôe ôe, ponzéndo co-in pontaieu se a s'infîa. Lasciâ fréida sótta 'n péizo prìmma de tagiâ a fétte.",
       "preparazione_it": "Cucire la tasca di vitello su tre lati lasciando un'apertura per farcirla. Preparare il ripieno con uova sbattute, formaggio, maggiorana, pinoli, piselli e animelle/carni sbollentate. Riempire senza forzare troppo, cucire l'apertura e cuocere dolcemente in acqua o brodo tiepido per quasi due ore, pungendo con uno spillo se tende a gonfiarsi. Lasciar raffreddare sotto un peso prima di affettare.",
       "solo_pesto": false
     },
@@ -255,7 +255,7 @@
         "{'ze': 'Romanìn, sàrvia, öféuggio e àggio', 'it': \"Rosmarino, salvia, alloro e 2 spicchi d'aglio\"}",
         "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': \"Olio extravergine d'oliva, sale e pepe\"}"
       ],
-      "preparazione_ze": "Rosolâ i tòcchi de conìggio inte l'êuio câdo con l'àggio, o romanìn e a sàrvia scìn ch'i són ben doræ. Bagnâ co-o vìn e lasciâ sfumâ, pöi azónze e oîve tagiàsche e i pignêu. Crovî e cheuxe a fêugo bàsso pe 'n'ôa scìn che o sûgo o s'arestrenze bén.",
+      "preparazione_ze": "Rozolâ i tòcchi de conìggio inte l'êuio câdo con l'àggio, o romanìn e a sàrvia scìn ch'i són bén doræ. Bagnâ co-o vìn e lasciâ sfumâ, pöi azónze e oîve tagiàsche e i pigneu. Crovî e chêuxe a fêugo bàsso pe 'n'ôa scìn che o sûgo o o l'é ristréito bén.",
       "preparazione_it": "Rosolare i pezzi di coniglio in olio caldo con aglio, rosmarino e salvia fino a doratura. Sfumare con il vino ligure, poi unire le olive taggiasche e i pinoli. Coprire e cuocere dolcemente per circa un'ora finché la carne è tenera e il fondo ben ristretto.",
       "solo_pesto": false
     },
@@ -285,13 +285,13 @@
           "it": "Condimento tipico: salsa di noci oppure pesto di pinoli e maggiorana (o burro e salvia)"
         }
       ],
-      "preparazione_ze": "Inpastâ a fænn-a co-e êuva, o vìn giànco e a sâ scìn a avéi 'na pàsta sóda. Tîâ a sféuggia, tagiâ i dischétti co-o tagiapàsta de légno e stanpâ o dixégno in sce ògni corzétto co-a sò fórma. Fâ bógge inte l'ægoa salâ e condî con sàrsa de nôxe, pignêu ò pèrsa.",
+      "preparazione_ze": "Inpastâ a fænn-a co-e êuva, o vìn giànco e a sâ scìn a avéi 'na pàsta söda. Tiâ a sféuggia, tagiâ i dischétti co-o tagiapàsta de légno e stanpâ o dixégno in sce ògni corzétto co-a sò fórma. Fâ bogî inte l'ægoa sâ e condî con sàrsa de nôxe, pigneu ò pèrsa.",
       "preparazione_it": "Impastare la farina con le uova, il vino bianco e il sale fino a ottenere una pasta soda. Tirare la sfoglia, ricavare i dischetti con il tagliapasta di legno e imprimere il decoro con lo stampo inciso. Cuocere in acqua salata e condire con salsa di noci, pinoli, pesto o burro e maggiorana.",
       "solo_pesto": false
     },
     {
       "id": "croxetti_val_polcevera",
-      "titolo_ze": "Corzétti tiæ co-e dîe (Val Ponçéivia)",
+      "titolo_ze": "Corzétti tiæ co-e dîe (Valàdda do Ponçéivia)",
       "titolo_it": "Corzetti della Val Polcevera",
       "categorie": [
         "primi",
@@ -315,13 +315,13 @@
           "it": "250 g di sugo di carne alla genovese (tocco)"
         }
       ],
-      "preparazione_ze": "Inpastâ fænn-a, êuva, ægoa e sâ; fâ di picìn tòcchi de pàsta modelàndo co-e dîe inta fórma a êutto. Fâ bógge inte l'ægoa salâ scìn ch'i són téneri e condî co-o tócco a-a zenéize.",
+      "preparazione_ze": "Inpastâ fænn-a, êuva, ægoa e sâ; fâ di picìn tòcchi de pàsta modelàndo co-e dîe inta fórma a éutto. Fâ bogî inte l'ægoa salâ scìn ch'i són tégni e condî co-o tócco a-a zenéize.",
       "preparazione_it": "Impastare e ricavare piccoli pezzi di pasta modellandoli nella caratteristica forma locale a otto. Lessarli finché teneri e condire con il tocco alla genovese.",
       "solo_pesto": false
     },
     {
       "id": "faina_cexi",
-      "titolo_ze": "Fainâ de çéxi",
+      "titolo_ze": "Fainâ de çéixai",
       "titolo_it": "Farinata di ceci",
       "categorie": [
         "torte",
@@ -339,7 +339,7 @@
         "{'ze': 'Sâ', 'it': '10 g di sale fino'}",
         "{'ze': 'Péivie néigro (a piàxéi)', 'it': 'Pepe nero macinato al momento (a piacere)'}"
       ],
-      "preparazione_ze": "Versâ a fænn-a de çéxi inte l'ægoa mescciàndo bén pe no fâ di grùmmi. Lasciâ ripozâ l'inpàsto pe 4 ò 5 ôe, levàndo a scciùmma ch'a sàlle in çìmma. Azónze a sâ e meitæ de l'êuio. Ónze bén o tésto co-o rèsto de l'êuio, versâ l'inpàsto sotî e cheuxe in fórno a-o màscimo scìn ch'a no se fa dorâ e crocànte. Servî câda co-o péivie néigro.",
+      "preparazione_ze": "Versâ a fænn-a de çéixai inte l'ægoa mescciàndo bén pe no fâ di malòcchi. Lasciâ ripozâ l'inpàsto pe 4 ò 5 ôe, levàndo a scciùmma ch'a sàlle in çìmma. Azónze a sâ e meitæ de l'êuio. Ónze bén o tésto co-o rèsto de l'êuio, versâ l'inpàsto sotî e chêuxe in fórno a-o màscimo scìn ch'a no se fa dorâ e crocànte. Servî câda co-o péivie néigro.",
       "preparazione_it": "Sciogliere la farina di ceci nell'acqua mescolando bene per evitare grumi. Lasciare riposare la pastella per 4 o 5 ore, eliminando la schiuma che affiora in superficie. Aggiungere il sale e metà dell'olio. Ungere bene la teglia (meglio di rame stagnato) con il resto dell'olio, versare il composto in strato sottile e cuocere in forno al massimo fino a doratura croccante. Servire caldissima con pepe nero.",
       "solo_pesto": false
     },
@@ -361,7 +361,7 @@
         "{'ze': 'Bròddo légio de péscio', 'it': '1 litro di brodo leggero di pesce filtrato'}",
         "{'ze': \"Porsémmo, êuio d'oîva e sâ\", 'it': 'Prezzemolo tritato, olio EVO e sale'}"
       ],
-      "preparazione_ze": "Preparâ 'n bròddo légio de péscio, filtrâlo bén e fâghe bógge i fidê. Azónze i rosétti pròpio a l'ùrtimo menûto scìn ch'i són bén chéutti e finî con porsémmo frésco e 'n fî d'êuio.",
+      "preparazione_ze": "Preparâ 'n bròddo lêgio de péscio, filtrâlo bén e fâghe bógge i fidê. Azónze i rosétti pròpio a l'ùrtimo menûto scìn ch'i són bén chéutti e finî con porsémmo frésco e 'n fî d'êuio.",
       "preparazione_it": "Preparare un brodo leggero di pesce, filtrarlo e portarvi a cottura i fidelini. Unire i rossetti solo negli ultimi istanti finché completamente cotti, e completare con prezzemolo e olio EVO.",
       "solo_pesto": false
     },
@@ -399,7 +399,7 @@
           "it": "Un pizzico di sale e olio abbondante per friggere"
         }
       ],
-      "preparazione_ze": "Deslenguâ o crescénte inte l'ægoa tîa e mescciâ co-a fænn-a e a sâ pe fâ 'na pastélla lìscia. Lasciâ crésce pe 'n'ôa a-o câdo, pöi azónze e èrbe tagiæ fìnn-e ò i gianchétti. Caciâ a cugiæ inte l'êuio bogénte scìn ch'i són bén doræ e sgonfi.",
+      "preparazione_ze": "Deslenguâ o crescénte inte l'ægoa tîa e mescciâ co-a fænn-a e a sâ pe fâ 'na pastétta lìscia. Lasciâ crésce pe 'n'ôa a-o câdo, pöi azónze e èrbe tagiæ fìnn-e ò i gianchétti. Caciâ a cugiæ inte l'êuio bogénte scìn ch'i són bén doræ e sgonfi.",
       "preparazione_it": "Sciogliere il lievito nell'acqua tiepida e mescolare con la farina e il sale fino a ottenere una pastella liscia. Far lievitare per un'ora al caldo, quindi unire il trito di erbe (prezzemolo, lattuga o borragine) oppure i bianchetti. Friggere a cucchiaiate in olio bollente fino a doratura croccante.",
       "solo_pesto": false
     },
@@ -422,7 +422,7 @@
         "{'ze': 'Formàggio frésco (strachìn)', 'it': '500 g di crescenza o stracchino fresco'}",
         "{'ze': 'Sâ fìnn-a', 'it': '10 g di sale fino'}"
       ],
-      "preparazione_ze": "Inpastâ fænn-a, ægoa, êuio e sâ sénsa crescénte e lasciâ ripozâ mêza ôa. Divìdde in dôe pàrte e tîâ dôe sféugge sotî che se ghe védda tra mêzo. Métte a prìmma inta téggia ónta, distribuî o strachìn a fiorétti, crovî co-a segónda sféuggia e pizigâla in çìmma co-i dîi pe fâ i bûxi. Ónze d'êuio e cheuxe a fórno altìscimo pe 10 menûti.",
+      "preparazione_ze": "Inpastâ fænn-a, ægoa, êuio e sâ sénsa crescénte e lasciâ ripozâ mêza ôa. Divìdde in dôe pàrte e tiâ dôe sféugge sotî che se ghe védda tra mêzo. Métte a prìmma inta tésto ónta, distriboî o strachìn a fiorétti, crovî co-a segónda sféuggia e pizigâla in çìmma co-i dîi pe fâ i bûxi. Ónze d'êuio e chêuxe in fórno a-o màscimo pe 10 menûti.",
       "preparazione_it": "Impastare farina, acqua, olio e sale senza lievito e far riposare 30 minuti. Dividere in due e tirare due sfoglie sottilissime quasi trasparenti. Adagiare la prima nella teglia unta, distribuire lo stracchino a fiocchi, coprire con la seconda sfoglia, pizzicare la pasta in alcuni punti formando piccoli fori, irrorare d'olio e cuocere in forno al massimo per circa 10 minuti.",
       "solo_pesto": false
     },
@@ -446,7 +446,7 @@
         "{'ze': 'Crescénte, sâ e péivie', 'it': '5 g di lievito di birra, sale e pepe'}",
         "{'ze': 'Cornabùggia ò romanìn', 'it': 'Origano, rosmarino o cipolla tritata a piacere'}"
       ],
-      "preparazione_ze": "Preparâ 'n inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pö d'êuio e lasciâ crésce. Sténde 'na sféuggia sotî inta téggia ónta. Gratâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sorvia in stròu regolâre con sâ, péivie, èrbe e êuio. Cheuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
+      "preparazione_ze": "Preparâ 'n inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pö d'êuio e lasciâ crésce. Desténde 'na sféuggia sotî inta tésto ónta. Gratâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sórvia in seu regolâre con sâ, péivie, èrbe e êuio. Cheuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
       "preparazione_it": "Preparare un impasto morbido con farina, acqua, lievito, sale e olio e lasciar riposare. Stendere una sfoglia sottile nella teglia unta. Grattugiare la zucca cruda (o passarla brevemente) e distribuirla sopra in strato uniforme con sale, pepe, aromi e olio d'oliva. Cuocere in forno caldo per 25-30 minuti fino a doratura.",
       "solo_pesto": false
     },
@@ -469,13 +469,13 @@
         "{'ze': 'Crescénte de bîra', 'it': '12 g di lievito di birra fresco'}",
         "{'ze': 'Sâ fìnn-a e sâ gròssa', 'it': '10 g di sale fino + sale grosso per la superficie'}"
       ],
-      "preparazione_ze": "Fâ deslenguâ o crescénte inte l'ægoa tîa. Inpastâ a fænn-a con l'ægoa, mêza parte de l'êuio e a sâ fìnn-a scìn a avéi 'na pàsta lìscia e mòrbia. Lasciâ crésce pe 'n'ôa, pöi sténde inta téggia bén ónta d'êuio. Dòppo 'n'âtra mêza ôa de ripöso, fâ e fòsse co-i dîi, versâghe sorvia a salamuîa de ægoa e êuio e o sâ gròsso, e cheuxe in fórno bén câdo a 230° pe 15-18 menûti.",
+      "preparazione_ze": "Fâ deslengoâ o crescénte inte l'ægoa tîa. Inpastâ a fænn-a con l'ægoa, mêza parte de l'êuio e a sâ fìnn-a a avéi 'na pàsta lìscia e mòrbia. Lasciâ crésce pe 'n'ôa, pöi sténde inta tésto bén ónta d'êuio. Dòppo 'n'âtra mêza ôa de ripözo, fâ e fòsse co-i dîi, versâghe sórvia a salamuîa de ægoa e êuio e a sâ gròssa, e chêuxe in fórno bén câdo a 230° pe 15-18 menûti.",
       "preparazione_it": "Sciogliere il lievito nell'acqua tiepida. Impastare la farina con l'acqua, metà dell'olio e il sale fino fino a ottenere un impasto liscio ed elastico. Far lievitare per circa un'ora, poi stendere nella teglia ben unta d'olio. Dopo un'altra mezz'ora di riposo, premere con i polpastrelli per formare le tipiche fossette, versare sopra l'emulsione di acqua e olio con il sale grosso e cuocere in forno ben caldo a 230 °C per 15-18 minuti.",
       "solo_pesto": false
     },
     {
       "id": "gasse_piselli",
-      "titolo_ze": "Gàsse co-i pixélli",
+      "titolo_ze": "Gàsse co-i poîsci",
       "titolo_it": "Gasse (farfalle) con i piselli",
       "categorie": [
         "primi",
@@ -491,13 +491,13 @@
         "{'ze': 'Presciûto (facoltatîvo)', 'it': '60 g di prosciutto a dadini (facoltativo)'}",
         "{'ze': \"Êuio d'oîva, bitîro e parmixàn\", 'it': 'Olio EVO, 30 g di burro e Parmigiano grattugiato'}"
       ],
-      "preparazione_ze": "Stufâ a çigólla e i pixélli inte l'êuio con 'n pö de bròddo (azonzéndo o presciûto se se vêu). Fâ bógge e gàsse, saltâle into condiménto e finî co-o bitîro e o parmixàn.",
+      "preparazione_ze": "Stufâ a çiòula e i poîsci inte l'êuio con 'n pö de bròddo (azonzéndo o xanbón se se vêu). Fâ bogî e gàsse, saltâle into condiménto e finî co-o bitîro e o parmixàn.",
       "preparazione_it": "Stufare cipolla e piselli con poco brodo (unendo eventualmente il prosciutto). Lessare le farfalle, saltarle brevemente nel condimento e completare con burro e Parmigiano.",
       "solo_pesto": false
     },
     {
       "id": "latte_brusco_fritto",
-      "titolo_ze": "Læte brùsco frìto",
+      "titolo_ze": "Læte brùsco frîto",
       "titolo_it": "Latte brusco fritto (G.B. Ratto, 1863)",
       "categorie": [
         "dolci",
@@ -533,7 +533,7 @@
           "it": "1 uovo, pangrattato e olio per friggere"
         }
       ],
-      "preparazione_ze": "Cheuxe a fêugo dòçe o læte co-a fænn-a, i tórli, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mescciàndo bén scìn a fâ 'na crémma bén spèssa. Sténde a 1,5 cm, lasciâ frèida do tùtto, tagiâ a rónbi, pasâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
+      "preparazione_ze": "Cheuxe a fêugo dôçe o læte co-a fænn-a, i rósci d’êuvo, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mescciàndo bén scìn a fâ 'na crémma bén spèssa. Desténde a 1,5 cm, lasciâ fréida do tùtto, tagiâ a rónbi, pasâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
       "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo.",
       "solo_pesto": false
     },
@@ -567,7 +567,7 @@
           "it": "150 g di patate e 150 g di fagiolini"
         }
       ],
-      "preparazione_ze": "Sbolentâ e sféugge se o serve. Mescciâ o pésto co-a besciamélla tîa; alternâ ströi de lazàgne, sàrsa, formàggio e verdûe lésse, e cheuxe in fórno a 180° pe 25-30 menûti (opûre condî e sféugge lésse into piàtto).",
+      "preparazione_ze": "Sbolentâ e sféugge se o serve. Mescciâ o pésto co-a besciamèlla tîa; alternâ seu de lazàgne, sàrsa, formàggio e verdûe lésse, e chêuxe in fórno a 180° pe 25-30 menûti (opûre condî e sféugge lésse into piâto).",
       "preparazione_it": "Sbollentare le sfoglie se necessario. Mescolare pesto e besciamella tiepida; disporre strati di pasta, salsa, formaggio e verdure lessate e cuocere a 180 °C per 25-30 minuti (variante tradizionale: sfoglie lessate e condite direttamente nel piatto).",
       "solo_pesto": false
     },
@@ -597,13 +597,13 @@
           "it": "150 g di noci, 40 g di mollica ammollata nel latte, aglio e olio EVO"
         }
       ],
-      "preparazione_ze": "Inpastâ e dôe fænn-e con ægoa e sâ, tîâ a sféuggia e tagiâ a lazagnétte. Pestâ into mortâ e nôxe co-a molìcca strisâ, 'n pö d'àggio e l'êuio. Fâ bógge e lazagnétte e condîle co-a sàrsa stenpiâ.",
+      "preparazione_ze": "Inpastâ e dôe fænn-e con ægoa e sâ, tiâ a sféuggia e tagiâ a lazagnétte. Pestâ into mortâ e nôxe co-a mòula strisâ, 'n pö d'àggio e l'êuio. Fâ bogî e lazagnétte e condîle co-a sàrsa stenpiâ.",
       "preparazione_it": "Impastare le farine, stendere la sfoglia e tagliare lasagnette. Pestare noci, mollica ammollata, poco aglio e olio. Lessare la pasta e condire con la salsa diluita con poca acqua di cottura.",
       "solo_pesto": false
     },
     {
       "id": "leitughe_ripiene_brodo",
-      "titolo_ze": "Leitûghe ripìnn-e into bròddo",
+      "titolo_ze": "Leitûghe pìnn-e into bròddo",
       "titolo_it": "Lattughe ripiene in brodo",
       "categorie": [
         "primi",
@@ -632,7 +632,7 @@
           "it": "Maggiorana fresca, sale e 1,5 l di brodo"
         }
       ],
-      "preparazione_ze": "Fâ sbolentâ e féugge de leitûga e sciugâle. Mesciâ càrne, molìcca, êuvo, parmixàn e pèrsa; inpinî e féugge, invortigiâle e ligâle se o serve. Fâle cheuxe adâxo into bròddo pe 15-20 menûti.",
+      "preparazione_ze": "Fâ sbolentâ e féugge de leitûga e sciugâle. Mesciâ càrne, mòula, êuvo, parmixàn e pèrsa; inpî e féugge, invortigiâle e ligâle se o serve. Fâle chêuxe adâxo into bròddo pe 15-20 menûti.",
       "preparazione_it": "Sbollentare le foglie e asciugarle. Mescolare carne, mollica, uovo, formaggio e maggiorana; farcire e arrotolare le foglie, legarle se necessario e cuocerle dolcemente nel brodo per 15-20 minuti.",
       "solo_pesto": false
     },
@@ -662,7 +662,7 @@
           "it": "160 g di pesto alla genovese"
         }
       ],
-      "preparazione_ze": "Inpastâ a fænn-a co-e êuva e lasciâ ripozâ mez'ôa. Tîâ sféugge sotilìscime e tagiâle a gràndi quadrâti. Fâli bógge pöchi pe vòtta, tirâli sciù con cûa e alternâli into piàtto co-o pésto stenpiòu con l'ægoa de cotûa.",
+      "preparazione_ze": "Inpastâ a fænn-a co-e êuva e lasciâ ripozâ mez'ôa. Tiâ sféugge sotilìscime e tagiâle a gràndi quadrâti. Fâli bógge pöchi pe vòtta, tirâli sciù con cûa e alternâli into piâto co-o pésto stenpiòu con l'ægoa de cotûa.",
       "preparazione_it": "Impastare farina e uova e riposare 30 minuti. Tirare sfoglie sottilissime e tagliarle in grandi quadrati. Lessarle poche alla volta, scolarle delicatamente e alternarle nel piatto con pesto allungato con acqua di cottura.",
       "solo_pesto": false
     },
@@ -686,13 +686,13 @@
         "{'ze': 'Formàggio pecorìn stagionòu', 'it': '60 g di pecorino grattugiato'}",
         "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': '70 ml di olio EVO ligure, sale grosso e pepe'}"
       ],
-      "preparazione_ze": "Levâ a pelìnn-a a-e fâve crûe e métte into mortâ con l'àggio, a ménta e in pò de sâ gròssa. Pestâ scìn a fâ 'na crémma gròssa, azónze o pecorìn gratòu, o péivie e l'êuio d'oîva a fî. Se spàrze in sciô pàn brustolîo ò con e tròfie.",
+      "preparazione_ze": "Levâ a pelìnn-a a-e fâve crûe e métte into mortâ con l'àggio, a ménta e 'n pö de sâ gròssa. Pestâ scìn a fâ 'na crémma gròssa, azónze o pecorìn gratòu, o péivie e l'êuio d'oîva a fî. Se spàrze in sciô pàn brustolîo ò con e tròfie.",
       "preparazione_it": "Togliere la pellicina alle fave crude e metterle nel mortaio con aglio, menta e sale grosso. Pestare fino a ottenere una crema rustica, aggiungere il pecorino grattugiato, il pepe e l'olio extravergine a filo. Ottimo su pane abbrustolito o per condire la pasta.",
       "solo_pesto": true
     },
     {
       "id": "menestra_faro_faxeu_castagne",
-      "titolo_ze": "Menèstra de fâro, faxêu e castàgne",
+      "titolo_ze": "Menèstra de fâro, faxeu e castàgne",
       "titolo_it": "Minestra di farro, fagioli e castagne",
       "categorie": [
         "primi",
@@ -707,7 +707,7 @@
         "{'ze': 'Caròtta, sélou e çigólla', 'it': '1 carota, 1 costa di sedano e 1 cipolla'}",
         "{'ze': \"Êuio d'oîva, romanìn e sâ\", 'it': 'Olio EVO, rosmarino e sale'}"
       ],
-      "preparazione_ze": "Sofrìzze adâxo i odôi inte l'êuio co-o romanìn, azónze o fâro e l'ægoa ò o bròddo. Cheuxe segóndo o ténpo do fâro, pöi unî i faxêu e e castàgne e lasciâ insavorî scìn a 'na menèstra dénsa.",
+      "preparazione_ze": "Sofrìzze adâxo i savoî inte l'êuio co-o romanìn, azónze o fâro e l'ægoa ò o bròddo. Cheuxe segóndo o ténpo do fâro, pöi unî i faxeu e e castàgne e lasciâ insavorî scìn a 'na menèstra dénsa.",
       "preparazione_it": "Soffriggere dolcemente gli odori, unire farro e acqua o brodo. Cuocere secondo i tempi del farro; aggiungere fagioli e castagne e lasciare insaporire finché la minestra è densa.",
       "solo_pesto": false
     },
@@ -729,7 +729,7 @@
         "{'ze': 'Pàsta cùrta (scucuzû ò brìche)', 'it': '120 g di pasta corta da minestra'}",
         "{'ze': 'Pésto a-a zenéize, êuio e sâ', 'it': '3 cucchiai di pesto alla genovese, olio EVO e sale'}"
       ],
-      "preparazione_ze": "Tagiâ tùtte e verdûe e fâle bógge inte l'ægoa co-i faxêu pe quarànta-scisànta menûti scìn a avéi 'na menèstra dénsa. Azónze a pàsta e, a fêugo destisòu, mescciâghe drénto o pésto.",
+      "preparazione_ze": "Tagiâ tùtte e verdûe e fâle bógge inte l'ægoa co-i faxeu pe quarànta-scisànta menûti scìn a avéi 'na menèstra dénsa. Azónze a pàsta e, a fêugo destisòu, mescciâghe drénto o pésto.",
       "preparazione_it": "Tagliare le verdure e cuocerle in acqua con i fagioli per 40-60 minuti fino a ottenere una minestra densa. Aggiungere la pasta e a cottura ultimata incorporare il pesto fuori dal fuoco.",
       "solo_pesto": false
     },
@@ -750,7 +750,7 @@
         "{'ze': 'Gràn ò fâro', 'it': '150 g di grano tenero o farro'}",
         "{'ze': \"Êuio d'oîva crûo, péivie e sâ\", 'it': 'Olio EVO a crudo, pepe nero e sale'}"
       ],
-      "preparazione_ze": "Amolâ un a-a vòtta i çéxi e i faxêu pe dózze ôe, cheuxili ciaschedùn co-o sò ténpo e cheuxe ascì o gràn ò o fâro. Unî tùtto con in pò da sò ægoa de cotûa e servî con êuio crûo e péivie.",
+      "preparazione_ze": "Asmugiâ un a-a vòtta i çéixai e i faxeu pe dózze ôe, chêuxili ciaschedùn co-o sò ténpo e chêuxe ascì o gràn ò o fâro. Unî tùtto con 'n pö da sò ægoa de cotûa e servî con êuio crûo e péivie.",
       "preparazione_it": "Ammollare separatamente i legumi per 12 ore. Cuocerli separatamente finché teneri, cuocere anche il cereale e riunire tutto con parte del liquido di cottura. Servire con olio crudo e pepe.",
       "solo_pesto": false
     },
@@ -780,13 +780,13 @@
           "it": "30 g di Parmigiano grattugiato (facoltativi piccoli pezzi di salsiccia cotta)"
         }
       ],
-      "preparazione_ze": "Portâ o bròddo a legêro bógge, cheuxighe i natalìn spezæ segóndo l'ûzo de famìggia e servî ben câdi co-o parmixàn.",
+      "preparazione_ze": "Portâ o bròddo a legêro bógge, chêuxighe i natalìn stocæ segóndo l'ûzo de famìggia e servî bén câdi co-o parmixàn.",
       "preparazione_it": "Portare il brodo a leggero bollore, cuocervi i natalini spezzati secondo tradizione familiare e servire ben caldi con Parmigiano.",
       "solo_pesto": false
     },
     {
       "id": "pandolce_alto",
-      "titolo_ze": "Pandôçe zenéize (àlto, co-o crescénte de moæ)",
+      "titolo_ze": "Pandôçe zenéize (âto, co-o crescénte naturâle)",
       "titolo_it": "Pandolce genovese alto lievitato (G.B. Ratto, 1863)",
       "categorie": [
         "dolci"
@@ -802,7 +802,7 @@
         "{'ze': 'Læte tépio e ægoa de scióe de çetrón', 'it': \"300 ml di latte tiepido, 3 cucchiai di acqua di fiori d'arancio e sale\"}",
         "{'ze': 'Ûa sécca, çetrón candîo e pignêu', 'it': '350 g di uvetta, 150 g di canditi, 100 g di pinoli e 1 cucchiaio di semi di finocchio'}"
       ],
-      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte, o bitîro, o sùcou, o læte, l'ægoa de scióe de çetrón e a sâ. Lasciâ crésce pe quatr'ôe, incorporâ l'ûa sécca, i candîi, i pignêu e e sménse de fenóggio. Fâ a pagnòtta, incìdde a triàngolo, lasciâ crésce âtre dôe ôe e cheuxe a 180° pe quæxi 'n'ôa.",
+      "preparazione_ze": "Inpastâ a fænn-a co-o crescénte, o bitîro, o sùcou, o læte, l'ægoa de sciôe de çetrón e a sâ. Lasciâ crésce pe quatr'ôe, incorporâ l'ughétta, i candîi, i pigneu e e seménse de fenóggio. Fâ a mìcca, incìdde a triàngolo, lasciâ crésce âtre dôe ôe e chêuxe a 180° pe quæxi 'n'ôa.",
       "preparazione_it": "Impastare farina, pasta madre, burro, zucchero, latte tiepido, acqua di fiori d'arancio e sale. Far lievitare 4-5 ore, incorporare uvetta, canditi, pinoli e semi di finocchio. Formare la pagnotta, incidere a triangolo, far lievitare altre 2 ore e cuocere a 180 °C per 55-60 minuti.",
       "solo_pesto": false
     },
@@ -825,7 +825,7 @@
         "{'ze': 'Ægoa de scióe de çetrón', 'it': \"2 cucchiai di acqua di fiori d'arancio\"}",
         "{'ze': 'Læte e crescénte pe dôci', 'it': '100 ml di latte + 1 bustina di lievito per dolci'}"
       ],
-      "preparazione_ze": "Lavorâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de scióe de çetrón e o crescénte. Incorporâ l'ûa sécca amolâ e sciugâ, i candîi a dadìn e i pignêu. Fâ 'na pàlla legêa e schiciâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe ciù ò mêno 45-50 menûti scìn ch'o l'é ben doròu.",
+      "preparazione_ze": "Louâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de sciôe de çetrón e o crescénte. Incorporâ l'ughétta asmugiâ e sciugâ, i candîi a tòcchi picìn e i pigneu. Fâ 'na pàlla legêa e sciacâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe ciù ò mêno 45-50 menûti scìn ch'o l'é bén doròu.",
       "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura.",
       "solo_pesto": false
     },
@@ -846,7 +846,7 @@
         "{'ze': \"Tórli d'êuvo\", 'it': \"4 tuorli d'uovo freschissimi\"}",
         "{'ze': 'Sùcou fìn', 'it': '120 g di zucchero'}"
       ],
-      "preparazione_ze": "Lasciâ in infuxón o cafè inta pànna a-o fréido pe tùtta a néutte, pöi filtrâ bén co-ina téila. Montâ i tórli co-o sùcou scìn ch'i són giànco-ciæi, incorporâ a pànna a-o cafè montâ e mètte a zeâ into stànpo pe quatr'ôe.",
+      "preparazione_ze": "Lasciâ in infuxón o cafè inta pànna a-o fréido pe tùtta a néutte, pöi filtrâ bén co-ina téia. Montâ i rósci d’êuvo co-o sùcou scìn ch'i són giànco-ciæi, incorporâ a pànna a-o cafè montâ e métte a zeâ into stànpo pe quatr'ôe.",
       "preparazione_it": "Lasciare in infusione a freddo il caffè nella panna per tutta la notte in frigorifero, poi filtrare con un telo fine. Montare i tuorli con lo zucchero fino a renderli chiari e spumosi, incorporare delicatamente la panna al caffè montata e far rapprendere in freezer per almeno 4 ore.",
       "solo_pesto": false
     },
@@ -869,7 +869,7 @@
         "{'ze': 'Sâ', 'it': '10 g di sale fino'}",
         "{'ze': \"Êuio d'oîva, péivie e çigolétti\", 'it': \"Olio EVO e pepe (o olio abbondante per friggere, o cipollotti per l'insalata)\"}"
       ],
-      "preparazione_ze": "Deslenguâ a fænn-a de çéxi inte l'ægoa fréida con a sâ sénsa lasciâ grùmmi. Mètte in sciô fêugo e mescciâ de contìnoo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piàtto bàgno e lasciâ frèida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
+      "preparazione_ze": "Deslenguâ a fænn-a de çéixai inte l'ægoa fréida con a sâ sénsa lasciâ malòcchi. Métte in sciô fêugo e mescciâ de lóngo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piâto bàgno e lasciâ fréida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
       "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti).",
       "solo_pesto": false
     },
@@ -893,7 +893,7 @@
         "{'ze': 'Molìcca de pàn into læte', 'it': 'Mollica di mezzo panino ammollata nel latte'}",
         "{'ze': \"Àggio, pèrsa e êuio d'oîva\", 'it': \"1/2 spicchio d'aglio, maggiorana, 40 g di parmigiano e olio EVO\"}"
       ],
-      "preparazione_ze": "Fâ bógge e èrbe, struchîle bén, tagiâle fìnn-e e mescciâle co-a prescinsêua, l'êuvo, o parmixàn e a pèrsa. Tîâ a sféuggia, tagiâla a quadrâti e sérâ i pansöti a triàngolo co-e pónte unîe. Pestâ into mortâ e nôxe con l'àggio, a pèrsa e a molìcca strucâ, azonzéndo o parmixàn e l'êuio a fî. Fâ bógge i pansöti e condî co-a sàrsa stenpiâ con in pò d'ægoa de cotûa.",
+      "preparazione_ze": "Fâ bogî e èrbe, strisâle bén, tagiâle fìnn-e e mescciâle co-a prescinsêua, l'êuvo, o parmixàn e a pèrsa. Tiâ a sféuggia, tagiâla a quadrâti e serâ i pansöti a triàngolo co-e pónte unîe. Pestâ into mortâ e nôxe con l'àggio, a pèrsa e a mòula strucâ, azonzéndo o parmixàn e l'êuio a fî. Fâ bogî i pansöti e condî co-a sàrsa stenpiâ con 'n pö d'ægoa de cotûa.",
       "preparazione_it": "Lessare le erbe, strizzarle perfettamente, tritarle finissime e amalgamarle con la prescinsêua, l'uovo, il parmigiano e la maggiorana. Tirare la sfoglia, tagliarla a quadrati e chiudere i pansoti a triangolo unendo le due punte opposte. Pestare nel mortaio le noci con aglio, maggiorana e mollica strizzata, aggiungendo parmigiano e olio a filo. Lessare i pansoti e condirli con la salsa diluita con poca acqua di cottura.",
       "solo_pesto": false
     },
@@ -919,7 +919,7 @@
         "{'ze': 'Àggio (Vessalico)', 'it': \"1 o 2 spicchi d'aglio dolce\"}",
         "{'ze': 'Sâ gròssa', 'it': 'Qualche grano di sale grosso'}"
       ],
-      "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pignêu scìn a fâ 'na crémma. Mescciâ e féugge de baxaicò pöco pe vòtta con moviménto circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi gratæ e in ùrtimo versâ l'êuio a fî scìn a ótegnî 'na sàrsa cremôza e omogènea.",
+      "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pigneu scìn a fâ 'na crémma. Mescciâ e féugge de baxaicò pöco pe vòtta con moviménto circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi gratæ e in ùrtimo versâ l'êuio a fî scìn a òtegnî 'na sàrsa cremôza e omogènea.",
       "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea.",
       "solo_pesto": true
     },
@@ -943,13 +943,13 @@
         "{'ze': 'Bitîro', 'it': '60 g di burro'}",
         "{'ze': \"Êuio d'oîva\", 'it': \"Mezza tazza d'olio d'oliva (più altro per coprire)\"}"
       ],
-      "preparazione_ze": "Pestâ bén l'àggio into mortâ; lavâ a parte, sprémme e tritâ e féugge de baxaicò e de porsémmo con metà do formàggio. Pestâ tùtto into mortâ co-o rèsto do formàggio scìn a fâ 'na pàsta, unî o bitîro e crovî co-l'êuio. Pe condî a pàsta se sténpia co-in cugiarón d'ægoa de cotûa; in sciô menestrón, invêxe, se mètte sénsa ægoa.",
+      "preparazione_ze": "Pestâ bén l'àggio into mortâ; lavâ a parte, strisâ e tritolâ e féugge de baxaicò e de porsémmo con meitæ do formàggio. Pestâ tùtto into mortâ co-o rèsto do formàggio scìn a fâ 'na pàsta, unî o bitîro e crovî co-l'êuio. Pe condî a pàsta se sténpia co-in casétta d'ægoa de cotûa; in sciô menestrón, invêxe, se métte sénsa ægoa.",
       "preparazione_it": "Pestare bene l'aglio nel mortaio; lavare, strizzare e tritare le foglie di basilico e prezzemolo con metà del formaggio grattugiato. Pestare tutto nel mortaio con il resto del formaggio fino a formare una pasta, incorporare il burro e coprire d'olio in una tazza. Per la pasta si allunga con un mestolino di acqua di cottura; per il minestrone si usa invece senza aggiungere acqua.",
       "solo_pesto": true
     },
     {
       "id": "pesto_ratto_1893",
-      "titolo_ze": "Pésto co-i pignêu, bitîro e formàggio sàrdo (Ratto 1893)",
+      "titolo_ze": "Pésto co-i pigneu, bitîro e formàggio sàrdo (Ratto 1893)",
       "titolo_it": "Pesto di G.B. Ratto",
       "categorie": [
         "pesto",
@@ -967,7 +967,7 @@
         "{'ze': 'Pignêu', 'it': 'Una manciata di pinoli'}",
         "{'ze': \"Bitîro e êuio d'oîva\", 'it': \"Poco burro nell'inpàsto + olio fino in abbondanza\"}"
       ],
-      "preparazione_ze": "Pestâ into mortâ o spìcchio d'àggio, o baxaicò, i formàggi sàrdo e parmixàn, i pignêu e in pò de bitîro scìn ch'o l'é ridûto in pàsta. Sciòggie co-in bón êuio in abondànsa e, pe condî lasàgne, tagiaìn ò tròfie, azónze 'n pò d'ægoa câda sénsa sâ.",
+      "preparazione_ze": "Pestâ into mortâ o spìcchio d'àggio, o baxaicò, i formàggi sàrdo e parmixàn, i pigneu e 'n pö de bitîro scìn ch'o l'é ridûto in pàsta. Desfâ co-in bón êuio in abondànsa e, pe condî lasàgne, tagiæn ò tròfie, azónze 'n pò d'ægoa câda sénsa sâ.",
       "preparazione_it": "Pestare nel mortaio lo spicchio d'aglio, il basilico, i formaggi sardo e parmigiano, i pinoli e poco burro finché sia ridotto in pasta. Sciogliere quindi con olio fino in abbondanza e, per condire lasagne, taglierini e gnocchi (trofie), unire poca acqua calda senza sale per renderlo più liquido.",
       "solo_pesto": true
     },
@@ -991,7 +991,7 @@
         "{'ze': 'Bitîro (facoltatîvo, 1863)', 'it': 'Una piccola noce di burro per legare (nella versione Ratto 1863)'}",
         "{'ze': \"Êuio d'oîva de Rivêa e sâ\", 'it': \"Olio d'oliva finissimo in abbondanza e un pizzico di sale\"}"
       ],
-      "preparazione_ze": "Mètte into mortâ i spìcchi d'àggio mondæ co-e féugge de baxaicò ben lavæ e sciugæ, i formàggi gratæ (Olànda e parmixàn) e, segóndo a riçètta do 1863, in pò de bitîro. Pestâ tùtto scìn a ótegnî 'na pàsta fìnn-a, pöi deslenguâla con abondànte êuio d'oîva. Prìmma de condî e lasàgne, i tagiaìn ò i gnòcchi, stenpiâ con dôi cugiæ d'ægoa câda da pignàtta.",
+      "preparazione_ze": "Métte into mortâ i spìcchi d'àggio mondæ co-e féugge de baxaicò bén lavæ e sciugæ, i formàggi gratæ (Olànda e parmixàn) e, segóndo a riçètta do 1863, 'n pö de bitîro. Pestâ tùtto scìn a òtegnî 'na pàsta fìnn-a, pöi deslenguâla con abondànte êuio d'oîva. Prìmma de condî e lasàgne, i tagiæn ò i gnòcchi, desfâ con doî cugiæ d'ægoa câda da pignàtta.",
       "preparazione_it": "Mettere nel mortaio gli spicchi d'aglio mondati con le foglie di basilico lavate e asciugate, i formaggi grattugiati (Olanda e parmigiano) e, secondo la ricetta del 1863, una piccola noce di burro. Pestare il tutto fino a ottenere una pasta fine, poi sciogliere con abbondante olio d'oliva. Prima di condire lasagne, taglierini o gnocchi, stemperare con due cucchiai d'acqua calda della pentola.",
       "solo_pesto": true
     },
@@ -1015,7 +1015,7 @@
         "{'ze': 'Pignêu ò nôxe', 'it': '20 g di pinoli o noci'}",
         "{'ze': \"Êuio d'oîva e sâ gròssa\", 'it': \"80-100 ml di olio extravergine d'oliva e un pizzico di sale\"}"
       ],
-      "preparazione_ze": "Mondâ e féugge de pèrsa e de porsémmo, sciugâle bén e pestâle into mortâ insémme a l'àggio, a sâ e i pignêu. Unî i formàggi gratæ e sciòggie tùtto con l'êuio d'oîva scìn a ótegnî in condiménto vèrde e aromàtico da dêuviâ sciù pàsta ò patàtte bogîe.",
+      "preparazione_ze": "Mondâ e féugge de pèrsa e de porsémmo, sciugâle bén e pestâle into mortâ insémme a l'àggio, a sâ e i pigneu. Unî i formàggi gratæ e deslengoâ tùtto con l'êuio d'oîva scìn a òtegnî in condiménto vèrde e aromàtico da dêuviâ sciù pàsta ò patàtte bogîe.",
       "preparazione_it": "Mondare le foglie di maggiorana e prezzemolo, asciugarle bene e pestarle nel mortaio insieme ad aglio, sale e pinoli. Unire i formaggi grattugiati e sciogliere tutto con l'olio d'oliva fino a ottenere un condimento verde e aromatico ottimo su pasta o patate lesse.",
       "solo_pesto": true
     },
@@ -1039,7 +1039,7 @@
         "{'ze': 'Àggio e sâ italiàn', 'it': 'Aglio nazionale e sale italiano'}",
         "{'ze': \"Êuio estra vèrgine d'oîva italiàn\", 'it': \"Olio extravergine d'oliva di origine nazionale\"}"
       ],
-      "preparazione_ze": "Pestâ into mortâ l'àggio co-a sâ gròssa, azónze e nôxe pelæ scìn ch'e fàn 'na crémma mòrbida. Incorporâ e féugge de baxaicò pöco pe vòtta sénsa sciacâle tròppo fòrte, pöi unî o parmixàn e o pecorìn. Finî versàndo l'êuio a fî scìn a 'na sàrsa spèssa e profumâ.",
+      "preparazione_ze": "Pestâ into mortâ l'àggio co-a sâ gròssa, azónze e nôxe pelæ scìn ch'e fàn 'na crémma mòrbida. Incorporâ e féugge de baxaicò pöco pe vòtta sénsa sciacâle tròppo fòrte, pöi unî o parmixàn e o formàggio de pêgoa. Finî versàndo l'êuio a fî scìn a 'na sàrsa spèssa e profumâ.",
       "preparazione_it": "Pestare nel mortaio l'aglio con il sale grosso, aggiungere i gherigli di noce fino a ottenere una crema morbida. Incorporare le foglie di basilico poco alla volta senza scaldarle, poi unire parmigiano e pecorino. Terminare versando l'olio extravergine a filo fino a una salsa densa e profumata.",
       "solo_pesto": true
     },
@@ -1069,7 +1069,7 @@
           "it": "1 spicchio d'aglio, prezzemolo, poco vino bianco, olio EVO e sale"
         }
       ],
-      "preparazione_ze": "Polî e tagiâ a fétte i fónzi, rosolâli inte l'êuio con l'àggio, sfumâ co-o vìn giànco e chêuxe con pòca ægoa. Fâ bógge e picàgge e mescciâle a-i fónzi con porsémmo frésco.",
+      "preparazione_ze": "Polî e tagiâ a fétte i fónzi, rozolâli inte l'êuio con l'àggio, sfumâ co-o vìn giànco e chêuxe con pöca ægoa. Fâ bogî e picàgge e mescciâle a-i fónzi con porsémmo frésco.",
       "preparazione_it": "Pulire e affettare i funghi, rosolarli con aglio e olio, sfumare con vino e cuocere con poca acqua. Lessare le tagliatelle e unirle ai funghi con prezzemolo fresco.",
       "solo_pesto": false
     },
@@ -1091,13 +1091,13 @@
         "{'ze': 'Çigólla, caròtoa, sélou e tomâta', 'it': '1 cipolla, 1 carota, 1 costa di sedano e 300 g di passata di pomodoro'}",
         "{'ze': \"Vìn rósso, êuio d'oîva e sâ\", 'it': 'Vino rosso, olio EVO e sale'}"
       ],
-      "preparazione_ze": "Rosolâ o sofrîto e o tòcco de càrne, sfumâ co-o vìn, azónze a tomâta e chêuxe covèrto a fêugo bàsso pe dôe ò trê ôe. Fâ bógge e picàgge e condî co-o sûgo, servìndo a càrne a parte.",
+      "preparazione_ze": "Rozolâ o sofrîto e o tòcco de càrne, sfumâ co-o vìn, azónze a tomâta e chêuxe covèrto a fêugo bàsso pe dôe ò trê ôe. Fâ bogî e picàgge e condî co-o sûgo, servìndo a càrne a parte.",
       "preparazione_it": "Rosolare il soffritto e la carne, sfumare con vino, aggiungere pomodoro e poca acqua. Cuocere coperto a fuoco bassissimo per 2-3 ore. Lessare le piccagge e condire con il sugo; servire la carne separatamente.",
       "solo_pesto": false
     },
     {
       "id": "polenta_incatenata",
-      "titolo_ze": "Polénta incatenâ",
+      "titolo_ze": "Polénta incadenâ",
       "titolo_it": "Polenta incatenata",
       "categorie": [
         "primi",
@@ -1112,7 +1112,7 @@
         "{'ze': 'Cöo néigro (ò giæe) e faxêu chéutti', 'it': '300 g di cavolo nero o bietole e 200 g di fagioli cotti'}",
         "{'ze': \"Ægoa, àggio, êuio d'oîva e sâ\", 'it': \"1,3 l d'acqua circa, aglio, olio EVO e sale\"}"
       ],
-      "preparazione_ze": "Fâ bógge e tagiâ e verdûe. Portâ a bógge l'ægoa salâ, versâ a fænn-a a ciêuvia mescciàndo; azónze e verdûe e i faxêu e cheuxe adâxo scìnn-a a 'na polénta mòrbia da condî con êuio crûo.",
+      "preparazione_ze": "Fâ bogî e tagiâ e verdûe. Portâ a bóggio l'ægoa salâ, versâ a fænn-a a ciêuvia mescciàndo; azónze e verdûe e i faxeu e chêuxe adâxo scìnn-a a 'na polénta mòrbia da condî con êuio crûo.",
       "preparazione_it": "Lessare e tagliare le verdure. Portare a bollore l'acqua salata, versare la farina a pioggia e mescolare; aggiungere verdure e fagioli e cuocere lentamente fino a ottenere una polenta morbida. Condire con olio a crudo.",
       "solo_pesto": false
     },
@@ -1136,13 +1136,13 @@
         "{'ze': 'Êuva e çigólla', 'it': '2 uova e 1 cipolla soffritta'}",
         "{'ze': \"Pèrsa, pàn gratòu e êuio d'oîva\", 'it': 'Maggiorana fresca, pangrattato e olio EVO'}"
       ],
-      "preparazione_ze": "Pasâ i faxolìn in poêla co-a çigólla e unîli a-e patàtte scaciæ, a prescinsêua, o parmixàn, e êuva e a pèrsa. Sténde l'inpàsto inta téggia ónta e inpanâ, rigâ in çìmma co-a forchétta, spolverâ co-o pàn gratòu e l'êuio e cheuxe a 190° pe quarànta menûti.",
+      "preparazione_ze": "Pasâ i faxolìn in poêla co-a çiòula e unîli a-e patàtte sciacæ, a prescinsêua, o parmixàn, e êuva e a pèrsa. Sténde l'inpàsto inta tésto ónta e inpanâ, arigâ in çìmma co-a forçìnn-a, spolverâ co-o pàn gratòu e l'êuio e chêuxe a 190° pe quarànta menûti.",
       "preparazione_it": "Ripassare i fagiolini tritati con la cipolla e amalgamarli con patate schiacciate, prescinsêua, parmigiano, uova e maggiorana. Stendere in teglia unta e cosparsa di pangrattato, rigare la superficie con una forchetta, condire con altro pangrattato e olio e cuocere a 190 °C per 40 minuti.",
       "solo_pesto": false
     },
     {
       "id": "raieu_boraxe",
-      "titolo_ze": "Raieu de borâxe",
+      "titolo_ze": "Raieu de borâxa",
       "titolo_it": "Ravioli di borragine",
       "categorie": [
         "primi",
@@ -1170,13 +1170,13 @@
           "it": "Burro e salvia oppure tocco alla genovese"
         }
       ],
-      "preparazione_ze": "Preparâ a sféuggia. Strucâ bén e tagiâ a borâxe, mescciâla co-a ricòtta, o parmixàn e a pèrsa. Fâ i raieu, serâli bén, fâli bógge inte l'ægoa salâ e condî con bitîro e sàrvia ò co-o tócco.",
+      "preparazione_ze": "Preparâ a sféuggia. Strisâ bén e tagiâ a borâxa, mescciâla co-a rechéutto, o parmixàn e a pèrsa. Fâ i raieu, scigilâli bén, fâli bógge inte l'ægoa salâ e condî con bitîro e sàrvia ò co-o tócco.",
       "preparazione_it": "Preparare la sfoglia. Strizzare e tritare la borragine, unirla a ricotta, Parmigiano e maggiorana. Formare i ravioli, sigillare bene, lessare in acqua salata e condire con burro e salvia o tocco.",
       "solo_pesto": false
     },
     {
       "id": "raieu_boraxe_arti",
-      "titolo_ze": "Raieu de borâxe e articiòcche",
+      "titolo_ze": "Raieu de borâxa e articiòcche",
       "titolo_it": "Ravioli di borragine e carciofi",
       "categorie": [
         "primi",
@@ -1200,7 +1200,7 @@
           "it": "150 g di ricotta, 40 g di Parmigiano, olio EVO e sale"
         }
       ],
-      "preparazione_ze": "Stufâ e articiòcche polîe e trîte, unî a borâxe ben strucâ, a ricòtta e o formàggio. Inpinî a sféuggia, serâ i raieu, fâli bógge e condî con êuio ò bitîro légio.",
+      "preparazione_ze": "Stufâ e articiòcche polîe e trîte, unî a borâxa bén strisâ, a rechéutto e o formàggio. Inpinî a sféuggia, scigilâ i raieu, fâli bógge e condî con êuio ò bitîro lêgio.",
       "preparazione_it": "Stufare i carciofi puliti e tritati; unire borragine ben strizzata, ricotta e formaggio. Farcire la sfoglia, sigillare i ravioli, lessarli e condire con olio o burro leggero.",
       "solo_pesto": false
     },
@@ -1234,7 +1234,7 @@
           "it": "Burro e salvia per condire"
         }
       ],
-      "preparazione_ze": "Cheuxe a sùcca in fórno e scaciâla levàndo l'ægoa de tròppo, pöi mescciâla co-o parmixàn e a nôxe moscâ. Fâ a sféuggia, inpinî i raieu, fâli bógge e condî con bitîro e sàrvia.",
+      "preparazione_ze": "Cheuxe a sùcca in fórno e sciacâla levàndo l'ægoa de tròppo, pöi mescciâla co-o parmixàn e a nôxe moscâ. Fâ a sféuggia, inpî i raieu, fâli bógge e condî con bitîro e sàrvia.",
       "preparazione_it": "Cuocere la zucca al forno e schiacciarla eliminando l'acqua in eccesso. Mescolarla con formaggio e noce moscata. Preparare sfoglia, farcire e chiudere i ravioli; lessarli e condire con burro e salvia.",
       "solo_pesto": false
     },
@@ -1260,7 +1260,7 @@
           "it": "1,2 l di latte, acqua quanto basta e sale"
         }
       ],
-      "preparazione_ze": "Amolâ e castàgne sécche pe 'na néutte e fâle bógge scìnn-a che són mòrbie. Azónze o læte e o rîzo, cheuxe adâxo mescciàndo despésso e servî mòrbio co-a sò sâ.",
+      "preparazione_ze": "Asmugiâ e castàgne sécche pe 'na néutte e fâle bógge scìnn-a che són mòrbie. Azónze o læte e o rîzo, chêuxe adâxo mescciàndo despésso e servî mòrbio co-a sò sâ.",
       "preparazione_it": "Ammollare le castagne secche per una notte e lessarle fino a renderle morbide. Aggiungere latte e riso, cuocere dolcemente mescolando spesso e servire morbido nella variante salata tradizionale.",
       "solo_pesto": false
     },
@@ -1281,7 +1281,7 @@
         "{'ze': 'Preboggión (èrbe comestìbili ò giæe e borâxe)', 'it': '400 g di erbe spontanee sicure o bietole e borragine coltivata'}",
         "{'ze': 'Çigolétto, bròddo vegetâle, êuio e parmixàn', 'it': '1 cipollotto, brodo vegetale, olio EVO e Parmigiano'}"
       ],
-      "preparazione_ze": "Lavâ e sbolentâ e èrbe e tritâle. Stufâ o çigolétto, azónze o rîzo e e èrbe e portâ a cotûa co-o bròddo câdo cómme 'n rizòtto mòrbio, finìndo con êuio e parmixàn.",
+      "preparazione_ze": "Lavâ e sbolentâ e èrbe e tritolâle. Stufâ o çioulòtto, azónze o rîzo e e èrbe e portâ a cotûa co-o bròddo câdo cómme 'n rizòtto mòrbio, finìndo con êuio e parmixàn.",
       "preparazione_it": "Lavare, sbollentare e tritare le erbe. Stufare il cipollotto, aggiungere riso ed erbe e cuocere con brodo caldo come un risotto morbido. Completare con olio e Parmigiano.",
       "solo_pesto": false
     },
@@ -1304,7 +1304,7 @@
         "{'ze': 'Çigólla, caròtoa, sélou e romanìn', 'it': '1 cipolla, 1 carota, 1 costa di sedano e rosmarino'}",
         "{'ze': 'Vìn giànco, tomâta e parmixàn', 'it': '1 bicchiere di vino bianco, 300 g di pomodori, brodo e parmigiano'}"
       ],
-      "preparazione_ze": "Sofrìzze çigólla, caròtoa, sélou e romanìn inte l'êuio d'oîva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi trîti, i pignêu e a tomâta. Cheuxe pe 'n'ôa e mêza co-o bròddo, unéndo a metà cotûa e patàtte a dadìn. Servî câda co-o parmixàn.",
+      "preparazione_ze": "Sofrìzze çiòula, caròtoa, sélou e romanìn inte l'êuio d'oîva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi asmugiæ e tritolæ, i pigneu e a tomâta. Cheuxe pe 'n'ôa e mêza co-o bròddo, unéndo a meitæ cotûa e patàtte a tòcchi. Servî câda co-o parmixàn.",
       "preparazione_it": "Soffriggere cipolla, carota, sedano e rosmarino in olio EVO; unire la trippa, sfumare con vino bianco e aggiungere funghi ammollati tritati, pinoli e pomodori. Cuocere circa 90 minuti con brodo caldo, unendo a metà cottura le patate a cubetti. Servire calda con parmigiano.",
       "solo_pesto": false
     },
@@ -1325,7 +1325,7 @@
         "{'ze': 'Bròddo vegetâle ò de càrne', 'it': '1,5 l di brodo vegetale o di carne'}",
         "{'ze': 'Parmixàn e sâ', 'it': 'Parmigiano grattugiato e sale'}"
       ],
-      "preparazione_ze": "Portâ a bógge o bròddo, versâghe o scucuzû e fâ bógge scìnn-a a-a sò cotûa. Servî cómme menèstra câda co-o parmixàn.",
+      "preparazione_ze": "Portâ a bóggio o bròddo, versâghe o scucuzû e fâ bogî scìnn-a a-a sò cotûa. Servî cómme menèstra câda co-o parmixàn.",
       "preparazione_it": "Portare a bollore il brodo, versare lo scucuzzù e cuocere secondo il formato. Servire come minestra calda con Parmigiano.",
       "solo_pesto": false
     },
@@ -1383,7 +1383,7 @@
         "{'ze': 'Çigólla, àggio e porsémmo', 'it': \"1 cipolla, 1 spicchio d'aglio e prezzemolo\"}",
         "{'ze': \"Vìn giànco e êuio d'oîva\", 'it': '1 bicchiere di vino bianco secco, olio EVO, sale e pepe'}"
       ],
-      "preparazione_ze": "Preparâ in batûo de çigólla, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'oîva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pignêu, i càperi e e òive. Dòppo vìnti menûti de cotûa lènta, mètte e patàtte a dadìn e crovî a fî con ægoa câda. Cheuxe adâxo pe âtri quarànta menûti sénsa mescciâ co-o cugiâ, scozéndo sôlo a pignàtta.",
+      "preparazione_ze": "Preparâ in batûo de çiòula, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'oîva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pigneu, i tàpani e e oîve. Dòppo vìnti menûti de cotûa lènta, métte e patàtte a dadìn e crovî a fî con ægoa câda. Cheuxe adâxo pe âtri quarànta menûti sénsa mescciâ co-o cugiâ, scrolàndo sôlo o tiàn.",
       "preparazione_it": "Preparare un battuto di cipolla, aglio, prezzemolo e acciughe e farlo appassire nell'olio d'oliva. Unire lo stoccafisso a pezzi e sfumare con il vino bianco. Aggiungere i pomodori, i pinoli, i capperi dissalati e le olive taggiasche. Dopo 20 minuti di cottura lenta, aggiungere le patate a tocchetti e coprire a filo con acqua calda. Cuocere dolcemente per altri 35-40 minuti senza mescolare con il cucchiaio, scuotendo solo il tegame.",
       "solo_pesto": false
     },
@@ -1409,7 +1409,7 @@
           "it": "150 g di pesto alla genovese"
         }
       ],
-      "preparazione_ze": "Mescciâ fænn-a, ægoa e sâ pe fâ 'na pastélla lìquida e cheuxe into tésto ò in poêla pe fâ di dìschi sotî. Tagiâ a rónbi, bagnâ pe pöchi menûti inte l'ægoa apénn-a bogîa a fêugo destisòu e condî co-o pésto.",
+      "preparazione_ze": "Mescciâ fænn-a, ægoa e sâ pe fâ 'na pastétta lìquida e chêuxe into tésto ò in poêla pe fâ di dìschi sotî. Tagiâ a rónbi, bagnâ pe pöchi menûti inte l'ægoa apénn-a bogîa a fêugo destisòu e condî co-o pésto.",
       "preparazione_it": "Mescolare farina, acqua e sale fino a ottenere una pastella fluida. Cuocerla in testi tradizionali o padella pesante ottenendo dischi sottili. Tagliare a losanghe, immergere pochi minuti in acqua appena bollita a fuoco spento e condire con pesto.",
       "solo_pesto": false
     },
@@ -1434,7 +1434,7 @@
         "{'ze': 'Romanìn e pèrsa', 'it': 'Rosmarino e maggiorana fresca'}",
         "{'ze': 'Vìn rósso e tomâta', 'it': '1 bicchiere di vino rosso, 400 g di passata di pomodoro, olio EVO e burro'}"
       ],
-      "preparazione_ze": "Stecâ o tòcco de càrne con àggio, romanìn e pignêu, ligâlo co-o spâgo e rosolâlo da tùtte e parte inte l'êuio e bitîro. Unî o batûo fìn de çigólla, caròtoa e sélou e sfumâ co-o vìn rósso. Azónze i fónzi tagiæ, i rèsti de pignêu, a pèrsa e a tomâta. Crovî e lasciâ bógge adâxo a fêugo bàsso pe ciù de trê ôe, scìn che a càrne a l'é tenerìscima e o sûgo scûo e velutòu.",
+      "preparazione_ze": "Instecâ o tòcco de càrne con àggio, romanìn e pigneu, ligâlo co-o spâgo e rosolâlo da tùtte e parte inte l'êuio e bitîro. Unî o batûo fìn de çiòula, caròtoa e sélou e sfumâ co-o vìn néigro. Azónze i fónzi tritolæ, i rèsti de pigneu, a pèrsa e a tomâta. Crovî e lasciâ bogî adâxo a fêugo bàsso pe ciù de trê ôe, scìn che a càrne a l'é tenerìscima e o sûgo scûo e velutòu.",
       "preparazione_it": "Steccare il pezzo intero di carne con aglio, rosmarino e pinoli, legarlo con spago da cucina e rosolarlo su tutti i lati in olio e burro. Unire il trito fine di cipolla, carota e sedano, far imbiondire e sfumare con il vino rosso. Aggiungere i funghi tritati (con la loro acqua filtrata), i pinoli, la maggiorana e il pomodoro. Coprire e lasciar sobbollire a fuoco bassissimo per almeno 3 ore e mezza, finché la carne è tenerissima e il sugo scuro e vellutato.",
       "solo_pesto": false
     },
@@ -1472,7 +1472,7 @@
           "it": "300 g di passata di pomodoro, vino bianco e olio EVO"
         }
       ],
-      "preparazione_ze": "Mescciâ a càrne trîta co-i fónzi rinvegnûi, a molìcca, l'êuvo, o parmixàn, i pignêu e a pèrsa. Sténde e fétte de vitéllo, méttighe o rîpin, invortigiâle e ligâle co-o fî. Rosolâle inte l'êuio, sfumâ co-o vìn e fâle cheuxe adâxo inta tomâta pe quæxi 'n'ôa.",
+      "preparazione_ze": "Mescciâ a càrne tritolâ co-i fónzi asmugiæ, a mòula, l'êuvo, o parmixàn, i pigneu e a pèrsa. Sténde e fétte de vitéllo, méttighe o pìn, invortigiâle e ligâle co-o fî. Rozolâle inte l'êuio, sfumâ co-o vìn e fâle chêuxe adâxo inta tomâta pe quæxi 'n'ôa.",
       "preparazione_it": "Amalgamare la carne tritata con i funghi ammollati, la mollica, l'uovo, il parmigiano, i pinoli e la maggiorana. Distribuire il ripieno sulle fettine di vitello, arrotolarle a involtino e legarle con spago da cucina. Rosolare nell'olio, sfumare col vino e cuocere dolcemente nella passata di pomodoro per circa un'ora.",
       "solo_pesto": false
     },
@@ -1497,7 +1497,7 @@
         "{'ze': 'Çigólla nóva e pèrsa', 'it': '1 cipolla novella tritata e maggiorana fresca'}",
         "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': \"Olio extravergine d'oliva, sale e pepe\"}"
       ],
-      "preparazione_ze": "Fâ bógge e giæe inte pòca ægoa, struchîle bén e tagiâle fìnn-e, pöi pasâle in poêla co-a çigólla inte l'êuio. Unî int'ina terìnn-a a prescinsêua, metà do parmixàn, dôe êuva sbatûe, a pèrsa, a sâ e o péivie. Tîâ e sféugge sotilìscime ongéndone ògnidùnn-a d'êuio prìmma de méttile inta téggia. Versâ o rîpin, scavâ 6 fòsse co-o cugiâ e métteghe drénto e êuva intrêghe. Crovî co-e âtre sféugge, sérâ o bórdo e cheuxe in fórno câdo pe 45-50 menûti.",
+      "preparazione_ze": "Fâ bogî e giæe inte pòca ægoa, struchîle bén e tagiâle fìnn-e, pöi pasâle in poêla co-a çiòula inte l'êuio. Unî int'ina terìnn-a a prescinsêua, meitæ do parmixàn, dôe êuva sbatûe, a pèrsa, a sâ e o péivie. Tiâ e sféugge sotilìscime ongéndone ògnidùnn-a d'êuio prìmma de méttile inta tésto. Versâ o pìn, scavâ 6 fòsse co-o cugiâ e métteghe drénto e êuva intrêghe. Crovî co-e âtre sféugge, scigilâ o bòrdo e chêuxe in fórno câdo pe 45-50 menûti.",
       "preparazione_it": "Lessare le bietole in pochissima acqua, strizzarle bene e tritarle fini, quindi ripassarle in padella con la cipolla stufata nell'olio. Unire in una terrina la prescinsêua, metà del parmigiano, due uova sbattute, la maggiorana, il sale e il pepe. Tirare le sfoglie sottilissime ungendole una a una con l'olio prima di sovrapporle nella teglia. Versare il ripieno, scavare 6 fossette con il cucchiaio e sgusciarvi le uova intere. Coprire con le sfoglie superiori, sigillare il bordo e cuocere in forno ben caldo per 45-50 minuti.",
       "solo_pesto": false
     },
@@ -1535,7 +1535,7 @@
           "it": "Sale grosso per la cottura"
         }
       ],
-      "preparazione_ze": "Mètte a bógge l'ægoa salâ e calâghe e patàtte a tòcchi co-i faxolìn. Quànde e verdûe són quæxi chéutte, butâ e trenétte inta mæxima pignàtta. Prìmma de scolâ, tegnî da parte in cugiâ d'ægoa de cotûa pe stenpiâ o pésto. Condî tùtto insémme fêua do fêugo e servî sùbito.",
+      "preparazione_ze": "Métte a bógge l'ægoa salâ e calâghe e patàtte a tòcchi co-i faxolìn. Quànde e verdûe són quæxi chéutte, butâ e trenétte inta mæxima pignàtta. Prìmma de scoâ, tegnî da parte 'n pâ de cugiæ d'ægoa de cotûa pe desfâ o pésto. Condî tùtto insémme fêua do fêugo e servî sùbito.",
       "preparazione_it": "Portare a bollore l'acqua salata e cuocere insieme le patate a cubetti e i fagiolini. Quando le verdure sono quasi cotte, calare le trenette nella stessa pentola. Prima di scolare, tenere da parte un paio di cucchiai di acqua di cottura per stemperare il pesto. Condire tutto lontano dal fuoco e servire subito.",
       "solo_pesto": false
     },
@@ -1565,7 +1565,7 @@
           "it": "150 g di patate a dadini e 120 g di fagiolini"
         }
       ],
-      "preparazione_ze": "Mètte a bógge l'ægoa salâ con patàtte e faxolìn, pöi calâ e tròfie. Scolâ tegnìndo da parte 'n pò d'ægoa de cotûa e mescciâ tùtto co-o pésto fêua do fêugo.",
+      "preparazione_ze": "Métte a bógge l'ægoa salâ con patàtte e faxolìn, pöi calâ e tròfie. Scoâ tegnìndo da parte 'n pò d'ægoa de cotûa e mescciâ tùtto co-o pésto fêua do fêugo.",
       "preparazione_it": "Lessare patate a cubetti e fagiolini, poi aggiungere le trofie e portare a cottura. Scolare conservando poca acqua di cottura e amalgamare fuori dal fuoco con il pesto.",
       "solo_pesto": false
     },
@@ -1586,13 +1586,13 @@
         "{'ze': 'Ægoa e sâ', 'it': 'Acqua e sale'}",
         "{'ze': \"Nôxe, pignêu e êuio d'oîva\", 'it': '100 g di noci, 30 g di pinoli e olio EVO'}"
       ],
-      "preparazione_ze": "Inpastâ e fænn-e con l'ægoa e fâ de picìnn-e tròfie arotolæ co-e dîe. Pestâ nôxe e pignêu con l'êuio e pòca ægoa câda; fâ bógge e tròfie e condîle co-a sàrsa.",
+      "preparazione_ze": "Inpastâ e fænn-e con l'ægoa e fâ de picìnn-e tròfie arotolæ co-e dîe. Pestâ nôxe e pigneu con l'êuio e pòca ægoa câda; fâ bogî e tròfie e condîle co-a sàrsa.",
       "preparazione_it": "Impastare le farine con acqua, formare piccoli cordoncini e arrotolarli a trofia. Pestare noci e pinoli con olio e poca acqua calda. Lessare la pasta e condire con la salsa.",
       "solo_pesto": false
     },
     {
       "id": "trofiette_castagne_ricotta",
-      "titolo_ze": "Trofiétte de castàgne con pésto giànco de ricòtta",
+      "titolo_ze": "Trofiétte de castàgne con pésto giànco de rechéutto",
       "titolo_it": "Gnocchetti di castagne con pesto bianco di ricotta",
       "categorie": [
         "primi",
@@ -1612,13 +1612,13 @@
           "it": "180 g di ricotta, 40 g di noci, 30 g di Parmigiano e olio EVO"
         }
       ],
-      "preparazione_ze": "Inpastâ e fænn-e con l'ægoa e fâ de trofiétte. Mescciâ a ricòtta co-e nôxe pestæ, o parmixàn, l'êuio e pòca ægoa câda; fâ bógge e trofiétte e condîle fêua do fêugo.",
+      "preparazione_ze": "Inpastâ e fænn-e con l'ægoa e fâ de trofiétte. Mescciâ a rechéutto co-e nôxe pestæ, o parmixàn, l'êuio e pòca ægoa câda; fâ bogî e trofiétte e condîle fêua do fêugo.",
       "preparazione_it": "Impastare le farine con acqua e formare gnocchetti. Mescolare ricotta, noci pestate, Parmigiano e olio con poca acqua calda. Lessare gli gnocchetti e amalgamarli alla crema fuori dal fuoco.",
       "solo_pesto": false
     },
     {
       "id": "verdure_ripiene",
-      "titolo_ze": "Verdûe ripìnn-e a-a zenéize (Ripìn)",
+      "titolo_ze": "Verdûe pìnn-e a-a zenéize (Pìn)",
       "titolo_it": "Verdure ripiene alla genovese (G.B. Ratto, 1863)",
       "categorie": [
         "secondi",
@@ -1636,7 +1636,7 @@
         "{'ze': 'Molìcca de pàn into læte e êuva', 'it': 'Mollica di pane ammollata nel latte e 2 uova'}",
         "{'ze': \"Pèrsa, pàn gratòu e êuio d'oîva\", 'it': 'Maggiorana fresca, pangrattato, sale e olio EVO'}"
       ],
-      "preparazione_ze": "Fâ sbolentâ e scavâ i suchìn, e çigólle e i pevioìn. Stufâ a pórpa de drénto e mescciâla co-e giæe lésse, a prescinsêua, o parmixàn, a molìcca, e êuva e a pèrsa. Inpinî e verdûe, spolverâ co-o pàn gratòu e 'n fî d'êuio, e cheuxe in fórno a 180° pe 45 menûti.",
+      "preparazione_ze": "Fâ sbolentâ e scavâ i suchìn, e çiòule e i pevioìn. Stufâ a pórpa de drénto e mescciâla co-e giæe bogîe, a prescinsêua, o parmixàn, a mòula, e êuva e a pèrsa. Inpinî e verdûe, spolverâ co-o pàn gratòu e 'n fî d'êuio, e chêuxe in fórno a 180° pe 45 menûti.",
       "preparazione_it": "Sbollentare e scavare zucchine, cipolle e peperoni. Stufare la polpa interna e mescolarla con bietole lessate, prescinsêua, parmigiano, mollica strizzata, uova e maggiorana. Farcire le verdure, cospargere di pangrattato e olio d'oliva e cuocere in forno a 180 °C per 45 minuti.",
       "solo_pesto": false
     }

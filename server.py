@@ -1912,7 +1912,7 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
                 continue
             per_fonte[fonte] = per_fonte.get(fonte, 0) + 1
             out_st.append({"fonte": fonte, "anno": anno, "pagina": pagina, "lemma": lemma, "testo": testo})
-            if len(out_st) >= 12:
+            if len(out_st) >= 14:
                 break
         return out_st
     except Exception:
