@@ -151,7 +151,7 @@
     "modello": false,
     "indicativo": {
       "Presente": "mi ò ti t'æ lê o/a l'à noî émmo voî éi lô àn",
-      "Imperfetto": "mi avéiva - àiva - àia - avéivo - àivo - àio ti t'avéivi - àivi lê o/a l'avéiva - àiva - àia noî avéivimo - àivimo - àimo -àvéimo voî avéivi - àivi lô avéivan - àivan -àian",
+      "Imperfetto": "mi avéiva - àiva - àia - avéivo - àivo - àio ti t'avéivi - àivi lê o/a l'avéiva - àiva - àia noî avéivimo - àivimo - àimo - avéimo voî avéivi - àivi lô avéivan - àivan - àian",
       "Futuro": "mi aviö ti t'aviæ lê o/a l'aviâ noî aviêmo voî aviéi lô aviàn"
     },
     "congiuntivo": {
@@ -736,13 +736,11 @@
     "it": [
       "scoppiare - esplodere",
       "crepare",
-      "scoppiare",
-      "scoppiare scenegiâ (mi scenéggio",
-      "scentòu) i = scomparire"
+      "scoppiare"
     ],
     "modello": false,
     "indicativo": {
-      "Presente": "mi scéuppo ti ti sccéuppi lê o/a sccéuppa noî scciupémmo voî scciupæ lô sccéupan",
+      "Presente": "mi sccéuppo ti ti sccéuppi lê o/a sccéuppa noî scciupémmo voî scciupæ lô sccéupan",
       "Imperfetto": "mi scciupâva ti ti scciupâvi lê o/a scciupâva noî scciupâvimo voî scciupâvi lô scciupâvan",
       "Futuro": "mi scciupiö ti ti scciupiæ lê o/a scciupiâ noî scciupiêmo voî scciupiéi lô scciupiàn"
     },
@@ -1523,7 +1521,7 @@
       "Imperfetto": "che mi rispondésse che ti ti rispondésci che lê o/a rispondésse che noî rispondéscimo che voî rispondésci che lô rispondésan"
     },
     "condizionale": {
-      "Presente": "mi rispondiéiva - rispondiæ ti ti rispondiêsci lê o/a rispondiéiva - rispondiæ noî rispondiêscimo voî rispóndiêsci lô rispondiéivan"
+      "Presente": "mi rispondiéiva - rispondiæ ti ti rispondiêsci lê o/a rispondiéiva - rispondiæ noî rispondiêscimo voî rispondiêsci lô rispondiéivan"
     },
     "imperativo": "..... rispóndi ti ch'o/a rispónde lê rispondémmo noî rispondéi voî che rispóndan lô",
     "infinito": "rispónde",
@@ -2019,7 +2017,7 @@
     "condizionale": {
       "Presente": "mi ingianchiéiva - ingianchiæ ti ti ingianchiêsci lê o/a ingianchiéiva - ingianchiæ noî ingianchiêscimo voî ingianchiêsci lô ingianchiéivan"
     },
-    "imperativo": "..... ingianchìsci ti ch'o/a l'ingiànchìsce lê ingianchìmmo noî ingianchî voî che ingianchìscian lô",
+    "imperativo": "..... ingianchìsci ti ch'o/a l'ingianchìsce lê ingianchìmmo noî ingianchî voî che ingianchìscian lô",
     "infinito": "ingianchî",
     "gerundio": "ingianchìndo",
     "participio": "Presente: ingianchìnte Passato: ingianchîo/a/i/e"
@@ -2044,7 +2042,7 @@
     },
     "imperativo": "..... inséisci ti ch'o/a l'inséisce lê inséimo noî inséi voî che inséiscian - inséiscen lô",
     "infinito": "inséi",
-    "gerundio": "inséìndo",
+    "gerundio": "inséindo",
     "participio": "Presente: inséinte Passato: inséio/a/i/e"
   },
   "moî": {

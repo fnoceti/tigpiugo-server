@@ -100,7 +100,7 @@ if os.path.exists("miei_esempi.json"):
         with open("miei_esempi.json", "r", encoding="utf-8") as f:
             MIEI_ESEMPI = json.load(f)
         for item in MIEI_ESEMPI:
-            item["peso"] = 1 if item.get("titolo") == "Nuovo Dizionario (.docx)" else 4
+            item["peso"] = 1 if item.get("titolo") == "Nuovo Dizionario (.docx)" else 5
         ESEMPI_WIKI.extend(MIEI_ESEMPI)
         print(f">>> Caricati {len(MIEI_ESEMPI)} esempi extra.", flush=True)
     except Exception as e:
@@ -111,7 +111,7 @@ if os.path.exists("metafore.json"):
         with open("metafore.json", "r", encoding="utf-8") as f:
             METAFORE = json.load(f)
         for item in METAFORE:
-            item["peso"] = 6
+            item["peso"] = 3
         ESEMPI_WIKI.extend(METAFORE)
         print(f">>> Caricate {len(METAFORE)} metafore e modi di dire.", flush=True)
     except Exception as e:
@@ -205,7 +205,7 @@ STOPWORDS_LIJ = {
 }
 
 IRREGOLARI_IT = {
-    "sono": ["essere"], "sei": ["essere"], "e": ["essere"], "siamo": ["essere"], "siete": ["essere"],
+    "sono": ["essere"], "sei": ["essere"], "siamo": ["essere"], "siete": ["essere"],
     "ero": ["essere"], "eri": ["essere"], "era": ["essere"], "eravamo": ["essere"], "eravate": ["essere"], "erano": ["essere"],
     "fui": ["essere"], "fosti": ["essere"], "fu": ["essere"], "fummo": ["essere"], "foste": ["essere"], "furono": ["essere"],
     "saro": ["essere"], "sarai": ["essere"], "sara": ["essere"], "saremo": ["essere"], "sarete": ["essere"], "saranno": ["essere"],
@@ -686,10 +686,11 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
         it_base_norm = re.sub(r"\s+", " ", normalizza_it(it_senza_num)).strip()
         n_words = _parole_pulite_zen(zen_val)
         is_v_hint = 1 if (n_words == 1 and (bool(re.search(r"\(\s*(?:v|va|vn|vr|vt|vi|vtr|vintr|vrif|imp)\b", zen_val.lower())) or it_base_norm in VERBI_CONIUGATI or bool(re.search(r"(?:are|ere|ire|arsi|ersi|irsi|rre)$", it_base_norm)))) else 0
-        for variante in {it_key, it_senza_num}:
-            it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
-            if it_norm:
-                GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
+        if not zen_val.strip().lower().startswith("vedi "):
+            for variante in {it_key, it_senza_num}:
+                it_norm = re.sub(r"\s+", " ", normalizza_it(variante)).strip()
+                if it_norm:
+                    GLOSSARIO_IDX.setdefault(it_norm, []).append((it_key, zen_val, fonte))
         if it_base_norm:
             TIG_IT_LISTA.append((it_base_norm, n_words, is_not_tig, is_v_hint, it_key, zen_val))
         zen_pulito = re.sub(r"\([^)]*\)", "", zen_val)
@@ -1250,35 +1251,62 @@ def _taglia_esempio(txt: str, max_len: int = 280) -> str:
     return (taglio or s[:max_len]) + "..."
 
 
+_ART_PREP_IT = {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "al", "dal", "del", "nel", "sul", "col", "ai", "dai", "dei", "nei", "sui", "all", "dall", "dell", "nell", "sull"}
+
+def _rank_senso_it(orig: str, cand: str) -> tuple:
+    base = re.sub(r"/\d+\b", "", orig).strip().lower()
+    m_num = re.search(r"/(\d+)\b", orig)
+    num = int(m_num.group(1)) if m_num else 0
+    return (0 if base == cand else 1, num)
+
 def cerca_aiuti_it_to_lij(frase_it: str):
     tokens = re.sub(r"\s+", " ", normalizza_it(frase_it)).strip().split()
     voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
+    if re.search(r"(?:^|[\s'’])è(?:$|[\s.,;!?])", frase_it.lower()) and "essere" in VERBI_CONIUGATI:
+        verbi_trovati.append(f"- ESSERE: {VERBI_CONIUGATI['essere']}")
+        verbi_visti.add("essere")
+
     for n in (4, 3, 2):
         for i in range(len(tokens) - n + 1):
             sub = " ".join(tokens[i:i + n])
             if sub in GLOSSARIO_IDX:
-                for orig, trad, fonte in sorted(GLOSSARIO_IDX[sub], key=lambda x: PRIORITA_FONTE.get(x[2], 9))[:2]:
+                ord_sub = sorted(GLOSSARIO_IDX[sub], key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _rank_senso_it(x[0], sub), _parole_pulite_zen(x[1]), len(x[1])))
+                ha_tig_sub = any(x[2] == "TIG" for x in ord_sub)
+                prese_sub = 0
+                for orig, trad, fonte in ord_sub:
+                    if fonte == "Extra" and ((ha_tig_sub and _parole_pulite_zen(trad) > 3) or _parole_pulite_zen(trad) > 4 or "|" in trad or "..." in trad):
+                        continue
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
                         voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
                         viste.add(chiave)
+                    prese_sub += 1
+                    if prese_sub >= 2:
+                        break
+
+    pos_map = {}
+    for idx_t, t in enumerate(tokens):
+        pos_map.setdefault(t, []).append(idx_t)
+
     for tok in [t for t in tokens if t not in STOPWORDS_IT] + [t for t in tokens if t in STOPWORDS_IT]:
         cands = espandi_candidati(tok)
-        for cand in cands:
-            if cand in VERBI_CONIUGATI and cand not in verbi_visti:
-                verbi_trovati.append(f"- {cand.upper()}: {VERBI_CONIUGATI[cand]}")
-                verbi_visti.add(cand)
+        dopo_art = any(idx_t > 0 and tokens[idx_t - 1] in _ART_PREP_IT for idx_t in pos_map.get(tok, []))
+        evita_verbo = dopo_art and (tok in GLOSSARIO_IDX) and not tok.endswith(("are", "ere", "ire"))
+        if not evita_verbo:
+            for cand in cands:
+                if cand in VERBI_CONIUGATI and cand not in verbi_visti:
+                    verbi_trovati.append(f"- {cand.upper()}: {VERBI_CONIUGATI[cand]}")
+                    verbi_visti.add(cand)
         for cand in cands:
             if cand in GLOSSARIO_IDX:
                 ord_g = sorted(
                     GLOSSARIO_IDX[cand],
-                    key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _parole_pulite_zen(x[1]), len(x[1])),
+                    key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _rank_senso_it(x[0], cand), _parole_pulite_zen(x[1]), len(x[1])),
                 )
                 ha_tig = any(x[2] == "TIG" for x in ord_g)
                 prese = 0
                 for orig, trad, fonte in ord_g:
-                    # Se esiste gia una voce TIG pulita, evita frasi lunghe fuori tema da Extra
-                    if ha_tig and fonte == "Extra" and _parole_pulite_zen(trad) > 3:
+                    if ha_tig and fonte == "Extra" and (_parole_pulite_zen(trad) > 2 or "|" in trad or "..." in trad):
                         continue
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
@@ -1288,6 +1316,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                     if prese >= 2:
                         break
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
+    input_volgare = contiene_parola_gatto(frase_it, lingua="it")
     punteggi = []
     for ex in ESEMPI_WIKI:
         if ex.get("peso", 1) <= 2 and ("ventemigli" in (ex.get("lij") or "").lower() or re.search(r"\b[a-zàèéìòóùîâêôû]*(?:mp|mb)[a-zàèéìòóùîâêôû]*\b", ex.get("lij") or "", re.I)):
@@ -1298,6 +1327,8 @@ def cerca_aiuti_it_to_lij(frase_it: str):
         score = (sum(len(w) for w in comuni) * ex.get("peso", 1)) / (1.0 + len(ex["parole_it_norm"]) / 14.0)
         if len(ex["it"]) > 280 or len(ex["lij"]) > 280:
             score *= 0.55
+        if not input_volgare and contiene_parola_gatto(ex.get("lij") or "", lingua="lij"):
+            score *= 0.15
         punteggi.append((score, ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
     return voci_trovate[:28], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
@@ -1782,6 +1813,15 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
 
 
 STORICI_DB_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dizionari_storici.db")
+_STORICI_SCHEMA_OK = None
+if os.path.exists(STORICI_DB_PATH):
+    try:
+        _c_chk = sqlite3.connect(f"file:{STORICI_DB_PATH}?mode=ro", uri=True, timeout=2.0)
+        _cols_chk = {r[1] for r in _c_chk.execute("PRAGMA table_info(voci)").fetchall()}
+        _STORICI_SCHEMA_OK = "it_gloss_norm" in _cols_chk
+        _c_chk.close()
+    except Exception:
+        _STORICI_SCHEMA_OK = False
 
 
 def _norm_storico(s: str) -> str:
@@ -1846,11 +1886,10 @@ def _cerca_dizionari_storici(query: str, verso: str, risultati_tig: list) -> lis
 
     conn = None
     try:
+        if _STORICI_SCHEMA_OK is False:
+            return []
         conn = sqlite3.connect(f"file:{STORICI_DB_PATH}?mode=ro", uri=True, timeout=2.0)
         cur = conn.cursor()
-        cols = {r[1] for r in cur.execute("PRAGMA table_info(voci)").fetchall()}
-        if "it_gloss_norm" not in cols:
-            return []
 
         cand_map = {}
         if verso == "lij":

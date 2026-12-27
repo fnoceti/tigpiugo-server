@@ -23,7 +23,7 @@
     },
     {
       "id": "focacce",
-      "titolo": "Fugàsse e Pan"
+      "titolo": "Fugàsse e Pàn"
     },
     {
       "id": "dolci",
@@ -40,6 +40,70 @@
   ],
   "ricette": [
     {
+      "id": "agiada_ligure",
+      "titolo_ze": "Agiâ (Agiâda lìgure)",
+      "titolo_it": "Aggiadda (Agliata ligure)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Antica salsa cotta a base d'aglio, mollica di pane e aceto della tradizione marinara e contadina ligure.",
+      "ingredienti": [
+        {
+          "ze": "4 spîghi d'àggio",
+          "it": "4 spicchi d'aglio"
+        },
+        {
+          "ze": "60 g de mòula de pàn dûo",
+          "it": "60 g di mollica di pane raffermo"
+        },
+        {
+          "ze": "100 ml d'axòu de vìn giànco e 50 ml d'ægoa",
+          "it": "100 ml di aceto di vino bianco e 50 ml di acqua"
+        },
+        {
+          "ze": "4 cugiæ d'êuio estra vèrgine d'oîva e sâ",
+          "it": "4 cucchiai di olio extravergine d'oliva e sale q.b."
+        }
+      ],
+      "preparazione_ze": "Pestâ into mortâ l'àggio co-in pìssego de sâ e a mòula de pàn sfregogiâ. Trasferî o conpòsto inte 'n pentolìn, alungâ con axòu, ægoa e êuio estra vèrgine, dónca portâ a bogî mescciàndo pe çìrca 5 menûti scìn ch'o no s'adénsa.",
+      "preparazione_it": "Pestare nel mortaio l'aglio con un pizzico di sale e la mollica di pane sbriciolata. Trasferire il composto in un pentolino, diluire con aceto, acqua e olio EVO, quindi portare a ebollizione mescolando per circa 5 minuti finché non si addensa.",
+      "solo_pesto": false
+    },
+    {
+      "id": "aie_aroscia",
+      "titolo_ze": "Aiè (Agiâ da Valàdda de l'Aròscia)",
+      "titolo_it": "Aiè (Agliata della Valle Arroscia)",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Media",
+      "nota_storica": "Tipica salsa emulsionata dell'entroterra imperiese preparata nel mortaio con l'aglio dolce di Vessalico.",
+      "ingredienti": [
+        {
+          "ze": "4 spîghi d'àggio de Vesàrgo",
+          "it": "4 spicchi d'aglio di Vessalico"
+        },
+        {
+          "ze": "2 rósci d'êuvo freschìscimi",
+          "it": "2 tuorli d'uovo freschissimi a temperatura ambiente"
+        },
+        {
+          "ze": "150 ml d'êuio estra vèrgine d'oîva lìgure e sâ",
+          "it": "150 ml di olio extravergine d'oliva ligure e sale q.b."
+        }
+      ],
+      "preparazione_ze": "Pestâ into mortâ i spîghi d'àggio pelæ co-in pìssego de sâ scìn a ridûli in crémma lìscia. Azónze i rósci un a-a vòtta mescciàndo de lóngo co-o pestéllo, dòppo incorporâ l'êuio estra vèrgine a fî lénto pròpio cómme pe 'na maionéize.",
+      "preparazione_it": "Pestare nel mortaio gli spicchi d'aglio sbucciati con un pizzico di sale fino a ridurli in crema liscia. Aggiungere i tuorli uno alla volta mescolando continuamente con il pestello, poi incorporare l'olio extravergine a filo lento esattamente come per una maionese.",
+      "solo_pesto": false
+    },
+    {
       "id": "bacala_zeneize",
       "titolo_ze": "Bacalà acomodòu a-a zenéize",
       "titolo_it": "Baccalà accomodato alla genovese",
@@ -52,13 +116,28 @@
       "difficolta": "Facile",
       "nota_storica": "A differenza dello stoccafisso (essiccato), il baccalà è sotto sale: va dissalato bene e mai girato col cucchiaio in cottura per non sfaldarlo.",
       "ingredienti": [
-        "{'ze': 'Bacalà za desalòu', 'it': '800 g di bacalà ammollato 48 ore e tagliato a tranci'}",
-        "{'ze': 'Patàtte quarantìnn-e', 'it': '400 g di patate a tocchetti'}",
-        "{'ze': 'Tomâta pelâ, pignêu e oîve', 'it': '300 g di pomodori pelati, 30 g di pinoli, 80 g di olive taggiasche'}",
-        "{'ze': 'Çigólla, àggio e porsémmo', 'it': \"1 cipolla, 1 spicchio d'aglio e prezzemolo\"}",
-        "{'ze': \"Vìn giànco e êuio d'oîva\", 'it': '1/2 bicchiere di vino bianco secco, olio EVO e pepe'}"
+        {
+          "ze": "Bacalà za desalòu",
+          "it": "800 g di bacalà ammollato 48 ore e tagliato a tranci"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e",
+          "it": "400 g di patate a tocchetti"
+        },
+        {
+          "ze": "Tomâta pelâ, pignêu e oîve",
+          "it": "300 g di pomodori pelati, 30 g di pinoli, 80 g di olive taggiasche"
+        },
+        {
+          "ze": "Çigólla, àggio e porsémmo",
+          "it": "1 cipolla, 1 spicchio d'aglio e prezzemolo"
+        },
+        {
+          "ze": "Vìn giànco e êuio d'oîva",
+          "it": "1/2 bicchiere di vino bianco secco, olio EVO e pepe"
+        }
       ],
-      "preparazione_ze": "Inbiondî inte l'êuio in batûo de çiòula, àggio e porsémmo. Adagiâ i tòcchi de bacalà da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pigneu, e oîve e e patàtte. Cheuxe a fêugo dòçe pe quarànta menûti scrolàndo o tiàn sénsa mai tocâ o péscio co-o cugiâ.",
+      "preparazione_ze": "Inbiondî inte l'êuio in batûo de çiòula, àggio e porsémmo. Adagiâ i tòcchi de bacalà da-a parte da pélle, bagnâ co-o vìn giànco e unî a tomâta, i pigneu, e oîve e e patàtte. Chêuxe a fêugo dòçe pe quarànta menûti scrolàndo o tiàn sénsa mai tocâ o péscio co-o cugiâ.",
       "preparazione_it": "Far appassire nell'olio un trito di cipolla, aglio e prezzemolo. Adagiare i tranci di baccalà dal lato della pelle, sfumare con vino bianco e unire pomodori, pinoli, olive taggiasche e patate. Cuocere dolcemente per circa 40 minuti scuotendo il tegame senza mescolare con il cucchiaio.",
       "solo_pesto": false
     },
@@ -105,10 +184,22 @@
       "difficolta": "Media",
       "nota_storica": "Nati nel '500 nel quartiere genovese del Lagaccio, fette biscottate dolci e leggere perfette per colazione o viaggi in mare.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de gràn ténero', 'it': '500 g di farina 00'}",
-        "{'ze': 'Sùcou e bitîro', 'it': '150 g di zucchero e 120 g di burro morbido'}",
-        "{'ze': 'Crescénte de bîra e ægoa tîa', 'it': '15 g di lievito di birra e 150 ml di acqua tiepida'}",
-        "{'ze': \"Sménse d'ànexi (ò fenóggio) e sâ\", 'it': '1 cucchiaio di semi di anice o finocchio e un pizzico di sale'}"
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina 00"
+        },
+        {
+          "ze": "Sùcou e bitîro",
+          "it": "150 g di zucchero e 120 g di burro morbido"
+        },
+        {
+          "ze": "Crescénte de bîra e ægoa tîa",
+          "it": "15 g di lievito di birra e 150 ml di acqua tiepida"
+        },
+        {
+          "ze": "Sménse d'ànexi (ò fenóggio) e sâ",
+          "it": "1 cucchiaio di semi di anice o finocchio e un pizzico di sale"
+        }
       ],
       "preparazione_ze": "Inpastâ a fænn-a co-o crescénte deslenguòu inte l'ægoa, o sùcou, o bitîro, a sâ e e seménse d'ànexi. Formâ doî filóni e lasciâ crésce pe dôe ôe, pöi chêuxe a 180° pe mêz'ôa. Dòppo in giórno de ripözo, tagiâ a fétte diagonâli e bescheutâ in fórno a 150° pe 15-20 menûti.",
       "preparazione_it": "Impastare la farina con il lievito sciolto nell'acqua tiepida, zucchero, burro, sale e semi di anice. Formare due filoni e far lievitare 2 ore, poi cuocere a 180 °C per 30 minuti. Dopo 24 ore di riposo, tagliare a fette diagonali e biscottare in forno a 150 °C per 15-20 minuti.",
@@ -127,11 +218,26 @@
       "difficolta": "Media",
       "nota_storica": "Casaccia (1876): «Pesce in guazzetto. Pesce tagliato a pezzi e cucinato in umido con olio, finocchi, càpperi, funghi, prezzemolo ed altro». Olivieri (1851) cita anche la buridda di stoccafisso.",
       "ingredienti": [
-        "{'ze': 'Péscio da zùppa ò stochefìsce', 'it': '800 g di pesce da taglio (pàronbo, seppie, scorfano o stoccafisso)'}",
-        "{'ze': 'Fónzi sécchi e càperi (tàpani)', 'it': '20 g di funghi secchi ammollati e 1 cucchiaio di capperi'}",
-        "{'ze': 'Çigólla, àggio, porsémmo e fenóggio', 'it': 'Cipolla, aglio, prezzemolo e finocchietto o sedano'}",
-        "{'ze': \"Tomâta, vìn giànco e êuio d'oîva\", 'it': '250 g di pomodori, mezzo bicchiere di vino bianco e olio EVO'}",
-        "{'ze': 'Fétte de pàn brustolîo', 'it': \"Fette di pane raffermo abbrustolite e strofinate d'aglio\"}"
+        {
+          "ze": "Péscio da zùppa ò stochefìsce",
+          "it": "800 g di pesce da taglio (pàronbo, seppie, scorfano o stoccafisso)"
+        },
+        {
+          "ze": "Fónzi sécchi e càperi (tàpani)",
+          "it": "20 g di funghi secchi ammollati e 1 cucchiaio di capperi"
+        },
+        {
+          "ze": "Çigólla, àggio, porsémmo e fenóggio",
+          "it": "Cipolla, aglio, prezzemolo e finocchietto o sedano"
+        },
+        {
+          "ze": "Tomâta, vìn giànco e êuio d'oîva",
+          "it": "250 g di pomodori, mezzo bicchiere di vino bianco e olio EVO"
+        },
+        {
+          "ze": "Fétte de pàn brustolîo",
+          "it": "Fette di pane raffermo abbrustolite e strofinate d'aglio"
+        }
       ],
       "preparazione_ze": "Fâ amòrbidî inte l'êuio in batûo de çiòula, àggio, porsémmo, fenóggio e fónzi. Bagnâ co-o vìn giànco, azónze a tomâta e i tàpani e fâ strénze o sûgo. Unî i tòcchi de péscio e chêuxe adâxo pe vìnti menûti sénsa mescciâ tròppo. Servî câda in sciô pàn brustolîo.",
       "preparazione_it": "Far appassire nell'olio un battuto di cipolla, aglio, prezzemolo, finocchio e funghi ammollati. Sfumare con vino bianco, unire il pomodoro e i capperi e lasciar insaporire. Aggiungere il pesce a tocchetti e cuocere dolcemente per circa 20 minuti. Servire ben caldo sulle fette di pane abbrustolito.",
@@ -170,7 +276,7 @@
           "it": "Scorza grattugiata di 1 limone non trattato"
         }
       ],
-      "preparazione_ze": "Pasâ i rósci d’êuvo sôdi a-o siàsso e inpastâli a-a spedîa co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Cheuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a véllo.",
+      "preparazione_ze": "Pasâ i rósci d’êuvo sôdi a-o siàsso e inpastâli a-a spedîa co-o bitîro, o sùcou, a fænn-a e a scòrsa de limón scìn a fâ 'na pàlla lìscia. Lasciâ ripozâ a-o fréido, sténde a sféuggia spèssa e tagiâ i canestrélli co-o bûxo in mêzo. Chêuxe in fórno a 170° pe 15 menûti sénsa fâli scûî tròppo e spolverâ de sùcou a véllo.",
       "preparazione_it": "Setacciare i tuorli sodi e impastarli velocemente con burro, zucchero a velo, farina e scorza di limone fino a ottenere una frolla omogenea. Far riposare in frigorifero, stendere a circa 1 cm, tagliare a fiore con foro centrale e cuocere a 170 °C per 15 minuti mantenendoli chiari. Spolverare di zucchero a velo.",
       "solo_pesto": false
     },
@@ -187,12 +293,30 @@
       "difficolta": "Impegnativa",
       "nota_storica": "Piatto barocco delle feste di magro: nasce sulle galee o tra i servi che recuperavano gli avanzi di pesce, verdure e gallette.",
       "ingredienti": [
-        "{'ze': 'Galétte do mainâ', 'it': '4 gallette del marinaio strofinate con aglio e bagnate con acqua e aceto'}",
-        "{'ze': 'Péscio giànco e gànbei', 'it': '1 kg di pesce bianco lesso (scorfano, cappone, nasello), 300 g di gànbei e muscoli'}",
-        "{'ze': 'Verdûe lésse', 'it': 'Patate, carote, fagiolini, barbabietole rosse, sedano, cavolfiore'}",
-        "{'ze': 'Porsémmo, anciôe e càperi', 'it': '1 mazzo di prezzemolo, 4 acciughe salate e 40 g di capperi'}",
-        "{'ze': 'Pignêu, òive e êuva sôde', 'it': \"50 g di pinoli, 30 g di olive verdi, 2 tuorli d'uovo sodo\"}",
-        "{'ze': \"Molìcca inte l'axòu, àggio e êuio\", 'it': \"Mollica di pane bagnata nell'aceto, 1 spicchio d'aglio e olio EVO\"}"
+        {
+          "ze": "Galétte do mainâ",
+          "it": "4 gallette del marinaio strofinate con aglio e bagnate con acqua e aceto"
+        },
+        {
+          "ze": "Péscio giànco e gànbei",
+          "it": "1 kg di pesce bianco lesso (scorfano, cappone, nasello), 300 g di gànbei e muscoli"
+        },
+        {
+          "ze": "Verdûe lésse",
+          "it": "Patate, carote, fagiolini, barbabietole rosse, sedano, cavolfiore"
+        },
+        {
+          "ze": "Porsémmo, anciôe e càperi",
+          "it": "1 mazzo di prezzemolo, 4 acciughe salate e 40 g di capperi"
+        },
+        {
+          "ze": "Pignêu, oîve e êuva sôde",
+          "it": "50 g di pinoli, 30 g di olive verdi, 2 tuorli d'uovo sodo"
+        },
+        {
+          "ze": "Molìcca inte l'axòu, àggio e êuio",
+          "it": "Mollica di pane bagnata nell'aceto, 1 spicchio d'aglio e olio EVO"
+        }
       ],
       "preparazione_ze": "Preparâ 'na rìcca sàrsa vèrde pestàndo porsémmo, anciôe, tàpani, pigneu, oîve, rósci d’êuvo d'êuvo sôdo, mòula e àggio con tant'êuio d'oîva. Sistemâ e galétte in sciô piâto e crovîle de sàrsa vèrde. Fâ 'na cópola alternàndo e verdûe a fétte, i filétti de péscio spinòu e a sàrsa vèrde, e finî in çìmma co-i gànboui, e êuve dûe, e oîve e i tàpani.",
       "preparazione_it": "Preparare una ricca salsa verde pestando prezzemolo, acciughe, capperi, pinoli, olive, tuorli d'uovo sodo, mollica strizzata e aglio con abbondante olio EVO. Disporre le gallette sul piatto da portata e coprirle di salsa verde. Alternare a cupola strati di verdure a fettine, filetti di pesce spinato e salsa verde, completando in cima con gamberi, uova sode a spicchi, olive e capperi.",
@@ -232,7 +356,7 @@
           "it": "Pinoli, piselli, animelle e dadini di magro"
         }
       ],
-      "preparazione_ze": "Cuxî a stàcca de càrne da tréi lâti lasciàndo avèrto in bàsso pe inpîla. Preparâ o pìn con e êuva sbatûe, formàggio, pèrsa, pigneu, poîsci e tòcchi de càrne sbolentæ. Inpinî sénsa sforsâ tròppo, sérâ co-o fî e chêuxe adâxo inte 'n bròddo tépido pe quæxi dôe ôe, ponzéndo co-in pontaieu se a s'infîa. Lasciâ fréida sótta 'n péizo prìmma de tagiâ a fétte.",
+      "preparazione_ze": "Cuxî a stàcca de càrne da tréi lâti lasciàndo avèrto in bàsso pe inpîla. Preparâ o pìn con e êuva sbatûe, formàggio, pèrsa, pigneu, poîsci e tòcchi de càrne sbolentæ. Inpinî sénsa sforsâ tròppo, serâ co-o fî e chêuxe adâxo inte 'n bròddo tépido pe quæxi dôe ôe, ponzéndo co-in pontaieu se a s'infîa. Lasciâ fréida sótta 'n péizo prìmma de tagiâ a fétte.",
       "preparazione_it": "Cucire la tasca di vitello su tre lati lasciando un'apertura per farcirla. Preparare il ripieno con uova sbattute, formaggio, maggiorana, pinoli, piselli e animelle/carni sbollentate. Riempire senza forzare troppo, cucire l'apertura e cuocere dolcemente in acqua o brodo tiepido per quasi due ore, pungendo con uno spillo se tende a gonfiarsi. Lasciar raffreddare sotto un peso prima di affettare.",
       "solo_pesto": false
     },
@@ -249,11 +373,26 @@
       "difficolta": "Media",
       "nota_storica": "Piatto principe dell'entroterra ligure, profumato di olive taggiasche, rosmarino, timo e vino di Riviera.",
       "ingredienti": [
-        "{'ze': 'Conìggio a tòcchi', 'it': '1 coniglio intero tagliato a pezzi'}",
-        "{'ze': 'Oîve tagiàsche e pignêu', 'it': '100 g di olive taggiasche e 30 g di pinoli'}",
-        "{'ze': 'Vìn giànco ò rósso lìgure', 'it': '1 bicchiere di Pigato o Rossese'}",
-        "{'ze': 'Romanìn, sàrvia, öféuggio e àggio', 'it': \"Rosmarino, salvia, alloro e 2 spicchi d'aglio\"}",
-        "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': \"Olio extravergine d'oliva, sale e pepe\"}"
+        {
+          "ze": "Conìggio a tòcchi",
+          "it": "1 coniglio intero tagliato a pezzi"
+        },
+        {
+          "ze": "Oîve tagiàsche e pignêu",
+          "it": "100 g di olive taggiasche e 30 g di pinoli"
+        },
+        {
+          "ze": "Vìn giànco ò rósso lìgure",
+          "it": "1 bicchiere di Pigato o Rossese"
+        },
+        {
+          "ze": "Romanìn, sàrvia, öféuggio e àggio",
+          "it": "Rosmarino, salvia, alloro e 2 spicchi d'aglio"
+        },
+        {
+          "ze": "Êuio d'oîva, sâ e péivie",
+          "it": "Olio extravergine d'oliva, sale e pepe"
+        }
       ],
       "preparazione_ze": "Rozolâ i tòcchi de conìggio inte l'êuio câdo con l'àggio, o romanìn e a sàrvia scìn ch'i són bén doræ. Bagnâ co-o vìn e lasciâ sfumâ, pöi azónze e oîve tagiàsche e i pigneu. Crovî e chêuxe a fêugo bàsso pe 'n'ôa scìn che o sûgo o o l'é ristréito bén.",
       "preparazione_it": "Rosolare i pezzi di coniglio in olio caldo con aglio, rosmarino e salvia fino a doratura. Sfumare con il vino ligure, poi unire le olive taggiasche e i pinoli. Coprire e cuocere dolcemente per circa un'ora finché la carne è tenera e il fondo ben ristretto.",
@@ -333,11 +472,26 @@
       "difficolta": "Facile",
       "nota_storica": "Cotta tradizionalmente nella teglia di rame stagnato (testo).",
       "ingredienti": [
-        "{'ze': 'Fænn-a de çéxi', 'it': '250 g di farina di ceci'}",
-        "{'ze': 'Ægoa frésca', 'it': '750 ml di acqua'}",
-        "{'ze': \"Êuio estra vèrgine d'oîva\", 'it': \"80 ml di olio extravergine d'oliva\"}",
-        "{'ze': 'Sâ', 'it': '10 g di sale fino'}",
-        "{'ze': 'Péivie néigro (a piàxéi)', 'it': 'Pepe nero macinato al momento (a piacere)'}"
+        {
+          "ze": "Fænn-a de çéxi",
+          "it": "250 g di farina di ceci"
+        },
+        {
+          "ze": "Ægoa frésca",
+          "it": "750 ml di acqua"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'oîva",
+          "it": "80 ml di olio extravergine d'oliva"
+        },
+        {
+          "ze": "Sâ",
+          "it": "10 g di sale fino"
+        },
+        {
+          "ze": "Péivie néigro (a piâxéi)",
+          "it": "Pepe nero macinato al momento (a piacere)"
+        }
       ],
       "preparazione_ze": "Versâ a fænn-a de çéixai inte l'ægoa mescciàndo bén pe no fâ di malòcchi. Lasciâ ripozâ l'inpàsto pe 4 ò 5 ôe, levàndo a scciùmma ch'a sàlle in çìmma. Azónze a sâ e meitæ de l'êuio. Ónze bén o tésto co-o rèsto de l'êuio, versâ l'inpàsto sotî e chêuxe in fórno a-o màscimo scìn ch'a no se fa dorâ e crocànte. Servî câda co-o péivie néigro.",
       "preparazione_it": "Sciogliere la farina di ceci nell'acqua mescolando bene per evitare grumi. Lasciare riposare la pastella per 4 o 5 ore, eliminando la schiuma che affiora in superficie. Aggiungere il sale e metà dell'olio. Ungere bene la teglia (meglio di rame stagnato) con il resto dell'olio, versare il composto in strato sottile e cuocere in forno al massimo fino a doratura croccante. Servire caldissima con pepe nero.",
@@ -356,10 +510,22 @@
       "difficolta": "Facile",
       "nota_storica": "Minestra delicata della costa ligure preparata con i «rosétti» (piccoli pesci trasparenti pescati solo nei periodi consentiti).",
       "ingredienti": [
-        "{'ze': 'Fidê sotî', 'it': '240 g di fidelini'}",
-        "{'ze': 'Rosétti fréschi', 'it': '250 g di rossetti freschissimi da filiera legale'}",
-        "{'ze': 'Bròddo légio de péscio', 'it': '1 litro di brodo leggero di pesce filtrato'}",
-        "{'ze': \"Porsémmo, êuio d'oîva e sâ\", 'it': 'Prezzemolo tritato, olio EVO e sale'}"
+        {
+          "ze": "Fidê sotî",
+          "it": "240 g di fidelini"
+        },
+        {
+          "ze": "Rosétti fréschi",
+          "it": "250 g di rossetti freschissimi da filiera legale"
+        },
+        {
+          "ze": "Bròddo légio de péscio",
+          "it": "1 litro di brodo leggero di pesce filtrato"
+        },
+        {
+          "ze": "Porsémmo, êuio d'oîva e sâ",
+          "it": "Prezzemolo tritato, olio EVO e sale"
+        }
       ],
       "preparazione_ze": "Preparâ 'n bròddo lêgio de péscio, filtrâlo bén e fâghe bógge i fidê. Azónze i rosétti pròpio a l'ùrtimo menûto scìn ch'i són bén chéutti e finî con porsémmo frésco e 'n fî d'êuio.",
       "preparazione_it": "Preparare un brodo leggero di pesce, filtrarlo e portarvi a cottura i fidelini. Unire i rossetti solo negli ultimi istanti finché completamente cotti, e completare con prezzemolo e olio EVO.",
@@ -417,10 +583,22 @@
       "difficolta": "Media",
       "nota_storica": "Senza lievito: due sfoglie sottilissime tirate a mano che racchiudono stracchino o crescenza freschi.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de gràn ténero', 'it': '500 g di farina di forza (manitoba o 00)'}",
-        "{'ze': \"Ægoa e êuio d'oîva\", 'it': '250 ml di acqua e 50 ml di olio extravergine'}",
-        "{'ze': 'Formàggio frésco (strachìn)', 'it': '500 g di crescenza o stracchino fresco'}",
-        "{'ze': 'Sâ fìnn-a', 'it': '10 g di sale fino'}"
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina di forza (manitoba o 00)"
+        },
+        {
+          "ze": "Ægoa e êuio d'oîva",
+          "it": "250 ml di acqua e 50 ml di olio extravergine"
+        },
+        {
+          "ze": "Formàggio frésco (strachìn)",
+          "it": "500 g di crescenza o stracchino fresco"
+        },
+        {
+          "ze": "Sâ fìnn-a",
+          "it": "10 g di sale fino"
+        }
       ],
       "preparazione_ze": "Inpastâ fænn-a, ægoa, êuio e sâ sénsa crescénte e lasciâ ripozâ mêza ôa. Divìdde in dôe pàrte e tiâ dôe sféugge sotî che se ghe védda tra mêzo. Métte a prìmma inta tésto ónta, distriboî o strachìn a fiorétti, crovî co-a segónda sféuggia e pizigâla in çìmma co-i dîi pe fâ i bûxi. Ónze d'êuio e chêuxe in fórno a-o màscimo pe 10 menûti.",
       "preparazione_it": "Impastare farina, acqua, olio e sale senza lievito e far riposare 30 minuti. Dividere in due e tirare due sfoglie sottilissime quasi trasparenti. Adagiare la prima nella teglia unta, distribuire lo stracchino a fiocchi, coprire con la seconda sfoglia, pizzicare la pasta in alcuni punti formando piccoli fori, irrorare d'olio e cuocere in forno al massimo per circa 10 minuti.",
@@ -440,13 +618,28 @@
       "difficolta": "Media",
       "nota_storica": "Specialità popolare di Sestri Ponente: una sfoglia sottilissima sormontata da zucca, cipolla o erbe aromatiche.",
       "ingredienti": [
-        "{'ze': 'Fænn-a giànca', 'it': '400 g di farina 00'}",
-        "{'ze': 'Sùcca giàlla', 'it': '500 g di zucca gialla pulita'}",
-        "{'ze': \"Ægoa e êuio d'oîva\", 'it': '150 ml di acqua tiepida e 80 ml di olio EVO'}",
-        "{'ze': 'Crescénte, sâ e péivie', 'it': '5 g di lievito di birra, sale e pepe'}",
-        "{'ze': 'Cornabùggia ò romanìn', 'it': 'Origano, rosmarino o cipolla tritata a piacere'}"
+        {
+          "ze": "Fænn-a giànca",
+          "it": "400 g di farina 00"
+        },
+        {
+          "ze": "Sùcca giàlla",
+          "it": "500 g di zucca gialla pulita"
+        },
+        {
+          "ze": "Ægoa e êuio d'oîva",
+          "it": "150 ml di acqua tiepida e 80 ml di olio EVO"
+        },
+        {
+          "ze": "Crescénte, sâ e péivie",
+          "it": "5 g di lievito di birra, sale e pepe"
+        },
+        {
+          "ze": "Cornabùggia ò romanìn",
+          "it": "Origano, rosmarino o cipolla tritata a piacere"
+        }
       ],
-      "preparazione_ze": "Preparâ 'n inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pö d'êuio e lasciâ crésce. Desténde 'na sféuggia sotî inta tésto ónta. Gratâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sórvia in seu regolâre con sâ, péivie, èrbe e êuio. Cheuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
+      "preparazione_ze": "Preparâ 'n inpàsto de pàn con fænn-a, ægoa, crescénte, sâ e 'n pö d'êuio e lasciâ crésce. Desténde 'na sféuggia sotî inta tésto ónta. Gratâ a sùcca crûa (ò sbolentâla pòco) e spàrzila sórvia in seu regolâre con sâ, péivie, èrbe e êuio. Chêuxe in fórno câdo pe 25-30 menûti scìn ch'a sùcca a l'é dorâ.",
       "preparazione_it": "Preparare un impasto morbido con farina, acqua, lievito, sale e olio e lasciar riposare. Stendere una sfoglia sottile nella teglia unta. Grattugiare la zucca cruda (o passarla brevemente) e distribuirla sopra in strato uniforme con sale, pepe, aromi e olio d'oliva. Cuocere in forno caldo per 25-30 minuti fino a doratura.",
       "solo_pesto": false
     },
@@ -463,11 +656,26 @@
       "difficolta": "Media",
       "nota_storica": "Colazione classica di Genova da gustare calda appena sfornata.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de gràn ténero', 'it': '500 g di farina di grano tenero'}",
-        "{'ze': 'Ægoa tîa', 'it': '300 ml di acqua tiepida'}",
-        "{'ze': \"Êuio estra vèrgine d'oîva\", 'it': \"80 ml di olio extravergine d'oliva\"}",
-        "{'ze': 'Crescénte de bîra', 'it': '12 g di lievito di birra fresco'}",
-        "{'ze': 'Sâ fìnn-a e sâ gròssa', 'it': '10 g di sale fino + sale grosso per la superficie'}"
+        {
+          "ze": "Fænn-a de gràn ténero",
+          "it": "500 g di farina di grano tenero"
+        },
+        {
+          "ze": "Ægoa tîa",
+          "it": "300 ml di acqua tiepida"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'oîva",
+          "it": "80 ml di olio extravergine d'oliva"
+        },
+        {
+          "ze": "Crescénte de bîra",
+          "it": "12 g di lievito di birra fresco"
+        },
+        {
+          "ze": "Sâ fìnn-a e sâ gròssa",
+          "it": "10 g di sale fino + sale grosso per la superficie"
+        }
       ],
       "preparazione_ze": "Fâ deslengoâ o crescénte inte l'ægoa tîa. Inpastâ a fænn-a con l'ægoa, mêza parte de l'êuio e a sâ fìnn-a a avéi 'na pàsta lìscia e mòrbia. Lasciâ crésce pe 'n'ôa, pöi sténde inta tésto bén ónta d'êuio. Dòppo 'n'âtra mêza ôa de ripözo, fâ e fòsse co-i dîi, versâghe sórvia a salamuîa de ægoa e êuio e a sâ gròssa, e chêuxe in fórno bén câdo a 230° pe 15-18 menûti.",
       "preparazione_it": "Sciogliere il lievito nell'acqua tiepida. Impastare la farina con l'acqua, metà dell'olio e il sale fino fino a ottenere un impasto liscio ed elastico. Far lievitare per circa un'ora, poi stendere nella teglia ben unta d'olio. Dopo un'altra mezz'ora di riposo, premere con i polpastrelli per formare le tipiche fossette, versare sopra l'emulsione di acqua e olio con il sale grosso e cuocere in forno ben caldo a 230 °C per 15-18 minuti.",
@@ -486,55 +694,25 @@
       "difficolta": "Facile",
       "nota_storica": "Nel genovese le farfalle di pasta si chiamano «gàsse» (fiocchi/nodi), condite in primavera con piselli freschi.",
       "ingredienti": [
-        "{'ze': 'Gàsse (farfàlle)', 'it': '400 g di farfalle'}",
-        "{'ze': 'Pixélli e çigólla', 'it': '250 g di piselli e 1 cipolla'}",
-        "{'ze': 'Presciûto (facoltatîvo)', 'it': '60 g di prosciutto a dadini (facoltativo)'}",
-        "{'ze': \"Êuio d'oîva, bitîro e parmixàn\", 'it': 'Olio EVO, 30 g di burro e Parmigiano grattugiato'}"
+        {
+          "ze": "Gàsse (farfàlle)",
+          "it": "400 g di farfalle"
+        },
+        {
+          "ze": "Pixélli e çigólla",
+          "it": "250 g di piselli e 1 cipolla"
+        },
+        {
+          "ze": "Presciûto (facoltatîvo)",
+          "it": "60 g di prosciutto a dadini (facoltativo)"
+        },
+        {
+          "ze": "Êuio d'oîva, bitîro e parmixàn",
+          "it": "Olio EVO, 30 g di burro e Parmigiano grattugiato"
+        }
       ],
       "preparazione_ze": "Stufâ a çiòula e i poîsci inte l'êuio con 'n pö de bròddo (azonzéndo o xanbón se se vêu). Fâ bogî e gàsse, saltâle into condiménto e finî co-o bitîro e o parmixàn.",
       "preparazione_it": "Stufare cipolla e piselli con poco brodo (unendo eventualmente il prosciutto). Lessare le farfalle, saltarle brevemente nel condimento e completare con burro e Parmigiano.",
-      "solo_pesto": false
-    },
-    {
-      "id": "latte_brusco_fritto",
-      "titolo_ze": "Læte brùsco frîto",
-      "titolo_it": "Latte brusco fritto (G.B. Ratto, 1863)",
-      "categorie": [
-        "dolci",
-        "secondi"
-      ],
-      "sottosezione": "Fritti storici (Ratto 1863)",
-      "tempo": "50 min + raffreddamento",
-      "difficolta": "Media",
-      "nota_storica": "Piatto storico del fritto misto alla genovese descritto da G.B. Ratto (1863): crema salata e speziata tagliata a losanghe, impanata e fritta.",
-      "ingredienti": [
-        {
-          "ze": "Læte intrêgo",
-          "it": "500 ml di latte intero"
-        },
-        {
-          "ze": "Fænn-a giànca",
-          "it": "100 g di farina 00"
-        },
-        {
-          "ze": "Tórli d'êuvo",
-          "it": "4 tuorli d'uovo"
-        },
-        {
-          "ze": "Formàggio parmixàn gratòu",
-          "it": "50 g di Parmigiano grattugiato"
-        },
-        {
-          "ze": "Nôxe moscâ, scòrsa de limón e sâ",
-          "it": "Un pizzico di noce moscata, scorza di limone e sale"
-        },
-        {
-          "ze": "Êuvo, pàn gratòu e êuio pe frìzze",
-          "it": "1 uovo, pangrattato e olio per friggere"
-        }
-      ],
-      "preparazione_ze": "Cheuxe a fêugo dôçe o læte co-a fænn-a, i rósci d’êuvo, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mescciàndo bén scìn a fâ 'na crémma bén spèssa. Desténde a 1,5 cm, lasciâ fréida do tùtto, tagiâ a rónbi, pasâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
-      "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo.",
       "solo_pesto": false
     },
     {
@@ -637,6 +815,78 @@
       "solo_pesto": false
     },
     {
+      "id": "latte_brusco_fritto",
+      "titolo_ze": "Læte brùsco frîto",
+      "titolo_it": "Latte brusco fritto (G.B. Ratto, 1863)",
+      "categorie": [
+        "dolci",
+        "secondi"
+      ],
+      "sottosezione": "Fritti storici (Ratto 1863)",
+      "tempo": "50 min + raffreddamento",
+      "difficolta": "Media",
+      "nota_storica": "Piatto storico del fritto misto alla genovese descritto da G.B. Ratto (1863): crema salata e speziata tagliata a losanghe, impanata e fritta.",
+      "ingredienti": [
+        {
+          "ze": "Læte intrêgo",
+          "it": "500 ml di latte intero"
+        },
+        {
+          "ze": "Fænn-a giànca",
+          "it": "100 g di farina 00"
+        },
+        {
+          "ze": "Tórli d'êuvo",
+          "it": "4 tuorli d'uovo"
+        },
+        {
+          "ze": "Formàggio parmixàn gratòu",
+          "it": "50 g di Parmigiano grattugiato"
+        },
+        {
+          "ze": "Nôxe moscâ, scòrsa de limón e sâ",
+          "it": "Un pizzico di noce moscata, scorza di limone e sale"
+        },
+        {
+          "ze": "Êuvo, pàn gratòu e êuio pe frìzze",
+          "it": "1 uovo, pangrattato e olio per friggere"
+        }
+      ],
+      "preparazione_ze": "Chêuxe a fêugo dôçe o læte co-a fænn-a, i rósci d’êuvo, o parmixàn, a nôxe moscâ, a sâ e a scòrsa de limón mescciàndo bén scìn a fâ 'na crémma bén spèssa. Desténde a 1,5 cm, lasciâ fréida do tùtto, tagiâ a rónbi, pasâ inte l'êuvo e into pàn gratòu e frìzze inte l'êuio câdo.",
+      "preparazione_it": "Cuocere a fuoco dolce il latte con farina, tuorli, parmigiano, noce moscata, sale e scorza di limone mescolando fino a ottenere una crema densissima. Stendere a 1,5 cm di spessore, raffreddare bene, tagliare a losanghe, passare nell'uovo sbattuto e nel pangrattato e friggere in olio caldo.",
+      "solo_pesto": false
+    },
+    {
+      "id": "machetto",
+      "titolo_ze": "Machétto",
+      "titolo_it": "Machetto",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "2 mesi (maturazione)",
+      "difficolta": "Media",
+      "nota_storica": "Antica pasta fermentata di acciughe o sarde sotto sale, affine al garum mediterraneo, tipica del Ponente ligure.",
+      "ingredienti": [
+        {
+          "ze": "500 g d'anciôe ò sardénn-e freschìscime",
+          "it": "500 g di acciughe o sarde freschissime"
+        },
+        {
+          "ze": "150 g de sâ marìnn-a gròssa",
+          "it": "150 g di sale marino grosso"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'oîva, öféuggio ò tùmmo",
+          "it": "Olio extravergine d'oliva q.b., alloro o timo"
+        }
+      ],
+      "preparazione_ze": "Polî e levâ a rìsca a-e anciôe, lavâle e sciugâle. Méttile inte 'n vâzo de véddro ò tærachéutta alternàndo strâti de péscio e sâ gròssa, crovî co-in péizo e lasciâ maturâ a-o frésco pe a-o mêno doî méixi. Pasâ a pàsta òtegnûa a-o siàsso e crovî con êuio estra vèrgine.",
+      "preparazione_it": "Pulire e diliscare le acciughe, lavarle e asciugarle. Disporle in un vaso di vetro o terracotta alternando strati di pesce e sale grosso, coprire con un peso e lasciare maturare al fresco per almeno due mesi. Passare la pasta ottenuta al setaccio e coprire con olio EVO.",
+      "solo_pesto": false
+    },
+    {
       "id": "mandilli_saea",
       "titolo_ze": "Mandìlli de sæa co-o pésto",
       "titolo_it": "Mandilli de saea («fazzoletti di seta») al pesto",
@@ -680,11 +930,26 @@
       "difficolta": "Facile",
       "nota_storica": "Antica salsa primaverile diffusa sia nel Ponente sia nel Levante ligure, ideale su pane tostato, patate lesse o pasta.",
       "ingredienti": [
-        "{'ze': 'Fâve frésche sgranæ', 'it': '300 g di fave fresche sgusciate e sbucciate'}",
-        "{'ze': 'Féugge de ménta', 'it': '6–8 foglie di menta fresca'}",
-        "{'ze': 'Àggio', 'it': \"1 spicchio d'aglio\"}",
-        "{'ze': 'Formàggio pecorìn stagionòu', 'it': '60 g di pecorino grattugiato'}",
-        "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': '70 ml di olio EVO ligure, sale grosso e pepe'}"
+        {
+          "ze": "Fâve frésche sgranæ",
+          "it": "300 g di fave fresche sgusciate e sbucciate"
+        },
+        {
+          "ze": "Féugge de ménta",
+          "it": "6–8 foglie di menta fresca"
+        },
+        {
+          "ze": "Àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "Formàggio pecorìn stagionòu",
+          "it": "60 g di pecorino grattugiato"
+        },
+        {
+          "ze": "Êuio d'oîva, sâ e péivie",
+          "it": "70 ml di olio EVO ligure, sale grosso e pepe"
+        }
       ],
       "preparazione_ze": "Levâ a pelìnn-a a-e fâve crûe e métte into mortâ con l'àggio, a ménta e 'n pö de sâ gròssa. Pestâ scìn a fâ 'na crémma gròssa, azónze o pecorìn gratòu, o péivie e l'êuio d'oîva a fî. Se spàrze in sciô pàn brustolîo ò con e tròfie.",
       "preparazione_it": "Togliere la pellicina alle fave crude e metterle nel mortaio con aglio, menta e sale grosso. Pestare fino a ottenere una crema rustica, aggiungere il pecorino grattugiato, il pepe e l'olio extravergine a filo. Ottimo su pane abbrustolito o per condire la pasta.",
@@ -703,11 +968,20 @@
       "difficolta": "Facile",
       "nota_storica": "Minestra rustica autunnale e invernale diffusa nelle zone montane liguri.",
       "ingredienti": [
-        "{'ze': 'Fâro, faxêu chéutti e castàgne lésse', 'it': '180 g di farro, 200 g di fagioli cotti e 150 g di castagne lessate'}",
-        "{'ze': 'Caròtta, sélou e çigólla', 'it': '1 carota, 1 costa di sedano e 1 cipolla'}",
-        "{'ze': \"Êuio d'oîva, romanìn e sâ\", 'it': 'Olio EVO, rosmarino e sale'}"
+        {
+          "ze": "Fâro, faxêu chéutti e castàgne lésse",
+          "it": "180 g di farro, 200 g di fagioli cotti e 150 g di castagne lessate"
+        },
+        {
+          "ze": "Caròtta, sélou e çigólla",
+          "it": "1 carota, 1 costa di sedano e 1 cipolla"
+        },
+        {
+          "ze": "Êuio d'oîva, romanìn e sâ",
+          "it": "Olio EVO, rosmarino e sale"
+        }
       ],
-      "preparazione_ze": "Sofrìzze adâxo i savoî inte l'êuio co-o romanìn, azónze o fâro e l'ægoa ò o bròddo. Cheuxe segóndo o ténpo do fâro, pöi unî i faxeu e e castàgne e lasciâ insavorî scìn a 'na menèstra dénsa.",
+      "preparazione_ze": "Sofrìzze adâxo i savoî inte l'êuio co-o romanìn, azónze o fâro e l'ægoa ò o bròddo. Chêuxe segóndo o ténpo do fâro, pöi unî i faxeu e e castàgne e lasciâ insavorî scìn a 'na menèstra dénsa.",
       "preparazione_it": "Soffriggere dolcemente gli odori, unire farro e acqua o brodo. Cuocere secondo i tempi del farro; aggiungere fagioli e castagne e lasciare insaporire finché la minestra è densa.",
       "solo_pesto": false
     },
@@ -724,10 +998,22 @@
       "difficolta": "Facile",
       "nota_storica": "Ricetta simbolo della cucina ligure: si distingue da tutti gli altri minestroni per la cottura lenta di verdure e fagioli e per il pesto aggiunto a crudo a fuoco spento.",
       "ingredienti": [
-        "{'ze': 'Faxêu chéutti e patàtte', 'it': '200 g di fagioli cotti e 2 patate'}",
-        "{'ze': 'Suchìn, faxolìn, caròtoa, sélou e cöo', 'it': '2 zucchine, 150 g di fagiolini, 1 carota, 1 costa di sedano e 150 g di cavolo'}",
-        "{'ze': 'Pàsta cùrta (scucuzû ò brìche)', 'it': '120 g di pasta corta da minestra'}",
-        "{'ze': 'Pésto a-a zenéize, êuio e sâ', 'it': '3 cucchiai di pesto alla genovese, olio EVO e sale'}"
+        {
+          "ze": "Faxêu chéutti e patàtte",
+          "it": "200 g di fagioli cotti e 2 patate"
+        },
+        {
+          "ze": "Suchìn, faxolìn, caròtoa, sélou e cöo",
+          "it": "2 zucchine, 150 g di fagiolini, 1 carota, 1 costa di sedano e 150 g di cavolo"
+        },
+        {
+          "ze": "Pàsta cùrta (scucuzû ò brìche)",
+          "it": "120 g di pasta corta da minestra"
+        },
+        {
+          "ze": "Pésto a-a zenéize, êuio e sâ",
+          "it": "3 cucchiai di pesto alla genovese, olio EVO e sale"
+        }
       ],
       "preparazione_ze": "Tagiâ tùtte e verdûe e fâle bógge inte l'ægoa co-i faxeu pe quarànta-scisànta menûti scìn a avéi 'na menèstra dénsa. Azónze a pàsta e, a fêugo destisòu, mescciâghe drénto o pésto.",
       "preparazione_it": "Tagliare le verdure e cuocerle in acqua con i fagioli per 40-60 minuti fino a ottenere una minestra densa. Aggiungere la pasta e a cottura ultimata incorporare il pesto fuori dal fuoco.",
@@ -746,9 +1032,18 @@
       "difficolta": "Facile",
       "nota_storica": "Zuppa storica popolare della Spezia (in grafia locale spezzina «mes-ciüa», cioè «mescolanza»): unisce ceci, fagioli e grano tenero o farro.",
       "ingredienti": [
-        "{'ze': 'Çéxi sécchi e faxêu sécchi', 'it': '200 g di ceci secchi e 200 g di fagioli secchi'}",
-        "{'ze': 'Gràn ò fâro', 'it': '150 g di grano tenero o farro'}",
-        "{'ze': \"Êuio d'oîva crûo, péivie e sâ\", 'it': 'Olio EVO a crudo, pepe nero e sale'}"
+        {
+          "ze": "Çéxi sécchi e faxêu sécchi",
+          "it": "200 g di ceci secchi e 200 g di fagioli secchi"
+        },
+        {
+          "ze": "Gràn ò fâro",
+          "it": "150 g di grano tenero o farro"
+        },
+        {
+          "ze": "Êuio d'oîva crûo, péivie e sâ",
+          "it": "Olio EVO a crudo, pepe nero e sale"
+        }
       ],
       "preparazione_ze": "Asmugiâ un a-a vòtta i çéixai e i faxeu pe dózze ôe, chêuxili ciaschedùn co-o sò ténpo e chêuxe ascì o gràn ò o fâro. Unî tùtto con 'n pö da sò ægoa de cotûa e servî con êuio crûo e péivie.",
       "preparazione_it": "Ammollare separatamente i legumi per 12 ore. Cuocerli separatamente finché teneri, cuocere anche il cereale e riunire tutto con parte del liquido di cottura. Servire con olio crudo e pepe.",
@@ -776,7 +1071,7 @@
           "it": "1,5 l di brodo di carne"
         },
         {
-          "ze": "Parmixàn gratòu (e sâsìssa a piàxéi)",
+          "ze": "Parmixàn gratòu (e sâsìssa a piâxéi)",
           "it": "30 g di Parmigiano grattugiato (facoltativi piccoli pezzi di salsiccia cotta)"
         }
       ],
@@ -796,11 +1091,26 @@
       "difficolta": "Impegnativa",
       "nota_storica": "La versione originale alta e soffice con lievito madre, anticamente benedetta a Natale portando un rametto d'alloro in cima.",
       "ingredienti": [
-        "{'ze': 'Fænn-a fòrte', 'it': '1 kg di farina forte'}",
-        "{'ze': 'Crescénte de moæ (pàsta moæ)', 'it': '250 g di lievito madre'}",
-        "{'ze': 'Bitîro e sùcou', 'it': '250 g di burro morbido e 250 g di zucchero'}",
-        "{'ze': 'Læte tépio e ægoa de scióe de çetrón', 'it': \"300 ml di latte tiepido, 3 cucchiai di acqua di fiori d'arancio e sale\"}",
-        "{'ze': 'Ûa sécca, çetrón candîo e pignêu', 'it': '350 g di uvetta, 150 g di canditi, 100 g di pinoli e 1 cucchiaio di semi di finocchio'}"
+        {
+          "ze": "Fænn-a fòrte",
+          "it": "1 kg di farina forte"
+        },
+        {
+          "ze": "Crescénte de moæ (pàsta moæ)",
+          "it": "250 g di lievito madre"
+        },
+        {
+          "ze": "Bitîro e sùcou",
+          "it": "250 g di burro morbido e 250 g di zucchero"
+        },
+        {
+          "ze": "Læte tépio e ægoa de scióe de çetrón",
+          "it": "300 ml di latte tiepido, 3 cucchiai di acqua di fiori d'arancio e sale"
+        },
+        {
+          "ze": "Ûa sécca, çetrón candîo e pignêu",
+          "it": "350 g di uvetta, 150 g di canditi, 100 g di pinoli e 1 cucchiaio di semi di finocchio"
+        }
       ],
       "preparazione_ze": "Inpastâ a fænn-a co-o crescénte, o bitîro, o sùcou, o læte, l'ægoa de sciôe de çetrón e a sâ. Lasciâ crésce pe quatr'ôe, incorporâ l'ughétta, i candîi, i pigneu e e seménse de fenóggio. Fâ a mìcca, incìdde a triàngolo, lasciâ crésce âtre dôe ôe e chêuxe a 180° pe quæxi 'n'ôa.",
       "preparazione_it": "Impastare farina, pasta madre, burro, zucchero, latte tiepido, acqua di fiori d'arancio e sale. Far lievitare 4-5 ore, incorporare uvetta, canditi, pinoli e semi di finocchio. Formare la pagnotta, incidere a triangolo, far lievitare altre 2 ore e cuocere a 180 °C per 55-60 minuti.",
@@ -818,14 +1128,32 @@
       "difficolta": "Media",
       "nota_storica": "La versione bassa con lievito istantaneo o per dolci, ricca di uvetta, pinoli e canditi.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de gràn ténio', 'it': '500 g di farina 00'}",
-        "{'ze': 'Bitîro', 'it': '180 g di burro morbido'}",
-        "{'ze': 'Sùcou', 'it': '180 g di zucchero'}",
-        "{'ze': 'Ûa sécca, çetrón candîo e pignêu', 'it': '250 g di uvetta sultanina, 100 g di cedro e arancia canditi, 60 g di pinoli'}",
-        "{'ze': 'Ægoa de scióe de çetrón', 'it': \"2 cucchiai di acqua di fiori d'arancio\"}",
-        "{'ze': 'Læte e crescénte pe dôci', 'it': '100 ml di latte + 1 bustina di lievito per dolci'}"
+        {
+          "ze": "Fænn-a de gràn ténio",
+          "it": "500 g di farina 00"
+        },
+        {
+          "ze": "Bitîro",
+          "it": "180 g di burro morbido"
+        },
+        {
+          "ze": "Sùcou",
+          "it": "180 g di zucchero"
+        },
+        {
+          "ze": "Ûa sécca, çetrón candîo e pignêu",
+          "it": "250 g di uvetta sultanina, 100 g di cedro e arancia canditi, 60 g di pinoli"
+        },
+        {
+          "ze": "Ægoa de scióe de çetrón",
+          "it": "2 cucchiai di acqua di fiori d'arancio"
+        },
+        {
+          "ze": "Læte e crescénte pe dôci",
+          "it": "100 ml di latte + 1 bustina di lievito per dolci"
+        }
       ],
-      "preparazione_ze": "Louâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de sciôe de çetrón e o crescénte. Incorporâ l'ughétta asmugiâ e sciugâ, i candîi a tòcchi picìn e i pigneu. Fâ 'na pàlla legêa e sciacâla in çìmma co-in tàggio a triàngolo. Cheuxe in fórno a 180° pe ciù ò mêno 45-50 menûti scìn ch'o l'é bén doròu.",
+      "preparazione_ze": "Louâ o bitîro co-o sùcou e a fænn-a, unî o læte, l'ægoa de sciôe de çetrón e o crescénte. Incorporâ l'ughétta asmugiâ e sciugâ, i candîi a tòcchi picìn e i pigneu. Fâ 'na pàlla legêa e sciacâla in çìmma co-in tàggio a triàngolo. Chêuxe in fórno a 180° pe ciù ò mêno 45-50 menûti scìn ch'o l'é bén doròu.",
       "preparazione_it": "Lavorare il burro con lo zucchero e la farina, unire il latte, l'acqua di fiori d'arancio e il lievito. Incorporare l'uvetta ammollata e asciugata, i canditi a cubetti e i pinoli. Formare una pagnotta leggermente schiacciata e incidere un triangolo sulla superficie. Cuocere in forno a 180 °C per circa 45-50 minuti fino a doratura.",
       "solo_pesto": false
     },
@@ -841,10 +1169,22 @@
       "difficolta": "Facile",
       "nota_storica": "Crema ghiacciata genovese nata nell'Ottocento nelle latterie cittadine, profumata con infusione a freddo di caffè in chicchi nella panna.",
       "ingredienti": [
-        "{'ze': 'Pànna frésca', 'it': '500 ml di panna fresca da montare'}",
-        "{'ze': 'Cafè maxinòu (ò in grén)', 'it': '60 g di caffè macinato fresco (o 1 tazzina forte + chicchi)'}",
-        "{'ze': \"Tórli d'êuvo\", 'it': \"4 tuorli d'uovo freschissimi\"}",
-        "{'ze': 'Sùcou fìn', 'it': '120 g di zucchero'}"
+        {
+          "ze": "Pànna frésca",
+          "it": "500 ml di panna fresca da montare"
+        },
+        {
+          "ze": "Cafè maxinòu (ò in grén)",
+          "it": "60 g di caffè macinato fresco (o 1 tazzina forte + chicchi)"
+        },
+        {
+          "ze": "Tórli d'êuvo",
+          "it": "4 tuorli d'uovo freschissimi"
+        },
+        {
+          "ze": "Sùcou fìn",
+          "it": "120 g di zucchero"
+        }
       ],
       "preparazione_ze": "Lasciâ in infuxón o cafè inta pànna a-o fréido pe tùtta a néutte, pöi filtrâ bén co-ina téia. Montâ i rósci d’êuvo co-o sùcou scìn ch'i són giànco-ciæi, incorporâ a pànna a-o cafè montâ e métte a zeâ into stànpo pe quatr'ôe.",
       "preparazione_it": "Lasciare in infusione a freddo il caffè nella panna per tutta la notte in frigorifero, poi filtrare con un telo fine. Montare i tuorli con lo zucchero fino a renderli chiari e spumosi, incorporare delicatamente la panna al caffè montata e far rapprendere in freezer per almeno 4 ore.",
@@ -864,10 +1204,22 @@
       "difficolta": "Facile",
       "nota_storica": "Casaccia (1876): «Polenta di farina di ceci, che si mangia calda condita con olio e pepe, o, ridotta in panicci e freddata, si taglia in fette per condirla come l'insalata o per friggerla».",
       "ingredienti": [
-        "{'ze': 'Fænn-a de çéxi', 'it': '300 g di farina di ceci'}",
-        "{'ze': 'Ægoa', 'it': \"1 litro d'acqua\"}",
-        "{'ze': 'Sâ', 'it': '10 g di sale fino'}",
-        "{'ze': \"Êuio d'oîva, péivie e çigolétti\", 'it': \"Olio EVO e pepe (o olio abbondante per friggere, o cipollotti per l'insalata)\"}"
+        {
+          "ze": "Fænn-a de çéxi",
+          "it": "300 g di farina di ceci"
+        },
+        {
+          "ze": "Ægoa",
+          "it": "1 litro d'acqua"
+        },
+        {
+          "ze": "Sâ",
+          "it": "10 g di sale fino"
+        },
+        {
+          "ze": "Êuio d'oîva, péivie e çigolétti",
+          "it": "Olio EVO e pepe (o olio abbondante per friggere, o cipollotti per l'insalata)"
+        }
       ],
       "preparazione_ze": "Deslenguâ a fænn-a de çéixai inte l'ægoa fréida con a sâ sénsa lasciâ malòcchi. Métte in sciô fêugo e mescciâ de lóngo co-o méscio de légno pe quæxi mêz'ôa scìn ch'a se destàcca da-a pignàtta. Versâ int'in piâto bàgno e lasciâ fréida, pöi tagiâ a listélle e frìzze inte l'êuio câdo (ò servî in insalàtta con çigolétti, êuio e péivie).",
       "preparazione_it": "Sciogliere a freddo la farina di ceci nell'acqua salata evitando grumi. Cuocere mescolando continuamente con un cucchiaio di legno per circa 30 minuti finché si stacca dalle pareti. Versare in un piatto inumidito e lasciar rassodare completamente, poi tagliare a listarelle da friggere in olio bollente (oppure condire a fettine in insalata con olio, pepe e cipollotti).",
@@ -886,15 +1238,67 @@
       "difficolta": "Media",
       "nota_storica": "Casaccia (1876) descrive il «Preboggión» come mazzo d'ortaggi (biete, cavoli cappucci primaticci detti gagge, prezzemolo e altre erbe) cotti insieme. Nei dizionari del 1873 compare anche «Preboggî» = scottare leggermente.",
       "ingredienti": [
-        "{'ze': 'Fænn-a, êuvo e vìn giànco', 'it': '400 g di farina, 1 uovo, vino bianco secco, acqua e sale per la pasta'}",
-        "{'ze': 'Èrbe sarvæghe (prebogión)', 'it': '800 g di erbe miste (borragine, bietole, tarassaco, radicchio)'}",
-        "{'ze': 'Prescinsêua ò ricòtta sciûta', 'it': '300 g di prescinsêua o ricotta asciutta + 80 g di parmigiano'}",
-        "{'ze': 'Nôxe pelæ', 'it': '250 g di gherigli di noce spellati (sbollentati 2 minuti)'}",
-        "{'ze': 'Molìcca de pàn into læte', 'it': 'Mollica di mezzo panino ammollata nel latte'}",
-        "{'ze': \"Àggio, pèrsa e êuio d'oîva\", 'it': \"1/2 spicchio d'aglio, maggiorana, 40 g di parmigiano e olio EVO\"}"
+        {
+          "ze": "Fænn-a, êuvo e vìn giànco",
+          "it": "400 g di farina, 1 uovo, vino bianco secco, acqua e sale per la pasta"
+        },
+        {
+          "ze": "Èrbe sarvæghe (preboggión)",
+          "it": "800 g di erbe miste (borragine, bietole, tarassaco, radicchio)"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta sciûta",
+          "it": "300 g di prescinsêua o ricotta asciutta + 80 g di parmigiano"
+        },
+        {
+          "ze": "Nôxe pelæ",
+          "it": "250 g di gherigli di noce spellati (sbollentati 2 minuti)"
+        },
+        {
+          "ze": "Molìcca de pàn into læte",
+          "it": "Mollica di mezzo panino ammollata nel latte"
+        },
+        {
+          "ze": "Àggio, pèrsa e êuio d'oîva",
+          "it": "1/2 spicchio d'aglio, maggiorana, 40 g di parmigiano e olio EVO"
+        }
       ],
       "preparazione_ze": "Fâ bogî e èrbe, strisâle bén, tagiâle fìnn-e e mescciâle co-a prescinsêua, l'êuvo, o parmixàn e a pèrsa. Tiâ a sféuggia, tagiâla a quadrâti e serâ i pansöti a triàngolo co-e pónte unîe. Pestâ into mortâ e nôxe con l'àggio, a pèrsa e a mòula strucâ, azonzéndo o parmixàn e l'êuio a fî. Fâ bogî i pansöti e condî co-a sàrsa stenpiâ con 'n pö d'ægoa de cotûa.",
       "preparazione_it": "Lessare le erbe, strizzarle perfettamente, tritarle finissime e amalgamarle con la prescinsêua, l'uovo, il parmigiano e la maggiorana. Tirare la sfoglia, tagliarla a quadrati e chiudere i pansoti a triangolo unendo le due punte opposte. Pestare nel mortaio le noci con aglio, maggiorana e mollica strizzata, aggiungendo parmigiano e olio a filo. Lessare i pansoti e condirli con la salsa diluita con poca acqua di cottura.",
+      "solo_pesto": false
+    },
+    {
+      "id": "pate_oive_tagiasche",
+      "titolo_ze": "Patè d'oîve tagiàsche",
+      "titolo_it": "Patè di olive taggiasche",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "10 min",
+      "difficolta": "Facile",
+      "nota_storica": "Crema spalmabile tradizionale della Riviera di Ponente ottenuta dalle olive della cultivar taggiasca.",
+      "ingredienti": [
+        {
+          "ze": "250 g d'oîve tagiàsche sénsa òsso",
+          "it": "250 g di olive taggiasche denocciolate"
+        },
+        {
+          "ze": "60 ml d'êuio estra vèrgine d'oîva tagiàsco",
+          "it": "60 ml di olio extravergine d'oliva taggiasco"
+        },
+        {
+          "ze": "1 cugiarìn de càperi (tàpani, facoltatîvo)",
+          "it": "1 cucchiaino di capperi (facoltativo)"
+        },
+        {
+          "ze": "1 pìssego d'òrìgano (còrnabùggia) ò tùmmo",
+          "it": "1 pizzico di origano o timo"
+        }
+      ],
+      "preparazione_ze": "Scolâ bén e oîve tagiàsche e sciugâle con càrta da cuxìnn-a. Pestâle into mortâ ò frulâle a bàssa velocitæ insémme a-i ödoî, versàndo l'êuio estra vèrgine a fî scìn a òtegnî 'na crémma dénsa e spalmàbile.",
+      "preparazione_it": "Scolare bene le olive taggiasche e asciugarle con carta da cucina. Pestare nel mortaio o frullare a bassa velocità insieme agli aromi, versando l'olio extravergine a filo fino a ottenere una crema densa e spalmabile.",
       "solo_pesto": false
     },
     {
@@ -911,13 +1315,34 @@
       "difficolta": "Media",
       "nota_storica": "Nei dizionari storici: Casaccia (1851) definisce il Pesto «condimento che si fa alla minestra... composto per lo più di basilico, prezzemolo, maggiorana, aglio e cacio pestati insieme. In Toscana non s'usa». Paganini (1857) precisa che in genovese Pesto indica proprio questo battuto preparato nel mortaio.",
       "ingredienti": [
-        "{'ze': 'Baxaicò frésco (Prà)', 'it': '50 g di foglie di basilico genovese fresco'}",
-        "{'ze': \"Êuio estra vèrgine d'oîva lìgure\", 'it': \"100 ml di olio extravergine d'oliva ligure\"}",
-        "{'ze': 'Formàggio parmixàn stagionòu', 'it': '70 g di Parmigiano Reggiano grattugiato'}",
-        "{'ze': 'Formàggio pecorìn sàrdo', 'it': '30 g di Fiore Sardo grattugiato'}",
-        "{'ze': 'Pignêu', 'it': '15 g di pinoli italiani'}",
-        "{'ze': 'Àggio (Vessalico)', 'it': \"1 o 2 spicchi d'aglio dolce\"}",
-        "{'ze': 'Sâ gròssa', 'it': 'Qualche grano di sale grosso'}"
+        {
+          "ze": "Baxaicò frésco (Prà)",
+          "it": "50 g di foglie di basilico genovese fresco"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'oîva lìgure",
+          "it": "100 ml di olio extravergine d'oliva ligure"
+        },
+        {
+          "ze": "Formàggio parmixàn stagionòu",
+          "it": "70 g di Parmigiano Reggiano grattugiato"
+        },
+        {
+          "ze": "Formàggio pecorìn sàrdo",
+          "it": "30 g di Fiore Sardo grattugiato"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "15 g di pinoli italiani"
+        },
+        {
+          "ze": "Àggio (Vessalico)",
+          "it": "1 o 2 spicchi d'aglio dolce"
+        },
+        {
+          "ze": "Sâ gròssa",
+          "it": "Qualche grano di sale grosso"
+        }
       ],
       "preparazione_ze": "Lavâ con cûa e féugge de baxaicò e sciugâle sénsa sciacâle. Int'o mortâ de màrmo pestâ l'àggio co-i grén de sâ, pöi azónze i pigneu scìn a fâ 'na crémma. Mescciâ e féugge de baxaicò pöco pe vòtta con moviménto circolâre do pestéllo, sénsa scaudâle. Quànde sciòrte o sûgo vèrde, unî i formàggi gratæ e in ùrtimo versâ l'êuio a fî scìn a òtegnî 'na sàrsa cremôza e omogènea.",
       "preparazione_it": "Lavare con delicatezza le foglie di basilico e asciugarle senza schiacciarle. Nel mortaio di marmo pestare l'aglio con i grani di sale grosso, poi aggiungere i pinoli fino a ottenere una crema. Unire le foglie di basilico poco alla volta con movimento rotatorio del pestello, senza scaldarle. Quando esce il succo verde brillante, incorporare i formaggi grattugiati e infine versare l'olio a filo fino a ottenere una salsa cremosa e omogenea.",
@@ -937,11 +1362,26 @@
       "difficolta": "Media",
       "nota_storica": "Da un antico ricettario in genovese («I piatti tradizionali da cuxin-na zeneize», p. 5): unisce una manciata di prezzemolo al basilico e usa 60 g di burro e formaggio piacentino insieme al sardo.",
       "ingredienti": [
-        "{'ze': \"Baxaicò e 'na brancâ de porsémmo\", 'it': '1 o 2 mazzi di basilico + 1 manciata di prezzemolo'}",
-        "{'ze': \"Dôi spìcchi d'àggio\", 'it': \"2 spicchi d'aglio\"}",
-        "{'ze': 'Formàggio piaxentìn e formàggio sàrdo', 'it': '1 tazza di grana piacentino + mezza tazza di pecorino sardo'}",
-        "{'ze': 'Bitîro', 'it': '60 g di burro'}",
-        "{'ze': \"Êuio d'oîva\", 'it': \"Mezza tazza d'olio d'oliva (più altro per coprire)\"}"
+        {
+          "ze": "Baxaicò e 'na brancâ de porsémmo",
+          "it": "1 o 2 mazzi di basilico + 1 manciata di prezzemolo"
+        },
+        {
+          "ze": "Dôi spìcchi d'àggio",
+          "it": "2 spicchi d'aglio"
+        },
+        {
+          "ze": "Formàggio piaxentìn e formàggio sàrdo",
+          "it": "1 tazza di grana piacentino + mezza tazza di pecorino sardo"
+        },
+        {
+          "ze": "Bitîro",
+          "it": "60 g di burro"
+        },
+        {
+          "ze": "Êuio d'oîva",
+          "it": "Mezza tazza d'olio d'oliva (più altro per coprire)"
+        }
       ],
       "preparazione_ze": "Pestâ bén l'àggio into mortâ; lavâ a parte, strisâ e tritolâ e féugge de baxaicò e de porsémmo con meitæ do formàggio. Pestâ tùtto into mortâ co-o rèsto do formàggio scìn a fâ 'na pàsta, unî o bitîro e crovî co-l'êuio. Pe condî a pàsta se sténpia co-in casétta d'ægoa de cotûa; in sciô menestrón, invêxe, se métte sénsa ægoa.",
       "preparazione_it": "Pestare bene l'aglio nel mortaio; lavare, strizzare e tritare le foglie di basilico e prezzemolo con metà del formaggio grattugiato. Pestare tutto nel mortaio con il resto del formaggio fino a formare una pasta, incorporare il burro e coprire d'olio in una tazza. Per la pasta si allunga con un mestolino di acqua di cottura; per il minestrone si usa invece senza aggiungere acqua.",
@@ -961,11 +1401,26 @@
       "difficolta": "Media",
       "nota_storica": "Nell'edizione del 1893 di G.B. Ratto (n. 11) sparisce il formaggio d'Olanda delle edizioni 1863–1887: arrivano il formaggio sardo, i pinoli e un po' di burro.",
       "ingredienti": [
-        "{'ze': 'Baxaicò frésco', 'it': 'Foglie fresche di basilico'}",
-        "{'ze': 'Àggio', 'it': \"1 spicchio d'aglio\"}",
-        "{'ze': 'Formàggio sàrdo e parmixàn', 'it': 'Formaggio pecorino sardo e Parmigiano grattugiati e mescolati'}",
-        "{'ze': 'Pignêu', 'it': 'Una manciata di pinoli'}",
-        "{'ze': \"Bitîro e êuio d'oîva\", 'it': \"Poco burro nell'inpàsto + olio fino in abbondanza\"}"
+        {
+          "ze": "Baxaicò frésco",
+          "it": "Foglie fresche di basilico"
+        },
+        {
+          "ze": "Àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "Formàggio sàrdo e parmixàn",
+          "it": "Formaggio pecorino sardo e Parmigiano grattugiati e mescolati"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "Una manciata di pinoli"
+        },
+        {
+          "ze": "Bitîro e êuio d'oîva",
+          "it": "Poco burro nell'inpàsto + olio fino in abbondanza"
+        }
       ],
       "preparazione_ze": "Pestâ into mortâ o spìcchio d'àggio, o baxaicò, i formàggi sàrdo e parmixàn, i pigneu e 'n pö de bitîro scìn ch'o l'é ridûto in pàsta. Desfâ co-in bón êuio in abondànsa e, pe condî lasàgne, tagiæn ò tròfie, azónze 'n pò d'ægoa câda sénsa sâ.",
       "preparazione_it": "Pestare nel mortaio lo spicchio d'aglio, il basilico, i formaggi sardo e parmigiano, i pinoli e poco burro finché sia ridotto in pasta. Sciogliere quindi con olio fino in abbondanza e, per condire lasagne, taglierini e gnocchi (trofie), unire poca acqua calda senza sale per renderlo più liquido.",
@@ -985,15 +1440,136 @@
       "difficolta": "Media",
       "nota_storica": "Prima codificazione a stampa (G.B. Ratto 1863, E. Rossi 1865): invece del pecorino sardo si usava il formaggio d'Olanda (molto diffuso nei traffici del porto di Genova), spesso senza pinoli e con poco burro nell'emulsione.",
       "ingredienti": [
-        "{'ze': 'Féugge de baxaicò frésco', 'it': 'Alcune manciate di foglie tenere di basilico fresco'}",
-        "{'ze': 'Àggio mondòu', 'it': \"3 o 4 spicchi d'aglio sbucciati\"}",
-        "{'ze': \"Formàggio d'Olànda e parmixàn\", 'it': \"Formaggio d'Olanda (Gouda/Edam) e Parmigiano grattugiati insieme\"}",
-        "{'ze': 'Bitîro (facoltatîvo, 1863)', 'it': 'Una piccola noce di burro per legare (nella versione Ratto 1863)'}",
-        "{'ze': \"Êuio d'oîva de Rivêa e sâ\", 'it': \"Olio d'oliva finissimo in abbondanza e un pizzico di sale\"}"
+        {
+          "ze": "Féugge de baxaicò frésco",
+          "it": "Alcune manciate di foglie tenere di basilico fresco"
+        },
+        {
+          "ze": "Àggio mondòu",
+          "it": "3 o 4 spicchi d'aglio sbucciati"
+        },
+        {
+          "ze": "Formàggio d'Olànda e parmixàn",
+          "it": "Formaggio d'Olanda (Gouda/Edam) e Parmigiano grattugiati insieme"
+        },
+        {
+          "ze": "Bitîro (facoltatîvo, 1863)",
+          "it": "Una piccola noce di burro per legare (nella versione Ratto 1863)"
+        },
+        {
+          "ze": "Êuio d'oîva de Rivêa e sâ",
+          "it": "Olio d'oliva finissimo in abbondanza e un pizzico di sale"
+        }
       ],
       "preparazione_ze": "Métte into mortâ i spìcchi d'àggio mondæ co-e féugge de baxaicò bén lavæ e sciugæ, i formàggi gratæ (Olànda e parmixàn) e, segóndo a riçètta do 1863, 'n pö de bitîro. Pestâ tùtto scìn a òtegnî 'na pàsta fìnn-a, pöi deslenguâla con abondànte êuio d'oîva. Prìmma de condî e lasàgne, i tagiæn ò i gnòcchi, desfâ con doî cugiæ d'ægoa câda da pignàtta.",
       "preparazione_it": "Mettere nel mortaio gli spicchi d'aglio mondati con le foglie di basilico lavate e asciugate, i formaggi grattugiati (Olanda e parmigiano) e, secondo la ricetta del 1863, una piccola noce di burro. Pestare il tutto fino a ottenere una pasta fine, poi sciogliere con abbondante olio d'oliva. Prima di condire lasagne, taglierini o gnocchi, stemperare con due cucchiai d'acqua calda della pentola.",
       "solo_pesto": true
+    },
+    {
+      "id": "pesto_feugge_carotte",
+      "titolo_ze": "Pésto de féugge de caròtte",
+      "titolo_it": "Pesto di foglie di carota",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Salsa contadina del recupero che valorizza i ciuffi più teneri delle carote fresche dell'orto.",
+      "ingredienti": [
+        {
+          "ze": "80 g de féugge ténie de caròtte frésche",
+          "it": "80 g di foglie tenere di carote fresche"
+        },
+        {
+          "ze": "30 g de garìggi de nôxe ò pigneu",
+          "it": "30 g di gherigli di noce o pinoli"
+        },
+        {
+          "ze": "1 spîgo d'àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "50 g de formàggio gratòu",
+          "it": "50 g di formaggio grattugiato"
+        },
+        {
+          "ze": "90 ml d'êuio estra vèrgine d'oîva e sâ",
+          "it": "90 ml di olio extravergine d'oliva e sale q.b."
+        }
+      ],
+      "preparazione_ze": "Lavâ e feugétte ciù ténie de caròtte e sbolentâle pe 1 menûto, dòppo refreidâle e strisâle. Pestâle into mortâ con àggio, nôxe e sâ, dónca incorporâ o formàggio gratòu e l'êuio estra vèrgine scìn a òtegnî 'na consisténsa cremôza.",
+      "preparazione_it": "Lavare le foglioline più tenere delle carote e sbollentarle per 1 minuto, poi raffreddarle e strizzarle. Pestare nel mortaio con aglio, noci e sale, quindi incorporare il formaggio grattugiato e l'olio extravergine fino a raggiungere una consistenza cremosa.",
+      "solo_pesto": false
+    },
+    {
+      "id": "pesto_lardo_sascello",
+      "titolo_ze": "Pésto de làrdo do Sascéllo",
+      "titolo_it": "Pesto di lardo del Sassello",
+      "categorie": [
+        "salse",
+        "carne"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "20 min",
+      "difficolta": "Facile",
+      "nota_storica": "Condimento rustico dell'Appennino ligure-savonese usato per insaporire minestroni, polenta e crostini caldi.",
+      "ingredienti": [
+        {
+          "ze": "200 g de làrdo stagionòu",
+          "it": "200 g di lardo stagionato"
+        },
+        {
+          "ze": "1 spîgo d'àggio e 1 ramétto de romanìn frésco",
+          "it": "1 spicchio d'aglio e 1 rametto di rosmarino fresco"
+        },
+        {
+          "ze": "Péivie néigro maxinòu",
+          "it": "Pepe nero macinato q.b."
+        }
+      ],
+      "preparazione_ze": "Levâ a coîga do làrdo e tagiâlo a dadétti. Bàtte a lóngo in sciâ töa o làrdo co-a mezalùnn-a ò o cotèllo insémme a-e féugge de romanìn, a l'àggio e a-o péivie néigro scìn a ridûlo a 'na crémma giànca e spalmàbile.",
+      "preparazione_it": "Eliminare la cotenna del lardo e tagliarlo a cubetti. Battere a lungo sulla spianatoia con la mezzaluna o il coltello insieme agli aghi di rosmarino, all'aglio e al pepe nero fino a ridurlo a una crema bianca e spalmabile.",
+      "solo_pesto": false
+    },
+    {
+      "id": "pesto_persa",
+      "titolo_ze": "Pésto de pèrsa",
+      "titolo_it": "Pesto di maggiorana",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Variante aromatica ligure interamente dedicata alla maggiorana («pèrsa»), erba regina della cucina genovese.",
+      "ingredienti": [
+        {
+          "ze": "50 g de féugge de pèrsa frésca",
+          "it": "50 g di foglie di maggiorana fresca"
+        },
+        {
+          "ze": "25 g de pigneu",
+          "it": "25 g di pinoli"
+        },
+        {
+          "ze": "1 spîgo d'àggio",
+          "it": "1 spicchio d'aglio"
+        },
+        {
+          "ze": "60 g de formàggio parmixàn gratòu",
+          "it": "60 g di Parmigiano Reggiano grattugiato"
+        },
+        {
+          "ze": "80 ml d'êuio estra vèrgine d'oîva e sâ gròssa",
+          "it": "80 ml di olio extravergine d'oliva e sale grosso q.b."
+        }
+      ],
+      "preparazione_ze": "Desfeugiâ con cûa a pèrsa scartàndo i ramétti legnôxi. Into mortâ pestâ l'àggio co-i pigneu e pöchi grén de sâ gròssa. Azónze e féugge de pèrsa e travagiâ con moviménto rotatöio scìn a ridûle in crémma, dòppo unî o formàggio e l'êuio a fî.",
+      "preparazione_it": "Sfogliare con cura la maggiorana scartando i rametti legnosi. Nel mortaio pestare l'aglio con i pinoli e pochi grani di sale grosso. Aggiungere le foglie di maggiorana e lavorare con movimento rotatorio fino a ridurle in crema, poi unire il formaggio e l'olio a filo.",
+      "solo_pesto": false
     },
     {
       "id": "pesto_maggiorana",
@@ -1009,11 +1585,26 @@
       "difficolta": "Facile",
       "nota_storica": "Documentato già in G.B. Ratto (1863): d'inverno o quando mancava il basilico fresco si preparava con maggiorana («pèrsa») e prezzemolo.",
       "ingredienti": [
-        "{'ze': 'Pèrsa frésca e porsémmo', 'it': '1 mazzetto di maggiorana fresca e 1 di prezzemolo'}",
-        "{'ze': 'Àggio', 'it': \"2 spicchi d'aglio\"}",
-        "{'ze': 'Formàggio parmixàn (e pecorìn)', 'it': '70 g di Parmigiano grattugiato (e 20 g di pecorino)'}",
-        "{'ze': 'Pignêu ò nôxe', 'it': '20 g di pinoli o noci'}",
-        "{'ze': \"Êuio d'oîva e sâ gròssa\", 'it': \"80-100 ml di olio extravergine d'oliva e un pizzico di sale\"}"
+        {
+          "ze": "Pèrsa frésca e porsémmo",
+          "it": "1 mazzetto di maggiorana fresca e 1 di prezzemolo"
+        },
+        {
+          "ze": "Àggio",
+          "it": "2 spicchi d'aglio"
+        },
+        {
+          "ze": "Formàggio parmixàn (e pecorìn)",
+          "it": "70 g di Parmigiano grattugiato (e 20 g di pecorino)"
+        },
+        {
+          "ze": "Pignêu ò nôxe",
+          "it": "20 g di pinoli o noci"
+        },
+        {
+          "ze": "Êuio d'oîva e sâ gròssa",
+          "it": "80-100 ml di olio extravergine d'oliva e un pizzico di sale"
+        }
       ],
       "preparazione_ze": "Mondâ e féugge de pèrsa e de porsémmo, sciugâle bén e pestâle into mortâ insémme a l'àggio, a sâ e i pigneu. Unî i formàggi gratæ e deslengoâ tùtto con l'êuio d'oîva scìn a òtegnî in condiménto vèrde e aromàtico da dêuviâ sciù pàsta ò patàtte bogîe.",
       "preparazione_it": "Mondare le foglie di maggiorana e prezzemolo, asciugarle bene e pestarle nel mortaio insieme ad aglio, sale e pinoli. Unire i formaggi grattugiati e sciogliere tutto con l'olio d'oliva fino a ottenere un condimento verde e aromatico ottimo su pasta o patate lesse.",
@@ -1033,11 +1624,26 @@
       "difficolta": "Media",
       "nota_storica": "Nota tecnica: non esiste una DOP per il «Pesto Genovese». Solo il Basilico Genovese (Ocimum basilicum) è DOP; il Pesto Genovese è un PAT (Prodotto Agroalimentare Tradizionale della Liguria) con disciplinare volontario del Consorzio: basilico genovese DOP (min. 25%), olio EVO italiano, Parmigiano Reggiano o Grana Padano DOP, Pecorino DOP, aglio e sale italiani, pinoli mediterranei (Pinus pinea) e noci europee (Juglans regia) ammesse come facoltative (uso tipico anche delle vallate interne).",
       "ingredienti": [
-        "{'ze': 'Baxaicò zenéize DOP (Ocimum basilicum)', 'it': 'Basilico Genovese DOP fresco (min. 25% sul totale)'}",
-        "{'ze': 'Pignêu mediterànni (Pinus pinea) / Nôxe eoropêe (Juglans regia)', 'it': 'Pinoli di area mediterranea (e noci europee facoltative)'}",
-        "{'ze': 'Formàggio Parmixàn ò Gràn-a Padàn DOP e Pecorìn DOP', 'it': 'Parmigiano Reggiano o Grana Padano DOP e Pecorino DOP'}",
-        "{'ze': 'Àggio e sâ italiàn', 'it': 'Aglio nazionale e sale italiano'}",
-        "{'ze': \"Êuio estra vèrgine d'oîva italiàn\", 'it': \"Olio extravergine d'oliva di origine nazionale\"}"
+        {
+          "ze": "Baxaicò zenéize DOP (Ocimum basilicum)",
+          "it": "Basilico Genovese DOP fresco (min. 25% sul totale)"
+        },
+        {
+          "ze": "Pignêu mediterànni (Pinus pinea) / Nôxe eoropêe (Juglans regia)",
+          "it": "Pinoli di area mediterranea (e noci europee facoltative)"
+        },
+        {
+          "ze": "Formàggio Parmixàn ò Gràn-a Padàn DOP e Pecorìn DOP",
+          "it": "Parmigiano Reggiano o Grana Padano DOP e Pecorino DOP"
+        },
+        {
+          "ze": "Àggio e sâ italiàn",
+          "it": "Aglio nazionale e sale italiano"
+        },
+        {
+          "ze": "Êuio estra vèrgine d'oîva italiàn",
+          "it": "Olio extravergine d'oliva di origine nazionale"
+        }
       ],
       "preparazione_ze": "Pestâ into mortâ l'àggio co-a sâ gròssa, azónze e nôxe pelæ scìn ch'e fàn 'na crémma mòrbida. Incorporâ e féugge de baxaicò pöco pe vòtta sénsa sciacâle tròppo fòrte, pöi unî o parmixàn e o formàggio de pêgoa. Finî versàndo l'êuio a fî scìn a 'na sàrsa spèssa e profumâ.",
       "preparazione_it": "Pestare nel mortaio l'aglio con il sale grosso, aggiungere i gherigli di noce fino a ottenere una crema morbida. Incorporare le foglie di basilico poco alla volta senza scaldarle, poi unire parmigiano e pecorino. Terminare versando l'olio extravergine a filo fino a una salsa densa e profumata.",
@@ -1086,10 +1692,22 @@
       "difficolta": "Media",
       "nota_storica": "In genovese le tagliatelle fresche sono dette «picàgge» (dal nastro di pasta) e si sposano tradizionalmente con il «tócco» (sugo di carne intero).",
       "ingredienti": [
-        "{'ze': 'Picàgge frésche', 'it': '400 g di tagliatelle fresche'}",
-        "{'ze': 'Càrne de mànzo intrêga', 'it': '500 g di carne bovina in un unico pezzo'}",
-        "{'ze': 'Çigólla, caròtoa, sélou e tomâta', 'it': '1 cipolla, 1 carota, 1 costa di sedano e 300 g di passata di pomodoro'}",
-        "{'ze': \"Vìn rósso, êuio d'oîva e sâ\", 'it': 'Vino rosso, olio EVO e sale'}"
+        {
+          "ze": "Picàgge frésche",
+          "it": "400 g di tagliatelle fresche"
+        },
+        {
+          "ze": "Càrne de mànzo intrêga",
+          "it": "500 g di carne bovina in un unico pezzo"
+        },
+        {
+          "ze": "Çigólla, caròtoa, sélou e tomâta",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e 300 g di passata di pomodoro"
+        },
+        {
+          "ze": "Vìn rósso, êuio d'oîva e sâ",
+          "it": "Vino rosso, olio EVO e sale"
+        }
       ],
       "preparazione_ze": "Rozolâ o sofrîto e o tòcco de càrne, sfumâ co-o vìn, azónze a tomâta e chêuxe covèrto a fêugo bàsso pe dôe ò trê ôe. Fâ bogî e picàgge e condî co-o sûgo, servìndo a càrne a parte.",
       "preparazione_it": "Rosolare il soffritto e la carne, sfumare con vino, aggiungere pomodoro e poca acqua. Cuocere coperto a fuoco bassissimo per 2-3 ore. Lessare le piccagge e condire con il sugo; servire la carne separatamente.",
@@ -1108,9 +1726,18 @@
       "difficolta": "Facile",
       "nota_storica": "Piatto povero tradizionale del Levante ligure e della Val di Vara in cui cavolo nero e fagioli «legano» nella polenta morbida.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de méiga', 'it': '300 g di farina di mais'}",
-        "{'ze': 'Cöo néigro (ò giæe) e faxêu chéutti', 'it': '300 g di cavolo nero o bietole e 200 g di fagioli cotti'}",
-        "{'ze': \"Ægoa, àggio, êuio d'oîva e sâ\", 'it': \"1,3 l d'acqua circa, aglio, olio EVO e sale\"}"
+        {
+          "ze": "Fænn-a de méiga",
+          "it": "300 g di farina di mais"
+        },
+        {
+          "ze": "Cöo néigro (ò giæe) e faxêu chéutti",
+          "it": "300 g di cavolo nero o bietole e 200 g di fagioli cotti"
+        },
+        {
+          "ze": "Ægoa, àggio, êuio d'oîva e sâ",
+          "it": "1,3 l d'acqua circa, aglio, olio EVO e sale"
+        }
       ],
       "preparazione_ze": "Fâ bogî e tagiâ e verdûe. Portâ a bóggio l'ægoa salâ, versâ a fænn-a a ciêuvia mescciàndo; azónze e verdûe e i faxeu e chêuxe adâxo scìnn-a a 'na polénta mòrbia da condî con êuio crûo.",
       "preparazione_it": "Lessare e tagliare le verdure. Portare a bollore l'acqua salata, versare la farina a pioggia e mescolare; aggiungere verdure e fagioli e cuocere lentamente fino a ottenere una polenta morbida. Condire con olio a crudo.",
@@ -1130,14 +1757,63 @@
       "difficolta": "Facile",
       "nota_storica": "Sformato estivo tradizionale descritto nei ricettari ottocenteschi (E. Rossi, 1865): ottimo sia caldo sia tiepido.",
       "ingredienti": [
-        "{'ze': 'Faxolìn léssi e trîti', 'it': '500 g di fagiolini lessati e tritati'}",
-        "{'ze': 'Patàtte quarantìnn-e scaciæ', 'it': '400 g di patate lessate e schiacciate'}",
-        "{'ze': 'Prescinsêua ò ricòtta e parmixàn', 'it': '150 g di prescinsêua (o ricotta) e 80 g di parmigiano'}",
-        "{'ze': 'Êuva e çigólla', 'it': '2 uova e 1 cipolla soffritta'}",
-        "{'ze': \"Pèrsa, pàn gratòu e êuio d'oîva\", 'it': 'Maggiorana fresca, pangrattato e olio EVO'}"
+        {
+          "ze": "Faxolìn léssi e trîti",
+          "it": "500 g di fagiolini lessati e tritati"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e scaciæ",
+          "it": "400 g di patate lessate e schiacciate"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta e parmixàn",
+          "it": "150 g di prescinsêua (o ricotta) e 80 g di parmigiano"
+        },
+        {
+          "ze": "Êuva e çigólla",
+          "it": "2 uova e 1 cipolla soffritta"
+        },
+        {
+          "ze": "Pèrsa, pàn gratòu e êuio d'oîva",
+          "it": "Maggiorana fresca, pangrattato e olio EVO"
+        }
       ],
       "preparazione_ze": "Pasâ i faxolìn in poêla co-a çiòula e unîli a-e patàtte sciacæ, a prescinsêua, o parmixàn, e êuva e a pèrsa. Sténde l'inpàsto inta tésto ónta e inpanâ, arigâ in çìmma co-a forçìnn-a, spolverâ co-o pàn gratòu e l'êuio e chêuxe a 190° pe quarànta menûti.",
       "preparazione_it": "Ripassare i fagiolini tritati con la cipolla e amalgamarli con patate schiacciate, prescinsêua, parmigiano, uova e maggiorana. Stendere in teglia unta e cosparsa di pangrattato, rigare la superficie con una forchetta, condire con altro pangrattato e olio e cuocere a 190 °C per 40 minuti.",
+      "solo_pesto": false
+    },
+    {
+      "id": "porpo_savoristi",
+      "titolo_ze": "Pórpo di savorìsti",
+      "titolo_it": "Polpo degli zavorristi",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Battuto marino dei portuali genovesi addetti alla zavorra delle navi, ottimo su pane bruscato e gallette.",
+      "ingredienti": [
+        {
+          "ze": "400 g de pórpo za bogîo",
+          "it": "400 g di polpo già lessato"
+        },
+        {
+          "ze": "1 spîgo d'àggio e 1 ciùffo de porsémmo",
+          "it": "1 spicchio d'aglio e 1 ciuffo di prezzemolo"
+        },
+        {
+          "ze": "1 cugiâ de càperi (tàpani) desæ",
+          "it": "1 cucchiaio di capperi dissalati"
+        },
+        {
+          "ze": "Sûgo de mézo limón, 80 ml d'êuio estra vèrgine, sâ e péivie",
+          "it": "Succo di mezzo limone, 80 ml di olio extravergine d'oliva, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Tritâ fìn a-o cotèllo o pórpo bogîo òrmâi fréido insémme a porsémmo, àggio e càperi scìn a òtegnî 'na grànn-a fìnn-a. Condî con sûgo de limón, êuio estra vèrgine, sâ e péivie, travagiàndo o conpòsto scìn ch'o vêgne spalmàbile.",
+      "preparazione_it": "Tritare finemente al coltello il polpo lesso ormai freddo insieme a prezzemolo, aglio e capperi fino a ottenere una grana fine. Condire con succo di limone, olio extravergine, sale e pepe, lavorando il composto finché diventa spalmabile.",
       "solo_pesto": false
     },
     {
@@ -1234,8 +1910,38 @@
           "it": "Burro e salvia per condire"
         }
       ],
-      "preparazione_ze": "Cheuxe a sùcca in fórno e sciacâla levàndo l'ægoa de tròppo, pöi mescciâla co-o parmixàn e a nôxe moscâ. Fâ a sféuggia, inpî i raieu, fâli bógge e condî con bitîro e sàrvia.",
+      "preparazione_ze": "Chêuxe a sùcca in fórno e sciacâla levàndo l'ægoa de tròppo, pöi mescciâla co-o parmixàn e a nôxe moscâ. Fâ a sféuggia, inpî i raieu, fâli bógge e condî con bitîro e sàrvia.",
       "preparazione_it": "Cuocere la zucca al forno e schiacciarla eliminando l'acqua in eccesso. Mescolarla con formaggio e noce moscata. Preparare sfoglia, farcire e chiudere i ravioli; lessarli e condire con burro e salvia.",
+      "solo_pesto": false
+    },
+    {
+      "id": "rizo_preboggion",
+      "titolo_ze": "Rîzo co-o preboggión",
+      "titolo_it": "Riso con il preboggion",
+      "categorie": [
+        "primi",
+        "magro"
+      ],
+      "sottosezione": "Primi della tradizione",
+      "tempo": "40 min",
+      "difficolta": "Facile",
+      "nota_storica": "Risotto morbido con il mazzo di erbe spontanee liguri («preboggión»); in città si sostituisce spesso con bietole novelle e borragine coltivata.",
+      "ingredienti": [
+        {
+          "ze": "Rîzo",
+          "it": "280 g di riso"
+        },
+        {
+          "ze": "Preboggión (èrbe comestìbili ò giæe e borâxe)",
+          "it": "400 g di erbe spontanee sicure o bietole e borragine coltivata"
+        },
+        {
+          "ze": "Çigolétto, bròddo vegetâle, êuio e parmixàn",
+          "it": "1 cipollotto, brodo vegetale, olio EVO e Parmigiano"
+        }
+      ],
+      "preparazione_ze": "Lavâ e sbolentâ e èrbe e tritolâle. Stufâ o çioulòtto, azónze o rîzo e e èrbe e portâ a cotûa co-o bròddo câdo cómme 'n rizòtto mòrbio, finìndo con êuio e parmixàn.",
+      "preparazione_it": "Lavare, sbollentare e tritare le erbe. Stufare il cipollotto, aggiungere riso ed erbe e cuocere con brodo caldo come un risotto morbido. Completare con olio e Parmigiano.",
       "solo_pesto": false
     },
     {
@@ -1265,24 +1971,181 @@
       "solo_pesto": false
     },
     {
-      "id": "rizo_preboggion",
-      "titolo_ze": "Rîzo co-o preboggión",
-      "titolo_it": "Riso con il preboggion",
+      "id": "sarsa_niseue",
+      "titolo_ze": "Sàrsa de nisêue",
+      "titolo_it": "Salsa di nocciole",
       "categorie": [
-        "primi",
+        "salse",
         "magro"
       ],
-      "sottosezione": "Primi della tradizione",
-      "tempo": "40 min",
+      "sottosezione": "Salse e Tócci",
+      "tempo": "20 min",
       "difficolta": "Facile",
-      "nota_storica": "Risotto morbido con il mazzo di erbe spontanee liguri («preboggión»); in città si sostituisce spesso con bietole novelle e borragine coltivata.",
+      "nota_storica": "Salsa vellutata del Tigullio e dell'entroterra chiavarese a base di nocciole «Misto Chiavari».",
       "ingredienti": [
-        "{'ze': 'Rîzo', 'it': '280 g di riso'}",
-        "{'ze': 'Preboggión (èrbe comestìbili ò giæe e borâxe)', 'it': '400 g di erbe spontanee sicure o bietole e borragine coltivata'}",
-        "{'ze': 'Çigolétto, bròddo vegetâle, êuio e parmixàn', 'it': '1 cipollotto, brodo vegetale, olio EVO e Parmigiano'}"
+        {
+          "ze": "150 g de nisêue tostæ e pelæ (Mìsto Ciâvai)",
+          "it": "150 g di nocciole tostate e pelate (Misto Chiavari)"
+        },
+        {
+          "ze": "30 g de mòula de pàn e 100 ml de læte",
+          "it": "30 g di mollica di pane e 100 ml di latte"
+        },
+        {
+          "ze": "1 spîgo d'àggio e pèrsa",
+          "it": "1 spicchio d'aglio e maggiorana"
+        },
+        {
+          "ze": "40 g de parmixàn, 50 ml d'êuio estra vèrgine e sâ",
+          "it": "40 g di Parmigiano Reggiano, 50 ml di olio EVO e sale"
+        }
       ],
-      "preparazione_ze": "Lavâ e sbolentâ e èrbe e tritolâle. Stufâ o çioulòtto, azónze o rîzo e e èrbe e portâ a cotûa co-o bròddo câdo cómme 'n rizòtto mòrbio, finìndo con êuio e parmixàn.",
-      "preparazione_it": "Lavare, sbollentare e tritare le erbe. Stufare il cipollotto, aggiungere riso ed erbe e cuocere con brodo caldo come un risotto morbido. Completare con olio e Parmigiano.",
+      "preparazione_ze": "Amolâ a mòula into læte e strisâla. Tritâ ò pestâ fìn e nisêue con àggio, pèrsa e sâ. Unî a mòula amolâ, o parmixàn gratòu, l'êuio estra vèrgine e quànto bàsta do læte tegnûo da pàrte pe òtegnî 'na sàrsa velutâ.",
+      "preparazione_it": "Ammollare la mollica nel latte e strizzarla. Tritare o pestare finemente le nocciole con aglio, maggiorana e sale. Unire la mollica ammollata, il Parmigiano grattugiato, l'olio extravergine e quanto basta del latte tenuto da parte per ottenere una salsa vellutata.",
+      "solo_pesto": false
+    },
+    {
+      "id": "sarsa_noxe",
+      "titolo_ze": "Sàrsa de nôxe",
+      "titolo_it": "Salsa di noci",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "20 min",
+      "difficolta": "Media",
+      "nota_storica": "Salsa simbolo della cucina di magro genovese, compagna tradizionale di pansoti, corzetti e lasagnette di castagne.",
+      "ingredienti": [
+        {
+          "ze": "180 g de garìggi de nôxe",
+          "it": "180 g di gherigli di noce"
+        },
+        {
+          "ze": "25 g de pigneu e 1 spîgo d'àggio",
+          "it": "25 g di pinoli e 1 spicchio d'aglio"
+        },
+        {
+          "ze": "30 g de mòula de pàn giànco e 100 ml de læte",
+          "it": "30 g di mollica di pane bianco e 100 ml di latte"
+        },
+        {
+          "ze": "40 g de parmixàn e pèrsa frésca",
+          "it": "40 g di Parmigiano Reggiano e qualche foglia di maggiorana fresca"
+        },
+        {
+          "ze": "50 ml d'êuio estra vèrgine d'oîva e sâ",
+          "it": "50 ml di olio extravergine d'oliva e sale q.b."
+        }
+      ],
+      "preparazione_ze": "Sbolentâ e nôxe pe 3 menûti e levâ a pelìcola amâa. Métte a mòula de pàn a bagnâ into læte e dòppo strisâla. Pestâ into mortâ (ò frulâ a scàtti) nôxe, pigneu, àggio, pèrsa e sâ. Azónze a mòula, o formàggio, l'êuio a fî e tànto læte quànto bàsta pe avéi 'na crémma lìscia.",
+      "preparazione_it": "Sbollentare le noci per 3 minuti ed eliminare la pellicina amara. Mettere la mollica di pane a bagno nel latte e poi strizzarla. Pestare nel mortaio (o frullare a scatti) noci, pinoli, aglio, maggiorana e sale. Aggiungere la mollica, il formaggio, l'olio a filo e tanto latte quanto basta per avere una crema liscia.",
+      "solo_pesto": false
+    },
+    {
+      "id": "sarsa_pigneu",
+      "titolo_ze": "Sàrsa de pigneu",
+      "titolo_it": "Salsa di pinoli",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Antica salsa bianca genovese in agrodolce leggero per verdure lesse, carni bianche e pesci.",
+      "ingredienti": [
+        {
+          "ze": "100 g de pigneu",
+          "it": "100 g di pinoli"
+        },
+        {
+          "ze": "40 g de mòula de pàn dûo",
+          "it": "40 g di mollica di pane raffermo"
+        },
+        {
+          "ze": "2 cugiæ d'axòu de vìn giànco",
+          "it": "2 cucchiai di aceto di vino bianco"
+        },
+        {
+          "ze": "60 ml d'êuio estra vèrgine d'oîva e sâ",
+          "it": "60 ml di olio extravergine d'oliva e sale q.b."
+        }
+      ],
+      "preparazione_ze": "Amolâ a mòula de pàn inte l'axòu alungòu con pöca ægoa e strisâla bén. Pestâ into mortâ i pigneu co-in pìssego de sâ scìn a òtegnî 'na pàsta òmogénia, unî a mòula e a-a fìn emulscionâ tùtto versàndo l'êuio estra vèrgine a fî.",
+      "preparazione_it": "Ammollare la mollica di pane nell'aceto diluito con poca acqua e strizzarla bene. Pestare nel mortaio i pinoli con un pizzico di sale fino a ottenere una pasta omogenea, unire la mollica e infine emulsionare il tutto versando l'olio extravergine a filo.",
+      "solo_pesto": false
+    },
+    {
+      "id": "sarsa_pescio_bogio",
+      "titolo_ze": "Sàrsa pe-o péscio bogîo",
+      "titolo_it": "Salsa per il pesce lesso",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "10 min",
+      "difficolta": "Facile",
+      "nota_storica": "Citronette aromatica ligure pensata per esaltare il pesce bianco lesso senza coprirne la delicatezza.",
+      "ingredienti": [
+        {
+          "ze": "100 ml d'êuio estra vèrgine d'oîva lìgure",
+          "it": "100 ml di olio extravergine d'oliva ligure"
+        },
+        {
+          "ze": "Sûgo de 1 limón",
+          "it": "Succo di 1 limone"
+        },
+        {
+          "ze": "1 ciùffo de porsémmo e 1 spîgo d'àggio picìn",
+          "it": "1 ciuffo di prezzemolo e 1 spicchio d'aglio piccolo"
+        },
+        {
+          "ze": "1 cugiâ de càperi (tàpani) sótt'axòu, sâ e péivie",
+          "it": "1 cucchiaio di capperi sott'aceto, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Tritâ finìscimo o porsémmo, l'àggio sénsa l'ànima e i càperi bén stricæ. Emulscionâ inte 'na scudélla l'êuio estra vèrgine co-o sûgo de limón, sâ e péivie, dòppo incorporâ o tritùmme ödorôzo e servî in sciô péscio tépido.",
+      "preparazione_it": "Tritare finissimamente il prezzemolo, l'aglio privato dell'anima e i capperi ben strizzati. Emulsionare in una ciotola l'olio extravergine con il succo di limone, sale e pepe, poi incorporare il trito aromatico e servire sul pesce tiepido.",
+      "solo_pesto": false
+    },
+    {
+      "id": "sarsa_verde_zeneize",
+      "titolo_ze": "Sàrsa vèrde zenéize",
+      "titolo_it": "Salsa verde genovese",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "15 min",
+      "difficolta": "Facile",
+      "nota_storica": "Salsa verde tradizionale di Genova per bolliti, cappon magro, uova sode e pesci lessi.",
+      "ingredienti": [
+        {
+          "ze": "100 g de porsémmo frésco",
+          "it": "100 g di prezzemolo fresco"
+        },
+        {
+          "ze": "4 filétti d'anciôa sótta sâ e 20 g de càperi desæ",
+          "it": "4 filetti d'acciuga sotto sale e 20 g di capperi dissalati"
+        },
+        {
+          "ze": "6 oîve vèrdi sénsa òsso e 15 g de pigneu",
+          "it": "6 olive verdi snocciolate e 15 g di pinoli"
+        },
+        {
+          "ze": "1 rósso d'êuvo dûo, 30 g de mòula de pàn e axòu de vìn giànco",
+          "it": "1 tuorlo d'uovo sodo, 30 g di mollica di pane e aceto di vino bianco"
+        },
+        {
+          "ze": "100 ml d'êuio estra vèrgine d'oîva e sâ",
+          "it": "100 ml di olio extravergine d'oliva e sale"
+        }
+      ],
+      "preparazione_ze": "Bagnâ a mòula inte l'axòu e strisâla. Tritâ fìn a-o cotèllo ò pestâ a-o mortâ porsémmo, anciôe, càperi, oîve e pigneu. Unî a mòula, o rósso dûo sfregogiòu e mescciâ con l'êuio estra vèrgine d'oîva regolàndo de sâ.",
+      "preparazione_it": "Bagnare la mollica nell'aceto e strizzarla. Tritare finemente al coltello o pestare al mortaio prezzemolo, acciughe, capperi, olive e pinoli. Unire la mollica, il tuorlo sodo sbriciolato e amalgamare con l'olio extravergine d'oliva regolando di sale.",
       "solo_pesto": false
     },
     {
@@ -1298,13 +2161,28 @@
       "difficolta": "Media",
       "nota_storica": "Piatto popolarissimo delle antiche tripperie e osterie genovesi («sbîra» nel lessico tradizionale), arricchito da pinoli, funghi e patate.",
       "ingredienti": [
-        "{'ze': 'Trìppa de vitéllo a listétte', 'it': '1 kg di trippa di vitello pulita e tagliata a striscioline'}",
-        "{'ze': 'Patàtte a dadìn', 'it': '300 g di patate (o fagioli bianchi)'}",
-        "{'ze': 'Fónzi sécchi e pignêu', 'it': '30 g di funghi porcini secchi e 30 g di pinoli'}",
-        "{'ze': 'Çigólla, caròtoa, sélou e romanìn', 'it': '1 cipolla, 1 carota, 1 costa di sedano e rosmarino'}",
-        "{'ze': 'Vìn giànco, tomâta e parmixàn', 'it': '1 bicchiere di vino bianco, 300 g di pomodori, brodo e parmigiano'}"
+        {
+          "ze": "Trìppa de vitéllo a listétte",
+          "it": "1 kg di trippa di vitello pulita e tagliata a striscioline"
+        },
+        {
+          "ze": "Patàtte a dadìn",
+          "it": "300 g di patate (o fagioli bianchi)"
+        },
+        {
+          "ze": "Fónzi sécchi e pignêu",
+          "it": "30 g di funghi porcini secchi e 30 g di pinoli"
+        },
+        {
+          "ze": "Çigólla, caròtoa, sélou e romanìn",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e rosmarino"
+        },
+        {
+          "ze": "Vìn giànco, tomâta e parmixàn",
+          "it": "1 bicchiere di vino bianco, 300 g di pomodori, brodo e parmigiano"
+        }
       ],
-      "preparazione_ze": "Sofrìzze çiòula, caròtoa, sélou e romanìn inte l'êuio d'oîva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi asmugiæ e tritolæ, i pigneu e a tomâta. Cheuxe pe 'n'ôa e mêza co-o bròddo, unéndo a meitæ cotûa e patàtte a tòcchi. Servî câda co-o parmixàn.",
+      "preparazione_ze": "Sofrìzze çiòula, caròtoa, sélou e romanìn inte l'êuio d'oîva; unî a trìppa, sfumâ co-o vìn giànco e azónze i fónzi asmugiæ e tritolæ, i pigneu e a tomâta. Chêuxe pe 'n'ôa e mêza co-o bròddo, unéndo a meitæ cotûa e patàtte a tòcchi. Servî câda co-o parmixàn.",
       "preparazione_it": "Soffriggere cipolla, carota, sedano e rosmarino in olio EVO; unire la trippa, sfumare con vino bianco e aggiungere funghi ammollati tritati, pinoli e pomodori. Cuocere circa 90 minuti con brodo caldo, unendo a metà cottura le patate a cubetti. Servire calda con parmigiano.",
       "solo_pesto": false
     },
@@ -1321,9 +2199,18 @@
       "difficolta": "Facile",
       "nota_storica": "Antica pasta minuta genovese di origine mediterranea («scucuzû» / «scussussû», affine al cuscus, attestata anche in Casaccia 1876), cotta nel brodo di carne o di verdura.",
       "ingredienti": [
-        "{'ze': 'Scucuzû (pàsta menûa)', 'it': '250 g di scucuzû'}",
-        "{'ze': 'Bròddo vegetâle ò de càrne', 'it': '1,5 l di brodo vegetale o di carne'}",
-        "{'ze': 'Parmixàn e sâ', 'it': 'Parmigiano grattugiato e sale'}"
+        {
+          "ze": "Scucuzû (pàsta menûa)",
+          "it": "250 g di scucuzû"
+        },
+        {
+          "ze": "Bròddo vegetâle ò de càrne",
+          "it": "1,5 l di brodo vegetale o di carne"
+        },
+        {
+          "ze": "Parmixàn e sâ",
+          "it": "Parmigiano grattugiato e sale"
+        }
       ],
       "preparazione_ze": "Portâ a bóggio o bròddo, versâghe o scucuzû e fâ bogî scìnn-a a-a sò cotûa. Servî cómme menèstra câda co-o parmixàn.",
       "preparazione_it": "Portare a bollore il brodo, versare lo scucuzzù e cuocere secondo il formato. Servire come minestra calda con Parmigiano.",
@@ -1376,14 +2263,32 @@
       "difficolta": "Media",
       "nota_storica": "Piatto classico descritto da G.B. Ratto nel 1863: non va mai mescolato col cucchiaio, ma solo scuotendo il tegame.",
       "ingredienti": [
-        "{'ze': 'Stochefìsce amolòu', 'it': '800 g di stoccafisso già ammollato e spinato'}",
-        "{'ze': 'Patàtte quarantìnn-e', 'it': '500 g di patate quarantine genovesi'}",
-        "{'ze': 'Òive tagiàsche, pignêu e càperi', 'it': '100 g di olive taggiasche, 30 g di pinoli, 2 cucchiai di capperi'}",
-        "{'ze': 'Anciôe salæ e tomâta', 'it': '3 acciughe salate diliscate e 300 g di pomodori maturi'}",
-        "{'ze': 'Çigólla, àggio e porsémmo', 'it': \"1 cipolla, 1 spicchio d'aglio e prezzemolo\"}",
-        "{'ze': \"Vìn giànco e êuio d'oîva\", 'it': '1 bicchiere di vino bianco secco, olio EVO, sale e pepe'}"
+        {
+          "ze": "Stochefìsce amolòu",
+          "it": "800 g di stoccafisso già ammollato e spinato"
+        },
+        {
+          "ze": "Patàtte quarantìnn-e",
+          "it": "500 g di patate quarantine genovesi"
+        },
+        {
+          "ze": "Òive tagiàsche, pignêu e càperi",
+          "it": "100 g di olive taggiasche, 30 g di pinoli, 2 cucchiai di capperi"
+        },
+        {
+          "ze": "Anciôe salæ e tomâta",
+          "it": "3 acciughe salate diliscate e 300 g di pomodori maturi"
+        },
+        {
+          "ze": "Çigólla, àggio e porsémmo",
+          "it": "1 cipolla, 1 spicchio d'aglio e prezzemolo"
+        },
+        {
+          "ze": "Vìn giànco e êuio d'oîva",
+          "it": "1 bicchiere di vino bianco secco, olio EVO, sale e pepe"
+        }
       ],
-      "preparazione_ze": "Preparâ in batûo de çiòula, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'oîva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pigneu, i tàpani e e oîve. Dòppo vìnti menûti de cotûa lènta, métte e patàtte a dadìn e crovî a fî con ægoa câda. Cheuxe adâxo pe âtri quarànta menûti sénsa mescciâ co-o cugiâ, scrolàndo sôlo o tiàn.",
+      "preparazione_ze": "Preparâ in batûo de çiòula, àggio, porsémmo e anciôe e fâlo amòrbidî inte l'êuio d'oîva. Unî o stochefìsce a tòcchi e sfumâ co-o vìn giànco. Azónze a tomâta, i pigneu, i tàpani e e oîve. Dòppo vìnti menûti de cotûa lènta, métte e patàtte a dadìn e crovî a fî con ægoa câda. Chêuxe adâxo pe âtri quarànta menûti sénsa mescciâ co-o cugiâ, scrolàndo sôlo o tiàn.",
       "preparazione_it": "Preparare un battuto di cipolla, aglio, prezzemolo e acciughe e farlo appassire nell'olio d'oliva. Unire lo stoccafisso a pezzi e sfumare con il vino bianco. Aggiungere i pomodori, i pinoli, i capperi dissalati e le olive taggiasche. Dopo 20 minuti di cottura lenta, aggiungere le patate a tocchetti e coprire a filo con acqua calda. Cuocere dolcemente per altri 35-40 minuti senza mescolare con il cucchiaio, scuotendo solo il tegame.",
       "solo_pesto": false
     },
@@ -1427,15 +2332,165 @@
       "difficolta": "Media",
       "nota_storica": "Ragù lento di un unico pezzo intero di manzo (mai macinato): il sugo condisce i ravioli o le trenette, la carne affettata si serve come secondo.",
       "ingredienti": [
-        "{'ze': 'Càrne de mànzo intrêga', 'it': '800 g di manzo in un unico pezzo (cappello del prete o scanello)'}",
-        "{'ze': 'Fónzi porçìn sécchi', 'it': '30 g di funghi porcini secchi ammollati'}",
-        "{'ze': 'Pignêu', 'it': '25 g di pinoli'}",
-        "{'ze': 'Çigólla, caròtoa, sélou e àggio', 'it': \"1 cipolla, 1 carota, 1 costa di sedano e 1 spicchio d'aglio\"}",
-        "{'ze': 'Romanìn e pèrsa', 'it': 'Rosmarino e maggiorana fresca'}",
-        "{'ze': 'Vìn rósso e tomâta', 'it': '1 bicchiere di vino rosso, 400 g di passata di pomodoro, olio EVO e burro'}"
+        {
+          "ze": "Càrne de mànzo intrêga",
+          "it": "800 g di manzo in un unico pezzo (cappello del prete o scanello)"
+        },
+        {
+          "ze": "Fónzi porçìn sécchi",
+          "it": "30 g di funghi porcini secchi ammollati"
+        },
+        {
+          "ze": "Pignêu",
+          "it": "25 g di pinoli"
+        },
+        {
+          "ze": "Çigólla, caròtoa, sélou e àggio",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e 1 spicchio d'aglio"
+        },
+        {
+          "ze": "Romanìn e pèrsa",
+          "it": "Rosmarino e maggiorana fresca"
+        },
+        {
+          "ze": "Vìn rósso e tomâta",
+          "it": "1 bicchiere di vino rosso, 400 g di passata di pomodoro, olio EVO e burro"
+        }
       ],
       "preparazione_ze": "Instecâ o tòcco de càrne con àggio, romanìn e pigneu, ligâlo co-o spâgo e rosolâlo da tùtte e parte inte l'êuio e bitîro. Unî o batûo fìn de çiòula, caròtoa e sélou e sfumâ co-o vìn néigro. Azónze i fónzi tritolæ, i rèsti de pigneu, a pèrsa e a tomâta. Crovî e lasciâ bogî adâxo a fêugo bàsso pe ciù de trê ôe, scìn che a càrne a l'é tenerìscima e o sûgo scûo e velutòu.",
       "preparazione_it": "Steccare il pezzo intero di carne con aglio, rosmarino e pinoli, legarlo con spago da cucina e rosolarlo su tutti i lati in olio e burro. Unire il trito fine di cipolla, carota e sedano, far imbiondire e sfumare con il vino rosso. Aggiungere i funghi tritati (con la loro acqua filtrata), i pinoli, la maggiorana e il pomodoro. Coprire e lasciar sobbollire a fuoco bassissimo per almeno 3 ore e mezza, finché la carne è tenerissima e il sugo scuro e vellutato.",
+      "solo_pesto": false
+    },
+    {
+      "id": "tocco_ancioe",
+      "titolo_ze": "Tócco d'anciôe",
+      "titolo_it": "Sugo di acciughe",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "20 min",
+      "difficolta": "Facile",
+      "nota_storica": "Sugo veloce e saporito di magro, perfetto per condire spaghetti, piccagge o verdure lesse.",
+      "ingredienti": [
+        {
+          "ze": "100 g d'anciôe sótta sâ",
+          "it": "100 g di acciughe sotto sale"
+        },
+        {
+          "ze": "2 spîghi d'àggio e 1 ciùffo de porsémmo",
+          "it": "2 spicchi d'aglio e 1 ciuffo di prezzemolo"
+        },
+        {
+          "ze": "80 ml d'êuio estra vèrgine d'oîva e 15 g de pigneu",
+          "it": "80 ml di olio extravergine d'oliva e 15 g di pinoli"
+        },
+        {
+          "ze": "200 g de pórpa de tomâta (facoltatîva)",
+          "it": "200 g di polpa di pomodoro (facoltativa)"
+        }
+      ],
+      "preparazione_ze": "Desalâ e levâ a rìsca a-e anciôe. Fâ sofrìzze doçeménte l'àggio tritòu inte l'êuio estra vèrgine, azónze e anciôe e fâle delengoâ a fêugo bascìscimo mescciàndo co-in cugiâ de légno. Unî pigneu, eventuâle tomâta e porsémmo frésco.",
+      "preparazione_it": "Dissalare e diliscare le acciughe. Far soffriggere dolcemente l'aglio tritato nell'olio EVO, aggiungere le acciughe e farle sciogliere a fuoco bassissimo mescolando con un cucchiaio di legno. Unire pinoli, eventuale pomodoro e prezzemolo fresco.",
+      "solo_pesto": false
+    },
+    {
+      "id": "tocco_articiocche",
+      "titolo_ze": "Tócco d'articiòcche",
+      "titolo_it": "Sugo di carciofi",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "30 min",
+      "difficolta": "Facile",
+      "nota_storica": "Condimento primaverile classico con i carciofi spinosi della piana d'Albenga.",
+      "ingredienti": [
+        {
+          "ze": "4 articiòcche spinôze d'Arbénga",
+          "it": "4 carciofi spinosi d'Albenga"
+        },
+        {
+          "ze": "1 spîgo d'àggio, porsémmo e pèrsa",
+          "it": "1 spicchio d'aglio, 1 ciuffo di prezzemolo e qualche foglia di maggiorana"
+        },
+        {
+          "ze": "60 ml d'êuio estra vèrgine d'oîva, vìn giànco sécco, sâ e péivie",
+          "it": "60 ml di olio extravergine d'oliva, mezzo bicchiere di vino bianco secco, sale e pepe"
+        }
+      ],
+      "preparazione_ze": "Polî e articiòcche levàndo e féugge de fêua dûe e tagiâle a fetìnn-e sotî. Fâle stufâ in paélla con êuio estra vèrgine e àggio intrêgo, sfumâ con vìn giànco, azónze pöca ægoa câda, sâ, péivie, porsémmo e pèrsa, chêuxéndo pe 15-20 menûti.",
+      "preparazione_it": "Pulire i carciofi eliminando le foglie esterne dure e tagliarli a fettine sottili. Farli stufare in padella con olio EVO e aglio intero, sfumare con vino bianco, aggiungere poca acqua calda, sale, pepe, prezzemolo e maggiorana, cuocendo per 15-20 minuti.",
+      "solo_pesto": false
+    },
+    {
+      "id": "tocco_fonzi",
+      "titolo_ze": "Tócco de fónzi",
+      "titolo_it": "Sugo di funghi",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "40 min",
+      "difficolta": "Facile",
+      "nota_storica": "Sugo boschivo tradizionale dell'entroterra ligure con funghi porcini («fónzi néigri») e pomodoro.",
+      "ingredienti": [
+        {
+          "ze": "400 g de fónzi néigri fréschi (ò 50 g sécchi)",
+          "it": "400 g di funghi porcini freschi (o 50 g secchi)"
+        },
+        {
+          "ze": "2 spîghi d'àggio e 1 ciùffo de porsémmo",
+          "it": "2 spicchi d'aglio e 1 ciuffo di prezzemolo"
+        },
+        {
+          "ze": "300 g de tomâte pelæ",
+          "it": "300 g di pomodori pelati"
+        },
+        {
+          "ze": "50 ml d'êuio estra vèrgine d'oîva, sâ e péivie",
+          "it": "50 ml di olio extravergine d'oliva, sale e pepe q.b."
+        }
+      ],
+      "preparazione_ze": "Polî e afetâ i fónzi. Fâ inbiondî l'àggio sciacòu inte l'êuio estra vèrgine, azónze i fónzi e lasciâli insavorî pe 5 menûti. Unî e tomâte sciacæ, regolâ de sâ e péivie e chêuxe crovîo a fêugo lénto pe 30 menûti, finìndo con porsémmo tritòu.",
+      "preparazione_it": "Pulire e affettare i porcini. Far imbiondire l'aglio schiacciato nell'olio EVO, aggiungere i funghi e lasciarli insaporire per 5 minuti. Unire i pomodori schiacciati, regolare di sale e pepe e cuocere coperto a fuoco lento per 30 minuti, completando con prezzemolo tritato.",
+      "solo_pesto": false
+    },
+    {
+      "id": "tocco_magro_simile",
+      "titolo_ze": "Tócco de mâgro scìmile a-o gràsso",
+      "titolo_it": "Sugo di magro simile al grasso",
+      "categorie": [
+        "salse",
+        "magro"
+      ],
+      "sottosezione": "Salse e Tócci",
+      "tempo": "1 ora 15 min",
+      "difficolta": "Media",
+      "nota_storica": "Classico della cucina genovese dei giorni di vigilia: riproduce la ricchezza del tócco di carne usando porcini secchi, pinoli e odori.",
+      "ingredienti": [
+        {
+          "ze": "30 g de fónzi néigri sécchi",
+          "it": "30 g di funghi porcini secchi"
+        },
+        {
+          "ze": "1 çiòula, 1 caròtta, 1 còsta de sélou e 1 spîgo d'àggio",
+          "it": "1 cipolla, 1 carota, 1 costa di sedano e 1 spicchio d'aglio"
+        },
+        {
+          "ze": "20 g de pigneu e 2 cugiæ de concentròu de tomâta",
+          "it": "20 g di pinoli e 2 cucchiai di concentrato di pomodoro"
+        },
+        {
+          "ze": "Porsémmo, romanìn, 70 ml d'êuio estra vèrgine, vìn rósso e sâ",
+          "it": "Prezzemolo, rosmarino, 70 ml di olio EVO, vino rosso e sale"
+        }
+      ],
+      "preparazione_ze": "Tritâ fìn e verdûe con àggio, porsémmo e romanìn, dòppo fâle apascî a lóngo inte l'êuio estra vèrgine. Sfumâ con vìn rósso, azónze i fónzi amolæ e tritæ, i pigneu e o concentròu alungòu inte l'ægoa di fónzi. Chêuxe ciàn pe 1 ôa.",
+      "preparazione_it": "Tritare finemente le verdure con aglio, prezzemolo e rosmarino, poi farle appassire a lungo nell'olio EVO. Sfumare con vino rosso, aggiungere i funghi ammollati e tritati, i pinoli e il concentrato diluito nell'acqua dei funghi. Cuocere piano per 1 ora.",
       "solo_pesto": false
     },
     {
@@ -1489,13 +2544,34 @@
       "difficolta": "Media",
       "nota_storica": "Casaccia (1876), Olivieri (1841/1851) e Paganini (1857) dedicano voci ampie alla «Prescinsêua»: latte rappreso e inacidito separato dal siero (schéuggia), usato dai Genovesi nelle torte e nei ripieni al posto della ricotta.",
       "ingredienti": [
-        "{'ze': 'Fænn-a giànca', 'it': '600 g di farina bianca per le sfoglie'}",
-        "{'ze': 'Giæe nóve (ò articiòcche)', 'it': '1,5 kg di bietole novelle (o carciofi teneri)'}",
-        "{'ze': 'Prescinsêua', 'it': '400 g di prescinsêua (cagliata genovese)'}",
-        "{'ze': 'Formàggio parmixàn gratòu', 'it': '100 g di Parmigiano grattugiato'}",
-        "{'ze': 'Êuva', 'it': '6–8 uova intere'}",
-        "{'ze': 'Çigólla nóva e pèrsa', 'it': '1 cipolla novella tritata e maggiorana fresca'}",
-        "{'ze': \"Êuio d'oîva, sâ e péivie\", 'it': \"Olio extravergine d'oliva, sale e pepe\"}"
+        {
+          "ze": "Fænn-a giànca",
+          "it": "600 g di farina bianca per le sfoglie"
+        },
+        {
+          "ze": "Giæe nóve (ò articiòcche)",
+          "it": "1,5 kg di bietole novelle (o carciofi teneri)"
+        },
+        {
+          "ze": "Prescinsêua",
+          "it": "400 g di prescinsêua (cagliata genovese)"
+        },
+        {
+          "ze": "Formàggio parmixàn gratòu",
+          "it": "100 g di Parmigiano grattugiato"
+        },
+        {
+          "ze": "Êuva",
+          "it": "6–8 uova intere"
+        },
+        {
+          "ze": "Çigólla nóva e pèrsa",
+          "it": "1 cipolla novella tritata e maggiorana fresca"
+        },
+        {
+          "ze": "Êuio d'oîva, sâ e péivie",
+          "it": "Olio extravergine d'oliva, sale e pepe"
+        }
       ],
       "preparazione_ze": "Fâ bogî e giæe inte pòca ægoa, struchîle bén e tagiâle fìnn-e, pöi pasâle in poêla co-a çiòula inte l'êuio. Unî int'ina terìnn-a a prescinsêua, meitæ do parmixàn, dôe êuva sbatûe, a pèrsa, a sâ e o péivie. Tiâ e sféugge sotilìscime ongéndone ògnidùnn-a d'êuio prìmma de méttile inta tésto. Versâ o pìn, scavâ 6 fòsse co-o cugiâ e métteghe drénto e êuva intrêghe. Crovî co-e âtre sféugge, scigilâ o bòrdo e chêuxe in fórno câdo pe 45-50 menûti.",
       "preparazione_it": "Lessare le bietole in pochissima acqua, strizzarle bene e tritarle fini, quindi ripassarle in padella con la cipolla stufata nell'olio. Unire in una terrina la prescinsêua, metà del parmigiano, due uova sbattute, la maggiorana, il sale e il pepe. Tirare le sfoglie sottilissime ungendole una a una con l'olio prima di sovrapporle nella teglia. Versare il ripieno, scavare 6 fossette con il cucchiaio e sgusciarvi le uova intere. Coprire con le sfoglie superiori, sigillare il bordo e cuocere in forno ben caldo per 45-50 minuti.",
@@ -1582,9 +2658,18 @@
       "difficolta": "Media",
       "nota_storica": "Variante autunnale che arricchisce l'impasto delle trofie con farina di castagne.",
       "ingredienti": [
-        "{'ze': 'Fænn-a de castàgne e fænn-a de gràn', 'it': '200 g di farina di castagne e 200 g di farina di grano'}",
-        "{'ze': 'Ægoa e sâ', 'it': 'Acqua e sale'}",
-        "{'ze': \"Nôxe, pignêu e êuio d'oîva\", 'it': '100 g di noci, 30 g di pinoli e olio EVO'}"
+        {
+          "ze": "Fænn-a de castàgne e fænn-a de gràn",
+          "it": "200 g di farina di castagne e 200 g di farina di grano"
+        },
+        {
+          "ze": "Ægoa e sâ",
+          "it": "Acqua e sale"
+        },
+        {
+          "ze": "Nôxe, pignêu e êuio d'oîva",
+          "it": "100 g di noci, 30 g di pinoli e olio EVO"
+        }
       ],
       "preparazione_ze": "Inpastâ e fænn-e con l'ægoa e fâ de picìnn-e tròfie arotolæ co-e dîe. Pestâ nôxe e pigneu con l'êuio e pòca ægoa câda; fâ bogî e tròfie e condîle co-a sàrsa.",
       "preparazione_it": "Impastare le farine con acqua, formare piccoli cordoncini e arrotolarli a trofia. Pestare noci e pinoli con olio e poca acqua calda. Lessare la pasta e condire con la salsa.",
@@ -1630,11 +2715,26 @@
       "difficolta": "Facile",
       "nota_storica": "Classico piatto di magro codificato da G.B. Ratto (1863): zucchine, cipolle e peperoni scavati e cotti al forno.",
       "ingredienti": [
-        "{'ze': 'Suchìn, çigólle e pevioìn', 'it': '6 zucchine, 4 cipolle e 2 peperoni'}",
-        "{'ze': 'Giæe lésse', 'it': '300 g di bietole lessate e strizzate'}",
-        "{'ze': 'Prescinsêua ò ricòtta e parmixàn', 'it': '150 g di prescinsêua (o ricotta) e 80 g di parmigiano'}",
-        "{'ze': 'Molìcca de pàn into læte e êuva', 'it': 'Mollica di pane ammollata nel latte e 2 uova'}",
-        "{'ze': \"Pèrsa, pàn gratòu e êuio d'oîva\", 'it': 'Maggiorana fresca, pangrattato, sale e olio EVO'}"
+        {
+          "ze": "Suchìn, çigólle e pevioìn",
+          "it": "6 zucchine, 4 cipolle e 2 peperoni"
+        },
+        {
+          "ze": "Giæe lésse",
+          "it": "300 g di bietole lessate e strizzate"
+        },
+        {
+          "ze": "Prescinsêua ò ricòtta e parmixàn",
+          "it": "150 g di prescinsêua (o ricotta) e 80 g di parmigiano"
+        },
+        {
+          "ze": "Molìcca de pàn into læte e êuva",
+          "it": "Mollica di pane ammollata nel latte e 2 uova"
+        },
+        {
+          "ze": "Pèrsa, pàn gratòu e êuio d'oîva",
+          "it": "Maggiorana fresca, pangrattato, sale e olio EVO"
+        }
       ],
       "preparazione_ze": "Fâ sbolentâ e scavâ i suchìn, e çiòule e i pevioìn. Stufâ a pórpa de drénto e mescciâla co-e giæe bogîe, a prescinsêua, o parmixàn, a mòula, e êuva e a pèrsa. Inpinî e verdûe, spolverâ co-o pàn gratòu e 'n fî d'êuio, e chêuxe in fórno a 180° pe 45 menûti.",
       "preparazione_it": "Sbollentare e scavare zucchine, cipolle e peperoni. Stufare la polpa interna e mescolarla con bietole lessate, prescinsêua, parmigiano, mollica strizzata, uova e maggiorana. Farcire le verdure, cospargere di pangrattato e olio d'oliva e cuocere in forno a 180 °C per 45 minuti.",
@@ -1683,6 +2783,1604 @@
       "titolo": "Disciplinare Pesto Genovese PAT (Consorzio)",
       "dettaglio": "Il Pesto Genovese è riconosciuto come PAT (solo il Basilico Genovese è DOP): il disciplinare volontario prevede Basilico Genovese DOP (min. 25%), olio EVO, Parmigiano/Grana DOP, Pecorino DOP, aglio, pinoli mediterranei e noci europee facoltative.",
       "ricetta_id": "pesto_noci_disciplinare"
+    }
+  ],
+  "alimenti_categorie": [
+    {
+      "id": "ortaggi",
+      "titolo": "Ortaggi"
+    },
+    {
+      "id": "erbe_spontanee",
+      "titolo": "Erbe spontanee"
+    },
+    {
+      "id": "funghi",
+      "titolo": "Funghi commestibili"
+    },
+    {
+      "id": "stalli_parti",
+      "titolo": "Stalli e parti"
+    },
+    {
+      "id": "spezie_aromi",
+      "titolo": "Spezie ed erbe aromatiche"
+    },
+    {
+      "id": "pesci_mare",
+      "titolo": "Pesci, molluschi e crostacei"
+    },
+    {
+      "id": "latticini_uova",
+      "titolo": "Formaggi, latticini e uova"
+    },
+    {
+      "id": "frutta",
+      "titolo": "Frutta e frutta secca"
+    },
+    {
+      "id": "cereali_legumi",
+      "titolo": "Cereali, farine e legumi"
+    },
+    {
+      "id": "basi_condimenti",
+      "titolo": "Basi, condimenti e dolci"
+    }
+  ],
+  "alimenti": [
+    {
+      "it": "acciuga",
+      "lij": "anciôa",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "aceto",
+      "lij": "axòu",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "acetosa",
+      "lij": "agrétta",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "acqua di fiori d'arancio",
+      "lij": "ægoa de scióe de çetrón",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "agarico delizioso (sanguinello)",
+      "lij": "fónzo de pìn, sangoìn",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "agarico delle nebbie",
+      "lij": "pevèn",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "aglio",
+      "lij": "àggio",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "aglio maschio",
+      "lij": "àggio sénsa spîghi",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "agretto",
+      "lij": "agrétto",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "aguglia",
+      "lij": "àgogia",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "ala",
+      "lij": "âa",
+      "categoria": "stalli_parti",
+      "nota": "Taglio di pollame"
+    },
+    {
+      "it": "alaccia",
+      "lij": "ængo, salàcca",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "albicocca",
+      "lij": "armugnìn",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "alloro",
+      "lij": "öféuggio",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "anguilla",
+      "lij": "anghìlla",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "anice",
+      "lij": "ànexi",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "animelle",
+      "lij": "animélle, làtte",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia tenera"
+    },
+    {
+      "it": "aragosta",
+      "lij": "aragósta",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "arancia",
+      "lij": "çetrón",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "arsella",
+      "lij": "arsélla, vóngolo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "asparago",
+      "lij": "spægo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "asparago selvatico",
+      "lij": "spægo sarvægo",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "astice",
+      "lij": "longobàrdo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "baccalà",
+      "lij": "bacalà",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "basilico",
+      "lij": "baxaicò, baxeicò",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "bianchetti",
+      "lij": "gianchétti",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "bieta",
+      "lij": "giæa",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "bietola",
+      "lij": "giæa",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "boga",
+      "lij": "bôga",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "boraggine",
+      "lij": "borâxa",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "borragine",
+      "lij": "borâxa",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "branzino",
+      "lij": "loâso",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "broccolo",
+      "lij": "bròcolo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "burro",
+      "lij": "bitîro",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "cagliata genovese",
+      "lij": "prescinsêua",
+      "categoria": "latticini_uova",
+      "nota": "Tipica della Torta Pasqualina e dei pansoti"
+    },
+    {
+      "it": "calamaro",
+      "lij": "câmâ",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "cannella",
+      "lij": "canélla",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "cappello del prete",
+      "lij": "capéllo do præve",
+      "categoria": "stalli_parti",
+      "nota": "Taglio di spalla bovina per bolliti e tócco"
+    },
+    {
+      "it": "cappero",
+      "lij": "tàpano, càpero",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "carciofo",
+      "lij": "articiòcca (sf), ardiciòcca (sf)",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cardo",
+      "lij": "gàrdo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cardo benedetto",
+      "lij": "gàrdo sànto",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cardo mariano",
+      "lij": "gàrdo mariàn",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cardo selvatico",
+      "lij": "spinón",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "carota",
+      "lij": "caròtoa, caròtta",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "castagna",
+      "lij": "castàgna",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "cavolfiore",
+      "lij": "cousciô",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo",
+      "lij": "cöo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo cappuccio",
+      "lij": "cöo garbûxo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo lombardo",
+      "lij": "cöo lonbàrdo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo navone",
+      "lij": "navón",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo nero",
+      "lij": "cöo néigro",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo rapa",
+      "lij": "ravacöo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cavolo romano",
+      "lij": "cöo bròcolo",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cece",
+      "lij": "çéixou",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "cedro",
+      "lij": "çéddro",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "cefalo",
+      "lij": "mûzou",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "cernia",
+      "lij": "luxèrna",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "cervello",
+      "lij": "çervélla",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "cetriolo",
+      "lij": "chighéumou",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "chiodino",
+      "lij": "stachétta, aguêto",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "chiodo di garofano",
+      "lij": "ciöo de ganéufano",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "cicerbita",
+      "lij": "scixèrboa",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "cicoria",
+      "lij": "radición",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "cicoria di campo",
+      "lij": "costétto",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "ciliegia",
+      "lij": "çêxa",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "cipolla",
+      "lij": "çiòula, çevólla (arc)",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "coda",
+      "lij": "côa",
+      "categoria": "stalli_parti",
+      "nota": "Taglio da lunga cottura"
+    },
+    {
+      "it": "coriandolo",
+      "lij": "colàndro",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "coscia",
+      "lij": "chéuscia",
+      "categoria": "stalli_parti",
+      "nota": "Pollame o bovino"
+    },
+    {
+      "it": "costata / costoletta",
+      "lij": "costigêua",
+      "categoria": "stalli_parti",
+      "nota": "Taglio con osso"
+    },
+    {
+      "it": "cotenna",
+      "lij": "coîga",
+      "categoria": "stalli_parti",
+      "nota": "Pelle del maiale"
+    },
+    {
+      "it": "cozza",
+      "lij": "móscolo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "crescione",
+      "lij": "cresción",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "cumino",
+      "lij": "cumìn",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "cuore",
+      "lij": "cheu",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "dattero di mare",
+      "lij": "dàtou de mâ",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "dente di leone",
+      "lij": "dénte de lión",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "dentice",
+      "lij": "déntexo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "ditole",
+      "lij": "diête",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "erba buonenrico",
+      "lij": "spinàsso sarvægo",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "erba cipollina",
+      "lij": "çioulétta sarvæga",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "erba stella",
+      "lij": "èrba stélla",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "fagiolino",
+      "lij": "faxolìn",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fagiolo",
+      "lij": "faxeu",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fagiolo borlotto",
+      "lij": "faxeu lumê",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fagiolo rampicante",
+      "lij": "faxeu in ràmma",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "farina",
+      "lij": "fænn-a",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "farina di castagne",
+      "lij": "fænn-a de castàgne",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "farina di ceci",
+      "lij": "fænn-a de çéxi",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "farina di mais",
+      "lij": "fænn-a de méiga",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "farro",
+      "lij": "fâro",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fava fresca",
+      "lij": "bazànn-a",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fava secca",
+      "lij": "bacìllo",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "fegato",
+      "lij": "figæto",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "fico",
+      "lij": "fîgo",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "filetto",
+      "lij": "filétto",
+      "categoria": "stalli_parti",
+      "nota": "Taglio pregiato"
+    },
+    {
+      "it": "finferlo / gallinaccio",
+      "lij": "galétto, galinétta, bibìn",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "finocchietto",
+      "lij": "fenogétto",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "finocchio",
+      "lij": "fenóggio",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "finocchio agro",
+      "lij": "fenóggio âgro",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "finocchio di mare",
+      "lij": "basìggia",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "finocchio dolce",
+      "lij": "fenóggio dôçe",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "finocchio marino",
+      "lij": "basìggia",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "finocchio selvatico",
+      "lij": "fenogiæa",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "fiore di zucca",
+      "lij": "sciô de sùcca",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "fiore di zucchina",
+      "lij": "sciô de suchìn",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "formaggio",
+      "lij": "formàggio",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "fragola",
+      "lij": "frâgoa",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "frattaglie",
+      "lij": "giànco e néigro, ventràggi, rafatàggi",
+      "categoria": "stalli_parti",
+      "nota": "Interiora commestibili"
+    },
+    {
+      "it": "fungo",
+      "lij": "fónzo",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "fungo mugnaio",
+      "lij": "abâia",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "gambero",
+      "lij": "gànbou",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "gambo del fungo",
+      "lij": "câsigión",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "granchio",
+      "lij": "grìtta, fòulo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "grano / frumento",
+      "lij": "gràn",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "guanciale",
+      "lij": "oêgê",
+      "categoria": "stalli_parti",
+      "nota": "Salume / taglio suino"
+    },
+    {
+      "it": "insalata",
+      "lij": "insalàtta",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "insalata mista",
+      "lij": "mescolànsa",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "insalata novella",
+      "lij": "insalàtta noêla",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "insalata tenera",
+      "lij": "insalatìnn-a",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "lacerto (girello)",
+      "lij": "laxèrto",
+      "categoria": "stalli_parti",
+      "nota": "Taglio magro bovino da arrosto o tócco"
+    },
+    {
+      "it": "lampuga",
+      "lij": "léccia bastàrda",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "lardo",
+      "lij": "làrdo",
+      "categoria": "stalli_parti",
+      "nota": "Grasso suino stagionato"
+    },
+    {
+      "it": "latte",
+      "lij": "læte",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "lattuga",
+      "lij": "leitûga",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "lattuga cappuccina",
+      "lij": "leitûga capuçìnn-a",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "lattuga crespa",
+      "lij": "risétto",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "lattuga romana",
+      "lij": "leitûga françéize",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "lenticchia",
+      "lij": "lentìggia",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "lievito / pasta madre",
+      "lij": "crescénte",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "limone",
+      "lij": "limón",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "lingua",
+      "lij": "léngoa",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "lombo / lombata",
+      "lij": "lónbo",
+      "categoria": "stalli_parti",
+      "nota": "Taglio dorsale"
+    },
+    {
+      "it": "maggiorana",
+      "lij": "pèrsa",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "malva",
+      "lij": "vàrma",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "mandorla",
+      "lij": "màndoa",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "mazza di tamburo",
+      "lij": "trólla",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "mela",
+      "lij": "méia",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "melanzana",
+      "lij": "meizànn-a",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "menta",
+      "lij": "ménta",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "menta peperita",
+      "lij": "ménta peperîta",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "menta selvatica",
+      "lij": "mentàsso",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "merluzzo",
+      "lij": "merlùsso, bacalà",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "miele",
+      "lij": "amê",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "milza",
+      "lij": "mìnsa",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "misto di erbe spontanee (preboggión)",
+      "lij": "preboggión",
+      "categoria": "erbe_spontanee",
+      "nota": "Mazzo tradizionale ligure di erbe selvatiche"
+    },
+    {
+      "it": "misto di erbe spontanee commestibili",
+      "lij": "preboggión",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "mollica di pane",
+      "lij": "mòula de pàn",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "moreccio",
+      "lij": "bertón",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "mormora",
+      "lij": "mórmoa",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "nasello",
+      "lij": "nazéllo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "nocciola",
+      "lij": "nisêua",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "noce",
+      "lij": "nôxe",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "noce moscata",
+      "lij": "nôxe moscâ",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "occhiata",
+      "lij": "eugiâ",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "olio d'oliva",
+      "lij": "êuio d’oîva",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "oliva",
+      "lij": "oîva",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "orata",
+      "lij": "oâ",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "origano",
+      "lij": "còrnabùggia",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "ortica",
+      "lij": "òrtîga",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "ostrica",
+      "lij": "òstrega",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "ovolo",
+      "lij": "boêuo",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "pagello",
+      "lij": "pâgou",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "palombo",
+      "lij": "colàsso",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "pancetta",
+      "lij": "carnesâ, pansétta",
+      "categoria": "stalli_parti",
+      "nota": "Taglio ventrale suino"
+    },
+    {
+      "it": "pancia",
+      "lij": "pànsa",
+      "categoria": "stalli_parti",
+      "nota": "Taglio ventrale"
+    },
+    {
+      "it": "pane",
+      "lij": "pàn",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "panna",
+      "lij": "pànna",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "paprica",
+      "lij": "pàprica",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "parmigiano",
+      "lij": "parmixàn",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "patata",
+      "lij": "patàtta",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "patata quarantina",
+      "lij": "patàtta quarantìnn-a",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "patella",
+      "lij": "patélla",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "pecorino",
+      "lij": "pecorìn, formàggio de pêgoa",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "pepe",
+      "lij": "péivie",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "peperoncino",
+      "lij": "pevionétto",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "peperone",
+      "lij": "pevión",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "pera",
+      "lij": "péia",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "pesca",
+      "lij": "pèrsego, pèrsega",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "pesce spada",
+      "lij": "pèscio spâ",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "petto",
+      "lij": "pêto, stéumago",
+      "categoria": "stalli_parti",
+      "nota": "Pollame o bovino"
+    },
+    {
+      "it": "piedino",
+      "lij": "pesìn",
+      "categoria": "stalli_parti",
+      "nota": "Taglio gelatinoso"
+    },
+    {
+      "it": "pimpinella",
+      "lij": "pinpinélla",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "pinolo",
+      "lij": "pigneu",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "pisello",
+      "lij": "poîscio",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "pisello selvatico",
+      "lij": "erbégge",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "polmone",
+      "lij": "pormón, polmón",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "polpo",
+      "lij": "pórpo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "polpo muschiato",
+      "lij": "moscardìn",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "pomodoro",
+      "lij": "tomâta (sf)",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "porcino",
+      "lij": "fónzo néigro",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "porcino giallo",
+      "lij": "verìnn-a",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "porro",
+      "lij": "pöro",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "porro selvatico",
+      "lij": "pöro sarvægo",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "prataiolo",
+      "lij": "præleu",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "prataiolo selvatico",
+      "lij": "terón, terólla",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "prezzemolo",
+      "lij": "porsémmo",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "prugna / susina",
+      "lij": "brìgna",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "prugnolo",
+      "lij": "spinaiêu, spinarêu",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "radicchio",
+      "lij": "radición",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "radicchio bianco",
+      "lij": "costétti",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "radicchio selvatico",
+      "lij": "tagiainétto",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "rana pescatrice",
+      "lij": "bùdego, gianéllo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "rapa",
+      "lij": "râva",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "ravanello",
+      "lij": "ravanétto",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "razza",
+      "lij": "ràssa",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "riccio di mare",
+      "lij": "zìn",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "ricotta",
+      "lij": "rechéutto",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "riso",
+      "lij": "rîzo",
+      "categoria": "cereali_legumi",
+      "nota": ""
+    },
+    {
+      "it": "rognone",
+      "lij": "rognón",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia"
+    },
+    {
+      "it": "rombo",
+      "lij": "rónbo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "rosmarino",
+      "lij": "romanìn",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "rossola",
+      "lij": "fùnzo castagnêu",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "rucola",
+      "lij": "rîcoa",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "sale",
+      "lij": "sâ",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "salvia",
+      "lij": "sàrvia",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "salvia ormino",
+      "lij": "bozòmmo",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "sanguisorba",
+      "lij": "pinpinélla",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "sarago",
+      "lij": "sâgou",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "scalogno",
+      "lij": "scialòtta",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "scampo",
+      "lij": "scànpo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "scannello (noce)",
+      "lij": "schenéllo",
+      "categoria": "stalli_parti",
+      "nota": "Taglio di coscia bovina"
+    },
+    {
+      "it": "scorfano",
+      "lij": "scórpena",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "sedano",
+      "lij": "sélou",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "senape",
+      "lij": "sénape",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "seppia",
+      "lij": "sépia",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "sgombro",
+      "lij": "vêuo",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "silene",
+      "lij": "èrba do cùcco",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "sogliola",
+      "lij": "léngoa",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "spalla",
+      "lij": "spàlla, spalón",
+      "categoria": "stalli_parti",
+      "nota": "Taglio anteriore"
+    },
+    {
+      "it": "spigola",
+      "lij": "loâso",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "spinacio",
+      "lij": "spinàsso",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "spugnola",
+      "lij": "sponziêua, pisciacàn",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "stallo / taglio di carne",
+      "lij": "stàllo, tàggio de càrne",
+      "categoria": "stalli_parti",
+      "nota": "Termine generale di macelleria"
+    },
+    {
+      "it": "stinco",
+      "lij": "schìnco",
+      "categoria": "stalli_parti",
+      "nota": "Taglio con osso"
+    },
+    {
+      "it": "stoccafisso",
+      "lij": "stochefìsce",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "stracchino",
+      "lij": "strachìn",
+      "categoria": "latticini_uova",
+      "nota": "Usato per la focaccia di Recco"
+    },
+    {
+      "it": "strutto",
+      "lij": "strûto",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "tarassaco",
+      "lij": "piscialétto",
+      "categoria": "erbe_spontanee",
+      "nota": ""
+    },
+    {
+      "it": "tartufo",
+      "lij": "trìfolo",
+      "categoria": "funghi",
+      "nota": ""
+    },
+    {
+      "it": "timo",
+      "lij": "tùmou, tùmmo",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "tonno",
+      "lij": "tónno",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "totano",
+      "lij": "tötano",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "triglia",
+      "lij": "tréggia",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "trippa",
+      "lij": "trìppa, buzèca",
+      "categoria": "stalli_parti",
+      "nota": "Frattaglia bovina"
+    },
+    {
+      "it": "uovo / uova",
+      "lij": "êuvo / êuva",
+      "categoria": "latticini_uova",
+      "nota": ""
+    },
+    {
+      "it": "uva",
+      "lij": "ûga",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "uvetta (uva passa)",
+      "lij": "ûa sécca",
+      "categoria": "frutta",
+      "nota": ""
+    },
+    {
+      "it": "valeriana",
+      "lij": "valeriànn-a",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "vaniglia",
+      "lij": "vanìlia",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "vino",
+      "lij": "vìn",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "vongola",
+      "lij": "vóngola, arsélla",
+      "categoria": "pesci_mare",
+      "nota": ""
+    },
+    {
+      "it": "zafferano",
+      "lij": "safràn",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "zampone di maiale",
+      "lij": "sanpìn de pòrco",
+      "categoria": "stalli_parti",
+      "nota": "Taglio suino"
+    },
+    {
+      "it": "zenzero",
+      "lij": "zénzou",
+      "categoria": "spezie_aromi",
+      "nota": ""
+    },
+    {
+      "it": "zucca",
+      "lij": "sùcca",
+      "categoria": "ortaggi",
+      "nota": ""
+    },
+    {
+      "it": "zucchero",
+      "lij": "sùcou",
+      "categoria": "basi_condimenti",
+      "nota": ""
+    },
+    {
+      "it": "zucchina",
+      "lij": "suchìn",
+      "categoria": "ortaggi",
+      "nota": ""
     }
   ]
 }

@@ -1,53 +1,184 @@
 {
   "categorie": [
     {
-      "id": "pesci",
-      "titolo": "Pesci, Mare e Pesca",
-      "icona": "anchor",
-      "colore": "#0284C7",
-      "sfondo": "#E0F2FE"
-    },
-    {
-      "id": "animali",
-      "titolo": "Animali Terrestri",
+      "id": "animali_gruppo",
+      "titolo": "Animali",
       "icona": "pets",
-      "colore": "#16A34A",
-      "sfondo": "#DCFCE7"
+      "colore": "#2E7D32",
+      "sfondo": "#E8F5E9",
+      "sottocategorie": [
+        {
+          "id": "mammiferi",
+          "titolo": "Mammiferi",
+          "icona": "pets",
+          "colore": "#6D4C41",
+          "sfondo": "#EFEBE9"
+        },
+        {
+          "id": "rettili",
+          "titolo": "Rettili e Anfibi",
+          "icona": "eco",
+          "colore": "#2E7D32",
+          "sfondo": "#E8F5E9"
+        },
+        {
+          "id": "uccelli",
+          "titolo": "Uccelli",
+          "icona": "bird",
+          "colore": "#B45309",
+          "sfondo": "#FEF3C7"
+        },
+        {
+          "id": "insetti",
+          "titolo": "Insetti",
+          "icona": "bug_report",
+          "colore": "#9A3412",
+          "sfondo": "#FFEDD5"
+        },
+        {
+          "id": "pesci",
+          "titolo": "Pesci",
+          "icona": "anchor",
+          "colore": "#0284C7",
+          "sfondo": "#E0F2FE"
+        },
+        {
+          "id": "invertebrati",
+          "titolo": "Invertebrati",
+          "icona": "waves",
+          "colore": "#0F766E",
+          "sfondo": "#CCFBF1"
+        }
+      ]
     },
     {
-      "id": "uccelli",
-      "titolo": "Uccelli",
-      "icona": "bird",
-      "colore": "#7C3AED",
-      "sfondo": "#F3E8FF"
+      "id": "piante_gruppo",
+      "titolo": "Piante e Funghi",
+      "icona": "local_florist",
+      "colore": "#15803D",
+      "sfondo": "#DCFCE7",
+      "sottocategorie": [
+        {
+          "id": "piante",
+          "titolo": "Piante",
+          "icona": "local_florist",
+          "colore": "#15803D",
+          "sfondo": "#DCFCE7"
+        },
+        {
+          "id": "piante_commestibili",
+          "titolo": "Piante commestibili",
+          "icona": "eco",
+          "colore": "#2E7D32",
+          "sfondo": "#E8F5E9"
+        },
+        {
+          "id": "funghi",
+          "titolo": "Funghi",
+          "icona": "park",
+          "colore": "#78350F",
+          "sfondo": "#FEF3C7"
+        }
+      ]
     },
     {
       "id": "cucina",
       "titolo": "Cucina e Tavola",
       "icona": "restaurant",
       "colore": "#7A583B",
-      "sfondo": "#EADCCF"
+      "sfondo": "#EADCCF",
+      "link_scopri": {
+        "modulo": "cuciniera",
+        "titolo": "Apri la Cuciniera in Scopri (Ricette e Alimenti) →"
+      }
+    },
+    {
+      "id": "muoversi_gruppo",
+      "titolo": "Muoversi",
+      "icona": "directions_car",
+      "colore": "#4F46E5",
+      "sfondo": "#EEF2FF",
+      "sottocategorie": [
+        {
+          "id": "muoversi_terra",
+          "titolo": "Terra",
+          "icona": "directions_car",
+          "colore": "#4F46E5",
+          "sfondo": "#EEF2FF"
+        },
+        {
+          "id": "muoversi_mare",
+          "titolo": "Mare",
+          "icona": "directions_boat",
+          "colore": "#0284C7",
+          "sfondo": "#E0F2FE"
+        },
+        {
+          "id": "muoversi_aria",
+          "titolo": "Aria",
+          "icona": "flight",
+          "colore": "#0369A1",
+          "sfondo": "#E0F2FE"
+        }
+      ]
+    },
+    {
+      "id": "tempo_gruppo",
+      "titolo": "Tempo",
+      "icona": "schedule",
+      "colore": "#A67C37",
+      "sfondo": "#F5E6C8",
+      "sottocategorie": [
+        {
+          "id": "tempo_ere",
+          "titolo": "Ere",
+          "icona": "history_edu",
+          "colore": "#854D0E",
+          "sfondo": "#FEF9C3"
+        },
+        {
+          "id": "tempo_mesi",
+          "titolo": "Mesi",
+          "icona": "calendar_month",
+          "colore": "#A67C37",
+          "sfondo": "#F5E6C8"
+        },
+        {
+          "id": "tempo_giorni",
+          "titolo": "Giorni",
+          "icona": "today",
+          "colore": "#9A3412",
+          "sfondo": "#FFEDD5"
+        },
+        {
+          "id": "tempo_fasi",
+          "titolo": "Fasi del giorno",
+          "icona": "wb_sunny",
+          "colore": "#B45309",
+          "sfondo": "#FEF3C7"
+        },
+        {
+          "id": "tempo_term",
+          "titolo": "Terminologia",
+          "icona": "schedule",
+          "colore": "#3B2313",
+          "sfondo": "#F5E6C8"
+        }
+      ]
     },
     {
       "id": "mestieri",
       "titolo": "Mestieri, Casa e Oggetti",
       "icona": "handyman",
-      "colore": "#EA580C",
-      "sfondo": "#FFEDD5"
+      "colore": "#5B21B6",
+      "sfondo": "#EDE9FE"
     },
     {
       "id": "saluti",
       "titolo": "Saluti e Frasario Rapido",
       "icona": "chat",
       "colore": "#B45309",
-      "sfondo": "#FEF9C3"
-    },
-    {
-      "id": "trasporti",
-      "titolo": "Mezzi di Trasporto",
-      "icona": "directions_car",
-      "colore": "#1D4ED8",
-      "sfondo": "#DBEAFE"
+      "sfondo": "#FEF3C7"
     },
     {
       "id": "moderno",
@@ -55,20 +186,6 @@
       "icona": "smartphone",
       "colore": "#0F766E",
       "sfondo": "#CCFBF1"
-    },
-    {
-      "id": "piante",
-      "titolo": "Piante",
-      "icona": "local_florist",
-      "colore": "#166534",
-      "sfondo": "#DCFCE7"
-    },
-    {
-      "id": "piante_commestibili",
-      "titolo": "Piante commestibili",
-      "icona": "eco",
-      "colore": "#4D7C0F",
-      "sfondo": "#ECFCCB"
     }
   ],
   "voci": [
@@ -97,7 +214,7 @@
       "it": "acceleratore",
       "lij": "aceleratô",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -140,7 +257,7 @@
       "it": "acqua di mare",
       "lij": "ægoa de mâ, ægoa sâ",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -169,14 +286,14 @@
       "lij": "aério, aéreo",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
       "it": "aeroplano",
       "lij": "aparécchio, arioplàn, arioplâno",
       "tags": [
-        "trasporti",
+        "muoversi_aria",
         "moderno"
       ]
     },
@@ -213,7 +330,7 @@
       "it": "agnello",
       "lij": "bæ",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -249,7 +366,7 @@
       "lij": "âa",
       "tags": [
         "uccelli",
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
@@ -277,8 +394,7 @@
       "it": "albero (nave)",
       "lij": "èrbo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -306,7 +422,7 @@
       "it": "aliante",
       "lij": "aliànte",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
@@ -335,7 +451,7 @@
       "it": "ambulanza",
       "lij": "crôxe, anbolànsa",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -343,7 +459,7 @@
       "it": "amo",
       "lij": "làmmo",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -358,8 +474,7 @@
       "it": "ancora",
       "lij": "ancón (avv)",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
@@ -373,7 +488,7 @@
       "it": "ape",
       "lij": "âva, àvia",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -387,7 +502,7 @@
       "it": "aragosta",
       "lij": "aragósta",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -422,7 +537,7 @@
       "it": "arsella",
       "lij": "arsélla, vóngolo",
       "tags": [
-        "pesci",
+        "invertebrati",
         "cucina"
       ]
     },
@@ -430,7 +545,7 @@
       "it": "asino",
       "lij": "âze",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -465,7 +580,7 @@
       "it": "auto",
       "lij": "òuto, màchina",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -474,14 +589,14 @@
       "lij": "òutobo, célere, coriêra",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "autocarro",
       "lij": "outocâro, càmio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -516,7 +631,7 @@
       "it": "bagagliaio",
       "lij": "bagaliâio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -558,9 +673,8 @@
       "it": "barca",
       "lij": "bàrca",
       "tags": [
-        "pesci",
-        "mestieri",
-        "trasporti"
+        "muoversi_mare",
+        "mestieri"
       ]
     },
     {
@@ -575,23 +689,21 @@
       "it": "bastimento",
       "lij": "bàrco, bastiménto",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "battello",
       "lij": "batéllo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "batteria",
       "lij": "baterîa",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -649,7 +761,7 @@
       "lij": "biciclétta",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -678,7 +790,7 @@
       "it": "binario",
       "lij": "colìssa (sf), binâio (sm)",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -692,7 +804,7 @@
       "it": "biscia",
       "lij": "bìscia",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
@@ -769,7 +881,7 @@
       "it": "bruco",
       "lij": "gàtta",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -818,7 +930,7 @@
       "it": "burrasca",
       "lij": "boràsca",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -832,8 +944,7 @@
       "it": "cabina",
       "lij": "gabìnn-a",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -847,14 +958,14 @@
       "it": "calabrone",
       "lij": "gravalón, scâfón, calabrón (it)",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
       "it": "calamaro",
       "lij": "câmâ",
       "tags": [
-        "pesci",
+        "invertebrati",
         "cucina"
       ]
     },
@@ -869,7 +980,7 @@
       "it": "calesse",
       "lij": "biròccio, calésso",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -883,7 +994,7 @@
       "it": "cambio",
       "lij": "càngio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -911,21 +1022,21 @@
       "it": "camion",
       "lij": "càmio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "cammello",
       "lij": "caméllo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "campanello",
       "lij": "sunagìn, canpanìn",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -940,26 +1051,26 @@
       "lij": "candéia",
       "tags": [
         "mestieri",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "cane",
       "lij": "càn",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "canna",
-      "lij": "cànn-a",
+      "lij": "cànna",
       "tags": [
         "piante"
       ]
     },
     {
       "it": "canna d'India",
-      "lij": "cànn-a d’Índia",
+      "lij": "cànna d’Índia",
       "tags": [
         "piante"
       ]
@@ -968,8 +1079,7 @@
       "it": "canoa",
       "lij": "canöa",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -1011,14 +1121,14 @@
       "it": "capra",
       "lij": "crâva",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "capretto",
       "lij": "cravétto",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -1083,14 +1193,14 @@
       "it": "carrello",
       "lij": "caréllo",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "carretto",
       "lij": "carétto",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "mestieri"
       ]
     },
@@ -1098,7 +1208,7 @@
       "it": "carro",
       "lij": "câro",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "mestieri"
       ]
     },
@@ -1106,14 +1216,14 @@
       "it": "carrozza",
       "lij": "caròssa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "carrozzeria",
       "lij": "caroserîa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -1148,7 +1258,7 @@
       "it": "catena",
       "lij": "cadénn-a",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "mestieri"
       ]
     },
@@ -1156,14 +1266,14 @@
       "it": "cavalletta",
       "lij": "catainétta",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
       "it": "cavallo",
       "lij": "cavàllo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -1249,7 +1359,7 @@
       "it": "cerchione",
       "lij": "çerción",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -1263,7 +1373,7 @@
       "it": "cervo",
       "lij": "çèrvo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -1298,15 +1408,14 @@
       "it": "chiglia",
       "lij": "chìggia",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "chiocciola",
       "lij": "lumàssa, câgòllo",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
@@ -1369,8 +1478,7 @@
       "it": "cima (fune)",
       "lij": "çìmma",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -1391,14 +1499,14 @@
       "it": "cinghiale",
       "lij": "pòrco sarvægo, cinghiâle (it)",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "cintura (di sicurezza)",
       "lij": "çénta, çentûa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -1434,21 +1542,21 @@
       "it": "clacson",
       "lij": "clàcson",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "coda (aereo)",
       "lij": "côa",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
       "it": "cofano",
       "lij": "còfano",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -1490,7 +1598,7 @@
       "it": "coniglio",
       "lij": "conìggio",
       "tags": [
-        "animali",
+        "mammiferi",
         "cucina"
       ]
     },
@@ -1505,8 +1613,7 @@
       "it": "coperta (nave)",
       "lij": "covèrta",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -1520,7 +1627,7 @@
       "it": "corriera",
       "lij": "corêa, coriêra (it)",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -1535,7 +1642,7 @@
       "it": "cozza",
       "lij": "móscolo",
       "tags": [
-        "pesci",
+        "invertebrati",
         "cucina"
       ]
     },
@@ -1550,7 +1657,7 @@
       "it": "cruscotto",
       "lij": "cruscòtto",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -1578,7 +1685,7 @@
       "it": "daino",
       "lij": "dàino",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -1606,7 +1713,7 @@
       "it": "dirigibile",
       "lij": "dirigìbile",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
@@ -1634,14 +1741,15 @@
       "it": "donnola",
       "lij": "bèloa",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "dopodomani",
       "lij": "dòppo domàn",
       "tags": [
-        "saluti"
+        "saluti",
+        "tempo_term"
       ]
     },
     {
@@ -1669,22 +1777,22 @@
       "it": "elefante",
       "lij": "elefànte, lionfànte, liofànte",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "elica",
       "lij": "élica, élice",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_aria",
+        "muoversi_mare"
       ]
     },
     {
       "it": "elicottero",
       "lij": "elicòtero",
       "tags": [
-        "trasporti",
+        "muoversi_aria",
         "moderno"
       ]
     },
@@ -1939,7 +2047,7 @@
       "it": "faina",
       "lij": "foìn (sm)",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -1960,14 +2068,14 @@
       "it": "fanale",
       "lij": "fanâ",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "farfalla",
       "lij": "farfàlla",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -1995,8 +2103,7 @@
       "it": "faro",
       "lij": "fâro",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -2045,7 +2152,7 @@
       "it": "filobus",
       "lij": "fìlobo",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2059,7 +2166,7 @@
       "it": "finestrino",
       "lij": "barconétto",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2206,7 +2313,7 @@
       "it": "formica",
       "lij": "formîgoa",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -2248,7 +2355,7 @@
       "it": "freno",
       "lij": "frén",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2262,29 +2369,29 @@
       "it": "frizione",
       "lij": "friçión, frisción",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "fumaiolo",
       "lij": "fumaieu",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "fungo",
       "lij": "fónzo",
       "tags": [
-        "cucina"
+        "cucina",
+        "funghi"
       ]
     },
     {
       "it": "furgone",
       "lij": "furgón",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2305,8 +2412,7 @@
       "it": "galea / galera",
       "lij": "galêa",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -2328,7 +2434,7 @@
       "it": "gambero",
       "lij": "gànbou",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -2349,7 +2455,7 @@
       "it": "gatto",
       "lij": "gàtto, mìgno",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -2482,30 +2588,28 @@
       "it": "gomma / pneumatico",
       "lij": "gómma (sm)",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "gommone",
       "lij": "gomón",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "gozzo",
       "lij": "göscio",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
       "it": "granchio",
       "lij": "grìtta, fòulo",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -2519,7 +2623,7 @@
       "it": "grillo",
       "lij": "grìllo",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -2604,8 +2708,7 @@
       "it": "lancia (barca)",
       "lij": "lància",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -2690,21 +2793,21 @@
       "it": "lenza",
       "lij": "lénsa",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "leone",
       "lij": "lión",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "lepre",
       "lij": "lêvre",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -2739,35 +2842,35 @@
       "it": "locomotiva",
       "lij": "locomotîva",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "lombrico",
       "lij": "onbrîgo",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
       "it": "lucertola",
       "lij": "grîgoa",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
       "it": "lumaca",
       "lij": "lumàssa",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
       "it": "lupo",
       "lij": "lô",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -2782,7 +2885,7 @@
       "lij": "màchina",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2832,7 +2935,7 @@
       "it": "maiale",
       "lij": "pòrco, maiâle (it)",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -2860,28 +2963,28 @@
       "it": "manubrio",
       "lij": "manùbrio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "marcia",
       "lij": "màrcia",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "mare",
       "lij": "mâ",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "marea",
       "lij": "marêa, flùsso e riflùsso do mâ",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -2895,7 +2998,7 @@
       "it": "marinaio",
       "lij": "mainâ, marèn",
       "tags": [
-        "pesci",
+        "muoversi_mare",
         "mestieri"
       ]
     },
@@ -2903,7 +3006,7 @@
       "it": "marmitta",
       "lij": "marmìtta",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -2924,7 +3027,7 @@
       "it": "medusa",
       "lij": "carnàssa, medûza",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -3004,7 +3107,7 @@
       "it": "metropolitana",
       "lij": "metropolitànn-a",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3047,21 +3150,21 @@
       "it": "molo",
       "lij": "meu",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "mongolfiera",
       "lij": "mongolfiêra",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
       "it": "monopattino",
       "lij": "patinélla",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3084,14 +3187,14 @@
       "it": "mosca",
       "lij": "mósca",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
       "it": "moto",
       "lij": "möto",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3099,7 +3202,7 @@
       "it": "motocicletta",
       "lij": "motociclétta",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3107,7 +3210,7 @@
       "it": "motore",
       "lij": "motô, motôre (it)",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3115,7 +3218,7 @@
       "it": "motorino",
       "lij": "motorìn",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -3123,15 +3226,14 @@
       "it": "motoscafo",
       "lij": "motoscàffo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "mucca",
       "lij": "vàcca",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -3145,7 +3247,7 @@
       "it": "mulo",
       "lij": "mû",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -3208,8 +3310,7 @@
       "it": "nave",
       "lij": "nâve, nâe (arc), bàrco",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
@@ -3265,8 +3366,7 @@
       "it": "oblò",
       "lij": "òblò",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3329,7 +3429,7 @@
       "it": "onda",
       "lij": "ónda",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3380,14 +3480,15 @@
       "it": "orologio",
       "lij": "relêuio",
       "tags": [
-        "moderno"
+        "moderno",
+        "tempo_term"
       ]
     },
     {
       "it": "orso",
       "lij": "órso",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -3422,7 +3523,7 @@
       "it": "ostrica",
       "lij": "òstrega",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -3472,8 +3573,7 @@
       "it": "panfilo",
       "lij": "pànfilo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3501,21 +3601,21 @@
       "it": "parabrezza",
       "lij": "parabréssa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "paracadute",
       "lij": "paracadûte",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
       "it": "paraurti",
       "lij": "paraùrti",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -3536,8 +3636,7 @@
       "it": "passerella",
       "lij": "paserèlla",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3580,14 +3679,14 @@
       "it": "pecora",
       "lij": "pêgoa",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "pedale",
       "lij": "pedâle",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -3601,8 +3700,7 @@
       "it": "pennone",
       "lij": "penón",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3671,7 +3769,7 @@
     },
     {
       "it": "pesca",
-      "lij": "pésca",
+      "lij": "pèrsego, pèrsega",
       "tags": [
         "cucina"
       ]
@@ -3680,7 +3778,7 @@
       "it": "pescatore",
       "lij": "pescòu (sm)",
       "tags": [
-        "pesci",
+        "muoversi_mare",
         "mestieri"
       ]
     },
@@ -3702,8 +3800,7 @@
       "it": "peschereccio",
       "lij": "bàrca da pésca",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3737,7 +3834,7 @@
     },
     {
       "it": "piatto",
-      "lij": "ciàtto (agg)",
+      "lij": "piâto",
       "tags": [
         "cucina"
       ]
@@ -3753,7 +3850,7 @@
       "it": "pidocchio",
       "lij": "pighéuggio",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -3795,15 +3892,14 @@
       "it": "pipistrello",
       "lij": "ràtto penûgo, ràtto pernûgo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "piroscafo",
       "lij": "stinbòtto",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3825,7 +3921,7 @@
       "it": "pistone",
       "lij": "pistón",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -3861,7 +3957,7 @@
       "it": "polpo",
       "lij": "pórpo",
       "tags": [
-        "pesci",
+        "invertebrati",
         "cucina"
       ]
     },
@@ -3884,15 +3980,14 @@
       "it": "poppa",
       "lij": "póppa",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "porco",
       "lij": "pòrco",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -3920,14 +4015,14 @@
       "it": "portiera",
       "lij": "portêa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "porto",
       "lij": "pòrto",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3977,8 +4072,7 @@
       "it": "prua",
       "lij": "prôa",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -3992,7 +4086,7 @@
       "it": "pulce",
       "lij": "prûxa",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -4085,21 +4179,21 @@
       "it": "ragno",
       "lij": "âgno, ràgno",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
       "it": "ramarro",
       "lij": "lagheu",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
       "it": "rana",
       "lij": "ræna",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
@@ -4113,7 +4207,7 @@
       "it": "ratto",
       "lij": "ràtto",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -4141,22 +4235,21 @@
       "it": "razzo",
       "lij": "fùrgou, fûgou",
       "tags": [
-        "trasporti"
+        "muoversi_aria"
       ]
     },
     {
       "it": "remo",
       "lij": "rémmo",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
       "it": "rete",
       "lij": "ræ",
       "tags": [
-        "pesci",
+        "muoversi_mare",
         "mestieri"
       ]
     },
@@ -4164,22 +4257,21 @@
       "it": "riccio",
       "lij": "rìsso",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "riccio di mare",
       "lij": "zìn",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
       "it": "rimorchiatore",
       "lij": "remorcheur, rimorchiatô (it)",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4292,14 +4384,14 @@
       "it": "rospo",
       "lij": "bàggio",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
       "it": "rotaia",
       "lij": "colìssa",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4320,7 +4412,7 @@
       "it": "ruota",
       "lij": "rêua",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4412,8 +4504,7 @@
       "it": "sartia",
       "lij": "sartîa",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4427,8 +4518,7 @@
       "it": "scafo",
       "lij": "scàffo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4442,8 +4532,7 @@
       "it": "scalmo",
       "lij": "scàrmo",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4464,15 +4553,14 @@
       "it": "scialuppa",
       "lij": "scialùppa, lància",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "scimmia",
       "lij": "scìmia",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -4486,14 +4574,14 @@
       "it": "scoglio",
       "lij": "schéuggio",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "scoiattolo",
       "lij": "sciórnia, vinværa, viværa",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -4514,7 +4602,7 @@
       "it": "scorpione",
       "lij": "tàncoa (sf)",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
@@ -4564,7 +4652,7 @@
       "it": "sedile",
       "lij": "sedîle, sétto",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "mestieri"
       ]
     },
@@ -4579,14 +4667,15 @@
       "it": "sella",
       "lij": "sèlla",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "sempre",
       "lij": "sénpre, de lóngo",
       "tags": [
-        "saluti"
+        "saluti",
+        "tempo_term"
       ]
     },
     {
@@ -4600,7 +4689,7 @@
       "it": "seppia",
       "lij": "sépia",
       "tags": [
-        "pesci",
+        "invertebrati",
         "cucina"
       ]
     },
@@ -4608,14 +4697,14 @@
       "it": "serbatoio",
       "lij": "serbatöio",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "serpente",
       "lij": "serpénte",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
@@ -4643,7 +4732,7 @@
       "it": "slitta",
       "lij": "slìtta",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4664,16 +4753,14 @@
       "it": "sommergibile",
       "lij": "somergìbile",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "sottomarino",
       "lij": "sotomarìn",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4694,7 +4781,7 @@
       "it": "specchietto",
       "lij": "spêgétto",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4715,7 +4802,7 @@
       "it": "spiaggia",
       "lij": "mænn-a, spiâgia, rîva do mâ, ciàzza",
       "tags": [
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4744,7 +4831,7 @@
       "it": "sportello",
       "lij": "portéllo, sportéllo",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4779,8 +4866,7 @@
       "it": "stiva",
       "lij": "stîva",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -4843,7 +4929,7 @@
       "it": "talpa",
       "lij": "tàrpa, töpo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -4864,21 +4950,21 @@
       "it": "targa",
       "lij": "tàrga",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "tartaruga",
       "lij": "tartarûga",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
       "it": "tasso",
       "lij": "tàscio",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -4899,7 +4985,7 @@
       "it": "taxi",
       "lij": "tascì, màchina da ciàssa",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "moderno"
       ]
     },
@@ -4928,7 +5014,7 @@
       "it": "telaio",
       "lij": "braghetón",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4956,7 +5042,7 @@
       "it": "tergicristallo",
       "lij": "tergicristàllo",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -4992,8 +5078,7 @@
       "it": "timone",
       "lij": "timón",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
@@ -5008,7 +5093,7 @@
       "it": "topo",
       "lij": "ràtto",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -5022,7 +5107,7 @@
       "it": "toro",
       "lij": "töo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
@@ -5043,7 +5128,7 @@
       "it": "totano",
       "lij": "tötano",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
@@ -5064,8 +5149,7 @@
       "it": "traghetto",
       "lij": "traghétto",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -5073,14 +5157,14 @@
       "lij": "tràn, tranvài",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "trattore",
       "lij": "tratô",
       "tags": [
-        "trasporti",
+        "muoversi_terra",
         "mestieri"
       ]
     },
@@ -5089,14 +5173,14 @@
       "lij": "trêno, trén",
       "tags": [
         "moderno",
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "triciclo",
       "lij": "tricîclo",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -5175,14 +5259,14 @@
       "it": "vacca",
       "lij": "vàcca",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "vagone",
       "lij": "vagón",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
@@ -5203,16 +5287,14 @@
       "it": "vela",
       "lij": "véia",
       "tags": [
-        "pesci",
-        "trasporti"
+        "muoversi_mare"
       ]
     },
     {
       "it": "veliero",
       "lij": "velê",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
@@ -5226,7 +5308,7 @@
       "it": "vespa",
       "lij": "vèspa",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
@@ -5289,7 +5371,7 @@
       "it": "vipera",
       "lij": "vìpera",
       "tags": [
-        "animali"
+        "rettili"
       ]
     },
     {
@@ -5301,7 +5383,7 @@
     },
     {
       "it": "vite",
-      "lij": "vìgna",
+      "lij": "vîa",
       "tags": [
         "mestieri"
       ]
@@ -5310,50 +5392,49 @@
       "it": "vitello",
       "lij": "vitéllo",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "volante",
       "lij": "volànte",
       "tags": [
-        "trasporti"
+        "muoversi_terra"
       ]
     },
     {
       "it": "volpe",
       "lij": "vórpe, órpe",
       "tags": [
-        "animali"
+        "mammiferi"
       ]
     },
     {
       "it": "vongola",
       "lij": "vóngola, arsélla",
       "tags": [
-        "pesci"
+        "invertebrati"
       ]
     },
     {
       "it": "zanzara",
       "lij": "sinsâa",
       "tags": [
-        "animali"
+        "insetti"
       ]
     },
     {
       "it": "zattera",
       "lij": "pónte da câfàtti",
       "tags": [
-        "trasporti",
-        "pesci"
+        "muoversi_mare"
       ]
     },
     {
       "it": "zecca",
       "lij": "zécca, sécca",
       "tags": [
-        "animali"
+        "invertebrati"
       ]
     },
     {
@@ -5377,6 +5458,1070 @@
       "tags": [
         "cucina",
         "piante_commestibili"
+      ]
+    },
+    {
+      "it": "aspide",
+      "lij": "àspou sórdo",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "biscia d'acqua",
+      "lij": "bìscia d’ægoa",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "camaleonte",
+      "lij": "camaleónte",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "cobra",
+      "lij": "cöbra",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "coccodrillo",
+      "lij": "cocodrìllo",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "geco",
+      "lij": "scorpión",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "girino",
+      "lij": "bageu",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "iguana",
+      "lij": "igoâna",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "orbettino",
+      "lij": "sangoéggia, òrbetìn, sixélla",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "pitone",
+      "lij": "pitón",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "raganella",
+      "lij": "rænétta",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "salamandra",
+      "lij": "scilvèstro",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "serpente marino",
+      "lij": "serpénte mæn",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "testuggine",
+      "lij": "tartarûga",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "tritone",
+      "lij": "tritón",
+      "tags": [
+        "rettili"
+      ]
+    },
+    {
+      "it": "bombo",
+      "lij": "reciòcco",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "cicala",
+      "lij": "çigâa",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "cimice",
+      "lij": "scìmixa",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "coccinella",
+      "lij": "dêdê, dædæ",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "crisalide",
+      "lij": "crizàlide",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "falena",
+      "lij": "farfàlla",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "libellula",
+      "lij": "masapræve",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "lucciola",
+      "lij": "ciæbèlla",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "mantide religiosa",
+      "lij": "catænn-a divöta",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "moscerino",
+      "lij": "moscìn",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "piattola",
+      "lij": "ciatèlla",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "scarabeo",
+      "lij": "scarabêo",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "scarafaggio",
+      "lij": "bagón",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "tafano",
+      "lij": "chicòtto",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "tarlo / tarma / tignola",
+      "lij": "càmoa",
+      "tags": [
+        "insetti"
+      ]
+    },
+    {
+      "it": "acaro rosso",
+      "lij": "pelisón",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "astice",
+      "lij": "longobàrdo",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "centopiedi / millepiedi",
+      "lij": "çentogànbe",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "corallo",
+      "lij": "coâlo",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "dattero di mare",
+      "lij": "dàtou de mâ",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "paguro",
+      "lij": "benàrdo, cafarón",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "patella",
+      "lij": "patélla",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "polpo muschiato",
+      "lij": "moscardìn",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "sanguisuga",
+      "lij": "sangoétta",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "scampo",
+      "lij": "scànpo",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "spugna",
+      "lij": "spónzia",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "stella marina",
+      "lij": "stélla de mâ",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "verme",
+      "lij": "vèrme",
+      "tags": [
+        "invertebrati"
+      ]
+    },
+    {
+      "it": "rana pescatrice",
+      "lij": "bùdego, gianéllo",
+      "tags": [
+        "pesci"
+      ]
+    },
+    {
+      "it": "agarico delizioso (sanguinello)",
+      "lij": "fónzo de pìn, sangoìn",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "agarico delle nebbie",
+      "lij": "pevèn",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "chiodino",
+      "lij": "stachétta, aguêto",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "ditole",
+      "lij": "diête",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "finferlo / gallinaccio",
+      "lij": "galétto, galinétta, bibìn",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "fungo mugnaio",
+      "lij": "abâia",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "fungo velenoso",
+      "lij": "fónzo téuscego",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "gambo del fungo",
+      "lij": "câsigión",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "mazza di tamburo",
+      "lij": "trólla",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "moreccio",
+      "lij": "bertón",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "ovolo",
+      "lij": "boêuo",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "ovolo malefico",
+      "lij": "spàrti-parénti",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "porcino",
+      "lij": "fónzo néigro",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "porcino giallo",
+      "lij": "verìnn-a",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "porcino malefico",
+      "lij": "feràndo",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "prataiolo",
+      "lij": "præleu",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "prataiolo selvatico",
+      "lij": "terón, terólla",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "prugnolo",
+      "lij": "spinaiêu, spinarêu",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "rossola",
+      "lij": "fùnzo castagnêu",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "spugnola",
+      "lij": "sponziêua, pisciacàn",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "tartufo",
+      "lij": "trìfolo",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "vescia di lupo",
+      "lij": "véscia de lô, tésta de mòrto",
+      "tags": [
+        "funghi"
+      ]
+    },
+    {
+      "it": "antichità",
+      "lij": "antighitæ",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "tarda antichità",
+      "lij": "tàrda antighitæ",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "preistoria",
+      "lij": "preistöia",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "medioevo",
+      "lij": "medioêvo",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "rinascimento",
+      "lij": "rinasciménto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "età moderna",
+      "lij": "etæ modèrna",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "età contemporanea",
+      "lij": "etæ contenporània",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "quattrocento",
+      "lij": "quatroçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "cinquecento",
+      "lij": "çinqueçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "seicento",
+      "lij": "seiçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "settecento",
+      "lij": "sèteçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "ottocento",
+      "lij": "eutoçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "novecento",
+      "lij": "nêuveçénto",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "era",
+      "lij": "êra",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "epoca",
+      "lij": "época",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "età",
+      "lij": "etæ",
+      "tags": [
+        "tempo_ere"
+      ]
+    },
+    {
+      "it": "gennaio",
+      "lij": "zenâ",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "febbraio",
+      "lij": "frevâ",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "marzo",
+      "lij": "màrso",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "aprile",
+      "lij": "arvî",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "maggio",
+      "lij": "màzzo",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "giugno",
+      "lij": "zùgno",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "luglio",
+      "lij": "lùggio",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "agosto",
+      "lij": "agósto",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "settembre",
+      "lij": "seténbre",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "ottobre",
+      "lij": "òtôbre",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "novembre",
+      "lij": "novénbre",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "dicembre",
+      "lij": "dexénbre",
+      "tags": [
+        "tempo_mesi"
+      ]
+    },
+    {
+      "it": "lunedì",
+      "lij": "lunesdì",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "martedì",
+      "lij": "mâtesdì, martesdì",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "mercoledì",
+      "lij": "mâcordì",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "giovedì",
+      "lij": "zéuggia",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "venerdì",
+      "lij": "venardì",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "sabato",
+      "lij": "sàbbo",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "domenica",
+      "lij": "doménega",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "giorno feriale",
+      "lij": "giórno d’êuvéi",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "giorno festivo",
+      "lij": "giórno de fèsta",
+      "tags": [
+        "tempo_giorni"
+      ]
+    },
+    {
+      "it": "alba",
+      "lij": "àrba",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "aurora",
+      "lij": "ouröra",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "mattino / mattina",
+      "lij": "matìn, matìnn-a",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "mezzogiorno",
+      "lij": "mêzogiórno",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "pomeriggio",
+      "lij": "dòppodisnâ, dòppoprànso",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "vespro",
+      "lij": "vèspro",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "tramonto",
+      "lij": "tramónto",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "imbrunire",
+      "lij": "fâse séia, in sciô fâ da séia",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "sera",
+      "lij": "séia",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "serata",
+      "lij": "seiànn-a",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "notte",
+      "lij": "néutte",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "nottata",
+      "lij": "notoànn-a",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "mezzanotte",
+      "lij": "mêzanéutte",
+      "tags": [
+        "tempo_fasi"
+      ]
+    },
+    {
+      "it": "secondo",
+      "lij": "segóndo",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "minuto",
+      "lij": "menûto, minûto",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "ora",
+      "lij": "ôa",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "giorno",
+      "lij": "giórno",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "giornata",
+      "lij": "giornâ",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "settimana",
+      "lij": "setemànn-a",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "mese",
+      "lij": "méize",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "stagione",
+      "lij": "stagión",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "primavera",
+      "lij": "primavéia",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "estate",
+      "lij": "stæ",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "autunno",
+      "lij": "ötùnno, aotùnno",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "inverno",
+      "lij": "invèrno",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "anno",
+      "lij": "ànno",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "annata",
+      "lij": "anâ",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "biennio",
+      "lij": "biénio",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "lustro",
+      "lij": "lùstro",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "decennio",
+      "lij": "decénio, dêx’ànni",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "secolo",
+      "lij": "sécolo",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "millennio",
+      "lij": "milénio",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "eternità",
+      "lij": "eternitæ",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "attimo",
+      "lij": "àtimo",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "istante",
+      "lij": "istànte",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "momento",
+      "lij": "moménto",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "tempo",
+      "lij": "ténpo",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "durata",
+      "lij": "duâta",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "passato",
+      "lij": "pasòu",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "presente",
+      "lij": "prezénte",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "futuro",
+      "lij": "futûro",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "oggi",
+      "lij": "ancheu",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "ieri",
+      "lij": "vêi",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "ieri l'altro",
+      "lij": "avantêi, vantêi",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "domani",
+      "lij": "domàn",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "mai",
+      "lij": "mâi",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "presto",
+      "lij": "fîto",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "tardi",
+      "lij": "tàrdi",
+      "tags": [
+        "tempo_term"
+      ]
+    },
+    {
+      "it": "calendario",
+      "lij": "calendâio, lunâio",
+      "tags": [
+        "tempo_term"
       ]
     }
   ]
