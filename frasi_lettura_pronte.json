@@ -535,7 +535,7 @@
   },
   {
     "id": 96,
-    "lij": "Ciù de 'na vòtta, pe a poîa, a l'aviéiva vosciûo tornâ inderê ma a seu misción a l'à senpre convìnta a anâ avànti.",
+    "lij": "Ciù de 'na vòtta, pe a poîa, a l'aviéiva vosciûo tornâ inderê ma a seu misción a l'à sénpre convìnta a anâ avànti.",
     "it": "Più d'una volta, per la paura, avrebbe voluto tornare indietro ma la sua missione la convinse sempre ad andare avanti.",
     "fonte": "A Scirenétta"
   },
@@ -2623,7 +2623,7 @@
   },
   {
     "id": 491,
-    "lij": "L'insegnaménto ciù inportante, però, o l'é quéllo de inparâ senpre dai pròpri sbalî, pe no cazze torna in erô.",
+    "lij": "L'insegnaménto ciù inportante, però, o l'é quéllo de inparâ sénpre dai pròpri sbalî, pe no cazze torna in erô.",
     "it": "L'insegnamento più importante, però, è quello di imparare sempre dai propri sbagli, per non cadere di nuovo in errore.",
     "fonte": "O Jack e o Faxêu Màgico"
   },
@@ -3631,7 +3631,7 @@
   },
   {
     "id": 682,
-    "lij": "Se no ti peu vestî de sæa, véstite de lànn-a, ti saiæ tranquìllo e no ti ricoriæ a- a Cazànn-a",
+    "lij": "Se no ti peu vestî de sæa, véstite de lànn-a, ti saiæ tranquìllo e no ti ricoriæ a-a Cazànn-a",
     "it": "se non puoi vestirti di seta, vestiti di lana, sarai tranquillo e non ricorrerai alla Casana",
     "fonte": "Nuovo Dizionario (.docx)"
   },
@@ -4021,8 +4021,8 @@
   },
   {
     "id": 755,
-    "lij": "«Pòsso restâ chi tùtta a néutte – gh’à rispòsto o Blórry con âia de degnaçión, cómme s’o fésse ’na gròssa conceçión –",
-    "it": "«Posso restare qui tutta la notte – gli ha risposto Blorry con aria di degnazione, come se facesse una grossa concessione –",
+    "lij": "«Pòsso restâ chi tùtta a néutte – gh’à rispòsto o Blórry con âia de degnaçión, cómme s’o fésse ’na gròssa conceçión.",
+    "it": "«Posso restare qui tutta la notte – gli ha risposto Blorry con aria di degnazione, come se facesse una grossa concessione.",
     "fonte": "Materiale (ANNE FRANK - Racconti .docx)"
   },
   {
@@ -5377,8 +5377,14 @@
   },
   {
     "id": 1001,
-    "lij": "L’Uspiâ de Sàn Ròcco a Porto de Ripetta, dîto ascì de Ascôze, o l’êa stæto tiòu sciù da l’Arçiconfratèrnita di òsti e di barcaieu ch’a l’àiva in dotaçión ascì a vixìnn-a Gêxa de Sàn Ròcco a l’Aogustêo.",
-    "it": "L'ospedale di San Rocco a Porto di Ripetta, detto anche delle Celate, era stato costruito dall'Arciconfraternita degli osti e dei barcaioli che aveva in dotazione anche l'adiacente chiesa di San Rocco all'Augusteo.",
+    "lij": "L’Uspiâ de Sàn Ròcco a Pòrto de Ripetta, dîto ascì de Ascôze, o l’êa stæto tiòu sciù da l’Arçiconfratèrnita di òsti e di barcaieu.",
+    "it": "L'ospedale di San Rocco a Porto di Ripetta, detto anche delle Celate, era stato costruito dall'Arciconfraternita degli osti e dei barcaioli.",
+    "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
+  },
+  {
+    "id": 1646,
+    "lij": "Sta confratèrnita a l’àiva in dotaçión ascì a vixìnn-a Gêxa de Sàn Ròcco a l’Aogustêo.",
+    "it": "Questa confraternita aveva in dotazione anche l'adiacente chiesa di San Rocco all'Augusteo.",
     "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
   },
   {
@@ -5425,8 +5431,14 @@
   },
   {
     "id": 1009,
-    "lij": "Se ’n’ascôza a moîva de pàrto, o sò còrpo o l’êa asoteròu inte ’n canposànto riservòu, fêua da Pòrta do Pòpolo, e a sò tónba a l’êa segnâ co-o nùmero che gh’àiva dæto l’uspiâ.",
-    "it": "Se una celata moriva di parto, il suo corpo era seppellito in un cimitero riservato, fuori Porta del Popolo, e la sua tomba era indicata col numero di accesso all'ospedale.",
+    "lij": "Se ’n’ascôza a moîva de pàrto, o sò còrpo o l’êa asoteròu inte ’n canposànto riservòu, fêua da Pòrta do Pòpolo.",
+    "it": "Se una celata moriva di parto, il suo corpo era seppellito in un cimitero riservato, fuori Porta del Popolo.",
+    "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
+  },
+  {
+    "id": 1647,
+    "lij": "A sò tónba a l’êa segnâ co-o nùmero che gh’àiva dæto l’uspiâ.",
+    "it": "La sua tomba era indicata col numero di accesso all'ospedale.",
     "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
   },
   {
@@ -5587,14 +5599,26 @@
   },
   {
     "id": 1036,
-    "lij": "Into 1892 l’uspiâ de Sàn Ròcco, ò de Ascôze o l’é stæto soprèsso e i locâli a-o ciàn terén són stæti cangiæ inta Sâla Sganbâti e dêuviæ pe-i concèrti de l’Académia de Sànta Çeçilia.",
-    "it": "Nel 1892 fu soppresso l'ospedale di San Rocco, o delle Celate e i locali al piano terreno furono trasformati nella Sala Sgambati e utilizzati per i concerti dell'Accademia di Santa Cecilia.",
+    "lij": "Into 1892 l’uspiâ de Sàn Ròcco, ò de Ascôze, o l’é stæto soprèsso e i locâli a-o ciàn terén són stæti cangiæ.",
+    "it": "Nel 1892 fu soppresso l'ospedale di San Rocco, o delle Celate, e i locali al piano terreno furono trasformati.",
+    "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
+  },
+  {
+    "id": 1648,
+    "lij": "Són diventæ a Sâla Sganbâti, dêuviâ pe-i concèrti de l’Académia de Sànta Çeçilia.",
+    "it": "Divennero la Sala Sgambati, utilizzata per i concerti dell'Accademia di Santa Cecilia.",
     "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
   },
   {
     "id": 1037,
-    "lij": "Tùtte e pagioæ són stæte portæ a l’uspiâ de Sàn Gioâne, dónde ’n’estremitæ a pàrte, drénto a ’na torétta, con 8 pòsti létto, a l’é stæta destinâ a-e ascôze e a l’é stæta operànte scinn’a-a fìn di ànni quarànta do Neuveçénto.",
-    "it": "Tutte le partorienti furono trasferite all'ospedale di San Giovanni, dove un'ala a parte, dentro un torrino, con 8 posti letto, fu destinata alle celate e rimase operante fino alla fine degli anni quaranta del Novecento.",
+    "lij": "Tùtte e pagioæ són stæte portæ a l’uspiâ de Sàn Gioâne, dónde ’na torétta con 8 pòsti létto a l’é stæta destinâ a-e ascôze.",
+    "it": "Tutte le partorienti furono trasferite all'ospedale di San Giovanni, dove un torrino con 8 posti letto fu destinato alle celate.",
+    "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
+  },
+  {
+    "id": 1649,
+    "lij": "Sta seçión riservâ a l’é stæta operànte scìnn-a-a fìn di ànni quarànta do Neuveçénto.",
+    "it": "Questa sezione riservata rimase operante fino alla fine degli anni quaranta del Novecento.",
     "fonte": "Ospiâ de Sàn Ròcco (Faustina)"
   },
   {
@@ -5611,74 +5635,146 @@
   },
   {
     "id": 1040,
-    "lij": "Ànni fa, fòscia a-o sécolo pasòu, (A stöia a l’é za vêgia, ma-a l’é vêa) Gh’êa a Zêna, in Monestê rìcco, avoxòu, Fra quélli de tànti Órdini che gh’êa, Dôve e Móneghe tùtte, êan reclutæ Inte prìmme famìgge da çitæ.",
-    "it": "Anni fa, forse nel secolo scorso, (La storia è già vecchia, ma è vera) C’era a Genova, un Monastero ricco, rinomato, Tra quelli dei tanti Ordini che c’erano, Dove tutte le Suore erano reclutate Nelle migliori famiglie della città.",
+    "lij": "Ànni fa, fòscia a-o sécolo pasòu — a stöia a l’é za vêgia, ma a l’é vêa — gh’êa a Zêna in Monestê rìcco e avoxòu.",
+    "it": "Anni fa, forse nel secolo scorso — la storia è già vecchia, ma è vera — c’era a Genova un Monastero ricco e rinomato.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1650,
+    "lij": "Fra quélli de tànti Órdini che gh’êa, e Móneghe tùtte êan reclutæ inte prìmme famìgge da çitæ.",
+    "it": "Tra quelli dei tanti Ordini che c’erano, tutte le Suore erano reclutate nelle migliori famiglie della città.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1041,
-    "lij": "Ve làscio dî, se quéste moneghétte, Tiæ sciù da-o poère e-a moère into cotón, Se farçîvan de gnàgnoe e de cogétte ’Na vòtta lighæ da-a profesción, E tescéndo da lô cómme i cochétti, Se sfogâvan in fràsche e patirétti.",
-    "it": "Potete immaginarvi se queste suorine, Allevate dal paparino e dalla mammina nel cotone, Si imbottivano di sdolcinatezze e di scemate Una volta vincolate dalla loro scelta di vita, E tessendo fra loro come bachi da seta, Si sfogavano con carezze e languorini.",
+    "lij": "Ve làscio dî se quéste moneghétte, tiæ sciù da-o poæ e-a moæ into cotón, se farçîvan de gnàgnoe e de cogétte ’na vòtta lighæ da-a profesción.",
+    "it": "Potete immaginarvi se queste suorine, allevate dal paparino e dalla mammina nel cotone, si imbottivano di sdolcinatezze una volta vincolate dalla scelta di vita.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1651,
+    "lij": "E tescéndo da lô cómme i cochétti, se sfogâvan in fràsche e patirétti.",
+    "it": "E tessendo fra loro come bachi da seta, si sfogavano con carezze e languorini.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1042,
-    "lij": "Ma pe quànte se pòsse êse ciamæ, Segóndo s’ûza dî comuneménte, A-o móndo e a-e séu tànte vanitæ, No gh’é chi ghe renónçie inpuneménte, E da-o ciù a-o mêno, in ògni condiçión, I sénsi vêuan fâ védde che ghe són.",
-    "it": "Ma per quanto si possa avere la vocazione, Come si usa dire comunemente, Al mondo e alle sue tante vanità, Non c’è chi vi rinunci impunemente, E in misura maggiore o minore, in ogni condizione, I sensi vogliono far vedere che ci sono.",
+    "lij": "Ma pe quànte se pòsse êse ciamæ, segóndo s’ûza dî comuneménte, a-o móndo e a-e séu tànte vanitæ, no gh’é chi ghe renónçie inpuneménte.",
+    "it": "Ma per quanto si possa avere la vocazione, come si usa dire comunemente, al mondo e alle sue tante vanità non c’è chi vi rinunci impunemente.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1652,
+    "lij": "E da-o ciù a-o mêno, in ògni condiçión, i sénsi vêuan fâ védde che ghe són.",
+    "it": "E in misura maggiore o minore, in ogni condizione, i sensi vogliono far vedere che ci sono.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1043,
-    "lij": "E coscì quéste fìgge do Segnô, Pe quànte se-a pasésan in rozâi, A fâ tórte, bonboìn d’ògni savô, A inquadrâ di Gexù, di Reliquâi, A despêto de sti da fæ, sti pìggia e pösa, Se sentîvan mancâ senpre ’na cösa.",
-    "it": "E così queste figlie del Signore, Per quanto passassero il tempo in rosari, A preparare torte, dolcetti di ogni sapore, A soffermarsi ad osservare Gesù e Reliquiari, Malgrado queste cose da fare, questi tran tran, Sentivano sempre la mancanza di una cosa.",
+    "lij": "E coscì quéste fìgge do Segnô se-a pasâvan in rozâi, a fâ tórte, bonboìn d’ògni savô, a inquadrâ di Gexù e di Reliquâi.",
+    "it": "E così queste figlie del Signore passavano il tempo in rosari, a preparare torte e dolcetti di ogni sapore, a osservare Gesù e Reliquiari.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1653,
+    "lij": "Ma a despêto de sti da fæ e sti pìggia e pösa, se sentîvan mancâ sénpre ’na cösa.",
+    "it": "Ma malgrado queste cose da fare, questo tran tran, sentivano sempre la mancanza di una cosa.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1044,
-    "lij": "E da quésto i rigoàrdi e a conpasción Pò-u càn de l’òrto e-o gàtto da cuxìnn-a, O bezéugno d’espànde a seu afeçión Se no âtro in sce ’n’öca, ’na galìnn-a, D’avéi quarcösa, insómma da caresâ Pò-u bezéugno che ògnùn sénte d’amâ",
-    "it": "E da ciò derivavano quelle attenzioni e tenerezze Per il cane dell’orto ed il gatto della cucina, Il bisogno di espandere il proprio affetto Se non altro su un’oca, una gallina, Di avere qualcosa, insomma, da accarezzare Per il bisogno che ognuno sente di amare",
+    "lij": "E da quésto i rigoàrdi e a conpasción pò-u càn de l’òrto e-o gàtto da cuxìnn-a, o bezéugno d’espànde a seu afeçión in sce ’n’öca ò ’na galìnn-a.",
+    "it": "E da ciò derivavano quelle attenzioni e tenerezze per il cane dell’orto e il gatto della cucina, il bisogno di espandere il proprio affetto su un’oca o una gallina.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1654,
+    "lij": "D’avéi quarcösa, insómma, da caresâ, pò-u bezéugno che ògnùn sénte d’amâ.",
+    "it": "Di avere qualcosa, insomma, da accarezzare, per il bisogno che ognuno sente di amare.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1045,
-    "lij": "Sci, ma a galìnn-a, l’öca, o gàtto, o càn, N’êan mànco, cómme diêmo, o séu ideâle, Voéivan quarcösa da tegnîse in màn, Ch’o pigésse de fràsche e-o poêse fâle; E indecîze in sce quésto, ciù che quéllo, Aviéivan dexideròu tùtte ’n öxéllo!",
-    "it": "Sì, ma la gallina, l’oca, il gatto, il cane, Non erano nemmeno, come diremo, il loro ideale, Volevano qualcosa da tenere in mano, Che prendesse le coccole e potesse farle; E indecise su questo, piuttosto che quello, Avrebbero desiderato tutte un uccello!",
+    "lij": "Sci, ma a galìnn-a, l’öca, o gàtto, o càn, n’êan mànco, cómme diêmo, o séu ideâle; voéivan quarcösa da tegnîse in màn, ch’o pigésse de fràsche e-o poêse fâle.",
+    "it": "Sì, ma la gallina, l’oca, il gatto, il cane non erano nemmeno, come diremo, il loro ideale; volevano qualcosa da tenere in mano, che prendesse le coccole e potesse farle.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1655,
+    "lij": "E indecîze in sce quésto ciù che quéllo, aviéivan dexideròu tùtte ’n öxéllo!",
+    "it": "E indecise su questo piuttosto che quello, avrebbero desiderato tutte un uccello!",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1046,
-    "lij": "In öxéllo? — Segûo! Ma l’esensiâle O stâva inte l’avéine l’adexión, O nùlla òsta do Pàddre Spiritoâle, O quæ avéndo o manézzo e a direçión De coscénse de tùtto o Monestê, D’in âto in bàsso, o comandâva lê.",
-    "it": "Un uccello? — Sicuro! Ma l’essenziale Era averne l’approvazione, Il nulla osta, del Padre Spirituale, Il quale avendo l’amministrazione e la guida Delle coscienze di tutto il Monastero, Con alterigia, comandava lui.",
+    "lij": "In öxéllo? Segûo! Ma l’esensiâle o stâva inte l’avéine l’adexión, o nùlla òsta do Pàddre Spiritoâle.",
+    "it": "Un uccello? Sicuro! Ma l’essenziale era averne l’approvazione, il nulla osta del Padre Spirituale.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1656,
+    "lij": "O quæ, avéndo o manézzo e a direçión de coscénse de tùtto o Monestê, d’in âto in bàsso o comandâva lê.",
+    "it": "Il quale, avendo l’amministrazione e la guida delle coscienze di tutto il Monastero, con alterigia comandava lui.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1047,
-    "lij": "Sto Pàddre o l’êa in canònico do Dòmmo, Bén pasciûo, rióndo, frésco e colorîo, Bónn-a pàsta se voémmo, e galantòmmo, Ma ’n fóndo in âzenón câsòu e vestîo, Che però o l’òstentâva pe polìtica, ’Na coscénsa rigorôza e stìtica.",
-    "it": "Questo Padre era un canonico del Duomo, Ben pasciuto, rotondo, fresco e colorito, Una pasta d’uomo se vogliamo, e galantuomo, Ma in fondo un asino calzato e vestito, Che però ostentava per politica, Una coscienza rigorosa e stringente.",
+    "lij": "Sto Pàddre o l’êa in canònico do Dòmmo, bén pasciûo, rióndo, frésco e colorîo, bónn-a pàsta se voémmo, e galantòmmo.",
+    "it": "Questo Padre era un canonico del Duomo, ben pasciuto, rotondo, fresco e colorito, una pasta d’uomo se vogliamo, e galantuomo.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1657,
+    "lij": "Ma ’n fóndo o l’êa ’n âzenón câsòu e vestîo, ch’o l’òstentâva pe polìtica ’na coscénsa rigorôza e stìtica.",
+    "it": "Ma in fondo era un asino calzato e vestito, che ostentava per politica una coscienza rigorosa e stringente.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1048,
-    "lij": "Perché avéndo inparòu p’esperiénsa Che pe vîve co-e dònne, e comandâ, Bezeugnâva adêuviâ da prepoténsa, No lasciâle riflètte e raxonâ; O gh’inpîva a çervélla de luçîe, A coscénsa de scrùpoli e de poîe.",
-    "it": "Perché avendo imparato per esperienza Che per vivere con le donne, e comandare, Bisognava usare prepotenza, Non lasciarle riflettere e ragionare; Riempiva loro la testa di balle, La coscienza di scrupoli e di paure.",
+    "lij": "Avéndo inparòu p’esperiénsa che pe vîve co-e dònne e comandâ bezeugnâva adêuviâ da prepoténsa e no lasciâle riflètte e raxonâ.",
+    "it": "Avendo imparato per esperienza che per vivere con le donne e comandare bisognava usare prepotenza e non lasciarle riflettere e ragionare.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1658,
+    "lij": "O gh’inpîva a çervélla de luçîe e a coscénsa de scrùpoli e de poîe.",
+    "it": "Riempiva loro la testa di balle e la coscienza di scrupoli e di paure.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1049,
-    "lij": "E-o l’avéiva ridûte de mainêa, (De ciù che êan za ristréite d’intelètto) Che no poéiva vegnîghe ciù ’n’idêa, No ghe poéiva scapâ mànco ciù in pétto, Che ne faxéivan ’n câxo de coscénsa Da portâlo a l’artâ da peniténsa.",
-    "it": "E le aveva ridotte in uno stato tale, (Anche considerato che erano già poco intelligenti) Che non poteva più venire loro un’idea, Non poteva più scappare loro nemmeno un peto, Che ne facevano un caso di coscienza Da dover confessare.",
+    "lij": "E-o l’avéiva ridûte de mainêa, de ciù che êan za ristréite d’intelètto, che no poéiva vegnîghe ciù ’n’idêa.",
+    "it": "E le aveva ridotte in uno stato tale, anche considerato che erano già poco intelligenti, che non poteva più venire loro un’idea.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1659,
+    "lij": "No ghe poéiva scapâ mànco ciù in pétto, che ne faxéivan ’n câxo de coscénsa da portâlo a l’artâ da peniténsa.",
+    "it": "Non poteva più scappare loro nemmeno un peto, che ne facevano un caso di coscienza da dover confessare.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1050,
-    "lij": "L’ êa za do bèllo, che a-o confescionâio, O s’êa acòrto da çèrte reticénse, De véuggie mâ esprèsse e de ’n frazâio, Ch’o notâva in reméscio inte coscénse; Ma cöse diàscoa mâi, voêsan dî, O no l’avéiva mâi posciûo capî.",
-    "it": "Era già parecchio, che al confessionale, Si era accorto da certe reticenze, Di voglie male espresse e di un frasario, Che dimostrava un turbamento nelle coscienze; Ma cosa diavolo volessero dire, Non aveva mai potuto capirlo.",
+    "lij": "L’êa za do bèllo che a-o confescionâio o s’êa acòrto da çèrte reticénse, de véuggie mâ esprèsse e de ’n frazâio ch’o notâva in reméscio inte coscénse.",
+    "it": "Era già parecchio che al confessionale si era accorto da certe reticenze, da voglie male espresse e da un frasario che dimostrava un turbamento nelle coscienze.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1660,
+    "lij": "Ma cöse diàscoa mâi voêsan dî, o no l’avéiva mâi posciûo capî.",
+    "it": "Ma cosa diavolo volessero dire, non aveva mai potuto capirlo.",
     "fonte": "O Papagàllo"
   },
   {
     "id": 1051,
-    "lij": "O bèllo o l’êa che tùtte in generâle, Mogognâvan a stéssa scinfonîa, De mòddo che o pövio Pàddre Spiritôale No savéndo spiegâ tànta armonîa, O s’é mìsso in sospètto, o s’é sciâtòu, Anastàndo in gravìscimo pecòu.",
-    "it": "Il bello era che tutte in generale, Borbottavano la stessa tiritera, Cosicché il Padre Spirituale Non sapendo spiegare tanta concordanza, Si insospettì, si turbò, Fiutando un peccato gravissimo.",
+    "lij": "O bèllo o l’êa che tùtte in generâle mogognâvan a stéssa scinfonîa.",
+    "it": "Il bello era che tutte in generale borbottavano la stessa tiritera.",
+    "fonte": "O Papagàllo"
+  },
+  {
+    "id": 1661,
+    "lij": "De mòddo che o pövio Pàddre Spiritôale, no savéndo spiegâ tànta armonîa, o s’é mìsso in sospètto anastàndo in gravìscimo pecòu.",
+    "it": "Cosicché il Padre Spirituale, non sapendo spiegare tanta concordanza, si insospettì fiutando un peccato gravissimo.",
     "fonte": "O Papagàllo"
   },
   {
@@ -5737,8 +5833,14 @@
   },
   {
     "id": 1061,
-    "lij": "Ma a quélli che l’àn acugéito,o gh’à dæto o potêre de diventâ fìggi de Dîo: a quélli che crédan into sò nómme, i quæ, no da-o sàngoe, ni da-o voéi de càrne, ni da-o voéi d’òmmo, ma da Dîo són stæti generæ.",
-    "it": "Ma a quelli che l'hanno accolto ha dato il potere di diventare figli di Dio: a quelli che credono nel suo nome, i quali non da sangue, né da volere di carne, né da volere d'uomo, ma da Dio sono stati generati.",
+    "lij": "Ma a quélli che l’àn acugéito, o gh’à dæto o potêre de diventâ fìggi de Dîo.",
+    "it": "Ma a quelli che l'hanno accolto ha dato il potere di diventare figli di Dio.",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1662,
+    "lij": "A quélli che crédan into sò nómme, i quæ, no da-o sàngoe, ni da-o voéi de càrne, ni d’òmmo, ma da Dîo són stæti generæ.",
+    "it": "A quelli che credono nel suo nome, i quali non da sangue, né da volere di carne, né d'uomo, ma da Dio sono stati generati.",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -5767,8 +5869,14 @@
   },
   {
     "id": 1066,
-    "lij": "O Gioâne o ghe rénde testimoniànsae o crîa: «Vò-u chi l’òmmo do quæ mi ò dîto: Quéllo ch’o vén dòppo de mio m’é pasòu avànti,perché o gh’êa prìmma de mi».",
-    "it": "Giovanni gli rende testimonianza e grida: «Ecco l'uomo del quale ho detto: Colui che viene dopo di me mi è passato avanti, perché era prima di me».",
+    "lij": "O Gioâne o ghe rénde testimoniànsa e o crîa: «Vò-u chi l’òmmo do quæ mi ò dîto».",
+    "it": "Giovanni gli rende testimonianza e grida: «Ecco l'uomo del quale ho detto».",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1687,
+    "lij": "«Quéllo ch’o vén dòppo de mi o m’é pasòu avànti, perché o gh’êa prìmma de mi».",
+    "it": "«Colui che viene dopo di me mi è passato avanti, perché era prima di me».",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -5821,8 +5929,14 @@
   },
   {
     "id": 1075,
-    "lij": "O Gioâne o gh’à rispòsto: «Mi batézzo con l’ægoa, ma in mêzo a voî ghe sta un che voî no conoscéi, un ch’o vén dòppo de mi, a-o quæ mi no són dégno de desligâghe i sàndali».",
-    "it": "Giovanni ha risposto loro: «Io battezzo con l'acqua, ma in mezzo a voi sta uno che voi non conoscete, uno che viene dopo di me, al quale io non sono degno di sciogliere i sandali».",
+    "lij": "O Gioâne o gh’à rispòsto: «Mi batézzo con l’ægoa, ma in mêzo a voî ghe sta un che voî no conoscéi».",
+    "it": "Giovanni ha risposto loro: «Io battezzo con l'acqua, ma in mezzo a voi sta uno che voi non conoscete».",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1663,
+    "lij": "«O l’é un ch’o vén dòppo de mi, a-o quæ mi no són dégno de desligâghe i sàndali».",
+    "it": "«È uno che viene dopo di me, al quale io non sono degno di sciogliere i sandali».",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -5839,8 +5953,14 @@
   },
   {
     "id": 1078,
-    "lij": "Mi no-o conoscéiva, ma chi m’à mandòu a batezâ con l’ægoa, o m’àiva dîto: L’òmmo in sciô quæ ti ti vediæ chinâ e restâ o Spìrito o l’é quéllo ch’o batézza into Spìrito Sànto.",
-    "it": "Io non lo conoscevo, ma chi mi ha mandato a battezzare con l'acqua mi aveva detto: L'uomo sul quale vedrai scendere e rimanere lo Spirito è colui che battezza nello Spirito Santo.",
+    "lij": "Mi no-o conoscéiva, ma chi m’à mandòu a batezâ con l’ægoa o m’àiva avertîo.",
+    "it": "Io non lo conoscevo, ma chi mi ha mandato a battezzare con l'acqua mi aveva avvertito.",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1664,
+    "lij": "«L’òmmo in sciô quæ ti ti vediæ chinâ e restâ o Spìrito o l’é quéllo ch’o batézza into Spìrito Sànto».",
+    "it": "«L'uomo sul quale vedrai scendere e rimanere lo Spirito è colui che battezza nello Spirito Santo».",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -5851,8 +5971,8 @@
   },
   {
     "id": 1080,
-    "lij": "O giórno dòppo o Gioâne o l’êa ancón la con doî di sò discépoli e o l’à fisòu i éuggi in sciô Gexù ch’o pasâva e o l’à dîto: «Vò-u li o bæ de Dîo!».",
-    "it": "Il giorno dopo Giovanni era ancora là con due dei suoi discepoli e, fissando gli occhi su Gesù che passava, disse: «Ecco l'agnello di Dio!».",
+    "lij": "O giórno dòppo o Gioâne o l’êa là con doî sò discépoli e, fisàndo i éuggi in sciô Gexù ch’o pasâva, o l’à dîto: «Vò-u lì o bæ de Dîo!».",
+    "it": "Il giorno dopo Giovanni era là con due dei suoi discepoli e, fissando gli occhi su Gesù che passava, disse: «Ecco l'agnello di Dio!».",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -5911,8 +6031,8 @@
   },
   {
     "id": 1090,
-    "lij": "O Féipo o l’à incontròu o Natanæle e o gh’à dîto: «Èmmo atrovòu quéllo do quæ o l’à scrîto o Mozè inta Lézze e i Profêti, o Gexù, fìggio do Giöxèppe de Nàz- aret».",
-    "it": "Filippo incontrò Natanaele e gli disse: «Abbiamo trovato colui del quale ha scritto Mosè nella Legge e i Profeti, Gesù, figlio di Giuseppe di Nazaret».",
+    "lij": "O Féipo o l’à incontròu o Natanæle e o gh’à dîto: «Èmmo atrovòu quéllo scrîto da-o Mozè e da-i Profêti: o Gexù, fìggio do Giöxèppe de Nàzaret».",
+    "it": "Filippo incontrò Natanaele e gli disse: «Abbiamo trovato colui del quale hanno scritto Mosè e i Profeti: Gesù, figlio di Giuseppe di Nazaret».",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -6001,7 +6121,7 @@
   },
   {
     "id": 1105,
-    "lij": "E o Gexù o gh’à dîto: «Inpî d’ægoa e giâre», e l’àn inpîe scìnn- a-a zìnn-a.",
+    "lij": "E o Gexù o gh’à dîto: «Inpî d’ægoa e giâre», e l’àn inpîe scìnn-a a-a zìnn-a.",
     "it": "E Gesù ha detto loro: «Riempite d'acqua le giarre», e le hanno riempite fino all'orlo.",
     "fonte": "L'Evangeio do Gioane"
   },
@@ -6037,7 +6157,7 @@
   },
   {
     "id": 1111,
-    "lij": "I discépoli se són aregor- dæ che l’éa stæto scrîto: o scrópolo pi-â tò câza o me divöra.",
+    "lij": "I discépoli se són aregordæ che l’éa stæto scrîto: o scrópolo pi-â tò câza o me divöra.",
     "it": "I discepoli si sono ricordati che era stato scritto: lo zelo per la tua casa mi divora.",
     "fonte": "L'Evangeio do Gioane"
   },
@@ -6073,8 +6193,14 @@
   },
   {
     "id": 1117,
-    "lij": "Ma o Gexù o no se confiâva con lô, perché o conoscéiva tùtti e o no gh’àiva de bezéugno che quarchedùn o ghe désse testimo- niànsa in sce ’n âtro, defæti lê o savéiva quéllo che gh’é inte ògni òmmo.",
-    "it": "Ma Gesù non si fidava di loro, perché conosceva tutti e non aveva bisogno che qualcuno gli desse testimonianza su un altro, infatti lui sapeva quello che c'è in ogni uomo.",
+    "lij": "Ma o Gexù o no se confiâva con lô, perché o conoscéiva tùtti e o no gh’àiva bezéugno che quarchedùn o ghe désse testimoniànsa in sce ’n âtro.",
+    "it": "Ma Gesù non si fidava di loro, perché conosceva tutti e non aveva bisogno che qualcuno gli desse testimonianza su un altro.",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1665,
+    "lij": "Defæti lê o savéiva bén quéllo che gh’é inte ògni òmmo.",
+    "it": "Infatti lui sapeva bene quello che c'è in ogni uomo.",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -6085,8 +6211,14 @@
   },
   {
     "id": 1119,
-    "lij": "Lê o l’é andæto da-o Gexù, de néutte, e o gh’à dîto: «Ràbbi, niâtri sémmo che ti t’ê ’n méistro vegnûo da Dîo; nisciùn defæti o peu fâ i ségni che ti fæ ti, se Dîo o no l’é con lê».",
-    "it": "Egli è andato da Gesù, di notte, e gli ha detto: «Rabbi, noi sappiamo che tu sei un maestro venuto da Dio; nessuno infatti può fare i segni che fai tu, se Dio non è con lui».",
+    "lij": "Lê o l’é andæto da-o Gexù, de néutte, e o gh’à dîto: «Ràbbi, niâtri sémmo che ti t’ê ’n méistro vegnûo da Dîo».",
+    "it": "Egli è andato da Gesù, di notte, e gli ha detto: «Rabbi, noi sappiamo che tu sei un maestro venuto da Dio».",
+    "fonte": "L'Evangeio do Gioane"
+  },
+  {
+    "id": 1666,
+    "lij": "Nisciùn defæti o peu fâ i ségni che ti fæ ti, se Dîo o no l’é con lê.",
+    "it": "Nessuno infatti può fare i segni che fai tu, se Dio non è con lui.",
     "fonte": "L'Evangeio do Gioane"
   },
   {
@@ -6259,8 +6391,14 @@
   },
   {
     "id": 1148,
-    "lij": "Asæ consolànte ascì, pò-u pivétto maròtto d’amô, ch’o l’amîa con âia de desciù ’n meschinètto co-o môro smòrto e afamòu, e o dîxe fra de lê: «Ah, cómme t’ê felîçe ti, a paragón de mi!»...",
-    "it": "Molto consolante anche, per il ragazzo malato d'amore, che guarda dall'alto in basso un poveretto col viso smorto e affamato, e dice fra sé: «Ah, come sei felice tu, a confronto con me!»...",
+    "lij": "Asæ consolànte ascì, pò-u pivétto maròtto d’amô, ch’o l’amîa con âia de desciù ’n meschinètto co-o môro smòrto e afamòu.",
+    "it": "Molto consolante anche, per il ragazzo malato d'amore, che guarda dall'alto in basso un poveretto col viso smorto e affamato.",
+    "fonte": "Mangiâ e béive (J.K. Jerome)"
+  },
+  {
+    "id": 1667,
+    "lij": "E o dîxe fra de lê: «Ah, cómme t’ê felîçe ti, a paragón de mi!».",
+    "it": "E dice fra sé: «Ah, come sei felice tu, a confronto con me!».",
     "fonte": "Mangiâ e béive (J.K. Jerome)"
   },
   {
@@ -6505,8 +6643,14 @@
   },
   {
     "id": 1189,
-    "lij": "Mi no ò dæto a ménte a-a sò néscia òservaçión, ma ò tórna atacòu l’öxéllo, e, sta vòtta chi, in mòddo coscì vigorôzo, chi-â béstia a l’à lasciòu o piâto e a s’é ascôza derê a-o paraçénie.",
-    "it": "Non ho dato retta alla sua sciocca osservazione, ma ho attaccato di nuovo l'uccello, e questa volta in modo così vigoroso che la bestia ha lasciato il piatto e si è nascosta dietro il paracenere.",
+    "lij": "Mi no ò dæto a ménte a-a sò néscia òservaçión, ma ò tórna atacòu l’öxéllo in mòddo vigorôzo.",
+    "it": "Non ho dato retta alla sua sciocca osservazione, ma ho attaccato di nuovo l'uccello in modo vigoroso.",
+    "fonte": "Mangiâ e béive (J.K. Jerome)"
+  },
+  {
+    "id": 1668,
+    "lij": "Sta vòtta chi a béstia a l’à lasciòu o piâto e a s’é ascôza derê a-o paraçénie.",
+    "it": "Questa volta la bestia ha lasciato il piatto e si è nascosta dietro il paracenere.",
     "fonte": "Mangiâ e béive (J.K. Jerome)"
   },
   {
@@ -6571,8 +6715,8 @@
   },
   {
     "id": 1200,
-    "lij": "A-o contrâio, de sti ténpi chi ’n pitìn tròppo inmorâli, in sciòu da inbriægo, in môro ìnscio, in pàsso inçèrto e ’na vôxe röca són conscideræ e ciâghe do malèmmo. ciufîto che do gentilòmmo.",
-    "it": "Al contrario, in questi tempi un po' troppo immorali, un alito da ubriaco, un muso gonfio, un passo incerto e una voce roca sono considerati le piaghe del delinquente, piuttosto che del gentiluomo.",
+    "lij": "De sti ténpi chi ’n pitìn tròppo inmorâli, in sciòu da inbriægo, in môro ìnscio, in pàsso inçèrto e ’na vôxe röca són e ciâghe do malèmmo ciufîto che do gentilòmmo.",
+    "it": "In questi tempi un po' troppo immorali, un alito da ubriaco, un muso gonfio, un passo incerto e una voce roca sono le piaghe del delinquente piuttosto che del gentiluomo.",
     "fonte": "Mangiâ e béive (J.K. Jerome)"
   },
   {
@@ -6781,8 +6925,14 @@
   },
   {
     "id": 1235,
-    "lij": "A l’é tùtta vestîa de giànco, co-in gròsso capéllo sfaciàddo in sciâ tésta e ’n graçiôzo cagnétto fra e bràsse; a côre atravèrso o coridô de pötrónn-e e a mónta de spréscia unn-a de scalétte.",
-    "it": "È tutta vestita di bianco, con un grande cappello sfacciato sulla testa e un grazioso cagnolino tra le braccia; corre attraverso il corridoio delle poltrone e sale di fretta una delle scalette.",
+    "lij": "A l’é tùtta vestîa de giànco, co-in gròsso capéllo sfaciàddo in sciâ tésta e ’n graçiôzo cagnétto fra e bràsse.",
+    "it": "È tutta vestita di bianco, con un grande cappello sfacciato sulla testa e un grazioso cagnolino tra le braccia.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1669,
+    "lij": "A côre atravèrso o coridô de pötrónn-e e a mónta de spréscia unn-a de scalétte.",
+    "it": "Corre attraverso il corridoio delle poltrone e sale di fretta una delle scalette.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -6841,14 +6991,26 @@
   },
   {
     "id": 1245,
-    "lij": "O Poæ o l’é in sciâ çinquaténn-a: stenpiòu, ma no piòu, bióndo, con di bafétti spéssi quæxi arigoelæ in gîo a-a bócca ancón frésca, de spésso avèrta a ’n fatorîzo inçèrto e inùtile.",
-    "it": "Il Padre ha una cinquantina d'anni: stempiato, ma non calvo, biondo, con baffetti folti quasi arricciati attorno alla bocca ancora fresca, spesso aperta a un sorriso incerto e inutile.",
+    "lij": "O Poæ o l’é in sciâ çinquanténn-a: stenpiòu, ma no piòu, bióndo, con di bafétti spéssi in gîo a-a bócca ancón frésca.",
+    "it": "Il Padre ha una cinquantina d'anni: stempiato, ma non calvo, biondo, con baffetti folti intorno alla bocca ancora fresca.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1670,
+    "lij": "A sò bócca a l’é de spésso avèrta a ’n fatorîzo inçèrto e inùtile.",
+    "it": "La sua bocca è spesso aperta a un sorriso incerto e inutile.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
     "id": 1246,
-    "lij": "Fûto; éuggi celèsti a fórma d’éuvo, lùstrìscimi e spiritôxi; vestîo con brâghe ciæe e giàcca scûa: quàrche vòtta a Moæ a l’é cómme inspaximâ e sciacâ da ’n péizo insoportàbile de verghéugna e de magón.",
-    "it": "Fronte alta; occhi celesti a forma d'uovo, lucidissimi e spiritosi; vestito con pantaloni chiari e giacca scura: a tratti la Madre appare come angosciata e schiacciata da un peso insopportabile di vergogna e di magone.",
+    "lij": "Fûto; éuggi celèsti a fórma d’éuvo, lustrìscimi e spiritôxi; vestîo con brâghe ciæe e giàcca scûa.",
+    "it": "Fronte alta; occhi celesti a forma d'uovo, lucidissimi e spiritosi; vestito con pantaloni chiari e giacca scura.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1671,
+    "lij": "Quàrche vòtta a Moæ a l’é cómme inspaximâ e sciacâ da ’n péizo insoportàbile de verghéugna e de magón.",
+    "it": "A tratti la Madre appare come angosciata e schiacciata da un peso insopportabile di vergogna e di magone.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -6883,8 +7045,14 @@
   },
   {
     "id": 1252,
-    "lij": "O Fìggio, de vintidoî ànni, èrto, quæxi rédeno inte ’n contegnûo desprêxo pò-u Poæ e roùza indiferénsa pi-â Moæ, o pòrta ’n sopràbito cô de viovétta e ’na lónga fàscia vèrde in gîo a-o còllo.",
-    "it": "Il Figlio, di ventidue anni, alto, quasi rigido in un contegnoso disprezzo per il Padre e ruvida indifferenza per la Madre, porta un soprabito color violetto e una lunga fascia verde intorno al collo.",
+    "lij": "O Fìggio, de vintidoî ànni, o l’é èrto, quæxi rédeno inte ’n contegnûo desprêxo pò-u Poæ e roùza indiferénsa pi-â Moæ.",
+    "it": "Il Figlio, di ventidue anni, è alto, quasi rigido in un contegnoso disprezzo per il Padre e ruvida indifferenza per la Madre.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1672,
+    "lij": "O pòrta ’n sopràbito cô de viovétta e ’na lónga fàscia vèrde in gîo a-o còllo.",
+    "it": "Porta un soprabito color violetto e una lunga fascia verde intorno al collo.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -6985,8 +7153,8 @@
   },
   {
     "id": 1269,
-    "lij": "O POÆ (umiliòu e luxingatô) Òh, scignôro, voî séi bén chi-â vìtta a l’é pìnn-a d’asurditæ infinîe, e quæ in mòddo sfaciàddo no gh’àn mànco de bezéugno de pài vêe; perché són vêe.",
-    "it": "IL PADRE (umiliato e lusinghiero) Oh, signore, voi sapete bene che la vita è piena di assurdità infinite, le quali sfacciatamente non hanno neanche bisogno di parere vere; perché sono vere.",
+    "lij": "Òh, scignôro, voî séi bén chi-â vìtta a l’é pìnn-a d’asurditæ infinîe, ch’e no gh’àn mànco bezéugno de pài vêe, perché són vêe.",
+    "it": "Oh, signore, voi sapete bene che la vita è piena di assurdità infinite, le quali non hanno neanche bisogno di parere vere, perché sono vere.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7027,8 +7195,14 @@
   },
   {
     "id": 1276,
-    "lij": "Se a-a giornâ d’ancheu i nêuvi comediògrafi ne dàn da raprezentâ comédie stùpide e di popoìn in càngio de òmmi, saciæ che niâtri se poêmo vantâ d’avéi dæto vìtta - chi, in sce ste töe - a òpere inmortâli!",
-    "it": "Se al giorno d'oggi i nuovi commediografi ci danno da rappresentare commedie stupide e pupazzi al posto di uomini, sappiate che noi possiamo vantarci di aver dato vita - qui, su queste tavole - ad opere immortali!",
+    "lij": "A-a giornâ d’ancheu i nêuvi comediògrafi ne dàn da raprezentâ comédie stùpide e di popoìn in càngio de òmmi.",
+    "it": "Al giorno d'oggi i nuovi commediografi ci danno da rappresentare commedie stupide e pupazzi al posto di uomini.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1673,
+    "lij": "Ma saciæ che niâtri se poêmo vantâ d’avéi dæto vìtta, chi in sce ste töe, a òpere inmortâli!",
+    "it": "Ma sappiate che noi possiamo vantarci di aver dato vita, qui su queste tavole, ad opere immortali!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7279,8 +7453,14 @@
   },
   {
     "id": 1318,
-    "lij": "Cómme s’o no fîse o confòrto de tùtti, davànti a ’n fæto ch’o no se spiêga, davànti a ’n mâ ch’o se consùmma, trovâ ’na paròlla ch’a no dîxe nìnte, e inta quæ se trêuva pâxe!",
-    "it": "Come se non fosse il conforto di tutti, davanti a un fatto che non si spiega, davanti a un male che ci consuma, trovare una parola che non dice niente, e nella quale si trova pace!",
+    "lij": "Cómme s’o no fîse o confòrto de tùtti, davànti a ’n fæto ch’o no se spiêga, davànti a ’n mâ ch’o se consùmma.",
+    "it": "Come se non fosse il conforto di tutti, davanti a un fatto che non si spiega, davanti a un male che ci consuma.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1674,
+    "lij": "Trovâ ’na paròlla ch’a no dîxe nìnte, e inta quæ se trêuva pâxe!",
+    "it": "Trovare una parola che non dice niente, e nella quale si trova pace!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7321,8 +7501,14 @@
   },
   {
     "id": 1325,
-    "lij": "O FÌGGIO E o s’é acatòu o dirìtto de òprìmine tùtti, co quélli çénto frànchi che lê o l’êa li pe pagâ, e che pe fortùnn-a o no l’à pöi avûo raxón - amiæ bén - de pagâ.",
-    "it": "IL FIGLIO E s'è comprato il diritto di opprimerci tutti, con quei cento franchi che lui era lì per pagare, e che per fortuna non ha poi avuto modo - guardate bene - di pagare.",
+    "lij": "O FÌGGIO: E o s’é acatòu o dirìtto de òprìmine tùtti, co quélli çénto frànchi che lê o l’êa lì pe pagâ.",
+    "it": "IL FIGLIO: E s'è comprato il diritto di opprimerci tutti, con quei cento franchi che lui era lì per pagare.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1675,
+    "lij": "E che pe fortùnn-a o no l’à pöi avûo raxón — amiæ bén — de pagâ.",
+    "it": "E che per fortuna non ha poi avuto modo — guardate bene — di pagare.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7621,8 +7807,14 @@
   },
   {
     "id": 1375,
-    "lij": "Quànde a no sénte ciù o bezéugno d’ascónde a lê mæxima, co-o serâ i éuggi, o rósso da sò verghéugna, e in càngio a védde, co-î éuggi òrmâi arsoîi e inpascìbili, quéllo de l’òmmo, che pû sénsa amô o s’é inorbîo?",
-    "it": "Quando non sente più il bisogno di nascondere a se stessa, chiudendo gli occhi, il rosso della sua vergogna, e in cambio vede, con gli occhi ormai arsi e impassibili, quello dell'uomo, che pur senza amore si è accecato?",
+    "lij": "Quànde a no sénte ciù o bezéugno d’ascónde a lê mæxima, co-o serâ i éuggi, o rósso da sò verghéugna?",
+    "it": "Quando non sente più il bisogno di nascondere a se stessa, chiudendo gli occhi, il rosso della sua vergogna?",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1676,
+    "lij": "E in càngio a védde, co-î éuggi òrmâi arsoîi e inpascìbili, quéllo de l’òmmo, che pû sénsa amô o s’é inorbîo?",
+    "it": "E in cambio vede, con gli occhi ormai arsi e impassibili, quello dell'uomo, che pur senza amore si è accecato?",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7663,8 +7855,8 @@
   },
   {
     "id": 1382,
-    "lij": "A MOÆ Me crediéi, scignôro, se ve dìggo che no m’é pasòu mànco pi-â tésta o sospètto che quélla strîa a me dâva do travàggio perché a l’àiva mìsso i éuggi in sce mæ fìggia...",
-    "it": "LA MADRE Mi creereste, signore, se vi dico che non mi è passato neanche per la testa il sospetto che quella strega mi dava del lavoro perché aveva messo gli occhi su mia figlia...",
+    "lij": "A MOÆ: Me crediéi, scignôro, se ve dìggo che no m’é pasòu pi-â tésta che quélla strîa a me dâva travàggio pe mæ fìggia?",
+    "it": "LA MADRE: Mi creereste, signore, se vi dico che non mi è passato per la testa che quella strega mi dava lavoro per mia figlia?",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7699,8 +7891,14 @@
   },
   {
     "id": 1388,
-    "lij": "Ma l’é poscìbile, scignôro, preténde da mi - «dòppo» - che me ne stésse cómme ’na scignorinétta modèsta, tiâ sciù bén e virtôza, d’acòrdio co-e sò maledétte aspiraçioìn «a ’na sòlida sanitæ morâle»?",
-    "it": "Ma è possibile, signore, pretendere da me - «dopo» - che me ne stasqui come una signorina modesta, ben educata e virtuosa, d'accordo con le sue maledette aspirazioni «a una solida sanità morale»?",
+    "lij": "Ma l’é poscìbile, scignôro, preténde da mi — «dòppo» — che me ne stésse cómme ’na scignorinétta modèsta, tiâ sciù bén e virtôza?",
+    "it": "Ma è possibile, signore, pretendere da me — «dopo» — che me ne stessi come una signorina modesta, ben educata e virtuosa?",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1677,
+    "lij": "Cómme se dovéise stâ d’acòrdio co-e sò maledétte aspiraçioìn «a ’na sòlida sanitæ morâle»!",
+    "it": "Come se dovessi stare d'accordo con le sue maledette aspirazioni «a una solida sanità morale»!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7729,8 +7927,14 @@
   },
   {
     "id": 1393,
-    "lij": "A FIGIÀSTRA Génte sgréuzza niâtri! - Lê, fìn! - Ma voî poéi védde, scignôro, che tànte vòtte mi l’amîo pe inciödâlo co-o mæ desprêxo, e tànte vòtte lê o l’asbàscia i éuggi - perché o sa o mâ ch’o m’à fæto.",
-    "it": "LA FIGLIASTRA Gente grezza noi! - Lui, fine! - Ma voi potete vedere, signore, che tante volte io lo guardo per inchiodarlo col mio disprezzo, e tante volte lui abbassa gli occhi - perché sa il male che mi ha fatto.",
+    "lij": "A FIGIÀSTRA: Génte sgréuzza niâtri! Lê, fìn! Ma tànte vòtte, scignôro, mi l’amîo pe inciödâlo co-o mæ desprêxo.",
+    "it": "LA FIGLIASTRA: Gente grezza noi! Lui, fine! Ma tante volte, signore, io lo guardo per inchiodarlo col mio disprezzo.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1678,
+    "lij": "E tànte vòtte lê o l’asbàscia i éuggi, perché o sa o mâ ch’o m’à fæto.",
+    "it": "E tante volte lui abbassa gli occhi, perché sa il male che mi ha fatto.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -7753,8 +7957,14 @@
   },
   {
     "id": 1397,
-    "lij": "Ma vedéi? l’é stæto pròpio pe sto sò contêgno, se me són varsciûa de quélla raxón che lê o ciàmma «vîle»; a raxón pi-â quæ són intrâ inta sò câza con mæ moæ - ch’a l’é sò moæ ascì - da padrónn-a!",
-    "it": "Ma vedete? È stato proprio per questo suo contegno, se mi sono valuta di quella ragione che lui chiama «vile»; la ragione per la quale sono entrata in casa sua con mia madre - che è madre anche sua - da padrona!",
+    "lij": "Ma vedéi? L’é stæto pròpio pe sto sò contêgno se me són varsciûa de quélla raxón che lê o ciàmma «vîle».",
+    "it": "Ma vedete? È stato proprio per questo suo contegno se mi sono valsa di quella ragione che lui chiama «vile».",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1679,
+    "lij": "L’é a raxón pi-â quæ són intrâ inta sò câza con mæ moæ — ch’a l’é sò moæ ascì — da padrónn-a!",
+    "it": "È la ragione per la quale sono entrata in casa sua con mia madre — che è madre anche sua — da padrona!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -8173,8 +8383,8 @@
   },
   {
     "id": 1467,
-    "lij": "Saiâ ciufîto - a pàrte a figûa - saiâ ciufîto cómme voî interpretiéi che mi ségge, cómme voî me sentiéi - se me sentiéi - e no cómme mi drénto de mi me sénto.",
-    "it": "Sarà piuttosto - a parte la figura - sarà piuttosto come voi interpretate che io sia, come voi mi sentite - se mi sentite - e non come io dentro di me mi sento.",
+    "lij": "Saiâ ciufîto — a pàrte a figûa — cómme voî interpretiéi che mi ségge, cómme voî me sentiéi, e no cómme mi drénto de mi me sénto.",
+    "it": "Sarà piuttosto — a parte la figura — come voi interpretate che io sia, come voi mi sentite, e non come io dentro di me mi sento.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -8269,8 +8479,14 @@
   },
   {
     "id": 1483,
-    "lij": "Perché voéi aroinâ, in nómme de ’na veitæ volgâre, sto miâcoo de ’na realtæ ch’a nàsce, ciamâ, atræta, formâ da-a mæxima scêna, e ch’a l’à ciù dirìtto de vîve chi, che viâtri; perché bén ciù vêa de viâtri?",
-    "it": "Perché volete rovinare, in nome di una verità volgare, questo miracolo di una realtà che nasce, chiamata, attratta, formata dalla stessa scena, e che ha più diritto di vivere qui, di voi; perché ben più vera di voi?",
+    "lij": "Perché voéi aroinâ, in nómme de ’na veitæ volgâre, sto miâcoo de ’na realtæ ch’a nàsce, ciamâ, atræta e formâ da-a mæxima scêna?",
+    "it": "Perché volete rovinare, in nome di una verità volgare, questo miracolo di una realtà che nasce, chiamata, attratta e formata dalla stessa scena?",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1680,
+    "lij": "Sta realtæ a l’à ciù dirìtto de vîve chi che viâtri, perché a l’é bén ciù vêa de viâtri!",
+    "it": "Questa realtà ha più diritto di vivere qui di voi, perché è ben più vera di voi!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -8497,8 +8713,14 @@
   },
   {
     "id": 1521,
-    "lij": "A raprezentaçión da scêna, fæta da-i Atoî, a pâ scìnn-a da-e prìmme batûe ’n’âtra cösa, sénsa avéi a ògni mòddo, mànco minimaménte, l’âia da parodîa; a pâ ciufîto cómme s’a fîse in quàrche mòddo mìssa in bèlla.",
-    "it": "La rappresentazione della scena, fatta dagli Attori, sembra fin dalle prime battute tutt'altra cosa, senza avere comunque, neppure minimamente, l'aria della parodia; sembra piuttosto come se fosse in qualche modo messa in bella.",
+    "lij": "A raprezentaçión da scêna, fæta da-i Atoî, a pâ scìnn-a da-e prìmme batûe ’n’âtra cösa, sénsa avéi mànco minimaménte l’âia da parodîa.",
+    "it": "La rappresentazione della scena, fatta dagli Attori, sembra fin dalle prime battute tutt'altra cosa, senza avere neppure minimamente l'aria della parodia.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1681,
+    "lij": "A pâ ciufîto cómme s’a fîse in quàrche mòddo mìssa in bèlla.",
+    "it": "Sembra piuttosto come se fosse in qualche modo messa in bella.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -8617,14 +8839,26 @@
   },
   {
     "id": 1541,
-    "lij": "E mi, con tùtto o mæ lùtto into cheu, d’apénn-a doî méixi, me ne són andæta la, vedéi? la, derê a-o manpâ, e con ste dîe che tréman pe l’òféiza, pe l’angóscia me són desganciâ o bùsto, o vestî...",
-    "it": "E io, con tutto il mio lutto nel cuore, da appena due mesi, me ne sono andata là, vedete? là, dietro il telone, e con queste dita che tremano per l'offesa, per l'angoscia mi sono slacciata il busto, il vestito...",
+    "lij": "E mi, con tùtto o mæ lùtto into cheu, d’apénn-a doî méixi, me ne són andæta là, vedéi? là, derê a-o manpâ.",
+    "it": "E io, con tutto il mio lutto nel cuore, da appena due mesi, me ne sono andata là, vedete? là, dietro il telone.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1682,
+    "lij": "E con ste dîe che tréman pe l’òféiza e pe l’angóscia me són desganciâ o bùsto e o vestî.",
+    "it": "E con queste dita che tremano per l'offesa e per l'angoscia mi sono slacciata il busto e il vestito.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
     "id": 1542,
-    "lij": "O CAPOCÒMICO Ma sci, no dìggo de no, a saiâ a veitæ... e capìscio, capìscio tùtto o vòstro òrô, scignorìnn-a: ma dovéi capî voî ascì che tùtto quésto in sciâ scêna o no l’é poscìbile!",
-    "it": "IL CAPOGRUPPO Ma sì, non dico di no, sarà la verità... e capisco, capisco tutto il vostro orrore, signorina: ma dovete capire voi pure che tutto questo in scena non è possibile!",
+    "lij": "O CAPOCÒMICO: Ma sci, no dìggo de no, a saiâ a veitæ... e capìscio tùtto o vòstro òrô, scignorìnn-a.",
+    "it": "IL CAPOGRUPPO: Ma sì, non dico di no, sarà la verità... e capisco tutto il vostro orrore, signorina.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1683,
+    "lij": "Ma dovéi capî voî ascì che tùtto quésto in sciâ scêna o no l’é poscìbile!",
+    "it": "Ma dovete capire voi pure che tutto questo in scena non è possibile!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -9079,8 +9313,14 @@
   },
   {
     "id": 1618,
-    "lij": "Intànto a Segónda Dònna e l’Atô Zóveno se són destacæ da-o grùppo di Atoî e l’unn-a a s’é mìssa a òservâ con atençión a Moæ ch’a ghe sta in fàccia, e l’âtro o Fìggio, pe poéine dòppo fâne e pàrte.",
-    "it": "Intanto la Seconda Donna e l'Attore Giovane si sono staccati dal gruppo degli Attori e l'una si è messa a osservare con attenzione la Madre che le sta di fronte, e l'altro il Figlio, per poterne poi fare le parti.",
+    "lij": "Intànto a Segónda Dònna e l’Atô Zóveno se són destacæ da-o grùppo di Atoî.",
+    "it": "Intanto la Seconda Donna e l'Attore Giovane si sono staccati dal gruppo degli Attori.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1684,
+    "lij": "L’unn-a a s’é mìssa a òservâ con atençión a Moæ ch’a ghe sta in fàccia, e l’âtro o Fìggio, pe poéine dòppo fâne e pàrte.",
+    "it": "L'una si è messa a osservare con attenzione la Madre che le sta di fronte, e l'altro il Figlio, per poterne poi fare le parti.",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -9103,8 +9343,14 @@
   },
   {
     "id": 1622,
-    "lij": "Ve pâ poscìbile che se vîve in fàccia a ’n spêgio che, pe de ciù, no conténto de zeâne con l’inmàgine da nòstra mæxima espresción, o ni-â da tórna cómme ’na smòrfia che niâtri mæximi no riconoscémmo?",
-    "it": "Vi pare possibile che si viva di fronte a uno specchio che, per giunta, non contento di gelare l'immagine della nostra stessa espressione, ce la rimanda come una smorfia che noi stessi non riconosciamo?",
+    "lij": "Ve pâ poscìbile che se vîve in fàccia a ’n spêgio ch’o no se conténta de zeâne con l’inmàgine da nòstra espresción?",
+    "it": "Vi pare possibile che si viva di fronte a uno specchio che non si contenta di gelare l'immagine della nostra espressione?",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1685,
+    "lij": "O ni-â da tórna cómme ’na smòrfia che niâtri mæximi no riconoscémmo ciù!",
+    "it": "Ce la rimanda come una smorfia che noi stessi non riconosciamo più!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
@@ -9157,8 +9403,14 @@
   },
   {
     "id": 1631,
-    "lij": "O FÌGGIO Lê o gh’é vosciûo vegnî, e o n’à strascinòu tùtti e o s’é prestòu ascì a conbinâ de la insémme a voî no sôlo quéllo che l’é acapitòu pe’n davéi; ma cómme se no bastésse, quéllo ascì che no gh’é stæto!",
-    "it": "IL FIGLIO Lui ci è voluto venire, e ci ha trascinati tutti e si è prestato anche a combinare di là insieme a voi non solo quello che è accaduto per davvero; ma come se non bastasse, anche quello che non c'è stato!",
+    "lij": "O FÌGGIO: Lê o gh’é vosciûo vegnî, e o n’à strascinòu tùtti e o s’é prestòu a conbinâ de là.",
+    "it": "IL FIGLIO: Lui ci è voluto venire, e ci ha trascinati tutti e si è prestato a combinare di là.",
+    "fonte": "Pirandello - Sêi personàggi"
+  },
+  {
+    "id": 1686,
+    "lij": "Insémme a voî o l’à misso in scêna no sôlo quéllo che l’é acapitòu pe ’n davéi, ma quéllo ascì che no gh’é stæto!",
+    "it": "Insieme a voi ha messo in scena non solo quello che è accaduto per davvero, ma anche quello che non c'è stato!",
     "fonte": "Pirandello - Sêi personàggi"
   },
   {
