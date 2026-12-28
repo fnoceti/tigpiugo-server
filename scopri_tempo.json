@@ -470,13 +470,29 @@
   ],
   "pubblicazioni": [
     {
+      "anno": 1575,
+      "anno_label": "1575",
+      "titolo": "Rime diverse in lengua zeneise",
+      "titolo_grafia": "Rime divèrse in léngoa zenéize",
+      "ipa": "/ˈrime diˈvɛrse iŋ ˈleŋgwa zeˈnejze/",
+      "autori": "Cristoffa Zabata (raccolta); autori diversi",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Rime_diverse_in_lengua_zeneise",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · antologia · Genova, Belon; distinta dalla raccolta del 1588"
+    },
+    {
       "anno": 1598,
       "titolo": "Rime diverse in lingua genovese",
       "titolo_grafia": "",
       "autori": "Paolo Foglietta",
       "editore": "Pavia (ed. Bartoli)",
       "grafia_ufficiale": false,
-      "nota": "Prima raccolta a stampa che rivendica la dignità della lingua genovese."
+      "nota": "Prima raccolta a stampa che rivendica la dignità della lingua genovese.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1636,
@@ -486,7 +502,9 @@
       "editore": "Genova (poi 1745, 1823)",
       "grafia_ufficiale": false,
       "nota": "Capolavoro lirico del Barocco genovese.",
-      "ipa": "/ˈsitara zeˈnejze/"
+      "ipa": "/ˈsitara zeˈnejze/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1669,
@@ -495,7 +513,23 @@
       "autori": "Anton Giulio Brignole Sale",
       "editore": "Genova / Macerata (ed. postuma; rist. Sagep 1980)",
       "grafia_ufficiale": false,
-      "nota": "Commedie plurilingui con ampie parti in genovese della maschera del Caporale."
+      "nota": "Commedie plurilingui con ampie parti in genovese della maschera del Caporale.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1746,
+      "anno_label": "1746",
+      "titolo": "Corona Sacra a Nostra Signora d'Immacolata Concezion",
+      "titolo_grafia": "Corónn-a Sâcra a Nostrâ Signora d'immacolata Concezion",
+      "ipa": "/kuˈruŋŋa ˈsaːkra a nusˈtraː siˈɲura dimmakuˈlata kuŋˈtʃezjuŋ/",
+      "autori": "Steva de Franchi (pubblicata anonima)",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://www.treccani.it/enciclopedia/stefano-de-franchi_%28Dizionario-Biografico%29/",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · opuscolo · Berio m. r. IV.4.15; originale non confrontato"
     },
     {
       "anno": 1772,
@@ -505,7 +539,9 @@
       "editore": "Genova (Franchelli)",
       "grafia_ufficiale": false,
       "nota": "Adattamenti teatrali da Molière e versi in genovese.",
-      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/"
+      "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1815,
@@ -515,7 +551,51 @@
       "editore": "Genova",
       "grafia_ufficiale": false,
       "nota": "Favole e almanacchi popolari in versi genovesi.",
-      "ipa": "/eˈzɔːpu zeˈnejze e lyˈnaːju du ʃuː reˈdʒiŋŋa/"
+      "ipa": "/eˈzɔːpu zeˈnejze e lyˈnaːju du ʃuː reˈdʒiŋŋa/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1823,
+      "anno_label": "1823",
+      "titolo": "Chittara zeneize",
+      "titolo_grafia": "Chittara zenéize",
+      "ipa": "/kitˈtara zeˈnejze/",
+      "autori": "Gian Giacomo Cavalli",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books?id=t11JAAAAIAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · ristampa"
+    },
+    {
+      "anno": 1835,
+      "anno_label": "1835",
+      "titolo": "Lunario Genovese per l’anno 1835",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Martino Piaggio",
+      "editore": "Fratelli Pagan",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://wikisource.org/wiki/File:Lunaio_Regina_1835.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · lunario · Lunario e testi in genovese · Spoglio per singoli componimenti e sezioni"
+    },
+    {
+      "anno": 1835,
+      "anno_label": "1835",
+      "titolo": "O colera de Zena in agosto 1835",
+      "titolo_grafia": "O còlera de Zêna in agósto 1835",
+      "ipa": "/u ˈkɔlera de ˈzeːna iŋ aˈgustu/",
+      "autori": "Steva Parodi",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_colera_de_Zena",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · stampa · Biblioteca Universitaria di Genova, RARI MISC. D.33 (1) | Editore: Stampaja Façiœua"
     },
     {
       "anno": 1841,
@@ -524,16 +604,77 @@
       "autori": "Giuseppe Olivieri",
       "editore": "Genova (Ferrando)",
       "grafia_ufficiale": false,
-      "nota": "Consultabile nei Dizionari Storici di tIG+."
+      "nota": "Consultabile nei Dizionari Storici di tIG+.",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1841,
+      "anno_label": "1841",
+      "titolo": "Dizionario domestico genovese-italiano",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giuseppe Olivieri",
+      "editore": "",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books/about/Dizionario_Domestico_Genovese_Italiano.html?id=PA_4ygAACAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · dizionario · Lessico domestico · Fonte descrive originale 1841 e ristampa 2011"
+    },
+    {
+      "anno": 1846,
+      "anno_label": "1846",
+      "titolo": "Raccolta delle migliori poesie edite ed inedite",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Martino Piaggio",
+      "editore": "Pagano",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books/about/Raccolta_delle_migliori_poesie_edite_ed.html?id=udWdRfwf7Z4C",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · antologia · Poesie edite e inedite · Verificare prime pubblicazioni dei componimenti"
+    },
+    {
+      "anno": 1847,
+      "anno_label": "1847",
+      "titolo": "Componimenti storici dell’Anonimo Genovese in Archivio Storico Italiano",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese; Francesco Bonaini e Cesare Leopoldo Bixio (editori)",
+      "editore": "Archivio Storico Italiano, appendice IV n. 18",
+      "variante_linguistica": "genovese e latino",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://it.wikisource.org/wiki/Archivio_Glottologico_Italiano,_vol._II,_1876/Lagomaggiore,_Rime_genovesi_della_fine_del_secolo_XIII_e_del_principio_del_XIV/premessa",
+      "grafia_ufficiale": false,
+      "nota": "genovese e latino (Genova (Repubblica di Genova)) · pubblicazione in periodico · 12 componimenti storici: 10 in volgare, 2 in latino · Attestato retrospettivamente da Lagomaggiore; fascicolo e pagine esatte da reperire"
+    },
+    {
+      "anno": 1847,
+      "anno_label": "1847",
+      "titolo": "Poesie nazionali italiane di varii autori",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "editore": "",
+      "variante_linguistica": "italiano (ambito ligure)",
+      "localita": "Italia / Liguria · testo prevalentemente italiano",
+      "fonte_url": "https://lij.wikisource.org/wiki/L%27ombra_do_Balilla_a-i_Zeneixi",
+      "grafia_ufficiale": false,
+      "nota": "italiano (ambito ligure) (Italia / Liguria · testo prevalentemente italiano) · antologia prevalentemente italiana · Contiene almeno un sonetto genovese"
     },
     {
       "anno": 1851,
       "titolo": "Vocabolario Genovese-Italiano (1ª ed. 1851, 2ª ed. 1876)",
-      "titolo_grafia": "",
+      "titolo_grafia": "Vocabolario Genovese-italiano (1ª ed. 1851, 2ª ed. 1876)",
       "autori": "Giovanni Casaccia",
       "editore": "Genova (Pagano / Schenone)",
       "grafia_ufficiale": false,
-      "nota": "Consultabile integralmente nei Dizionari Storici di tIG+."
+      "nota": "Consultabile integralmente nei Dizionari Storici di tIG+.",
+      "ipa": "/vukabuˈlarju dʒenuˈvese-italˈjanu/",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1857,
@@ -542,34 +683,171 @@
       "autori": "Angelo Paganini",
       "editore": "Genova (Schenone)",
       "grafia_ufficiale": false,
-      "nota": "Ricchissimo di termini di cucina e mestieri; incluso in tIG+."
+      "nota": "Ricchissimo di termini di cucina e mestieri; incluso in tIG+.",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1863,
       "titolo": "La cuciniera genovese (poi VIII ed. 1893)",
-      "titolo_grafia": "",
+      "titolo_grafia": "La cuciniera genovese (poi Viii ed. 1893)",
       "autori": "Giovanni Battista Ratto & Giovanni Ratto",
       "editore": "Genova (Pagano)",
       "grafia_ufficiale": false,
-      "nota": "Primo celebre ricettario della cucina genovese con lessico locale."
+      "nota": "Primo celebre ricettario della cucina genovese con lessico locale.",
+      "ipa": "/la kytʃinˈjera dʒenuˈvese/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1864,
+      "anno_label": "1864",
+      "titolo": "Poesie di Martino Piaggio",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Martino Piaggio",
+      "editore": "Fratelli Pagano",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://catalog.hathitrust.org/Record/011552962",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · edizione ampliata · Poesie e trattato ortografico di Casaccia · Seconda edizione; non duplicare le opere del 1846"
     },
     {
       "anno": 1865,
       "titolo": "La vera cuciniera genovese facile ed economica",
-      "titolo_grafia": "",
+      "titolo_grafia": "La vêra cuciniera genovese fàçile ed economica",
       "autori": "Emanuele Rossi",
       "editore": "Genova (Arneodo / altri)",
       "grafia_ufficiale": false,
-      "nota": "Include dizionarietto italiano-genovese di cucina in apertura."
+      "nota": "Include dizionarietto italiano-genovese di cucina in apertura.",
+      "ipa": "/la ˈveːra kytʃinˈjera dʒenuˈvese ˈfasile ed ekunuˈmika/",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1873,
       "titolo": "Dizionario Genovese-Italiano (P.F.B.)",
-      "titolo_grafia": "",
+      "titolo_grafia": "Dizionario Genovese-italiano (P.F.B.)",
       "autori": "Padre Francesco B. (P.F.B.)",
       "editore": "Genova",
       "grafia_ufficiale": false,
-      "nota": "14.781 voci ricercabili nei Dizionari Storici di tIG+."
+      "nota": "14.781 voci ricercabili nei Dizionari Storici di tIG+.",
+      "ipa": "/dizjuˈnarju dʒenuˈvese-italˈjanu/",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1873,
+      "anno_label": "1873",
+      "titolo": "O lamento de Didon abbandona-a da Enea",
+      "titolo_grafia": "O laménto de Didón abandonâ da Enêa",
+      "ipa": "/u laˈmentu de diˈduŋ abanduˈnaː da eˈneːa/",
+      "autori": "Luigi Doia (traduttore); Virgilio (originale)",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_lamento_de_Didon",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · traduzione · Genova, G. Schenon; esemplare Biblioteca Universitaria di Genova"
+    },
+    {
+      "anno": 1876,
+      "anno_label": "1876",
+      "titolo": "Rime genovesi della fine del secolo XIII e del principio del XIV",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese; Nicolò Lagomaggiore (editore)",
+      "editore": "Archivio Glottologico Italiano, vol. II",
+      "variante_linguistica": "genovese e latino",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://it.wikisource.org/wiki/Archivio_Glottologico_Italiano,_vol._II,_1876/Lagomaggiore,_Rime_genovesi_della_fine_del_secolo_XIII_e_del_principio_del_XIV",
+      "grafia_ufficiale": false,
+      "nota": "genovese e latino (Genova (Repubblica di Genova)) · edizione critica in rivista · Rime medievali con rubriche, note e riferimenti alle carte · L’indice mostra unità numerate; non duplicare le opere del Codice Molfino"
+    },
+    {
+      "anno": 1883,
+      "anno_label": "1883",
+      "titolo": "Laudi Genovesi del sec. XIV",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "V. Crescini e G. D. Belletti (editori)",
+      "editore": "Giornale ligustico di Archeologia, Storia e Belle Arti, X, pp. 321-350",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.rmoa.unina.it/6453/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · articolo in rivista · Laudi medievali pubblicate e studiate · Confrontare con il manoscritto Berio e la numerazione delle laudi"
+    },
+    {
+      "anno": 1883,
+      "anno_label": "1883",
+      "titolo": "Una prosa genovese del sec. XIV",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "V. Crescini (editore)",
+      "editore": "Giornale ligustico di Archeologia, Storia e Belle Arti, X, pp. 350-359",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.rmoa.unina.it/6454/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · articolo in rivista · Prosa genovese medievale · Individuare titolo originale, incipit e relazione col manoscritto"
+    },
+    {
+      "anno": 1885,
+      "anno_label": "1885",
+      "titolo": "Poesie storiche genovesi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Achille Neri",
+      "editore": "Tipografia R. Istituto Sordo-Muti",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books/about/Poesie_storiche_genovesi.html?id=pcgFAAAAQAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · saggio con testi · Passi poetici e documenti storici · Testi genovesi presenti; spoglio pagine necessario"
+    },
+    {
+      "anno": 1886,
+      "anno_label": "1886",
+      "titolo": "Lunario Regina 1886",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "",
+      "editore": "Tip.-Lit. Fræ Paghen",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Lunaio_Regi%C3%B1a_1886/In_L%C3%B6de_da_Barba_-_Canson",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · lunario · In Löde da Barba, canzone, p.49 · Scheda per annata; autore della canzone da verificare."
+    },
+    {
+      "anno": 1887,
+      "anno_label": "1887-1911",
+      "titolo": "La Settimana Religiosa - selezione testi genovesi di Persoglio",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Luigi Persoglio e redazione",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Aotô:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · periodico - gruppo di fascicoli · Scheda di raggruppamento provvisoria: non sostituisce fascicoli individuali"
+    },
+    {
+      "anno": 1893,
+      "anno_label": "1893",
+      "titolo": "Lunario Regina 1893",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "",
+      "editore": "Stabilimento Fræ Paghen",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Lunaio_Regi%C3%B1a_1893/Revista",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · lunario · Revista, testo dialogato di Bacigalupo, p.35 · Scheda per annata; spoglio di altri contenuti ancora aperto."
     },
     {
       "anno": 1894,
@@ -578,7 +856,9 @@
       "autori": "Carlo Randaccio",
       "editore": "Roma (Forzani)",
       "grafia_ufficiale": false,
-      "nota": "Studio storico sulla lingua e letteratura di Genova."
+      "nota": "Studio storico sulla lingua e letteratura di Genova.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1895,
@@ -588,7 +868,121 @@
       "editore": "Genova",
       "grafia_ufficiale": false,
       "nota": "Grafia ottocentesca originale (poi trascritti in Grafîa Ofiçiâ da Giorgio Oddone).",
-      "ipa": "/u papaˈgallu de ˈmunege/"
+      "ipa": "/u papaˈgallu de ˈmunege/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1898,
+      "anno_label": "1898",
+      "titolo": "La leggenda di Santa Elisabetta d’Ungheria in dialetto savonese della metà del secolo XV",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Vittorio Poggi (editore del testo); Alerame Traversagni (autore)",
+      "editore": "Giornale Ligustico, vol. XXIII",
+      "variante_linguistica": "ligure savonese",
+      "localita": "Savona (non strettamente genovese)",
+      "fonte_url": "https://istitutodatini.it/biblio/riviste/l-n/ligustico-1874-96.htm",
+      "grafia_ufficiale": false,
+      "nota": "ligure savonese (Savona (non strettamente genovese)) · articolo con trascrizione · Edizione del testo medievale · Pagine da accertare; non confondere l’articolo del 1898 con il manoscritto del 1455."
+    },
+    {
+      "anno": 1898,
+      "anno_label": "1898",
+      "titolo": "Studj liguri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ernesto Giacomo Parodi",
+      "editore": "",
+      "variante_linguistica": "italiano (saggistica sul ligure/genovese)",
+      "localita": "Genova / Liguria · saggistica",
+      "fonte_url": "https://lij.wikisource.org/wiki/Studj_liguri/Il_dialetto_nei_primi_secoli/Testi",
+      "grafia_ufficiale": false,
+      "nota": "italiano (saggistica sul ligure/genovese) (Genova / Liguria · saggistica) · pubblicazione scientifica · Archivio Glottologico Italiano vol. XIV; testi storici | Editore:"
+    },
+    {
+      "anno": 1902,
+      "anno_label": "1902",
+      "titolo": "A spedission de Caraa",
+      "titolo_grafia": "A spediçión de Carâa",
+      "ipa": "/a spedisˈjuŋ de kaˈraːa/",
+      "autori": "Ubaldo Mazzini",
+      "editore": "",
+      "variante_linguistica": "ligure spezzino",
+      "localita": "La Spezia · post-1797 non strettamente genovese",
+      "fonte_url": "https://lij.wikisource.org/wiki/A_spedission_de_Caraa",
+      "grafia_ufficiale": false,
+      "nota": "ligure spezzino (La Spezia · post-1797 non strettamente genovese) · terza edizione completa · sonetti in vernacolo spezzino | Editore: F. Zappa, La Spezia"
+    },
+    {
+      "anno": 1903,
+      "anno_label": "1903",
+      "titolo": "Rimme taggiasche",
+      "titolo_grafia": "Rìmme tagiàsche",
+      "ipa": "/ˈrimme taˈdʒaske/",
+      "autori": "Steva Rosso",
+      "editore": "",
+      "variante_linguistica": "ligure taggiasco",
+      "localita": "Taggia (IM) · post-1797 non strettamente genovese",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ra_Prefazion",
+      "grafia_ufficiale": false,
+      "nota": "ligure taggiasco (Taggia (IM) · post-1797 non strettamente genovese) · edizione critica · Giornale Storico e Letterario della Liguria, IV; composizione indicata 1639-40 | Editore:"
+    },
+    {
+      "anno": 1904,
+      "anno_label": "1904",
+      "titolo": "O Manana, anno I, n. 11",
+      "titolo_grafia": "O Manàna, ànno I, n. 11",
+      "ipa": "/u maˈnana ˈannu i ŋ/",
+      "autori": "Direzione Gioxeppe Cava",
+      "editore": "",
+      "variante_linguistica": "ligure savonese",
+      "localita": "Savona (non strettamente genovese)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_Manana,_Anno_I,_Num._11",
+      "grafia_ufficiale": false,
+      "nota": "ligure savonese (Savona (non strettamente genovese)) · fascicolo periodico · 16 ottobre 1904; testi in savonese e in italiano"
+    },
+    {
+      "anno": 1904,
+      "anno_label": "1904",
+      "titolo": "O Manana, anno I, n. 12",
+      "titolo_grafia": "O Manàna, ànno I, n. 12",
+      "ipa": "/u maˈnana ˈannu i ŋ/",
+      "autori": "Direzione Gioxeppe Cava",
+      "editore": "",
+      "variante_linguistica": "ligure savonese",
+      "localita": "Savona (non strettamente genovese)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_Manana,_Anno_I,_Num._12",
+      "grafia_ufficiale": false,
+      "nota": "ligure savonese (Savona (non strettamente genovese)) · fascicolo periodico · 30 ottobre 1904; testi in savonese e in italiano"
+    },
+    {
+      "anno": 1909,
+      "anno_label": "1909",
+      "titolo": "A Diviña Comédia",
+      "titolo_grafia": "A Divìnn-a Comédia",
+      "ipa": "/a diˈviŋŋa kuˈmedja/",
+      "autori": "Angelico Gazzo",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/A_Diviña_Comédia",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · traduzione · Stampaja da Zoentù; distinguere disponibilità trascrizione da completezza stampa"
+    },
+    {
+      "anno": 1910,
+      "anno_label": "1910",
+      "titolo": "Antologia della poesia dialettale genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Federico Donaver (curatore)",
+      "editore": "Libreria Editrice Moderna",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797) · antologia bilingue",
+      "fonte_url": "https://lij.wikisource.org/wiki/Donaver_Antologia_1910",
+      "grafia_ufficiale": false,
+      "nota": "italiano (saggistica sul ligure/genovese) (Genova / Liguria · saggistica) · antologia · testi precedenti ripubblicati | Editore: Libreria Editrice Moderna, Genova · Poesie genovesi con introduzione, note e glossario · Digitalizzazione 316 immagini, non equivalente a pagine stampate"
     },
     {
       "anno": 1910,
@@ -597,7 +991,9 @@
       "autori": "Gaetano Frisoni (con rimario di P. A. F. Gazzo)",
       "editore": "Genova (Donath)",
       "grafia_ufficiale": false,
-      "nota": "Include 1000 proverbi liguri."
+      "nota": "Include 1000 proverbi liguri.",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1921,
@@ -607,7 +1003,23 @@
       "editore": "Genova",
       "grafia_ufficiale": false,
       "nota": "Raccolte liriche in genovese.",
-      "ipa": "/ˈduːe ˈbrukke de vjuˈvetta ˈbulle de saˈvuŋ/"
+      "ipa": "/ˈduːe ˈbrukke de vjuˈvetta ˈbulle de saˈvuŋ/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1930,
+      "anno_label": "1930",
+      "titolo": "O Cicciollâ",
+      "titolo_grafia": "O Ciciolâ",
+      "ipa": "/u tʃitʃuˈlaː/",
+      "autori": "",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_Ciccioll%C3%A2_1930/Emigrazion_in_America",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · antologia · presenze di testi precedenti | Editore:"
     },
     {
       "anno": 1931,
@@ -617,25 +1029,75 @@
       "editore": "Genova (poi Tutte le poesie, San Marco dei Giustiniani)",
       "grafia_ufficiale": false,
       "nota": "Grafia d'autore novecentesca.",
-      "ipa": "/u ʃuː iŋ ʃuː ˈriaŋ/"
+      "ipa": "/u ʃuː iŋ ʃuː ˈriaŋ/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1954,
+      "anno_label": "1954",
+      "titolo": "L’Apollo errante, volume 1954",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Mario Dell’Arco",
+      "editore": "Editore da verificare",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.academia.edu/25587627/La_rosa_e_lalloro_Edoardo_Firpo_leopardista",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · antologia · A Fea de San Pê · Presenza documentata da studio bibliografico; pagina da verificare."
     },
     {
       "anno": 1955,
       "titolo": "Nuovo Vocabolario Genovese-Italiano",
-      "titolo_grafia": "",
+      "titolo_grafia": "Nuovo Vocabolario Genovese-italiano",
       "autori": "Alfredo Gismondi",
       "editore": "Torino (S.E.I.)",
       "grafia_ufficiale": false,
-      "nota": "Ricostruisce anche le forme storiche del passato remoto."
+      "nota": "Ricostruisce anche le forme storiche del passato remoto.",
+      "ipa": "/nyˈuvu vukabuˈlarju dʒenuˈvese-italˈjanu/",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1966,
+      "anno_label": "1966",
+      "titolo": "Le Rime volgari dell’Anonimo genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese; Luciana Cocito (curatrice)",
+      "editore": "M. Bozzi",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books/about/Le_Rime_volgari_dell_Anonimo_genovese_In.html?id=IRFRHAAACAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · edizione critica · Testi volgari con introduzione, note e glossario · Edizione distinta dal manoscritto medievale"
     },
     {
       "anno": 1980,
       "titolo": "Bibliografia dialettale ligure",
-      "titolo_grafia": "",
+      "titolo_grafia": "Bibliografîa dialettale lìgure",
       "autori": "William Piastra (e Académia Ligùstica do Brénno)",
       "editore": "Genova (A Compagna)",
       "grafia_ufficiale": false,
-      "nota": "Opera fondamentale di censimento bibliografico ligure."
+      "nota": "Opera fondamentale di censimento bibliografico ligure.",
+      "ipa": "/bibljugraˈfiːa djaletˈtale ˈligyre/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981",
+      "titolo": "La poesia dialettale genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Edoardo Firpo",
+      "editore": "San Marco dei Giustiniani",
+      "variante_linguistica": "italiano (saggistica sul ligure/genovese)",
+      "localita": "Genova / Liguria · saggistica",
+      "fonte_url": "https://sanmarcodeigiustiniani.it/negozio/la-poesia-dialettale-genovese-saggi/",
+      "grafia_ufficiale": false,
+      "nota": "italiano (saggistica sul ligure/genovese) (Genova / Liguria · saggistica) · saggio · Studio della poesia genovese · Scheda editoriale non dettaglia testi riprodotti"
     },
     {
       "anno": 1984,
@@ -644,7 +1106,23 @@
       "autori": "Vito Elio Petrucci",
       "editore": "Genova (Sagep, rist. 2002)",
       "grafia_ufficiale": false,
-      "nota": "Celebre guida pratica e divulgativa alle regole del genovese."
+      "nota": "Celebre guida pratica e divulgativa alle regole del genovese.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1994,
+      "anno_label": "1994",
+      "titolo": "Anonimo genovese: rime e ritmi latini",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese; curatela da verificare",
+      "editore": "Commissione per i testi di lingua",
+      "variante_linguistica": "genovese e latino",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://books.google.com/books/about/Anonimo_genovese.html?id=DJQIAQAAMAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese e latino (Genova (Repubblica di Genova)) · edizione critica · Rime e ritmi latini del corpus · Verificare responsabili, collegare al Codice Molfino"
     },
     {
       "anno": 1997,
@@ -653,16 +1131,21 @@
       "autori": "Fiorenzo Toso",
       "editore": "Recco (Le Mani) / Vallardi",
       "grafia_ufficiale": false,
-      "nota": "Descrizione scientifica di fonetica, morfologia e sintassi."
+      "nota": "Descrizione scientifica di fonetica, morfologia e sintassi.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2002,
       "titolo": "Favole senza tempo raccontate da Vito Elio Petrucci e Maria Vietz",
-      "titolo_grafia": "",
+      "titolo_grafia": "Favole sénza ténpo raccontate da Vitô Élio Petrucci e Marîa Vietz",
       "autori": "Vito Elio Petrucci & Maria Vietz",
       "editore": "Genova",
       "grafia_ufficiale": false,
-      "nota": "Racconti e divulgazione della parlata genovese."
+      "nota": "Racconti e divulgazione della parlata genovese.",
+      "ipa": "/faˈvule ˈsenza ˈteŋpu rakkunˈtate da viˈtuː ˈelju peˈtryktʃi e maˈriːa vjetz/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2006,
@@ -672,7 +1155,9 @@
       "editore": "Genova (Liberodiscrivere)",
       "grafia_ufficiale": false,
       "nota": "Con prefazione di Franco Bampi.",
-      "ipa": "/zeˈnejze ˈriːzu ˈrɛːu/"
+      "ipa": "/zeˈnejze ˈriːzu ˈrɛːu/",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2009,
@@ -682,7 +1167,9 @@
       "editore": "Genova (S.E.S.)",
       "grafia_ufficiale": true,
       "nota": "Codifica ufficiale di riferimento adottata da tIG+.",
-      "ipa": "/graˈfiːa ufisˈjaː/"
+      "ipa": "/graˈfiːa ufisˈjaː/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2011,
@@ -692,17 +1179,9 @@
       "editore": "Genova (S.E.S.)",
       "grafia_ufficiale": true,
       "nota": "Manualetti pratici sulla lingua e la coniugazione.",
-      "ipa": "/ˈvɛrbi zeˈnejʒi paˈrɔlle de ˈzeːna/"
-    },
-    {
-      "anno": 2013,
-      "titolo": "I Spozoéi Inpromìssi (trad. integrale de I Promessi Sposi)",
-      "titolo_grafia": "I Spozoéi Inpromìssi",
-      "autori": "Enrico Carlini (cur. Franco Bampi)",
-      "editore": "Genova (Erga Edizioni)",
-      "grafia_ufficiale": true,
-      "nota": "Prima traduzione integrale in prosa in Grafîa Ofiçiâ.",
-      "ipa": "/i spuzuˈej iŋpruˈmissi/"
+      "ipa": "/ˈvɛrbi zeˈnejʒi paˈrɔlle de ˈzeːna/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2013,
@@ -712,7 +1191,49 @@
       "editore": "Genova",
       "grafia_ufficiale": true,
       "nota": "Testi in prosa umoristica in Grafîa Ofiçiâ con traduzione.",
-      "ipa": "/barzeˈlette iŋ zeˈnejze/"
+      "ipa": "/barzeˈlette iŋ zeˈnejze/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2013,
+      "titolo": "I Spozoéi Inpromìssi (trad. integrale de I Promessi Sposi)",
+      "titolo_grafia": "I Spozoéi Inpromìssi",
+      "autori": "Enrico Carlini (cur. Franco Bampi)",
+      "editore": "Genova (Erga Edizioni)",
+      "grafia_ufficiale": true,
+      "nota": "Prima traduzione integrale in prosa in Grafîa Ofiçiâ.",
+      "ipa": "/i spuzuˈej iŋpruˈmissi/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2014,
+      "anno_label": "2014",
+      "titolo": "Grammatica genovese curiosa e intrigante",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Nino Durante",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/grammatica-genovese-curiosa-e-intrigante/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · grammatica · Proverbi, frasi e modi di dire"
+    },
+    {
+      "anno": 2014,
+      "anno_label": "2014",
+      "titolo": "Raccolta di poesie in genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Sandro Patrone",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/raccolta-di-poesie-in-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · antologia bilingue · Poesie di raccolte 1968, 1977, 1986, 2000"
     },
     {
       "anno": 2015,
@@ -721,7 +1242,51 @@
       "autori": "Franco Bampi (appendice scioglilingua di Filippo Noceti)",
       "editore": "Genova (Ligurpress)",
       "grafia_ufficiale": true,
-      "nota": "Raccolta commentata con pronuncia e traduzione."
+      "nota": "Raccolta commentata con pronuncia e traduzione.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2016,
+      "anno_label": "2016",
+      "titolo": "E parolle dö gatto",
+      "titolo_grafia": "E paròlle do gàtto",
+      "ipa": "/e paˈrɔlle du ˈgattu/",
+      "autori": "Michelangelo Dolcino",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/e-parolle-do-gatto-10-edizione-2016/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · dizionario decima edizione · Locuzioni e proverbi"
+    },
+    {
+      "anno": 2016,
+      "anno_label": "2016",
+      "titolo": "Piccola Grammatica del Genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Enrico Gambetta",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/piccola-grammatica-del-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · grammatica seconda edizione · Esempi grammaticali e lessicali"
+    },
+    {
+      "anno": 2017,
+      "anno_label": "2017",
+      "titolo": "Tanto pe contâ – Tanto per raccontare",
+      "titolo_grafia": "Tànto pe contâ",
+      "ipa": "/ˈtantu pe kunˈtaː/",
+      "autori": "Davide De Muro",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/tanto-pe-conta-tanto-per-raccontare/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · autobiografia bilingue · Autobiografia e testi di canzoni"
     },
     {
       "anno": 2022,
@@ -730,7 +1295,9 @@
       "autori": "Franco Bampi, Enrico Carlini, Giorgio Oddone",
       "editore": "Genova (Ligurpress)",
       "grafia_ufficiale": true,
-      "nota": "Grammatica moderna, verbi e regole complete in Grafîa Ofiçiâ."
+      "nota": "Grammatica moderna, verbi e regole complete in Grafîa Ofiçiâ.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2022,
@@ -740,7 +1307,23 @@
       "editore": "Genova (Erga Edizioni)",
       "grafia_ufficiale": true,
       "nota": "Edizione polisensoriale in Grafîa Ofiçiâ con oltre 1200 note e audio.",
-      "ipa": "/leˈneːide iŋ zeˈnejze/"
+      "ipa": "/leˈneːide iŋ zeˈnejze/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2022,
+      "anno_label": "2022",
+      "titolo": "Le parole della nostra infanzia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Marino Cassini",
+      "editore": "Erga",
+      "variante_linguistica": "ligure di Isolabona (Val Nervia)",
+      "localita": "Isolabona (IM) · post-1797 non strettamente genovese",
+      "fonte_url": "https://www.erga.it/catalogo/le-parole-della-nostra-infanzia/",
+      "grafia_ufficiale": false,
+      "nota": "ligure di Isolabona (Val Nervia) (Isolabona (IM) · post-1797 non strettamente genovese) · antologia e glossario · Favole, filastrocche, proverbi, glossario"
     },
     {
       "anno": 2023,
@@ -750,7 +1333,9 @@
       "editore": "Genova (Erga Edizioni)",
       "grafia_ufficiale": true,
       "nota": "Testo ottocentesco trascritto e letto integralmente in Grafîa Ofiçiâ.",
-      "ipa": "/u papaˈgallu de ˈmunege/"
+      "ipa": "/u papaˈgallu de ˈmunege/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2024,
@@ -760,7 +1345,23 @@
       "editore": "Genova (De Ferrari Editore)",
       "grafia_ufficiale": true,
       "nota": "Saggio storico-linguistico sull'origine e gli usi del termine genovese.",
-      "ipa": "/beˈliŋ/"
+      "ipa": "/beˈliŋ/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2024,
+      "anno_label": "2024",
+      "titolo": "Lunâio do Bacìccia. Edizione 2025",
+      "titolo_grafia": "Lunâio do Baçìccia. Edizione 2025",
+      "ipa": "/lyˈnaːju du baˈsiktʃa edizˈjune/",
+      "autori": "Autori vari",
+      "editore": "Erga",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.erga.it/catalogo/lunaio-do-baciccia-edizione-2025/",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · calendario bilingue · Filastrocche, proverbi, ricette, testi brevi · Edizione calendario 2025 pubblicata 2024; annate separate"
     },
     {
       "anno": 2024,
@@ -769,7 +1370,9 @@
       "autori": "Fabio Farina",
       "editore": "traduttoregenovese.it / Edizioni teatrali",
       "grafia_ufficiale": true,
-      "nota": "Traduzioni moderne di classici letterari e copioni teatrali in Grafîa Ofiçiâ."
+      "nota": "Traduzioni moderne di classici letterari e copioni teatrali in Grafîa Ofiçiâ.",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     }
   ],
   "opere_teatro": [
@@ -781,7 +1384,65 @@
       "esecutori": "Maschera genovese del Caporale Berodo (teatro del Seicento)",
       "grafia_ufficiale": false,
       "nota": "Commedia plurilingue con le celebri tirate in genovese del Caporale",
-      "ipa": "/i duˈiː aˈnelli ˈʃimili/"
+      "ipa": "/i duˈiː aˈnelli ˈʃimili/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1655,
+      "anno_label": "1655",
+      "titolo": "L'Ariodante",
+      "titolo_grafia": "L'ariodante",
+      "ipa": "/larjuˈdante/",
+      "autori": "Giovann'Aleandro Pisani (anagramma); sezioni genovesi di Zan'Andria Spinnoa",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_Capo%C3%A2_Tratugo",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · teatro mistilingue · Sei scene con personaggio Caporale, non sei opere autonome"
+    },
+    {
+      "anno": 1660,
+      "anno_label": "1660",
+      "titolo": "Europa",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Zan'Andria Spinnoa",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Europa_1660",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · libretto teatrale · Altre edizioni 1665 e 1695 da confrontare"
+    },
+    {
+      "anno": 1696,
+      "anno_label": "1696",
+      "titolo": "O gennio liggure trionfante",
+      "titolo_grafia": "O génio lìgure trionfànte",
+      "ipa": "/u ˈdʒenju ˈligyre trjunˈfante/",
+      "autori": "Zan'Aostin Polinâ",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Genio_ligure_1697",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · libretto teatrale · Scene in genovese; 1696/1697 da riconciliare"
+    },
+    {
+      "anno": 1750,
+      "anno_label": "XVIII sec.",
+      "titolo": "Commedie (tomi 3 e 4)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Stefano De Franchi",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://liberliber.it/autori/autori-d/stefano-de-franchi/",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova) · teatro storico · Commedie in genovese · Data delle singole stampe da verificare; due tomi da separare"
     },
     {
       "anno": 1772,
@@ -791,7 +1452,9 @@
       "esecutori": "Teatro genovese del '700",
       "nota": "Con adattamenti genovesi da Molière",
       "ipa": "/u kitaˈriŋ ɔ sɛː strulugaˈmentu/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1781,
@@ -800,8 +1463,38 @@
       "autori": "Stefano De Franchi (da Molière, Les Fourberies de Scapin)",
       "esecutori": "Teatro genovese del '700 (ripresa TDSRL 1972, regia Gianni Orsetti)",
       "nota": "Pubblicata nelle Comeddie (1781); rappresentazione censita nel 1972 in Teatro Dialettale Ligure",
+      "ipa": "/e fyrˈbarje de muˈnudda/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1781,
+      "anno_label": "1781",
+      "titolo": "Segonda recugeita de comedie trasportæ da ro françeize in lengua zeneize",
+      "titolo_grafia": "Segónda recugéita de comédie trasportæ da o françéize in léngoa zenéize",
+      "ipa": "/seˈgunda rekyˈdʒejta de kuˈmedje traspurˈtɛː da u franˈsejze iŋ ˈleŋgwa zeˈnejze/",
+      "autori": "Steva de Franchi",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/De_Franchi_Comeddie_1781",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · raccolta teatrale"
+    },
+    {
+      "anno": 1830,
+      "anno_label": "1830",
+      "titolo": "Commedie, tomo III",
+      "titolo_grafia": "",
       "ipa": "",
-      "grafia_ufficiale": false
+      "autori": "Steva de Franchi",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.liberliber.eu/mediateca/libri/d/de_franchi/commedie_3/pdf/de_franchi_commedie_3.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · ristampa teatrale"
     },
     {
       "anno": 1874,
@@ -811,7 +1504,9 @@
       "esecutori": "Opera lirica comica in genovese",
       "nota": "Prima 1874",
       "ipa": "/ˈɔmegu pe ˈfɔrsa/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1880,
@@ -821,7 +1516,9 @@
       "esecutori": "Gilberto Govi, Rina Gaioni, Franca Maresa, Alberto Sorrentino; regie moderne di Tullio Solenghi",
       "nota": "Ripresa TV RAI 10/02/1959 (Tutto Govi)",
       "ipa": "/i maˈnezzi pe maˈaː na ˈfidʒa/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1885,
@@ -831,7 +1528,9 @@
       "esecutori": "Repertorio classico e riprese TV RAI di Gilberto Govi",
       "nota": "Attribuzioni distinte secondo Teatro Dialettale Ligure",
       "ipa": "/u ˈbɛllu de ˈzeːna/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1890,
@@ -841,7 +1540,9 @@
       "esecutori": "Compagnie dialettali storiche",
       "nota": "Documentata in Teatro Dialettale Ligure",
       "ipa": "/pidʒˈjaːse u maː du ˈrussu u karˈtaː/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1895,
@@ -851,7 +1552,9 @@
       "esecutori": "Repertorio ottocentesco genovese",
       "nota": "Anche «Ciù a puïa che o mâ» (Teatro inedito)",
       "ipa": "/a ˈballa de ˈfymme/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1910,
@@ -861,7 +1564,9 @@
       "esecutori": "Gilberto Govi e compagnie genovesi",
       "nota": "",
       "ipa": "/ˈtrɔttu dˈaːze/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1923,
@@ -871,7 +1576,9 @@
       "esecutori": "Rassegna storica teatrale del 1923",
       "nota": "",
       "ipa": "/ˈkwande a ˈrukka a ˈsɛrka u ˈfyːzu/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1927,
@@ -881,7 +1588,9 @@
       "esecutori": "Gilberto Govi, Rina Gaioni, Franco Sportelli; ripresa moderna Tullio Solenghi",
       "nota": "Ripresa TV RAI 10/02/1959",
       "ipa": "/piɲaˈsekka e piɲaˈvɛrde/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1929,
@@ -891,214 +1600,285 @@
       "esecutori": "Gilberto Govi, Rina Gaioni",
       "nota": "Ripresa TV RAI 27/01/1959",
       "ipa": "/ˈkwande u ˈgattu u nu ge/",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1930,
       "titolo": "Metallurgiche Tiscornia / Impresa trasporti",
-      "titolo_grafia": "",
+      "titolo_grafia": "Metallurgiche Tiscòrnia / Inpresa trasporti",
       "autori": "Umberto Morucchio (Metallurgiche Tiscornia); repertorio RAI (Impresa trasporti)",
       "esecutori": "Gilberto Govi e compagnia",
       "nota": "Impresa trasporti registrata RAI 28/03/1958 (1 atto superstite)",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/metallyrˈdʒike tisˈkɔrnja iŋˈpresa trasˈpurti/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1934,
       "titolo": "Colpi di timone",
-      "titolo_grafia": "",
+      "titolo_grafia": "Colpî di timonê",
       "autori": "Enzo La Rosa (adattamento Gilberto Govi)",
       "esecutori": "Gilberto Govi, Rina Gaioni, Lina Volonghi",
       "nota": "Ripresa TV RAI 14/03/1958",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/kulˈpiː di timuˈneː/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1936,
       "titolo": "Gildo Peragallo, ingegnere",
-      "titolo_grafia": "",
+      "titolo_grafia": "Gildo Peragallo, ingegnere",
       "autori": "Emerico Valentinetti / repertorio goviano",
       "esecutori": "Gilberto Govi, Rina Gaioni, Luigi Dameri, Anna Bolens",
       "nota": "Ripresa TV RAI 10/07/1960",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/ˈdʒildu peraˈgallu indʒeˈɲere/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1940,
       "titolo": "Articolo quinto / Bocce",
-      "titolo_grafia": "",
+      "titolo_grafia": "Artìcolo quìnto / Bocce",
       "autori": "Ugo Palmerini (Articolo quinto); Aldo Acquarone (Bocce)",
       "esecutori": "Repertorio dialettale genovese",
       "nota": "Pubblicate in antologie del teatro goviano",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/arˈtikulu ˈkwintu ˈbuktʃe/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1958,
       "titolo": "Quello bonanima",
-      "titolo_grafia": "",
+      "titolo_grafia": "Quello bonànima",
       "autori": "Repertorio televisivo di Gilberto Govi",
       "esecutori": "Gilberto Govi, Sergio Fosco, Jole Lorena, Enrico Ardizzone (regia TV Vito Molinari)",
       "nota": "Registrazione RAI 30/12/1958 (Fondo Govi)",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/ˈkwellu buˈnanima/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1960,
       "titolo": "Il porto di casa mia",
-      "titolo_grafia": "",
+      "titolo_grafia": "Il porto di câsâ mîa",
       "autori": "Enrico Bassano",
       "esecutori": "Gilberto Govi, Rina Gaioni",
       "nota": "Ultima celebre interpretazione drammatico-crepuscolare di Govi",
-      "grafia_ufficiale": false
-    },
-    {
-      "anno": 1970,
-      "titolo": "Serafino Lemmi, applicou",
-      "titolo_grafia": "",
-      "autori": "Umberto Morucchio",
-      "esecutori": "TDSRL (regia Gianni Orsetti)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (commedia originale del 1932); grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/il ˈpurtu di kaːˈsaː ˈmiːa/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1970,
       "titolo": "Barudda e Pipia",
-      "titolo_grafia": "",
+      "titolo_grafia": "Barudda e Pipia",
       "autori": "Carlo Bocca",
       "esecutori": "TDSRL (regia Giorgio Grassi)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
-    },
-    {
-      "anno": 1970,
-      "titolo": "Na quaterna pe Torin",
-      "titolo_grafia": "",
-      "autori": "Riccardo G. Mirabello",
-      "esecutori": "TDSRL (regia Gianni Orsetti)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/baˈrydda e ˈpipja/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1970,
       "titolo": "E risorse do Maurizio",
-      "titolo_grafia": "",
+      "titolo_grafia": "E risorse do Maurizio",
       "autori": "Alberto Grimaudo",
       "esecutori": "TDSRL (regia Giorgio Grassi)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/e riˈsurse du mayˈrizju/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1970,
+      "titolo": "Na quaterna pe Torin",
+      "titolo_grafia": "Na quaterna pe Torìn",
+      "autori": "Riccardo G. Mirabello",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/na kwaˈterna pe tuˈriŋ/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1970,
       "titolo": "O barba Gioxe",
-      "titolo_grafia": "",
+      "titolo_grafia": "O bàrba Giöxe",
       "autori": "Pietro Valle",
       "esecutori": "TDSRL (regia Giorgio Grassi)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/u ˈbarba ˈdʒɔːʒe/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
-      "anno": 1971,
-      "titolo": "Quande o diao o ghe mette a coa",
-      "titolo_grafia": "",
-      "autori": "A. Marra",
-      "esecutori": "TDSRL (regia Giorgio Grassi)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
-    },
-    {
-      "anno": 1971,
-      "titolo": "O testamento do scio Lumeti",
-      "titolo_grafia": "",
-      "autori": "Davide Castelli",
-      "esecutori": "TDSRL (regia Giorgio Grassi)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
-    },
-    {
-      "anno": 1971,
-      "titolo": "O regio de dina",
-      "titolo_grafia": "",
-      "autori": "Pietro Valle",
-      "esecutori": "TDSRL (regia Giorgio Grassi)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (anche «Regïo de dinâ»); grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "anno": 1970,
+      "titolo": "Serafino Lemmi, applicou",
+      "titolo_grafia": "Serafino Lemmi, applicoo",
+      "autori": "Umberto Morucchio",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (commedia originale del 1932); grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/seraˈfinu ˈlemmi appliˈkuu/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1971,
       "titolo": "Beniamin profeta",
-      "titolo_grafia": "",
+      "titolo_grafia": "Beniamìn profêta",
       "autori": "Emilio Del Maestro",
       "esecutori": "TDSRL (regia Gianni Orsetti)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/benjaˈmiŋ pruˈfeːta/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
-      "anno": 1972,
-      "titolo": "A vendi fumme",
-      "titolo_grafia": "",
-      "autori": "Pasquale Senno",
-      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "anno": 1971,
+      "titolo": "O regio de dina",
+      "titolo_grafia": "O regîo de dinâ",
+      "autori": "Pietro Valle",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it (anche «Regïo de dinâ»); grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/u reˈdʒiːu de diˈnaː/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1971,
+      "titolo": "O testamento do scio Lumeti",
+      "titolo_grafia": "O testaménto do sciô Lumeti",
+      "autori": "Davide Castelli",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/u testaˈmentu du ʃuː lyˈmeti/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1971,
+      "titolo": "Quande o diao o ghe mette a coa",
+      "titolo_grafia": "Quànde o diâo o ghe mette a côa",
+      "autori": "A. Marra",
+      "esecutori": "TDSRL (regia Giorgio Grassi)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/ˈkwande u ˈdjaːu u ge ˈmette a ˈkuːa/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1972,
       "titolo": "A son de vende reste e canestrelli",
-      "titolo_grafia": "",
+      "titolo_grafia": "A son de vende rèste e canestrélli",
       "autori": "Michelangelo Dolcino",
       "esecutori": "TDSRL (regia Gianni Orsetti)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/a suŋ de ˈvende ˈrɛste e kanesˈtrelli/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1972,
-      "titolo": "L'ûrtima illûxion",
-      "titolo_grafia": "",
-      "autori": "Luciano Caprile",
+      "titolo": "A vendi fumme",
+      "titolo_grafia": "A vendi fumme",
+      "autori": "Pasquale Senno",
       "esecutori": "TDSRL (regia Gianni Orsetti)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
-    },
-    {
-      "anno": 1972,
-      "titolo": "Ûn pesciocan in ti schêuggi",
-      "titolo_grafia": "",
-      "autori": "Jacopo Franchi",
-      "esecutori": "TDSRL (regia Gianni Orsetti)",
-      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/a ˈvendi ˈfymme/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1972,
       "titolo": "I miracoli de san Pancrazio",
-      "titolo_grafia": "",
+      "titolo_grafia": "I miracoli de san Pancrazio",
       "autori": "Pietro Valle",
       "esecutori": "TDSRL (regia Giorgio Grassi)",
       "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/i miraˈkuli de saŋ paŋˈkrazju/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1972,
+      "titolo": "L'ûrtima illûxion",
+      "titolo_grafia": "L'ùrtima illuxion",
+      "autori": "Luciano Caprile",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/ˈlyrtima ilˈlyʒjuŋ/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1972,
+      "titolo": "Ûn pesciocan in ti schêuggi",
+      "titolo_grafia": "Ûn pesciocàn in ti schéuggi",
+      "autori": "Jacopo Franchi",
+      "esecutori": "TDSRL (regia Gianni Orsetti)",
+      "nota": "Anno della rappresentazione censita su teatrodialettaleligure.it; grafia d'archivio semplificata",
+      "grafia_ufficiale": false,
+      "ipa": "/yːŋ peʃuˈkaŋ iŋ ti ˈskeydʒi/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1976,
       "titolo": "Ettore Resasco & C. - Armatore",
-      "titolo_grafia": "",
+      "titolo_grafia": "Ettore Resasco & C. - Armatore",
       "autori": "Vito Elio Petrucci",
       "esecutori": "TDSRL (regia Mario Dighero; con Ernesto G. Oppicelli e Santa Grattarola)",
       "nota": "Rappresentazione censita 1976 su teatrodialettaleligure.it",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/etˈture reˈsasku k armaˈture/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1977,
       "titolo": "Quarta generazion in vista",
-      "titolo_grafia": "",
+      "titolo_grafia": "Quàrta generazion in vìsta",
       "autori": "Piero Campodonico",
       "esecutori": "TDSRL (regia Roberto Pastorino)",
       "nota": "Rappresentazione censita 1977 su teatrodialettaleligure.it; grafia d'archivio semplificata",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/ˈkwarta dʒeneˈrazjuŋ iŋ ˈvista/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1978,
       "titolo": "I fratelli Badaracco",
-      "titolo_grafia": "",
+      "titolo_grafia": "I fratelli Badaracco",
       "autori": "Vito Elio Petrucci",
       "esecutori": "TDSRL (regia Giancarlo Migliorini; con Santa Grattarola, Carla Lauro, Maria Riccobono)",
       "nota": "Rappresentazione censita 1978 su teatrodialettaleligure.it",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/i fraˈtelli badaˈrakku/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     }
   ],
   "film_cinema": [
@@ -7901,15 +8681,62 @@
       "titolo_grafia": "",
       "autori": "Anonimo Genovese (1290–1311 ca.)",
       "nota": "Poesia: il più vasto monumento poetico medievale in lingua genovese (Codice Molfino, grafia medievale d'epoca)",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1350,
+      "anno_label": "XIV sec.",
+      "titolo": "Codice Molfino / Rime dell’Anonimo Genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese",
+      "editore": "Archivio Storico Comune Genova",
+      "variante_linguistica": "genovese e latino",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://www.museidigenova.it/it/codex-molfino",
+      "grafia_ufficiale": false,
+      "nota": "genovese e latino (Genova (Repubblica di Genova)) · manoscritto · 147 componimenti in volgare; 35 in latino · Distinguere singole poesie; segnature e carte da spogliare"
+    },
+    {
+      "anno": 1400,
+      "anno_label": "XIV-XV sec.",
+      "titolo": "Operette sacre e laudi in volgare genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori non accertati",
+      "editore": "Biblioteca Berio",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://archive.org/details/ge-0036-m.r.-ii.-1.6-poesie-e-versi-in-dialetto-genovese",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova) · manoscritto · Vita di San Girolamo; 25 laudi; altre prose religiose · Datazione dei testi e del testimone distinte; fonte Berio"
+    },
+    {
+      "anno": 1455,
+      "anno_label": "1455",
+      "titolo": "La legenda de Sancta Elizabet, manoscritto",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Alerame Traversagni",
+      "editore": "Biblioteca Civica Barrili, Savona",
+      "variante_linguistica": "ligure savonese",
+      "localita": "Savona (non strettamente genovese)",
+      "fonte_url": "https://archive.org/details/LegendaDeSanctaElizabeth1455",
+      "grafia_ufficiale": false,
+      "nota": "ligure savonese (Savona (non strettamente genovese)) · manoscritto · Legenda de Sancta Elizabet · Datazione del manoscritto 1455; non confondere con edizione a stampa."
     },
     {
       "anno": 1537,
       "titolo": "Castigatissimi annali della Repubblica di Genova (Prosa storica)",
-      "titolo_grafia": "",
+      "titolo_grafia": "Castigatissimi annali della Repubblica di Genova (Prosa storica)",
       "autori": "Mons. Agostino Giustiniani",
       "nota": "Prosa storica cinquecentesca con preziose testimonianze, formule e toponimi in volgare genovese",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/kastigatisˈsimi anˈnali ˈdella repybˈblika di dʒeˈnuva/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1598,
@@ -7918,7 +8745,23 @@
       "autori": "Paolo Foglietta (e poeti genovesi del '500)",
       "editore": "Pavia, Bartoli",
       "nota": "Poesia: prima raccolta a stampa che rivendica esplicitamente la dignità letteraria del genovese",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1636,
+      "anno_label": "1636",
+      "titolo": "Ra cittara zeneize",
+      "titolo_grafia": "A çìtara zenéize",
+      "ipa": "/a ˈsitara zeˈnejze/",
+      "autori": "Gian Giacomo Cavalli",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ra_cittara_zeneize_1636",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · raccolta poetica"
     },
     {
       "anno": 1636,
@@ -7927,8 +8770,10 @@
       "autori": "Gian Giacomo Cavalli",
       "editore": "Genova (poi 1745, 1823)",
       "nota": "Poesia: capolavoro lirico del Barocco genovese",
-      "ipa": "",
-      "grafia_ufficiale": false
+      "ipa": "/ˈsitara zeˈnejze/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
     },
     {
       "anno": 1646,
@@ -7936,8 +8781,52 @@
       "titolo_grafia": "A fêa de San Zòrzo",
       "autori": "Giuliano Rossi",
       "nota": "Poesia seicentesca d'osservazione cittadina e costume genovese",
+      "ipa": "/a ˈfeːa de saŋ ˈzɔrzu/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1745,
+      "anno_label": "1745",
+      "titolo": "Çittara zeneize, ricorretta e accresciuta",
+      "titolo_grafia": "Çìtara zenéize, ricorretta e accresciuta",
+      "ipa": "/ˈsitara zeˈnejze rikurˈretta e akkreˈʃyta/",
+      "autori": "Gian Giacomo Cavalli; Giuseppe Maria Priani (curatore)",
+      "editore": "Giovanni Franchelli",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://archive.org/details/ittarazeneizeri00cavagoog",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · raccolta ampliata · Rime di Cavalli e di altri antichi rimatori · Edizione curata da Giuseppe Maria Priani; opera precedente alla stampa"
+    },
+    {
+      "anno": 1750,
+      "anno_label": "XVIII sec.",
+      "titolo": "Ristretto, ò sia Raccolta di diverse Rime, e Composit.ni in Lingua Genovese, e Villana",
+      "titolo_grafia": "",
       "ipa": "",
-      "grafia_ufficiale": false
+      "autori": "",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ms._Ricci_1080-1",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova) · manoscritto Ricci 1080, parte prima · Archivio Storico Comune di Genova | Editore:"
+    },
+    {
+      "anno": 1755,
+      "anno_label": "1755",
+      "titolo": "Ra Gerusalemme deliverâ",
+      "titolo_grafia": "A Geruzalémme deliverâ",
+      "ipa": "/a dʒeryzaˈlemme deliveˈraː/",
+      "autori": "Traduzione collettiva",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://it.wikisource.org/wiki/Ra_Gerusalemme_deliver%C3%A2",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · poema"
     },
     {
       "anno": 1772,
@@ -7945,8 +8834,24 @@
       "titolo_grafia": "O Chitarìn ò sæ strologaménto",
       "autori": "Stefano De Franchi",
       "nota": "Poesia & Prosa: versi, prologhi e testi settecenteschi in genovese",
-      "ipa": "",
-      "grafia_ufficiale": false
+      "ipa": "/u kitaˈriŋ u sɛː strulugaˈmentu/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)"
+    },
+    {
+      "anno": 1772,
+      "anno_label": "1772",
+      "titolo": "Ro Chittarrin",
+      "titolo_grafia": "O Chitarìn",
+      "ipa": "/u kitaˈriŋ/",
+      "autori": "Steva de Franchi",
+      "editore": "Stamperia Gexiniana",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (Repubblica di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ro_Chittarrin",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (Repubblica di Genova)) · raccolta · Raccolta di poesie e sonetti · Fonte trascritta, confrontare facsimile per grafia"
     },
     {
       "anno": 1815,
@@ -7954,16 +8859,77 @@
       "titolo_grafia": "Ezöpo zenéize",
       "autori": "Martin Piaggio",
       "nota": "Poesia & Prosa: favole morali in versi e almanacchi popolari in genovese (1815–1842)",
-      "ipa": "",
-      "grafia_ufficiale": false
+      "ipa": "/eˈzɔːpu zeˈnejze/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1822,
+      "anno_label": "1822",
+      "titolo": "Esopo Zeneize",
+      "titolo_grafia": "Ezöpo Zenéize",
+      "ipa": "/eˈzɔːpu zeˈnejze/",
+      "autori": "Martino Piaggio",
+      "editore": "Stampaja Pagan",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Esopo_Zeneize",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · favole · I dui Avari (favola XLIX, p. 93); O Gallo, a Vorpe, e o Can (favola XXIII, p. 42) · Collegare a edizione 1846; varianti ortografiche e testuali documentate. Non duplicare le favole."
+    },
+    {
+      "anno": 1846,
+      "anno_label": "1846",
+      "titolo": "Esopo Zeneize, testimonianza 1846",
+      "titolo_grafia": "Ezöpo Zenéize, testimonianza 1846",
+      "ipa": "/eˈzɔːpu zeˈnejze testimunˈjanza/",
+      "autori": "Martino Piaggio",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Esopo_Zeneize",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta"
+    },
+    {
+      "anno": 1852,
+      "anno_label": "1852",
+      "titolo": "A sanfornia zeneize",
+      "titolo_grafia": "A sanfornîa zenéize",
+      "ipa": "/a sanfurˈniːa zeˈnejze/",
+      "autori": "Gioanin Cazassa",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/A_sanfornia_zeneize_1852",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta poetica · Genova, Frugon; indice trascritto; testo dei singoli componimenti da controllare"
+    },
+    {
+      "anno": 1870,
+      "anno_label": "1870",
+      "titolo": "A Colombiade",
+      "titolo_grafia": "A Colonbiâde",
+      "ipa": "/a kuluŋbˈjaːde/",
+      "autori": "Luigi Michele Pedevilla",
+      "editore": "Stampaja Sordo-Mutti",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/A_Colombiade",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · poema · Canti: I p. 1, II p. 25, III p. 58; ulteriori canti in indice · Canti come sezioni, non opere indipendenti."
     },
     {
       "anno": 1873,
       "titolo": "Scritti religiosi, traduzioni e prose popolari (Prosa)",
-      "titolo_grafia": "",
+      "titolo_grafia": "Scritti religiosi, traduzioni e pröze popolari (Prosa)",
       "autori": "Luigi Persoglio",
       "nota": "Prosa ottocentesca di larga diffusione popolare in genovese",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/ˈskritti reliˈdʒusi tradyzˈjuni e ˈprɔːze pupuˈlari/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 1884,
@@ -7971,8 +8937,52 @@
       "titolo_grafia": "O Papagàllo de Móneghe",
       "autori": "Nicolò Bacigalupo",
       "nota": "Poesia eroicomica e satirica dell'Ottocento (poi trascritta in Grafîa Ofiçiâ da Giorgio Oddone)",
+      "ipa": "/u papaˈgallu de ˈmunege/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1891,
+      "anno_label": "1891",
+      "titolo": "Prose rimæ",
+      "titolo_grafia": "Pröze rimæ",
+      "ipa": "/ˈprɔːze riˈmɛː/",
+      "autori": "Nicolò Bacigalupo",
+      "editore": "Stampaja Surdo-Mutti",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Prose_rim%C3%A6",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta · Zoventû p.51; Confescion p.83; Matrimoni moderni p.97; A croxe p.115; L’amô de princisbecco p.269 · 295 pagine; pagine da indice; spoglio completo da terminare."
+    },
+    {
+      "anno": 1893,
+      "anno_label": "1893",
+      "titolo": "Sfroxî a-o Parnaso",
+      "titolo_grafia": "Sfroxî a-o Parnâzo",
+      "ipa": "/sfruˈʒiː a-u parˈnaːzu/",
+      "autori": "Nicolò Bacigalupo",
+      "editore": "Stampaja Surdo-Mutti",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Sfrox%C3%AE_a-o_Parnaso",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta · Sezione introduttiva A poexia dialettale; altri componimenti da indicizzare · Testo digitalizzato; completare indice e confronto con lunari."
+    },
+    {
+      "anno": 1907,
+      "anno_label": "1907",
+      "titolo": "Rime forzate-Camuggi",
+      "titolo_grafia": "",
       "ipa": "",
-      "grafia_ufficiale": false
+      "autori": "Giacomo Razeto",
+      "editore": "",
+      "variante_linguistica": "genovese (Golfo Paradiso - Camogli)",
+      "localita": "Camogli (GE) · varietà locale post-1797",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ìndiçe:Giacomo_Razeto_-_Rime_forzate-Camuggi_-_1897-1907.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Golfo Paradiso - Camogli) (Camogli (GE) · varietà locale post-1797) · raccolta o opuscolo · Fonte: indice digitale; contenuti non integralmente spogliati"
     },
     {
       "anno": 1908,
@@ -7980,8 +8990,24 @@
       "titolo_grafia": "Dôe bròcche de viovétta",
       "autori": "Carlo Malinverni",
       "nota": "Poesia lirica genovese del primo Novecento",
-      "ipa": "",
-      "grafia_ufficiale": false
+      "ipa": "/ˈduːe ˈbrɔkke de vjuˈvetta/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1921,
+      "anno_label": "1921",
+      "titolo": "Bolle de savon",
+      "titolo_grafia": "Bòlle de savón",
+      "ipa": "/ˈbɔlle de saˈvuŋ/",
+      "autori": "Carlo Malinverni",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Bolle_de_savon",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta poetica · Libreria Editrice Moderna, Genova; Rimme zeneixi 1908-1920"
     },
     {
       "anno": 1931,
@@ -7989,8 +9015,66 @@
       "titolo_grafia": "O sciô in sciô rian",
       "autori": "Edoardo Firpo",
       "nota": "Poesia: tra le voci liriche più alte del Novecento genovese (1931–1957)",
-      "ipa": "",
-      "grafia_ufficiale": false
+      "ipa": "/u ʃuː iŋ ʃuː rjaŋ/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1937,
+      "anno_label": "1937",
+      "titolo": "Camoggi e due föe",
+      "titolo_grafia": "Camóggi e doî fôe",
+      "ipa": "/kaˈmudʒi e duˈiː ˈfuːe/",
+      "autori": "Giacomo Razeto",
+      "editore": "",
+      "variante_linguistica": "genovese (Golfo Paradiso - Camogli)",
+      "localita": "Camogli (GE) · varietà locale post-1797",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ìndiçe:Giacomo_Razeto_-_Camoggi_e_due_föe_-_1937.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Golfo Paradiso - Camogli) (Camogli (GE) · varietà locale post-1797) · raccolta o opuscolo · Fonte: indice digitale; contenuti non integralmente spogliati"
+    },
+    {
+      "anno": 1939,
+      "anno_label": "1939",
+      "titolo": "Sûnetti e sonetti",
+      "titolo_grafia": "Sonétti e sonétti",
+      "ipa": "/suˈnetti e suˈnetti/",
+      "autori": "Giacomo Razeto",
+      "editore": "",
+      "variante_linguistica": "genovese (Golfo Paradiso - Camogli)",
+      "localita": "Camogli (GE) · varietà locale post-1797",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ìndiçe:Giacomo_Razeto_-_Sûnetti_e_sonetti_-_1939.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Golfo Paradiso - Camogli) (Camogli (GE) · varietà locale post-1797) · raccolta o opuscolo · Fonte: indice digitale; contenuti non integralmente spogliati"
+    },
+    {
+      "anno": 1941,
+      "anno_label": "1941",
+      "titolo": "Föa vëgia... d’attualitæ",
+      "titolo_grafia": "Föa vêgia... d'attualitæ",
+      "ipa": "/ˈfɔːa ˈveːdʒa dattyaliˈtɛː/",
+      "autori": "Giacomo Razeto",
+      "editore": "",
+      "variante_linguistica": "genovese (Golfo Paradiso - Camogli)",
+      "localita": "Camogli (GE) · varietà locale post-1797",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ìndiçe:Giacomo_Razeto_-_Föa_vëgia...._d%27attualitæ_-_1941.pdf",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Golfo Paradiso - Camogli) (Camogli (GE) · varietà locale post-1797) · raccolta o opuscolo · Fonte: indice digitale; contenuti non integralmente spogliati"
+    },
+    {
+      "anno": 1942,
+      "anno_label": "1942",
+      "titolo": "Föe",
+      "titolo_grafia": "Fôe",
+      "ipa": "/ˈfuːe/",
+      "autori": "Giacomo Razeto",
+      "editore": "",
+      "variante_linguistica": "genovese (Golfo Paradiso - Camogli)",
+      "localita": "Camogli (GE) · varietà locale post-1797",
+      "fonte_url": "https://lij.wikisource.org/wiki/F%C3%B6e",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Golfo Paradiso - Camogli) (Camogli (GE) · varietà locale post-1797) · raccolta di favole · Vicenza, S.A.I.S.; non confondere con edizioni autonome di singole favole"
     },
     {
       "anno": 1970,
@@ -7998,16 +9082,63 @@
       "titolo_grafia": "L'artìcolo do giórno",
       "autori": "Vito Elio Petrucci",
       "nota": "Poesia & Prosa giornalistica e narrativa genovese dal secondo Novecento",
+      "ipa": "/lartiˈkulu du ˈdʒurnu/",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 1974,
+      "anno_label": "1974",
+      "titolo": "'O grillo cantadò e altre poesie",
+      "titolo_grafia": "'o grìllo cantadô e altre poesie",
+      "ipa": "/u ˈgrillu kantaˈduː e ˈaltre puˈesje/",
+      "autori": "Edoardo Firpo",
+      "editore": "Einaudi",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.einaudi.it/catalogo-libri/poesia-e-teatro/poesia/o-grillo-cantado-e-altre-poesie-edoardo-firpo-9788806391072/",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta · Poesie genovesi con traduzione · 119 pagine; spoglio dei titoli individuali non completato."
+    },
+    {
+      "anno": 1978,
+      "anno_label": "1978",
+      "titolo": "Tutte le poesie",
+      "titolo_grafia": "",
       "ipa": "",
-      "grafia_ufficiale": false
+      "autori": "Edoardo Firpo",
+      "editore": "San Marco dei Giustiniani",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.treccani.it/enciclopedia/edoardo-firpo/",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · raccolta · Poesie genovesi con versione italiana a fronte · Opera in due volumi; non duplicare poesie già censite; da spogliare."
     },
     {
       "anno": 2002,
       "titolo": "Favole senza tempo raccontate da Vito Elio Petrucci e Maria Vietz",
-      "titolo_grafia": "",
+      "titolo_grafia": "Favole sénza ténpo raccontate da Vitô Élio Petrucci e Marîa Vietz",
       "autori": "Vito Elio Petrucci & Maria Vietz",
       "nota": "Prosa narrativa e divulgazione della lingua genovese",
-      "grafia_ufficiale": false
+      "grafia_ufficiale": false,
+      "ipa": "/faˈvule ˈsenza ˈteŋpu rakkunˈtate da viˈtuː ˈelju peˈtryktʃi e maˈriːa vjetz/",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "Tutte le poesie. Testo genovese e italiano",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Edoardo Firpo",
+      "editore": "San Marco dei Giustiniani",
+      "variante_linguistica": "genovese e italiano",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://books.google.com/books/about/Tutte_le_poesie_Testo_genovese_e_italian.html?id=eGcYAAAACAAJ",
+      "grafia_ufficiale": false,
+      "nota": "genovese e italiano (Genova (post-1797)) · raccolta bilingue · Poesie con testo bilingue"
     },
     {
       "anno": 2013,
@@ -8015,8 +9146,10 @@
       "titolo_grafia": "I Spozoéi Inpromìssi",
       "autori": "Enrico Carlini (cur. Franco Bampi)",
       "nota": "Prosa: prima traduzione integrale del romanzo manzoniano in Grafîa Ofiçiâ",
-      "ipa": "",
-      "grafia_ufficiale": true
+      "ipa": "/i spuzuˈej iŋpruˈmissi/",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2014,
@@ -8024,8 +9157,38 @@
       "titolo_grafia": "Barzelétte in zenéize",
       "autori": "Franco Bampi, Guido Pallotti (appendici di Filippo Noceti)",
       "nota": "Prosa umoristica contemporanea in Grafîa Ofiçiâ con traduzione italiana",
-      "ipa": "",
-      "grafia_ufficiale": true
+      "ipa": "/barzeˈlette iŋ zeˈnejze/",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 2017,
+      "anno_label": "2017",
+      "titolo": "A-o de là do mâ",
+      "titolo_grafia": "A-o de là do mâ",
+      "ipa": "/a-u de la du maː/",
+      "autori": "Daniele D. Caviglia",
+      "editore": "ZONA",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.editricezona.it/old/oltremale.htm",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · poesia · Poesie 1996-2016"
+    },
+    {
+      "anno": 2018,
+      "anno_label": "2018",
+      "titolo": "À crovî e reixe nue",
+      "titolo_grafia": "A crovî e réixe nûe",
+      "ipa": "/a kruˈviː e ˈrejʒe ˈnyːe/",
+      "autori": "Bruna Pedemonte",
+      "editore": "ZONA",
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)",
+      "fonte_url": "https://www.editricezona.it/old/acrovi.htm",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova (post-1797)) · poesia · Poesie genovesi"
     },
     {
       "anno": 2022,
@@ -8033,8 +9196,10 @@
       "titolo_grafia": "O Papagàllo de Móneghe",
       "autori": "Giorgio Oddone (da Nicolò Bacigalupo)",
       "nota": "Poesia: trascrizione integrale commentata in Grafîa Ofiçiâ con audio",
-      "ipa": "",
-      "grafia_ufficiale": true
+      "ipa": "/u papaˈgallu de ˈmunege/",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
     },
     {
       "anno": 2024,
@@ -8042,7 +9207,23 @@
       "titolo_grafia": "",
       "autori": "Fabio Farina",
       "nota": "Prosa e testi letterari contemporanei tradotti in Grafîa Ofiçiâ",
-      "grafia_ufficiale": true
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova (post-1797)"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Manoscritto Ricci 176",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori diversi; nucleo Giurian Rosso",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ms._Ricci_176",
+      "grafia_ufficiale": false,
+      "nota": "genovese (Genova) · manoscritto · Manoscritto miscellaneo; non attribuire tutti i testi a Rosso; carta da verificare"
     }
   ],
   "festival": [
