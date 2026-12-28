@@ -2341,6 +2341,52 @@
   ],
   "opere_teatro": [
     {
+      "anno": 1250,
+      "anno_label": "XIII sec.",
+      "titolo": "Ludus de tribus Mariis",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "non accertato",
+      "esecutori": "",
+      "localita": "Chiavari / Tigullio (GE)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.acompagna.org/rivista/2017/4/p04.pdf",
+      "grafia_ufficiale": false,
+      "nota": "rappresentazione sacra · non verificata · Testimonianza di rappresentazione; non prova di copione in ligure · Lingua non accertata"
+    },
+    {
+      "anno": 1250,
+      "anno_label": "XIII sec.",
+      "titolo": "Scimilitudine",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "non accertato",
+      "esecutori": "",
+      "localita": "Val Polcevera (GE)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.acompagna.org/rivista/2017/4/p04.pdf",
+      "grafia_ufficiale": false,
+      "nota": "rappresentazione sacra · non verificata · Testimonianza di rappresentazione; non prova di copione in ligure · Lingua non accertata"
+    },
+    {
       "anno": 1637,
       "titolo": "I due anelli simili (ed. 1669–1671) & Li comici schiavi (1666)",
       "titolo_grafia": "I doî anélli scìmili",
@@ -2366,8 +2412,8 @@
       "anno": 1655,
       "anno_label": "1655",
       "titolo": "L'Ariodante",
-      "titolo_grafia": "L'ariodante",
-      "ipa": "/larjuˈdante/",
+      "titolo_grafia": "",
+      "ipa": "",
       "autori": "Giovann'Aleandro Pisani (anagramma); sezioni genovesi di Zan'Andria Spinnoa",
       "editore": "",
       "variante_linguistica": "genovese",
@@ -2459,6 +2505,52 @@
       ]
     },
     {
+      "anno": 1760,
+      "anno_label": "XVIII sec.",
+      "titolo": "L’avvocato Patella",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Stefano De Franchi",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e25420184d85de7e976749e9f76eb9f1/Estratti/96fe89a1b2d2ae6a43e41db6198f95a3.pdf",
+      "grafia_ufficiale": false,
+      "nota": "adattamento · genovese · Attestazione storico-letteraria · Da teatro francese; non attribuire l’originale a De Franchi"
+    },
+    {
+      "anno": 1760,
+      "anno_label": "XVIII sec.",
+      "titolo": "Ro mêgo per força",
+      "titolo_grafia": "O mêgo pe fòrsa",
+      "ipa": "/u ˈmeːgu pe ˈfɔrsa/",
+      "autori": "Stefano De Franchi",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e25420184d85de7e976749e9f76eb9f1/Estratti/96fe89a1b2d2ae6a43e41db6198f95a3.pdf",
+      "grafia_ufficiale": false,
+      "nota": "adattamento · genovese · Attestazione storico-letteraria · Da teatro francese; non attribuire l’originale a De Franchi"
+    },
+    {
       "anno": 1772,
       "titolo": "Ro Chitarrin o sae strologamento",
       "titolo_grafia": "O Chitarìn ò sæ strologaménto",
@@ -2483,11 +2575,11 @@
     {
       "anno": 1781,
       "titolo": "Re furbarie de Monodda",
-      "titolo_grafia": "Re furbarîe de Monòdda",
+      "titolo_grafia": "E forbarîe de Monòdda",
       "autori": "Stefano De Franchi (da Molière, Les Fourberies de Scapin)",
       "esecutori": "Teatro genovese del '700 (ripresa TDSRL 1972, regia Gianni Orsetti)",
       "nota": "Pubblicata nelle Comeddie (1781); rappresentazione censita nel 1972 in Teatro Dialettale Ligure",
-      "ipa": "/e fyrˈbarje de muˈnudda/",
+      "ipa": "/e furbaˈriːe de muˈnɔdda/",
       "grafia_ufficiale": false,
       "variante_linguistica": "genovese",
       "localita": "Genova",
@@ -2500,14 +2592,15 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e25420184d85de7e976749e9f76eb9f1/Estratti/96fe89a1b2d2ae6a43e41db6198f95a3.pdf"
     },
     {
       "anno": 1781,
       "anno_label": "1781",
       "titolo": "Segonda recugeita de comedie trasportæ da ro françeize in lengua zeneize",
-      "titolo_grafia": "Segónda recugéita de comédie trasportæ da o françéize in léngoa zenéize",
-      "ipa": "/seˈgunda rekyˈdʒejta de kuˈmedje traspurˈtɛː da u franˈsejze iŋ ˈleŋgwa zeˈnejze/",
+      "titolo_grafia": "Segónda recugéita de comédie trasportæ da-o françéize in léngoa zenéize",
+      "ipa": "/seˈgunda rekyˈdʒejta de kuˈmedje traspurˈtɛː da-u franˈsejze iŋ ˈleŋgwa zeˈnejze/",
       "autori": "Steva de Franchi",
       "editore": "",
       "variante_linguistica": "genovese",
@@ -2551,6 +2644,52 @@
       ]
     },
     {
+      "anno": 1873,
+      "anno_label": "1873",
+      "titolo": "Il marinaio genovese in Cina",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dramma sacro · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1874,
+      "anno_label": "1874",
+      "titolo": "Il principe Paolo LY",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dramma sacro · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
       "anno": 1874,
       "titolo": "Omego pe forza",
       "titolo_grafia": "Òmego pe fòrsa",
@@ -2573,13 +2712,105 @@
       ]
     },
     {
+      "anno": 1877,
+      "anno_label": "1877",
+      "titolo": "I pastoî a-o presepio",
+      "titolo_grafia": "I pastoî a-o prezépio",
+      "ipa": "/i pastuˈiː a-u preˈzepju/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dramma pastorale · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "A filosofia do peruché",
+      "titolo_grafia": "A filozofîa do peruchê",
+      "ipa": "/a filuzuˈfiːa du peryˈkeː/",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese · Elencata in fonte del 1923 · Grafia come nella testimonianza del 1923"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "A ratella de due donne",
+      "titolo_grafia": "A ratèlla de dôe dònne",
+      "ipa": "/a raˈtɛlla de ˈduːe ˈdɔnne/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dialogo da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "Ciu a puia che o mâ",
+      "titolo_grafia": "Ciù a poîa che o mâ",
+      "ipa": "/tʃy a puˈiːa ke u maː/",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese · Elencata in fonte del 1923 · Grafia come nella testimonianza del 1923 · Presenza in volume; controllare varianti di titolo"
+    },
+    {
       "anno": 1880,
       "titolo": "I manezzi pe maiâ unn-a figgia",
-      "titolo_grafia": "I manézzi pe majâ 'na fìggia",
+      "titolo_grafia": "I manézzi pe maiâ 'na fìggia",
       "autori": "Nicolò Bacigalupo",
       "esecutori": "Gilberto Govi, Rina Gaioni, Franca Maresa, Alberto Sorrentino; regie moderne di Tullio Solenghi",
       "nota": "Ripresa TV RAI 10/02/1959 (Tutto Govi)",
-      "ipa": "/i maˈnezzi pe maˈaː na ˈfidʒa/",
+      "ipa": "/i maˈnezzi pe maˈjaː na ˈfidʒa/",
       "grafia_ufficiale": false,
       "variante_linguistica": "genovese",
       "localita": "Genova",
@@ -2592,7 +2823,100 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "O morto resciuscitou da-a poia",
+      "titolo_grafia": "O mòrto resuscitòu da-a poîa",
+      "ipa": "/u ˈmɔrtu resyʃiˈtɔw da-a puˈiːa/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "testo dialogico da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "O servitô de Sant’Elisabetta",
+      "titolo_grafia": "O servitô de Sant'Elizabètta",
+      "ipa": "/u serviˈtuː de santelizaˈbɛtta/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dialogo da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "Padronn-e e serve",
+      "titolo_grafia": "Padrónn-e e sèrve",
+      "ipa": "/paˈdruŋŋe e ˈsɛrve/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dialogo da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1880,
+      "anno_label": "XIX sec.",
+      "titolo": "Un bel caxo",
+      "titolo_grafia": "In bel câxo",
+      "ipa": "/iŋ bel ˈkaːʒu/",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese · Elencata in fonte del 1923 · Grafia come nella testimonianza del 1923"
     },
     {
       "anno": 1885,
@@ -2617,6 +2941,29 @@
       ]
     },
     {
+      "anno": 1887,
+      "anno_label": "1887",
+      "titolo": "O Pacciugo co-a Pacciuga",
+      "titolo_grafia": "O Paciûgo co-a Paciûga",
+      "ipa": "/u paˈtʃyːgu ku-a paˈtʃyːga/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "testo drammatico da classificare · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
       "anno": 1890,
       "titolo": "Piggiâse o mâ do Ròsso o cartâ",
       "titolo_grafia": "Pigiâse o mâ do Rósso o cartâ",
@@ -2636,7 +2983,77 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/"
+    },
+    {
+      "anno": 1891,
+      "anno_label": "1891",
+      "titolo": "O martirio de Sant’Agneize",
+      "titolo_grafia": "O martìrio de Sant'Agnéize",
+      "ipa": "/u marˈtirju de santaˈɲejze/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dialogo · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1892,
+      "anno_label": "1892",
+      "titolo": "O processo d’ûn aze",
+      "titolo_grafia": "O procèsso d'un âze",
+      "ipa": "/u pruˈtʃɛssu dyŋ ˈaːze/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "testo dialogico da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
+    },
+    {
+      "anno": 1894,
+      "anno_label": "1894",
+      "titolo": "A figgia dottôa",
+      "titolo_grafia": "A fìggia dotôa",
+      "ipa": "/a ˈfidʒa duˈtuːa/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "testo dialogico da verificare · genovese · Titolo in repertorio; forma scenica da accertare · Non assumere che ogni dialogo sia stato rappresentato"
     },
     {
       "anno": 1895,
@@ -2658,7 +3075,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/"
+    },
+    {
+      "anno": 1902,
+      "anno_label": "1902",
+      "titolo": "Un paize socialista",
+      "titolo_grafia": "In pàize socialìsta",
+      "ipa": "/iŋ ˈpaize sutʃaˈlista/",
+      "autori": "Luigi Persoglio",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/Aot%C3%B4:Luigi_Persoglio",
+      "grafia_ufficiale": false,
+      "nota": "dramma satirico · genovese · Titolo repertoriato · Non assumere che ogni dialogo sia stato rappresentato"
     },
     {
       "anno": 1910,
@@ -2667,7 +3108,7 @@
       "autori": "Emanuele Canesi",
       "esecutori": "Gilberto Govi e compagnie genovesi",
       "nota": "",
-      "ipa": "/ˈtrɔttu dˈaːze/",
+      "ipa": "/ˈtrɔttu ˈdaːze/",
       "grafia_ufficiale": false,
       "variante_linguistica": "genovese",
       "localita": "Genova",
@@ -2680,7 +3121,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://archivio.teatrostabiletorino.it/oggetti/23845-il-teatro-di-govi-6-commedie-6-successi-a-cura-di-serena-bassano-e-mauro-montarese-consulente-per-la-grafia-dialettale-sandro-patrone-prefazione-di-mauro-manciotti-e-vito-molinari-genova-erga-stampa-1995"
     },
     {
       "anno": 1923,
@@ -2724,7 +3166,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://archivio.teatrostabiletorino.it/oggetti/23845-il-teatro-di-govi-6-commedie-6-successi-a-cura-di-serena-bassano-e-mauro-montarese-consulente-per-la-grafia-dialettale-sandro-patrone-prefazione-di-mauro-manciotti-e-vito-molinari-genova-erga-stampa-1995"
     },
     {
       "anno": 1929,
@@ -2768,7 +3211,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://archivio.teatrostabiletorino.it/oggetti/23845-il-teatro-di-govi-6-commedie-6-successi-a-cura-di-serena-bassano-e-mauro-montarese-consulente-per-la-grafia-dialettale-sandro-patrone-prefazione-di-mauro-manciotti-e-vito-molinari-genova-erga-stampa-1995"
     },
     {
       "anno": 1934,
@@ -2790,7 +3234,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.lanazione.it/la-spezia/cronaca/solenghi-veste-i-panni-di-fc57c9fb"
     },
     {
       "anno": 1936,
@@ -2812,7 +3257,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.carlofortemagazine.it/2025/03/29/govi-per-tre-giorni-al-teatro-cavallera/"
+    },
+    {
+      "anno": 1938,
+      "anno_label": "1938",
+      "titolo": "A Çena d’a leva",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Attestazione di rappresentazione; autore non identificato · Anno di allestimento"
     },
     {
       "anno": 1940,
@@ -2834,7 +3303,445 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://archivio.teatrostabiletorino.it/oggetti/23845-il-teatro-di-govi-6-commedie-6-successi-a-cura-di-serena-bassano-e-mauro-montarese-consulente-per-la-grafia-dialettale-sandro-patrone-prefazione-di-mauro-manciotti-e-vito-molinari-genova-erga-stampa-1995"
+    },
+    {
+      "anno": 1946,
+      "anno_label": "1946",
+      "titolo": "Amù",
+      "titolo_grafia": "I Bruxamónti",
+      "ipa": "/i bryʒaˈmunti/",
+      "autori": "autore da verificare",
+      "esecutori": "1981 Compagnia dei Giovani della Lanterna",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Attestazione di rappresentazione; autore non identificato · Anno di allestimento"
+    },
+    {
+      "anno": 1947,
+      "anno_label": "1947 (allest.)",
+      "titolo": "Paulin u s’incala",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1947 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1948,
+      "anno_label": "1948",
+      "titolo": "Purve",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Attestazione di rappresentazione; autore non identificato · Anno di allestimento"
+    },
+    {
+      "anno": 1949,
+      "anno_label": "1949 (allest.)",
+      "titolo": "Sculüssura",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1949 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "A portéa do condominio",
+      "titolo_grafia": "A portêa do condomìnio",
+      "ipa": "/a purˈteːa du kunduˈminju/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "A villa in vendita",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Bocce",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Aldo Acquarone",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.erga.it/catalogo/gilberto-govi-teatro-inedito/",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (repertorio) · ATTESTAZIONE_BIBLIOGRAFICA · Presenza in volume; controllare varianti di titolo"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Chi tûtto veu ninte piggia",
+      "titolo_grafia": "Chi tùtto o veu nìnte o pìggia",
+      "ipa": "/ki ˈtyttu u vø ˈninte u ˈpidʒa/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "E arve scûe",
+      "titolo_grafia": "E àrve scûe",
+      "ipa": "/e ˈarve ˈskyːe/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "I maneggi per maritare una ragazza",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Nicolò Bacigalupo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://archivio.teatrostabiletorino.it/oggetti/23845-il-teatro-di-govi-6-commedie-6-successi-a-cura-di-serena-bassano-e-mauro-montarese-consulente-per-la-grafia-dialettale-sandro-patrone-prefazione-di-mauro-manciotti-e-vito-molinari-genova-erga-stampa-1995",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (repertorio) · ATTESTAZIONE_BIBLIOGRAFICA · Presenza in volume; controllare varianti di titolo"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "I sciantilin",
+      "titolo_grafia": "I sciantilìn",
+      "ipa": "/i ʃantiˈliŋ/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Il dente del giudizio",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ugo Palmerini",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.erga.it/catalogo/gilberto-govi-teatro-inedito/",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (repertorio) · ATTESTAZIONE_BIBLIOGRAFICA · Presenza in volume; controllare varianti di titolo"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "L’e’ ’n bello dî…",
+      "titolo_grafia": "O l'é 'n bèllo dî…",
+      "ipa": "/u le ŋ ˈbɛllu diː/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Moae segûa, poae…incerto",
+      "titolo_grafia": "Moæ segûa, poæ... inçèrto",
+      "ipa": "/muˈɛː seˈgyːa puˈɛː inˈsɛrtu/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "O ritorno do trisavo",
+      "titolo_grafia": "O ritórno do trisavo",
+      "ipa": "/u riˈturnu du triˈsavu/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Quando a rôcca a cerca ô füso",
+      "titolo_grafia": "Quànde a ròcca a çèrca o fûzo",
+      "ipa": "/ˈkwande a ˈrɔkka a ˈsɛrka u ˈfyːzu/",
+      "autori": "Alessandro Varaldo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese · Titolo e attribuzione documentati"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Trotto d’ase",
+      "titolo_grafia": "Tròtto d'âze",
+      "ipa": "/ˈtrɔttu ˈdaːze/",
+      "autori": "Emanuele Canesi",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://gazzettadisanta.altervista.org/il-teatro-dialettale-genovese/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese · Titolo e attribuzione documentati"
+    },
+    {
+      "anno": 1950,
+      "anno_label": "XX sec.",
+      "titolo": "Ûnn-a famiggia comme se deve",
+      "titolo_grafia": "'Na famìggia cómme se dêve",
+      "ipa": "/na faˈmidʒa ˈkumme se ˈdeːve/",
+      "autori": "Enrico Scaravelli (repertorio; eventuali coautori da verificare)",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese · ATTESTAZIONE_BIBLIOGRAFICA · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1953,
+      "anno_label": "1953",
+      "titolo": "A Scöra d’i marî",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Attestazione di rappresentazione; autore non identificato · Anno di allestimento"
     },
     {
       "anno": 1958,
@@ -2881,6 +3788,29 @@
       ]
     },
     {
+      "anno": 1965,
+      "anno_label": "1965",
+      "titolo": "Custantin",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Attestazione di rappresentazione; autore non identificato · Anno di allestimento"
+    },
+    {
       "anno": 1970,
       "titolo": "Barudda e Pipia",
       "titolo_grafia": "Barudda e Pipia",
@@ -2900,7 +3830,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
+    },
+    {
+      "anno": 1970,
+      "anno_label": "1970 (allest.)",
+      "titolo": "Barudda e pippia",
+      "titolo_grafia": "Barùdda e Pipîa",
+      "ipa": "/baˈrydda e piˈpiːa/",
+      "autori": "Carlo Bocca",
+      "esecutori": "1970 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
     },
     {
       "anno": 1970,
@@ -2922,7 +3876,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1970,
@@ -2944,7 +3899,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1970,
@@ -2966,7 +3922,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html"
+    },
+    {
+      "anno": 1970,
+      "anno_label": "1970 (allest.)",
+      "titolo": "Serafin Lemmi, applicou",
+      "titolo_grafia": "Serafìn Lémmi, aplicòu",
+      "ipa": "/seraˈfiŋ ˈlemmi apliˈkɔw/",
+      "autori": "Umberto Morucchio",
+      "esecutori": "1970 Teatro Dialettale Stabile della Regione Ligure; 1970 Teatro Dialettale Stabile della Regione Ligure (regia Gianni Orsetti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
     },
     {
       "anno": 1970,
@@ -3010,7 +3990,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1971,
@@ -3032,7 +4013,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1971,
@@ -3054,7 +4036,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1971,
@@ -3076,7 +4059,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html"
+    },
+    {
+      "anno": 1971,
+      "anno_label": "1971 (allest.)",
+      "titolo": "Rivinçita",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1971 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
     },
     {
       "anno": 1972,
@@ -3098,7 +4105,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1972,
@@ -3120,7 +4128,31 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
+    },
+    {
+      "anno": 1972,
+      "anno_label": "1972 (allest.)",
+      "titolo": "I figgi no se pagan",
+      "titolo_grafia": "I fìggi no se pàgan",
+      "ipa": "/i ˈfidʒi nu se ˈpagaŋ/",
+      "autori": "Eduardo De Filippo",
+      "esecutori": "1972 Teatro Dialettale Stabile della Regione Ligure; 1971 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "allestimento / adattamento · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
     },
     {
       "anno": 1972,
@@ -3142,7 +4174,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1972,
@@ -3164,7 +4197,8 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
     },
     {
       "anno": 1972,
@@ -3186,7 +4220,307 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973 (allest.)",
+      "titolo": "Ancheu se xeua",
+      "titolo_grafia": "Anchêu se xêua",
+      "ipa": "/aŋˈkøː se ˈʒøːa/",
+      "autori": "Pasquale Senno",
+      "esecutori": "1973 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973 (allest.)",
+      "titolo": "Gh’ea na votta un paise",
+      "titolo_grafia": "Gh'êa 'na vòtta in pàize",
+      "ipa": "/ˈgeːa na ˈvɔtta iŋ ˈpaize/",
+      "autori": "A. Ottonelli; Giorgio Grassi",
+      "esecutori": "1973 Teatro Dialettale Stabile della Regione Ligure; 1973 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973 (allest.)",
+      "titolo": "L’amante de l’urtimo ma",
+      "titolo_grafia": "L'amànte de l'ùrtimo mâ",
+      "ipa": "/laˈmante de ˈlyrtimu maː/",
+      "autori": "Luciano Caprile",
+      "esecutori": "1973 Teatro Dialettale Stabile della Regione Ligure; 1973 Teatro Dialettale Stabile della Regione Ligure (regia Luciana Strata)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973 (allest.)",
+      "titolo": "L’indimenticabile agosto",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Umberto Morucchio",
+      "esecutori": "1973 Teatro Dialettale Stabile della Regione Ligure; 1973 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973 (allest.)",
+      "titolo": "Na donna de rivea",
+      "titolo_grafia": "'Na dònna de Rivêa",
+      "ipa": "/na ˈdɔnna de riˈveːa/",
+      "autori": "Luigi Cavenaghi",
+      "esecutori": "1973 Teatro Dialettale Stabile della Regione Ligure (regia Roberto Pastorino)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1974,
+      "anno_label": "1974 (allest.)",
+      "titolo": "I cosciotti da scia mancia",
+      "titolo_grafia": "I cosciòtti da sciâ Mància",
+      "ipa": "/i kuˈʃɔtti da ʃjaː ˈmaŋtʃa/",
+      "autori": "Pasquale Senno",
+      "esecutori": "1974 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1974,
+      "anno_label": "1974 (allest.)",
+      "titolo": "Rüvegu",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1974 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1974,
+      "anno_label": "1974 (allest.)",
+      "titolo": "Un taggio de stoffa miracolosa",
+      "titolo_grafia": "In tàggio de stòffa miacolôza",
+      "ipa": "/iŋ ˈtadʒu de ˈstɔffa mjakuˈluːza/",
+      "autori": "Eduardo De Filippo",
+      "esecutori": "1974 Teatro Dialettale Stabile della Regione Ligure; 1974 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "allestimento / adattamento · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1975,
+      "anno_label": "1975 (allest.)",
+      "titolo": "A repubblica di eutto paixi",
+      "titolo_grafia": "A repùbrica di êutto pàixi",
+      "ipa": "/a reˈpybrika di ˈøːttu ˈpaiʒi/",
+      "autori": "Pietro Valle",
+      "esecutori": "1975 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi); 1975 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi); 2014 Teatro Dialettale Stabile della Regione Ligure (regia Piero Campodonico)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1975,
+      "anno_label": "1975 (allest.)",
+      "titolo": "Natale in casa Merello",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Eduardo De Filippo",
+      "esecutori": "1975 Teatro Dialettale Stabile della Regione Ligure; 1975 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "allestimento / adattamento · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1975,
+      "anno_label": "1975 (allest.)",
+      "titolo": "Sarto pe scignoa",
+      "titolo_grafia": "Sàrto pe scignôa",
+      "ipa": "/ˈsartu pe ʃiˈɲuːa/",
+      "autori": "Georges Feydeau",
+      "esecutori": "1975 Teatro Dialettale Stabile della Regione Ligure; 1975 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "allestimento / adattamento · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1976,
+      "anno_label": "1976 (allest.)",
+      "titolo": "Aua Cumandu mi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Mario Zucca",
+      "esecutori": "1976 Gruppo Teatrale Don Ignazio Garau-Linetto Leone",
+      "localita": "Carloforte (SU) · Tabarchino",
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.istitutogalanteoliva.it/magazine/2025/03/31/domenico-quaquero-la-maschera-e-luomo/",
+      "grafia_ufficiale": false,
+      "nota": "adattamento/rappresentazione · tabarchino scenico · Fonte esplicita, copione da verificare · Anno di rappresentazione, non data di composizione; adattatore non accertato"
+    },
+    {
+      "anno": 1976,
+      "anno_label": "1976 (allest.)",
+      "titolo": "Due cuori e… ‘na palanca",
+      "titolo_grafia": "Doî cheu e... 'na palànca",
+      "ipa": "/duˈiː kø e na paˈlaŋka/",
+      "autori": "Causa; Carlevaro; Lo Casto",
+      "esecutori": "1976 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
     },
     {
       "anno": 1976,
@@ -3208,7 +4542,100 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html"
+    },
+    {
+      "anno": 1976,
+      "anno_label": "1976 (allest.)",
+      "titolo": "L’ommo e e so stracce",
+      "titolo_grafia": "L'ommo e e sô stràsse",
+      "ipa": "/ˈlummu e e suː ˈstrasse/",
+      "autori": "Giorgio Grassi",
+      "esecutori": "1976 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1976,
+      "anno_label": "1976 (allest.)",
+      "titolo": "O battezzo",
+      "titolo_grafia": "O batézzo",
+      "ipa": "/u baˈtezzu/",
+      "autori": "U.R. Tonissi",
+      "esecutori": "1976 Teatro Dialettale Stabile della Regione Ligure (regia Mario Dighero)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1976,
+      "anno_label": "1976 (allest.)",
+      "titolo": "Pescavui",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1976 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1977,
+      "anno_label": "1977 (allest.)",
+      "titolo": "O majo de mae moggè",
+      "titolo_grafia": "O màio de mæ mogê",
+      "ipa": "/u ˈmaju de mɛː muˈdʒeː/",
+      "autori": "G. Cenzato",
+      "esecutori": "1977 Teatro Dialettale Stabile della Regione Ligure; 1977 Teatro Dialettale Stabile della Regione Ligure (regia Mario Dighero)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
     },
     {
       "anno": 1977,
@@ -3230,17 +4657,64 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
+    },
+    {
+      "anno": 1977,
+      "anno_label": "1977 (allest.)",
+      "titolo": "Un citto pe ‘na bananna",
+      "titolo_grafia": "In cìtto pe 'na banànna",
+      "ipa": "/iŋ ˈtʃittu pe na baˈnanna/",
+      "autori": "Causa; Pitto; Tiboni",
+      "esecutori": "1977 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1977,
+      "anno_label": "1977 (allest.)",
+      "titolo": "Un destin faeto coscì",
+      "titolo_grafia": "In destìn fæto coscì",
+      "ipa": "/iŋ desˈtiŋ ˈfɛːtu kuˈʃi/",
+      "autori": "De Benedetti",
+      "esecutori": "1977 Teatro Dialettale Stabile della Regione Ligure; 1977 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
     },
     {
       "anno": 1978,
       "titolo": "I fratelli Badaracco",
-      "titolo_grafia": "",
+      "titolo_grafia": "I fratelli badaracco",
       "autori": "Vito Elio Petrucci",
       "esecutori": "TDSRL (regia Giancarlo Migliorini; con Santa Grattarola, Carla Lauro, Maria Riccobono)",
       "nota": "Rappresentazione censita 1978 su teatrodialettaleligure.it",
       "grafia_ufficiale": false,
-      "ipa": "",
+      "ipa": "/i fraˈtelli badaˈrakku/",
       "variante_linguistica": "genovese",
       "localita": "Genova",
       "di_genova": true,
@@ -3252,7 +4726,2038 @@
       ],
       "territori": [
         "Genova"
-      ]
+      ],
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html"
+    },
+    {
+      "anno": 1978,
+      "anno_label": "1978 (allest.)",
+      "titolo": "Na porta averta",
+      "titolo_grafia": "'Na pòrta avèrta",
+      "ipa": "/na ˈpɔrta aˈvɛrta/",
+      "autori": "E. Caglieri; O. Spadaro",
+      "esecutori": "1978 Teatro Dialettale Stabile della Regione Ligure; 1978 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1978,
+      "anno_label": "1978 (allest.)",
+      "titolo": "U mariu de Cesira",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1978 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1979,
+      "anno_label": "1979 (allest.)",
+      "titolo": "E peripessie do Sciò Canella",
+      "titolo_grafia": "E peripeçîe do Sciô Canèlla",
+      "ipa": "/e peripeˈsiːe du ʃuː kaˈnɛlla/",
+      "autori": "Davide Castelli",
+      "esecutori": "1979 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1979,
+      "anno_label": "1979 (allest.)",
+      "titolo": "Giovanna ritorna",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Vito Elio Petrucci",
+      "esecutori": "1979 Teatro Dialettale Stabile della Regione Ligure; 1979 Teatro Dialettale Stabile della Regione Ligure (regia Lucio Dambra)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/elenco%20storico%20delle%20recite.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1979,
+      "anno_label": "1979 (allest.)",
+      "titolo": "O bella se t’eu vegnì a-o Monte",
+      "titolo_grafia": "O bèlla se t'êu vegnî a-o Mónte",
+      "ipa": "/u ˈbɛlla se tøː veˈɲiː a-u ˈmunte/",
+      "autori": "Causa; Lo Casto; Torre",
+      "esecutori": "1979 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1980,
+      "anno_label": "1980 (allest.)",
+      "titolo": "A scia marinin mae moe",
+      "titolo_grafia": "A sciâ Mainìn mæ moæ",
+      "ipa": "/a ʃjaː maiˈniŋ mɛː muˈɛː/",
+      "autori": "Alfredo Testoni",
+      "esecutori": "1980 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1980,
+      "anno_label": "1980 (allest.)",
+      "titolo": "L’Ommo sarvaego",
+      "titolo_grafia": "L'ommo sarvægo",
+      "ipa": "/ˈlummu sarˈvɛːgu/",
+      "autori": "Mario Morelli",
+      "esecutori": "1980 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981 (allest.)",
+      "titolo": "Casello 45",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "A. G. Parodi",
+      "esecutori": "1981 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981 (allest.)",
+      "titolo": "E brao baciccin",
+      "titolo_grafia": "E brâo Bacicìn",
+      "ipa": "/e ˈbraːu batʃiˈtʃiŋ/",
+      "autori": "Pietro Valle",
+      "esecutori": "1981 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981 (allest.)",
+      "titolo": "Garbûggi de zoventû",
+      "titolo_grafia": "Garbùggi de zoventù",
+      "ipa": "/garˈbydʒi de zuvenˈty/",
+      "autori": "Luciano Borsarelli",
+      "esecutori": "1981 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981 (allest.)",
+      "titolo": "Vive a spinacceua",
+      "titolo_grafia": "Vîve a Spinacêua",
+      "ipa": "/ˈviːve a spinaˈtʃøːa/",
+      "autori": "Michelangelo Dolcino; E. Guglielmino",
+      "esecutori": "1981 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1982,
+      "anno_label": "1982 (allest.)",
+      "titolo": "Donne, ciaeti… malanni",
+      "titolo_grafia": "Dònne, ciæti… malànni",
+      "ipa": "/ˈdɔnne ˈtʃjɛːti maˈlanni/",
+      "autori": "Luciano Borsarelli",
+      "esecutori": "1982 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1982,
+      "anno_label": "1982",
+      "titolo": "Gente Nostra",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1982,
+      "anno_label": "1982 (allest.)",
+      "titolo": "Na pagellinn-a pe-o ce",
+      "titolo_grafia": "'Na pagelìnn-a pò-u çê",
+      "ipa": "/na padʒeˈliŋŋa pɔ-y seː/",
+      "autori": "Michelangelo Dolcino",
+      "esecutori": "1982 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1982,
+      "anno_label": "1982",
+      "titolo": "O scïto",
+      "titolo_grafia": "O scîto",
+      "ipa": "/u ˈʃiːtu/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1982,
+      "anno_label": "1982 (allest.)",
+      "titolo": "Ruffini",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1982 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "A foa do bestento",
+      "titolo_grafia": "A föa do besténto",
+      "ipa": "/a ˈfɔːa du besˈtentu/",
+      "autori": "Costanzo Carbone",
+      "esecutori": "1983 Teatro Dialettale Stabile della Regione Ligure (regia Paolo Borello); 1994 Teatro Dialettale Stabile della Regione Ligure (regia Patrizia Pasqui)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "Campann-e in sce l’Antoa",
+      "titolo_grafia": "Canpànn-e in sce l'Àntoa",
+      "ipa": "/kaŋˈpaŋŋe iŋ ʃe ˈlantua/",
+      "autori": "Gaetano Parodi",
+      "esecutori": "1983 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "Chi no sappa no lappa",
+      "titolo_grafia": "Chi no sàppa no làppa",
+      "ipa": "/ki nu ˈsappa nu ˈlappa/",
+      "autori": "Luciano Borsarelli",
+      "esecutori": "1983 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "Mamma clara",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "F. Nertens",
+      "esecutori": "1983 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "Na tranquilla ostaia in sce collinn-e",
+      "titolo_grafia": "'Na tranquìlla òstàia in sce colìnn-e",
+      "ipa": "/na traŋˈkwilla ɔsˈtaja iŋ ʃe kuˈliŋŋe/",
+      "autori": "Lucio Dambra",
+      "esecutori": "1983 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "O dinâ da nöxe",
+      "titolo_grafia": "O dinæ da nôxe",
+      "ipa": "/u diˈnɛː da ˈnuːʒe/",
+      "autori": "Oliviero Olivari",
+      "esecutori": "1983 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983 (allest.)",
+      "titolo": "Vitta con a seuxoa",
+      "titolo_grafia": "Vìtta con a sêuxoa",
+      "ipa": "/ˈvitta kuŋ a ˈsøːʒua/",
+      "autori": "Pietro Valle",
+      "esecutori": "1983 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1984,
+      "anno_label": "1984 (allest.)",
+      "titolo": "A pegoa neigra",
+      "titolo_grafia": "A pêgoa néigra",
+      "ipa": "/a ˈpeːgwa ˈnejgra/",
+      "autori": "Battistina Rambelli",
+      "esecutori": "1984 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1984,
+      "anno_label": "1984",
+      "titolo": "Ûnn-a valixe pinn-a de vento",
+      "titolo_grafia": "'Na valîxe pìnn-a de vénto",
+      "ipa": "/na vaˈliːʒe ˈpiŋŋa de ˈventu/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1985,
+      "anno_label": "1985 (allest.)",
+      "titolo": "Aegoa ciaea a n’ammaccia",
+      "titolo_grafia": "Ægoa ciæa a n'ammaccia",
+      "ipa": "/ˈɛːgwa ˈtʃjɛːa a namˈmaktʃa/",
+      "autori": "Oliviero Olivari",
+      "esecutori": "1985 Compagnia dei Giovani della Lanterna",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/le-nostre-commedie/compagnia-dei-giovani-della-lanterna-le-commedie",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese da verificare nel copione · Fonte esplicita, copione da verificare · Anno della rappresentazione, non composizione"
+    },
+    {
+      "anno": 1985,
+      "anno_label": "1985",
+      "titolo": "E rostïe sotto a cenie",
+      "titolo_grafia": "E rostîe sótta a çénie",
+      "ipa": "/e rusˈtiːe ˈsutta a ˈsenje/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "1986 Teatro Dialettale Stabile della Regione Ligure (regia Pierluigi De Fraia)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1985,
+      "anno_label": "1985 (allest.)",
+      "titolo": "O porto de nuvie e de so",
+      "titolo_grafia": "O pòrto de nûvie e de sô",
+      "ipa": "/u ˈpɔrtu de ˈnyːvje e de suː/",
+      "autori": "Gianni Poli",
+      "esecutori": "1985 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1986,
+      "anno_label": "1986",
+      "titolo": "47 o morto ch’o parla",
+      "titolo_grafia": "47 o mòrto ch'o pàrla",
+      "ipa": "/u ˈmɔrtu ku ˈparla/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1986,
+      "anno_label": "1986 (allest.)",
+      "titolo": "O so in ti euggi",
+      "titolo_grafia": "O sô in ti éuggi",
+      "ipa": "/u suː iŋ ti ˈeydʒi/",
+      "autori": "Giorgio Grassi",
+      "esecutori": "1986 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1987,
+      "anno_label": "1987",
+      "titolo": "O penscionou",
+      "titolo_grafia": "O penscionòu",
+      "ipa": "/u penʃuˈnɔw/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1987,
+      "anno_label": "1987 (allest.)",
+      "titolo": "Pe maia 'na figgia ghe veu o sensa ?",
+      "titolo_grafia": "Pe maiâ 'na fìggia ghe veu o sénso?",
+      "ipa": "/pe maˈjaː na ˈfidʒa ge vø u ˈsensu/",
+      "autori": "G.B.Medica",
+      "esecutori": "1987 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1988,
+      "anno_label": "1988 (allest.)",
+      "titolo": "Gh'ea na veia",
+      "titolo_grafia": "Gh'êa 'na véia",
+      "ipa": "/ˈgeːa na ˈveja/",
+      "autori": "Enrico Berio",
+      "esecutori": "1988 Teatro Dialettale Stabile della Regione Ligure (regia Giorgio Grassi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1988,
+      "anno_label": "1988 (allest.)",
+      "titolo": "Man de vellûo",
+      "titolo_grafia": "Man de velûo",
+      "ipa": "/maŋ de veˈlyːu/",
+      "autori": "Emilio Del Maestro",
+      "esecutori": "1988 Teatro Dialettale Stabile della Regione Ligure (regia Pierluigi De Fraia)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1988,
+      "anno_label": "1988",
+      "titolo": "No gh’è pescio senza resca",
+      "titolo_grafia": "No gh'è péscio sénsa rèsca",
+      "ipa": "/nu gɛ ˈpeʃu ˈsensa ˈrɛska/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · uno atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1988,
+      "anno_label": "1988",
+      "titolo": "Premiata ditta Sciaccalûga & C.",
+      "titolo_grafia": "Premiata dìtta Sciaccaluga & C.",
+      "ipa": "/premˈjata ˈditta ʃakkaˈlyga k/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1989,
+      "anno_label": "1989 (allest.)",
+      "titolo": "Semmo misci, sciâ marcheisa",
+      "titolo_grafia": "Sémmo mìsci, sciâ marchéiza",
+      "ipa": "/ˈsemmu ˈmiʃi ʃjaː marˈkejza/",
+      "autori": "Emilio Del Maestro",
+      "esecutori": "1989 Teatro Dialettale Stabile della Regione Ligure; 2000 Teatro Dialettale Stabile della Regione Ligure; 2017 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti); 1989 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1990,
+      "anno_label": "1990",
+      "titolo": "Pe’ ’na magnâ de marenghi",
+      "titolo_grafia": "Pe' 'na magnâ de marénghi",
+      "ipa": "/pe na maˈɲaː de maˈreŋgi/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1991,
+      "anno_label": "1991",
+      "titolo": "O garbûggio desbroggiou",
+      "titolo_grafia": "O garbùggio desbrogiòu",
+      "ipa": "/u garˈbydʒu desbruˈdʒɔw/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1991,
+      "anno_label": "1991 (allest.)",
+      "titolo": "Stoie de casa",
+      "titolo_grafia": "Stöie de câza",
+      "ipa": "/ˈstɔːje de ˈkaːza/",
+      "autori": "Vari di Genova",
+      "esecutori": "1991 Teatro Dialettale Stabile della Regione Ligure (regia Aldo Rossi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1992,
+      "anno_label": "1992",
+      "titolo": "E ûrtime feugge",
+      "titolo_grafia": "E ùrtime fêugge",
+      "ipa": "/e ˈyrtime ˈføːdʒe/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1992,
+      "anno_label": "1992 (allest.)",
+      "titolo": "I rattaieu",
+      "titolo_grafia": "I rataiêu",
+      "ipa": "/i rataˈjøː/",
+      "autori": "M. Montarese e P. Flamigni",
+      "esecutori": "1992 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1992,
+      "anno_label": "1992",
+      "titolo": "Nestinn-a (n’a stöia a Boccadäze)",
+      "titolo_grafia": "Nestìnn-a (n'a stöia a Bocadâze)",
+      "ipa": "/nesˈtiŋŋa/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1993,
+      "anno_label": "1993 (allest.)",
+      "titolo": "Oh… issa",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "L. Fodor",
+      "esecutori": "1993 Teatro Dialettale Stabile della Regione Ligure (regia Arnaldo Rossi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1995,
+      "anno_label": "1995",
+      "titolo": "A vorpe sotto l’ascella",
+      "titolo_grafia": "A vórpe sótta l'ascèlla",
+      "ipa": "/a ˈvurpe ˈsutta laˈʃɛlla/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1996,
+      "anno_label": "1996 (allest.)",
+      "titolo": "Induvina chi ven a sdernà",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "autore da verificare",
+      "esecutori": "1996 Cumpagnia d’u Teatru Ventemigliusu",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "http://www.cumpagniadiventemigliusi.it/vecchiosito/A_Ventemigliusa/Componenti_teatru_ventemigliusu.htm",
+      "grafia_ufficiale": false,
+      "nota": "spettacolo · ventimigliese da verificare · Fonte esplicita, copione da verificare · Opera attestata in cronologia degli interpreti; data di rappresentazione"
+    },
+    {
+      "anno": 1996,
+      "anno_label": "1996",
+      "titolo": "O barban do castello",
+      "titolo_grafia": "O barbàn do castéllo",
+      "ipa": "/u barˈbaŋ du kasˈtellu/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1997,
+      "anno_label": "1997",
+      "titolo": "Manezzi in te ’n maneggio",
+      "titolo_grafia": "Manézzi in te 'n manézzo",
+      "ipa": "/maˈnezzi iŋ te ŋ maˈnezzu/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1997,
+      "anno_label": "1997",
+      "titolo": "Ninte donne a bordo",
+      "titolo_grafia": "Nìnte dònne a bórdo",
+      "ipa": "/ˈninte ˈdɔnne a ˈburdu/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1997,
+      "anno_label": "1997 (allest.)",
+      "titolo": "Povero peo",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "E. Caglieri",
+      "esecutori": "1997 Teatro Dialettale Stabile della Regione Ligure (regia Pietro Scotti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1998,
+      "anno_label": "1998 (allest.)",
+      "titolo": "L'imbroggio de arensen",
+      "titolo_grafia": "L'inbroggio de Arenzàn",
+      "ipa": "/liŋˈbrudʒu de arenˈzaŋ/",
+      "autori": "M. Montarese e P. Flamigni",
+      "esecutori": "1998 Teatro Dialettale Stabile della Regione Ligure (regia Arnaldo Rossi)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 1998,
+      "anno_label": "1998",
+      "titolo": "O villezzo do fantaxima",
+      "titolo_grafia": "O vilézzo do fantàxima",
+      "ipa": "/u viˈlezzu du fanˈtaʒima/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 1999,
+      "anno_label": "1999",
+      "titolo": "Quande Zena a s’addescia",
+      "titolo_grafia": "Quànde Zêna a s'adéscia",
+      "ipa": "/ˈkwande ˈzeːna a saˈdeʃa/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2000,
+      "anno_label": "2000",
+      "titolo": "A bella de Torriggia",
+      "titolo_grafia": "A bèlla de Torìggia",
+      "ipa": "/a ˈbɛlla de tuˈridʒa/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2000,
+      "anno_label": "2000",
+      "titolo": "O ballin di affari",
+      "titolo_grafia": "O balìn di afâri",
+      "ipa": "/u baˈliŋ di aˈfaːri/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2000,
+      "anno_label": "2000",
+      "titolo": "U Leun do rondo’",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Sanremo (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "adattamento · sanremasco · Repertorio con data · Rivisitazione di 47 o morto ch’o parla · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "Bon natale gente",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · uno atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "Maniman",
+      "titolo_grafia": "Manimàn",
+      "ipa": "/maniˈmaŋ/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2002,
+      "anno_label": "2002 (allest.)",
+      "titolo": "I miracoli di san pancrazio",
+      "titolo_grafia": "I miâcoi de Sàn Pancràçio",
+      "ipa": "/i ˈmjaːkui de saŋ paŋˈkrasju/",
+      "autori": "Pietro Valle",
+      "esecutori": "2002 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2003,
+      "anno_label": "2003",
+      "titolo": "Zeughi de chiromante",
+      "titolo_grafia": "Zêughi de chiromànte",
+      "ipa": "/ˈzøːgi de kiruˈmante/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "De tacco e de punta",
+      "titolo_grafia": "De tàcco e de pónta",
+      "ipa": "/de ˈtakku e de ˈpunta/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "No l’è tûtt’öu quello che lûxe",
+      "titolo_grafia": "No l'é tùtt'öu quéllo che lûxe",
+      "ipa": "/nu le tytˈtɔːy ˈkwellu ke ˈlyːʒe/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "O Bastian conträio",
+      "titolo_grafia": "O Bastiàn contrâio",
+      "ipa": "/u bastˈjaŋ kunˈtraːju/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · tre atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2005,
+      "anno_label": "2005 (allest.)",
+      "titolo": "Trei paggiassi e ’na cassöula",
+      "titolo_grafia": "Trêi pagiàsci e 'na casêua",
+      "ipa": "/ˈtreːi paˈdʒaʃi e na kaˈsøːa/",
+      "autori": "Aldo Rossi",
+      "esecutori": "2005 Teatro Dialettale Stabile della Regione Ligure; 2006 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2005,
+      "anno_label": "2005",
+      "titolo": "Ûn corpo de fûrmine",
+      "titolo_grafia": "In còrpo de fùrmine",
+      "ipa": "/iŋ ˈkɔrpu de ˈfyrmine/",
+      "autori": "Enrico Scaravelli",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://sites.google.com/site/compagniateatralesanfruttuoso/lautore/repertorio-commedie",
+      "grafia_ufficiale": false,
+      "nota": "copione · genovese · Repertorio con data di deposito · La data è quella repertoriata, non necessariamente di prima rappresentazione · due atti; anno da repertorio, non prima rappresentazione; verificare coautori"
+    },
+    {
+      "anno": 2007,
+      "anno_label": "2007 (allest.)",
+      "titolo": "Delitti all’ægua de rêuza",
+      "titolo_grafia": "Delìtti all'ægua de rêuza",
+      "ipa": "/deˈlitti alˈlɛːgya de ˈrøːza/",
+      "autori": "Mario Bagnara; Giancarlo Migliorini",
+      "esecutori": "2007 Teatro Dialettale Stabile della Regione Ligure; 1996 Teatro Dialettale Stabile della Regione Ligure (regia Giancarlo Migliorini)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2009,
+      "anno_label": "2009 (allest.)",
+      "titolo": "Tre chinze trentun",
+      "titolo_grafia": "Trê chìnze trentùn",
+      "ipa": "/treː ˈkinze trenˈtyŋ/",
+      "autori": "Pietro Valle",
+      "esecutori": "2009 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2010,
+      "anno_label": "2010 (allest.)",
+      "titolo": "L’avvocato Garbuggio",
+      "titolo_grafia": "L'avvocato Garbùggio",
+      "ipa": "/lavvuˈkatu garˈbydʒu/",
+      "autori": "Oscar Gardini",
+      "esecutori": "2010 Teatro Dialettale Stabile della Regione Ligure; 2010 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2012,
+      "anno_label": "2012 (allest.)",
+      "titolo": "I miracoli di s. Pancrazio",
+      "titolo_grafia": "I miâcoi de Sàn Pancràçio",
+      "ipa": "/i ˈmjaːkui de saŋ paŋˈkrasju/",
+      "autori": "Pietro Valle",
+      "esecutori": "2012 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2013,
+      "anno_label": "2013 (allest.)",
+      "titolo": "Vitta co-a seuxoa",
+      "titolo_grafia": "Vìtta co-a sêuxoa",
+      "ipa": "/ˈvitta ku-a ˈsøːʒua/",
+      "autori": "Pietro Valle",
+      "esecutori": "2013 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2014,
+      "anno_label": "2014 (allest.)",
+      "titolo": "Atro che çervello de gatto",
+      "titolo_grafia": "Âtro che çervéllo de gàtto",
+      "ipa": "/ˈaːtru ke serˈvellu de ˈgattu/",
+      "autori": "Roberto Berlingeri",
+      "esecutori": "2014 Teatro Dialettale Stabile della Regione Ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore"
+    },
+    {
+      "anno": 2014,
+      "anno_label": "2014 (allest.)",
+      "titolo": "E bravo bacciccin",
+      "titolo_grafia": "E brâo Bacicìn",
+      "ipa": "/e ˈbraːu batʃiˈtʃiŋ/",
+      "autori": "Pietro Valle",
+      "esecutori": "2014 Teatro Dialettale Stabile della Regione Ligure (regia Mariano Basile)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/le%20stagioni.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia / copione · genovese (compagnia; verificare singolo testo) · ATTESTAZIONE_BIBLIOGRAFICA · Anno attestato di allestimento, non di composizione; titoli in grafia semplificata"
+    },
+    {
+      "anno": 2018,
+      "anno_label": "2018 (allest.)",
+      "titolo": "Ratelle sciarbelle e…",
+      "titolo_grafia": "Ratèlle sciarbèlle e…",
+      "ipa": "/raˈtɛlle ʃarˈbɛlle e/",
+      "autori": "Vito Elio Petrucci",
+      "esecutori": "2018 Teatro Dialettale Stabile della Regione Ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia · genovese scenico; verifica testo · Fonte esplicita, copione da verificare · Data dell’allestimento; nei testi stranieri o napoletani identificare il traduttore"
+    },
+    {
+      "anno": 2023,
+      "anno_label": "2023",
+      "titolo": "Miseria e nobiltà",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Eduardo Scarpetta; adattatore tabarchino da verificare",
+      "esecutori": "2023 Gruppo teatrale don Ignazio Garau e Linetto Leone (regia Antonella Leone)",
+      "localita": "Carloforte (SU) · Tabarchino",
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.carlofortemagazine.it/2023/05/03/tutto-esaurito-al-cavallera-per-miseria-e-nobilta-in-tabarchino-2/",
+      "grafia_ufficiale": false,
+      "nota": "adattamento · tabarchino · Rappresentazione in tabarchino documentata · Opera originale napoletana; regia Antonella Leone"
+    },
+    {
+      "anno": 2023,
+      "anno_label": "2023 (allest.)",
+      "titolo": "O Ballo do Conte",
+      "titolo_grafia": "O Bàllo do Cónte",
+      "ipa": "/u ˈballu du ˈkunte/",
+      "autori": "Renzo Bistolfi",
+      "esecutori": "2023 Teatro Dialettale Stabile della Regione Ligure (regia Silvia Pinceti)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione"
+    },
+    {
+      "anno": 2023,
+      "anno_label": "2023",
+      "titolo": "O fantasma da Martina",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Mariano Alberto Vignali; Luigi De Bernardi",
+      "esecutori": "2023 Compagnia Teatrale Graziotta (regia Luigi De Bernardi)",
+      "localita": "Le Grazie (SP)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.cittadellaspezia.com/2023/07/23/o-fantasma-da-martina-la-compagnia-teatrale-graziotta-porta-in-scena-una-commedia-dialettale-505941/",
+      "grafia_ufficiale": false,
+      "nota": "commedia in tre atti · varietà locale delle Grazie · Opera e rappresentazione documentate · Anno della rappresentazione"
+    },
+    {
+      "anno": 2024,
+      "anno_label": "2024 (allest.)",
+      "titolo": "3-15-31",
+      "titolo_grafia": "Trê chìnze trentùn",
+      "ipa": "/treː ˈkinze trenˈtyŋ/",
+      "autori": "Pietro Valle; A. Faccio",
+      "esecutori": "2024 Teatro Dialettale Stabile della Regione Ligure (regia Lucio Basadonne)",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodialettaleligure.it/stagioni/home.html",
+      "grafia_ufficiale": false,
+      "nota": "commedia/allestimento · genovese da verificare sul copione · Attribuzione e allestimento attestati · Anno riferito alla rappresentazione, non alla composizione"
+    },
+    {
+      "anno": 2025,
+      "anno_label": "2025",
+      "titolo": "I Cum... prumesci spuuxi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "R. Garel; adattamento Anna Blangetti",
+      "esecutori": "",
+      "localita": "Sanremo (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.sanremonews.it/2025/11/27/leggi-notizia/argomenti/eventi-1/articolo/la-compagnia-stabile-di-sanremo-custodi-di-identita-passione-e-teatro-dialettale-sabato-nuova-co.html",
+      "grafia_ufficiale": false,
+      "nota": "adattamento · sanremasco · Spettacolo e adattamento attestati · Distinguere autore dell’originale e adattatrice"
+    },
+    {
+      "anno": 2025,
+      "anno_label": "2025 (allest.)",
+      "titolo": "Sotto a chi tocca",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Luigi Orengo",
+      "esecutori": "2025 Gruppo Teatrale Don Ignazio Garau-Linetto Leone",
+      "localita": "Carloforte (SU) · Tabarchino",
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.carlofortemagazine.it/2025/03/29/govi-per-tre-giorni-al-teatro-cavallera/",
+      "grafia_ufficiale": false,
+      "nota": "adattamento/rappresentazione · tabarchino scenico · Fonte esplicita, copione da verificare · Anno di rappresentazione, non data di composizione; adattatore non accertato"
+    },
+    {
+      "anno": 2026,
+      "anno_label": "2026",
+      "titolo": "La miopia della dea bendata",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giuliano Angeletti",
+      "esecutori": "",
+      "localita": "Vezzano Ligure (SP)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": false,
+      "fonte_url": "https://www.cittadellaspezia.com/2026/11/22/giuliano-angeletti-firma-la-duecentisima-opera-il-teatro-spezzino-parla-sei-lingue-682139/",
+      "grafia_ufficiale": false,
+      "nota": "testo con presenza dialettale · parlata locale; estensione da verificare · Presenza linguistica segnalata · Non assumere che l’intero copione sia in ligure"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Amare e fingere, ossia il Rasimene",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giovanni Andrea Spinola",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
+      "grafia_ufficiale": false,
+      "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Aspasia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giovanni Andrea Spinola",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
+      "grafia_ufficiale": false,
+      "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Giustin Paciocchi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "G. Govi; R. Canepa",
+      "esecutori": "",
+      "localita": "Savonese / Genova",
+      "aree_ling": [
+        "altre_liguri",
+        "genova"
+      ],
+      "territori": [
+        "Savonese",
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodonbosco.org/portfolio-articoli/giustin-paciocchi/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · varietà da verificare · Testo e allestimento attestati · Lingua specifica del copione da confermare"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "I trei testamenti",
+      "titolo_grafia": "I trêi testamenti",
+      "ipa": "/i ˈtreːi testaˈmenti/",
+      "autori": "Giuseppina Cattaneo; traduzione Marina Mordeglia",
+      "esecutori": "",
+      "localita": "Savonese / Genova",
+      "aree_ling": [
+        "altre_liguri",
+        "genova"
+      ],
+      "territori": [
+        "Savonese",
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodonbosco.org/portfolio-articoli/i-trei-testamenti/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · varietà da verificare · Testo e allestimento attestati · Lingua specifica del copione da confermare"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Il cacciator del bosco",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Lorenzo Morena",
+      "esecutori": "",
+      "localita": "Savonese / Genova",
+      "aree_ling": [
+        "altre_liguri",
+        "genova"
+      ],
+      "territori": [
+        "Savonese",
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.teatrodonbosco.org/portfolio-articoli/cacciator-del-bosco/",
+      "grafia_ufficiale": false,
+      "nota": "commedia · varietà da verificare · Testo e allestimento attestati · Lingua specifica del copione da confermare"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Incanti d’Ismene",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giovanni Andrea Spinola",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
+      "grafia_ufficiale": false,
+      "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Odoacre e Teodorico colla divisione del Regno d’Italia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giovanni Andrea Spinola",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
+      "grafia_ufficiale": false,
+      "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
+    },
+    {
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Sansone",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giovanni Andrea Spinola",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
+      "grafia_ufficiale": false,
+      "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
     }
   ],
   "film_cinema": [
