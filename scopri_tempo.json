@@ -5987,7 +5987,7 @@
       "lingua_area": "genovese",
       "stato": "scheda discografica attestata; incisioni originali da verificare",
       "fonte_url": "https://www.discogs.com/release/11754469-Various-Genova-Vol-6",
-      "note": "Raccolta storica con brani di Marzari, Parodi e gruppi cittadini. · antologia mista canzoni e scenette · 12 tracce dichiarate",
+      "note": "Raccolta storica con brani di Marzari, Parodi e gruppi cittadini. · antologia mista canzoni e scenette · 12 tracce dichiarate · Tracce con interpreti differenti, non attribuire tutte a Piero Parodi",
       "grafia_ufficiale": false,
       "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
       "tracce": [
@@ -6173,7 +6173,7 @@
       "lingua_area": "genovese",
       "stato": "scheda discografica attestata; incisioni originali da verificare",
       "fonte_url": "https://www.discogs.com/release/16136042-Giuseppe-Marzari-Scenette-Comiche-Genovesi-Genova-4",
-      "note": "fondo parlato/comicita dialettale; non contare come album di canzoni · 12 tracce dichiarate · Matrici: Lato A: SM - 3442 • A (1973-04-03); Lato B: SM - 3443 - B (1973-04-03)",
+      "note": "fondo parlato/comicita dialettale; non contare come album di canzoni · 12 tracce dichiarate · Matrici: Lato A: SM - 3442 • A (1973-04-03); Lato B: SM - 3443 - B (1973-04-03) · Scenette recitate: non tutte canzoni; classificare genere e supporto",
       "grafia_ufficiale": false,
       "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
       "tracce": [
@@ -6706,77 +6706,127 @@
       "lingua_area": "genovese + italiano",
       "stato": "scheda discografica attestata; incisioni originali da verificare",
       "fonte_url": "http://discografia.dds.it/scheda_titolo.php?idt=3678",
-      "note": "album misto: catalogare solo brani liguri · 12 tracce dichiarate",
+      "note": "album misto: catalogare solo brani liguri · 12 tracce dichiarate · Album misto: Genova per noi è in italiano; non includere automaticamente ogni traccia",
       "grafia_ufficiale": false,
       "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
       "tracce": [
         {
-          "num": "",
-          "titolo_orig": "A bertoela",
-          "titolo_grafia": "A bertêua",
+          "num": "1",
+          "titolo_orig": "Genova per noi",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Bruno Lauzi",
+          "autori": "Paolo Conte",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "A Bertoela",
+          "titolo_grafia": "A Bertêua",
           "ipa": "/a berˈtøːa/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Giorgio Calabrese, Bruno Lauzi, Gian Franco Reverberi",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
-          "titolo_orig": "O scioco",
-          "titolo_grafia": "O sciöco",
-          "ipa": "/u ˈʃɔːku/",
+          "num": "3",
+          "titolo_orig": "O Scioco",
+          "titolo_grafia": "O Sciòcco",
+          "ipa": "/u ˈʃɔkku/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Giorgio Calabrese, Bruno Lauzi, Gian Franco Reverberi",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
-          "titolo_orig": "Sto cicchetton de un Gioan",
-          "titolo_grafia": "Sto cichetón de 'n Gioàn",
-          "ipa": "/stu tʃikeˈtuŋ de ŋ dʒuˈaŋ/",
+          "num": "4",
+          "titolo_orig": "Ostaie",
+          "titolo_grafia": "Òstàie",
+          "ipa": "/ɔsˈtaje/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Sergio Alemanno, Piccolo",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
-          "titolo_orig": "Mae ben",
-          "titolo_grafia": "Mæ ben",
+          "num": "5",
+          "titolo_orig": "Sto cicchetton de un gioan",
+          "titolo_grafia": "Sto cichetón de in Gioàn",
+          "ipa": "/stu tʃikeˈtuŋ de iŋ dʒuˈaŋ/",
+          "interprete": "Bruno Lauzi",
+          "autori": "Franco Franchi, Gian Franco Reverberi",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Vicoli",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Bruno Lauzi",
+          "autori": "Bruno Lauzi",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "La nostra spiaggia",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Bruno Lauzi",
+          "autori": "Bruno Lauzi, Saintura, Frank Thomas",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "A 'Rappa",
+          "titolo_grafia": "A ràppa",
+          "ipa": "/a ˈrappa/",
+          "interprete": "Bruno Lauzi",
+          "autori": "Giorgio Calabrese, Roberto Livraghi",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Mäe ben",
+          "titolo_grafia": "Mæ bén",
           "ipa": "/mɛː beŋ/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Giorgio Calabrese, Roberto Livraghi",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
-          "titolo_orig": "O strasse",
-          "titolo_grafia": "O stràsse",
-          "ipa": "/u ˈstrasse/",
+          "num": "10",
+          "titolo_orig": "O Strassê",
+          "titolo_grafia": "O strasê",
+          "ipa": "/u straˈseː/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Sergio Alemanno, Piccolo",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
-          "titolo_orig": "O frigideiro",
-          "titolo_grafia": "O frigidêro",
+          "num": "11",
+          "titolo_orig": "O Frigideiro",
+          "titolo_grafia": "O Frigidêro",
           "ipa": "/u fridʒiˈdeːru/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Giorgio Calabrese, Bruno Lauzi, Gian Franco Reverberi",
           "lingua": "zen",
           "note": ""
         },
         {
-          "num": "",
+          "num": "12",
           "titolo_orig": "Ma se ghe penso",
           "titolo_grafia": "Ma se ghe pénso",
           "ipa": "/ma se ge ˈpensu/",
           "interprete": "Bruno Lauzi",
-          "autori": "",
+          "autori": "Mario Cappello, Attilio Margutti",
           "lingua": "zen",
           "note": ""
         }
@@ -6991,6 +7041,79 @@
       ],
       "territori": [
         "Genova"
+      ]
+    },
+    {
+      "id": "L03_001",
+      "anno": 1977,
+      "anno_label": "1977",
+      "titolo": "Ed ora, Genova!",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Trio Universal / Trio Universal + 1",
+      "autori": "",
+      "formato": "LP",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/canson/triouniversal.html",
+      "note": "Solo quattro brani esemplificati dalla fonte; altri da ricostruire",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Campann-a do convento",
+          "titolo_grafia": "Canpànn-a do convénto",
+          "ipa": "/kaŋˈpaŋŋa du kunˈventu/",
+          "interprete": "Trio Universal / Trio Universal + 1",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Vêgie Carossette",
+          "titolo_grafia": "Vêge carosétte",
+          "ipa": "/ˈveːdʒe karuˈsette/",
+          "interprete": "Trio Universal / Trio Universal + 1",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "A Sopraelevâ",
+          "titolo_grafia": "A sorvelêva",
+          "ipa": "/a surveˈleːva/",
+          "interprete": "Trio Universal / Trio Universal + 1",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Fôxe de Zena",
+          "titolo_grafia": "Fôxe de Zêna",
+          "ipa": "/ˈfuːʒe de ˈzeːna/",
+          "interprete": "Trio Universal / Trio Universal + 1",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
       ]
     },
     {
@@ -7241,6 +7364,59 @@
       ],
       "territori": [
         "Genova"
+      ]
+    },
+    {
+      "id": "L03_013",
+      "anno": 1979,
+      "anno_label": "1979",
+      "titolo": "Baciccia / T’ei dezandià",
+      "titolo_grafia": "Bacìccia / T'ê dezandiâ",
+      "ipa": "/baˈtʃiktʃa/ · /teː dezandˈjaː/",
+      "esecutori": "Joe Sentieri",
+      "autori": "",
+      "formato": "45 giri SZ 03",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/singoli_ep"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "http://discografia.dds.it/scheda_titolo.php?idt=11995",
+      "note": "Lato A/B, non nuova composizione originale per la versione di Aznavour",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Baciccia",
+          "titolo_grafia": "Bacìccia",
+          "ipa": "/baˈtʃiktʃa/",
+          "interprete": "Joe Sentieri",
+          "autori": "Vito Elio Petrucci; Joe Sentieri",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "T’ei dezandià",
+          "titolo_grafia": "T'ê dezandiâ",
+          "ipa": "/teː dezandˈjaː/",
+          "interprete": "Joe Sentieri",
+          "autori": "Charles Aznavour; Joe Sentieri",
+          "lingua": "zen",
+          "note": ""
+        }
       ]
     },
     {
@@ -7726,6 +7902,171 @@
       "territori": [
         "Genova"
       ]
+    },
+    {
+      "id": "L03_014",
+      "anno": 1983,
+      "anno_label": "1983",
+      "titolo": "Sentieri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Joe Sentieri",
+      "autori": "",
+      "formato": "LP SZ 1004",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://rateyourmusic.com/release/album/sentieri/sentieri/",
+      "note": "Album misto; lingue dei singoli brani da confermare",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Joe (Jacky)",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "No no te n’anda (Ne me quitte pas)",
+          "titolo_grafia": "No, no te n'andâ",
+          "ipa": "/nu nu te nanˈdaː/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Rapallo (Vesoul)",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Givan (Jef)",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "E. bigotte (Les bigottes)",
+          "titolo_grafia": "E bigòtte",
+          "ipa": "/e biˈgɔtte/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Maria (La chanson des vieux amants)",
+          "titolo_grafia": "Marîa",
+          "ipa": "/maˈriːa/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "T’ei dezandià",
+          "titolo_grafia": "T'ê dezandiâ",
+          "ipa": "/teː dezandˈjaː/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Rosa",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "E mae estae",
+          "titolo_grafia": "E mæ estæ",
+          "ipa": "/e mɛː esˈtɛː/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Zéna",
+          "titolo_grafia": "Zêna",
+          "ipa": "/ˈzeːna/",
+          "interprete": "Joe Sentieri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "L03_021",
+      "anno": 1983,
+      "anno_label": "1983",
+      "titolo": "Silvio e i Grifoni, vol. 3",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Silvio e i Grifoni",
+      "autori": "",
+      "formato": "LP City Record C 1062",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.discogs.com/it/artist/10459861-Silvio-E-I-Grifoni",
+      "note": "Edizione LP 1983; piattaforme riportano versione digitale 2009; scaletta LP non verificata integralmente",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
     },
     {
       "id": "MUS005",
@@ -8723,10 +9064,131 @@
       "lingua_area": "ligure (verifica brano)",
       "stato": "scheda discografica attestata; incisioni originali da verificare",
       "fonte_url": "https://www.discogs.com/release/5523805-La-Rionda-Capitan-De-Gran-Valore",
-      "note": "album misto: verificare lingua brano",
+      "note": "album misto: verificare lingua brano · 12 indici di traccia con sottotracce accorpate; alcuni brani strumentali",
       "grafia_ufficiale": false,
       "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
-      "tracce": [],
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "A Rionda Di Cuculli / Giga",
+          "titolo_grafia": "A Riónda di Cocólli",
+          "ipa": "/a ˈrjunda di kuˈkulli/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Susanna",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Maria Giovana / Aria Di Vino",
+          "titolo_grafia": "Marîa Gioâna",
+          "ipa": "/maˈriːa dʒuˈaːna/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Polca Strega",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "La Bella Piera / Le Arie Della Bella Piera",
+          "titolo_grafia": "A bèlla Pêa",
+          "ipa": "/a ˈbɛlla ˈpeːa/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Ninna Nanne / Arie Della Nanna / Dormi Combo",
+          "titolo_grafia": "Dòrmi, cónbo",
+          "ipa": "/ˈdɔrmi ˈkuŋbu/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Dona Franseize / Aria Per Donna Francese / Piva",
+          "titolo_grafia": "Dònna françéize",
+          "ipa": "/ˈdɔnna franˈsejze/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Il Ritorno Del Soldato / Il Ritornello Del Soldato",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Valzer (Per Maddalena)",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Inta Valle De Pigna / L’Aria Di Pigna",
+          "titolo_grafia": "Inta vàlle de Pìgna",
+          "ipa": "/ˈinta ˈvalle de ˈpiɲa/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "La Ragazza Guerriera / Aria Dei Sette Anni",
+          "titolo_grafia": "La Ragazza Guerriera / Ariâ Dêi Sètte Ànni",
+          "ipa": "/la raˈgazza gyerrˈjera/ · /arˈjaː ˈdeːi ˈsɛtte ˈanni/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "titolo_orig": "Capitan De Gran Valore / Giga Della Pieve",
+          "titolo_grafia": "Càpitan De Gràn Valôre / Gîga Della Pieve",
+          "ipa": "/ˈkapitaŋ de graŋ vaˈluːre/ · /ˈdʒiːga ˈdella ˈpjeve/",
+          "interprete": "La Rionda",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
+      ],
       "localita": "Liguria (varie località)",
       "di_genova": false,
       "percorsi": [
@@ -9276,6 +9738,191 @@
       ],
       "territori": [
         "Genova"
+      ]
+    },
+    {
+      "id": "L03_015",
+      "anno": 1996,
+      "anno_label": "1996",
+      "titolo": "Rino Joe Sentieri canta Genova",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Joe Sentieri",
+      "autori": "",
+      "formato": "musicassetta",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/canson/sentieri.html",
+      "note": "Fonte documenta pubblicazione ma non ordine integrale della scaletta",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_019",
+      "anno": 1996,
+      "anno_label": "1996",
+      "titolo": "Genova e noi per voi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Silvio e i Grifoni",
+      "autori": "",
+      "formato": "album City Record",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://music.apple.com/us/album/genova-e-noi-per-voi/520717612",
+      "note": "",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Ma se ghe pensu, pt. 1",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "I grifoni",
+          "titolo_grafia": "I Grifoìn",
+          "ipa": "/i grifuˈiŋ/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Ostaie’",
+          "titolo_grafia": "Òstàie",
+          "ipa": "/ɔsˈtaje/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Cielito lindo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "L’usignolo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Campann e do convento",
+          "titolo_grafia": "Canpànn-e do convénto",
+          "ipa": "/kaŋˈpaŋŋe du kunˈventu/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "A margherita",
+          "titolo_grafia": "A margherita",
+          "ipa": "/a margeˈrita/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Lanterna de zena",
+          "titolo_grafia": "Lantèrna de Zêna",
+          "ipa": "/lanˈtɛrna de ˈzeːna/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Il credo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Cilenita",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "Fuxe de zena",
+          "titolo_grafia": "Fuxe de Zêna",
+          "ipa": "/ˈfyʒe de ˈzeːna/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "titolo_orig": "Ma se ghe pensu, pt. 2",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
       ]
     },
     {
@@ -10237,6 +10884,183 @@
       ]
     },
     {
+      "id": "L03_007",
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "A violetta di caroggi... e âtre stöie",
+      "titolo_grafia": "A violétta di caróggi... e âtre stöie",
+      "ipa": "/a vjuˈletta di kaˈrudʒi e ˈaːtre ˈstɔːje/",
+      "esecutori": "Matteo Merli",
+      "autori": "",
+      "formato": "album solista; anno biografia",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/canson/merli.html",
+      "note": "Biografia 2001; Apple Music riporta 2005; ordine e numero totale da verificare",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "A Violetta di Caroggi",
+          "titolo_grafia": "A Violétta di Caróggi",
+          "ipa": "/a vjuˈletta di kaˈrudʒi/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Tempo de guera",
+          "titolo_grafia": "Ténpo de guera",
+          "ipa": "/ˈteŋpu de gyˈera/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Canson in riva a-o mâ",
+          "titolo_grafia": "Cansón in rîva a-o ma",
+          "ipa": "/kanˈsuŋ iŋ ˈriːva a-u ma/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "O fravego",
+          "titolo_grafia": "O fràvego",
+          "ipa": "/u ˈfravegu/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Sciûscia vento",
+          "titolo_grafia": "Sciusciâ vénto",
+          "ipa": "/ʃyʃˈjaː ˈventu/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Me ciamman o cëgon",
+          "titolo_grafia": "Me ciàmman o çegón",
+          "ipa": "/me ˈtʃammaŋ u seˈguŋ/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Buga",
+          "titolo_grafia": "Bûga",
+          "ipa": "/ˈbyːga/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Cirano de Bergerac",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "O mae porto",
+          "titolo_grafia": "O mæ porto",
+          "ipa": "/u mɛː ˈpurtu/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Miagette de Creuse",
+          "titolo_grafia": "Miagéte de crêuze",
+          "ipa": "/mjaˈdʒete de ˈkrøːze/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "Voxi de zena",
+          "titolo_grafia": "Vôxi de Zêna",
+          "ipa": "/ˈvuːʒi de ˈzeːna/",
+          "interprete": "Matteo Merli",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "L03_016",
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "Incantatrice",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "La Rionda",
+      "autori": "",
+      "formato": "CD Ethnosuoni ES 5313",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova / Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Imperiese"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "http://www.gens.info/italia/it/liguria/musica-tradizionale-liguria/la-rionda.html",
+      "note": "Scaletta non accertata",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
       "id": "R010",
       "anno": 2001,
       "anno_label": "2001",
@@ -10764,6 +11588,149 @@
       ],
       "territori": [
         "Tabarchino (Sardegna)"
+      ]
+    },
+    {
+      "id": "L03_010",
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "A curpi de pria",
+      "titolo_grafia": "A córpi de prîa",
+      "ipa": "/a ˈkurpi de ˈpriːa/",
+      "esecutori": "Marco Cambri",
+      "autori": "",
+      "formato": "CD autoprodotto",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://ardisc.it/artista/cambri-marco/",
+      "note": "",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "A curpi de pria",
+          "titolo_grafia": "A córpi de prîa",
+          "ipa": "/a ˈkurpi de ˈpriːa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Paise",
+          "titolo_grafia": "Pàize",
+          "ipa": "/ˈpaize/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Ostaia",
+          "titolo_grafia": "Òstàia",
+          "ipa": "/ɔsˈtaja/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Pria neigra",
+          "titolo_grafia": "Prîa néigra",
+          "ipa": "/ˈpriːa ˈnejgra/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Rissi",
+          "titolo_grafia": "Rìssi",
+          "ipa": "/ˈrissi/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Swavaego",
+          "titolo_grafia": "Svàvego",
+          "ipa": "/ˈsvavegu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Lunn-a",
+          "titolo_grafia": "Lùnn-a",
+          "ipa": "/ˈlyŋŋa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Angiolinn-a",
+          "titolo_grafia": "Angiolìnn-a",
+          "ipa": "/andʒuˈliŋŋa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Figgieu",
+          "titolo_grafia": "Figgiêu",
+          "ipa": "/fidʒˈjøː/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Ninnami",
+          "titolo_grafia": "Nìnnami",
+          "ipa": "/ˈninnami/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "Despëtaddo",
+          "titolo_grafia": "Despetòu",
+          "ipa": "/despeˈtɔw/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
       ]
     },
     {
@@ -11878,6 +12845,109 @@
       ]
     },
     {
+      "id": "L03_020",
+      "anno": 2010,
+      "anno_label": "2010",
+      "titolo": "Super Folk Liguria",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Silvio e i Grifoni",
+      "autori": "",
+      "formato": "album digitale City Record",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.deezer.com/en/artist/326872",
+      "note": "Solo 7 delle 12 tracce disponibili nella fonte consultata",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Bunna notte pescou",
+          "titolo_grafia": "Bónn-a néutte, pescòu",
+          "ipa": "/ˈbuŋŋa ˈneytte pesˈkɔw/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "A. Pesetti; G. Dagnino",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Le tre caravelle",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Carbone; Margutti",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Piange la mia chitarra",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "A. Pesetti; G. Dagnino",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Lettera a na moae",
+          "titolo_grafia": "Létia a 'na moæ",
+          "ipa": "/ˈletja a na muˈɛː/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "G. Pesce",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Signor vigile la prego",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "S. Filippi; Capillieri",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "L’antiquaio",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "S. Filippi",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Zena bella",
+          "titolo_grafia": "Zêna bèlla",
+          "ipa": "/ˈzeːna ˈbɛlla/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Ida Frugoni; L. Bellavia",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
       "id": "MUS014",
       "anno": 2010,
       "anno_label": "2010",
@@ -12004,6 +13074,201 @@
       "territori": [
         "Provincia di Genova"
       ]
+    },
+    {
+      "id": "L03_005",
+      "anno": 2011,
+      "anno_label": "2011",
+      "titolo": "Avevamo certe facce (Tipo foto dopoguerra)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Buby Senarega",
+      "autori": "",
+      "formato": "album 13 tracce",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://music.apple.com/us/album/avevamo-certe-facce-tipo-foto-dopoguerra/419308548",
+      "note": "Album misto: verificare lingua per ogni traccia; testi anche di Edoardo Firpo secondo altra fonte",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Ai pê do vegio convento",
+          "titolo_grafia": "A-i pê do vêgio convénto",
+          "ipa": "/a-i peː du ˈveːdʒu kunˈventu/",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Magazin mediterraneo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Ciammo o martin pescou",
+          "titolo_grafia": "Ciàmmo o Martìn pescòu",
+          "ipa": "/ˈtʃammu u marˈtiŋ pesˈkɔw/",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Il riposo del marinaio",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Ciammime un pô unn-a mattin",
+          "titolo_grafia": "Ciàmime in pò 'na matìn",
+          "ipa": "/ˈtʃamime iŋ pɔ na maˈtiŋ/",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Mae nonno o l’angeo",
+          "titolo_grafia": "Mæ nònno o l'àngeo",
+          "ipa": "/mɛː ˈnɔnnu u ˈlandʒeu/",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "L’öchin",
+          "titolo_grafia": "L'öchìn",
+          "ipa": "/lɔːˈkiŋ/",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Ciao vecchio Joe",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "I nomi mediterranei delle donne",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "L’olmo del boschetto",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "Fostò",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "titolo_orig": "Nuovo profilo di Mariolina X",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "13",
+          "titolo_orig": "Varsavia 1981",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Buby Senarega",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "L03_006",
+      "anno": 2011,
+      "anno_label": "2011",
+      "titolo": "Ûnn-a riçetta pe cantà",
+      "titolo_grafia": "'Na riçètta pe cantâ",
+      "ipa": "/na riˈsɛtta pe kanˈtaː/",
+      "esecutori": "La Combriccola",
+      "autori": "",
+      "formato": "CD",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/cantanti.html",
+      "note": "9 brani dichiarati: 6 inediti, 3 tradizionali; scaletta non recuperata",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
     },
     {
       "id": "alb_janua_2011",
@@ -12507,6 +13772,180 @@
       ]
     },
     {
+      "id": "L03_011",
+      "anno": 2014,
+      "anno_label": "2014",
+      "titolo": "Vivo",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Marco Cambri",
+      "autori": "",
+      "formato": "live autoprodotto",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album",
+        "registrazioni/altre_registrazioni"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://ardisc.it/artista/cambri-marco/",
+      "note": "",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Ægoa di Bronzin",
+          "titolo_grafia": "Ægoa di Bronzìn",
+          "ipa": "/ˈɛːgwa di brunˈziŋ/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Canto",
+          "titolo_grafia": "Cànto",
+          "ipa": "/ˈkantu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Passo",
+          "titolo_grafia": "Pàsso",
+          "ipa": "/ˈpassu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Sarvego",
+          "titolo_grafia": "Sarvégo",
+          "ipa": "/sarˈvegu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Lunn-a",
+          "titolo_grafia": "Lùnn-a",
+          "ipa": "/ˈlyŋŋa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "A curpi de pria",
+          "titolo_grafia": "A córpi de prîa",
+          "ipa": "/a ˈkurpi de ˈpriːa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Ostaia",
+          "titolo_grafia": "Òstàia",
+          "ipa": "/ɔsˈtaja/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "L’angiolinn-a",
+          "titolo_grafia": "L'Angiolìnn-a",
+          "ipa": "/landʒuˈliŋŋa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Figgieu",
+          "titolo_grafia": "Figgiêu",
+          "ipa": "/fidʒˈjøː/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Pria neigra",
+          "titolo_grafia": "Prîa néigra",
+          "ipa": "/ˈpriːa ˈnejgra/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "Rissi",
+          "titolo_grafia": "Rìssi",
+          "ipa": "/ˈrissi/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "titolo_orig": "Paise",
+          "titolo_grafia": "Pàize",
+          "ipa": "/ˈpaize/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "13",
+          "titolo_orig": "Ninnami",
+          "titolo_grafia": "Nìnnami",
+          "ipa": "/ˈninnami/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "14",
+          "titolo_orig": "Donatello",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        }
+      ]
+    },
+    {
       "id": "MUS031",
       "anno": 2014,
       "anno_label": "2014",
@@ -12991,6 +14430,292 @@
       ],
       "territori": [
         "Genova"
+      ]
+    },
+    {
+      "id": "L03_012",
+      "anno": 2018,
+      "anno_label": "2018",
+      "titolo": "Særa i euggi",
+      "titolo_grafia": "Særa i éuggi",
+      "ipa": "/ˈsɛːra i ˈeydʒi/",
+      "esecutori": "Marco Cambri",
+      "autori": "",
+      "formato": "CD OrangeHome Records",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://ardisc.it/artista/cambri-marco/",
+      "note": "",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "Coverte pezanti",
+          "titolo_grafia": "Covèrte pezànti",
+          "ipa": "/kuˈvɛrte peˈzanti/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Ægoa de Bronzin",
+          "titolo_grafia": "Ægoa di Bronzìn",
+          "ipa": "/ˈɛːgwa di brunˈziŋ/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Che rîe",
+          "titolo_grafia": "Che rîe",
+          "ipa": "/ke ˈriːe/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Battua",
+          "titolo_grafia": "Batûa",
+          "ipa": "/baˈtyːa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Ma mi g’hò lê",
+          "titolo_grafia": "Ma mi gh'ò lê",
+          "ipa": "/ma mi gɔ leː/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Særa i euggi",
+          "titolo_grafia": "Særa i éuggi",
+          "ipa": "/ˈsɛːra i ˈeydʒi/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Canto",
+          "titolo_grafia": "Cànto",
+          "ipa": "/ˈkantu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "A bagascia a dûa",
+          "titolo_grafia": "A bagàscia a dûa",
+          "ipa": "/a baˈgaʃa a ˈdyːa/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Passo",
+          "titolo_grafia": "Pàsso",
+          "ipa": "/ˈpassu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Despëtaddo",
+          "titolo_grafia": "Despetòu",
+          "ipa": "/despeˈtɔw/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "11",
+          "titolo_orig": "A u gusto",
+          "titolo_grafia": "A-o gùsto",
+          "ipa": "/a-u ˈgystu/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "12",
+          "titolo_orig": "Pasòu e rive",
+          "titolo_grafia": "Pasòu e rîve",
+          "ipa": "/paˈsɔw e ˈriːve/",
+          "interprete": "Marco Cambri",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "L03_017",
+      "anno": 2018,
+      "anno_label": "2018",
+      "titolo": "Canto Zena",
+      "titolo_grafia": "Cànto Zêna",
+      "ipa": "/ˈkantu ˈzeːna/",
+      "esecutori": "I Gioilarò",
+      "autori": "",
+      "formato": "album digitale 10 tracce",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://music.amazon.co.uk/albums/B079SVYZPJ",
+      "note": "Data fonte 16 febbraio 2018",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "A Cìmma",
+          "titolo_grafia": "A Çìmma",
+          "ipa": "/a ˈsimma/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Canson De Prìmaveìa",
+          "titolo_grafia": "Cansón de primavéia",
+          "ipa": "/kanˈsuŋ de primaˈveja/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Nostalgia",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Quarto Ao Ma",
+          "titolo_grafia": "Quàrto a-o mâ",
+          "ipa": "/ˈkwartu a-u maː/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "Genova Per Noi",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Serenata a Mae Cìtae",
+          "titolo_grafia": "Serenâta a-a mæ çitæ",
+          "ipa": "/sereˈnaːta a-a mɛː siˈtɛː/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Madonnetta De Cornìgen",
+          "titolo_grafia": "Madonétta de Cornîgen",
+          "ipa": "/maduˈnetta de kurˈniːdʒeŋ/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Zena Addìo",
+          "titolo_grafia": "Zêna Adîo",
+          "ipa": "/ˈzeːna aˈdiːu/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Pìccon Dagghe Cìanin",
+          "titolo_grafia": "Picón, dàgghe cianìn",
+          "ipa": "/piˈkuŋ ˈdagge tʃaˈniŋ/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Vegìa Lanterna",
+          "titolo_grafia": "Vêgia lantèrna",
+          "ipa": "/ˈveːdʒa lanˈtɛrna/",
+          "interprete": "I Gioilarò",
+          "autori": "",
+          "lingua": "zen",
+          "note": ""
+        }
       ]
     },
     {
@@ -13778,6 +15503,299 @@
       ],
       "territori": [
         "Provincia di Genova"
+      ]
+    },
+    {
+      "id": "L03_002",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "A-a nòstra manêa",
+      "titolo_grafia": "A-a nòstra manêa",
+      "ipa": "/a-a ˈnɔstra maˈneːa/",
+      "esecutori": "Trio Universal / Trio Universal + 1",
+      "autori": "",
+      "formato": "LP / raccolta",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
+      "note": "Anno non verificato: NON inferire data di pubblicazione",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_003",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Serenata a Zena",
+      "titolo_grafia": "Serenâta a Zêna",
+      "ipa": "/sereˈnaːta a ˈzeːna/",
+      "esecutori": "Trio Universal / Trio Universal + 1",
+      "autori": "",
+      "formato": "LP / raccolta",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
+      "note": "Anno non verificato: NON inferire data di pubblicazione",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_004",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Çittae de Zena",
+      "titolo_grafia": "Çitæ de Zêna",
+      "ipa": "/siˈtɛː de ˈzeːna/",
+      "esecutori": "Trio Universal / Trio Universal + 1",
+      "autori": "",
+      "formato": "LP / raccolta",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
+      "note": "Anno non verificato: NON inferire data di pubblicazione",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_008",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Insemme",
+      "titolo_grafia": "Insémme",
+      "ipa": "/inˈsemme/",
+      "esecutori": "Matteo Merli",
+      "autori": "",
+      "formato": "album P.O.G. con Franca Lai",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/canson/merli.html",
+      "note": "Titolo documentato, scaletta non verificata",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_009",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "A ciâve do gran",
+      "titolo_grafia": "A ciâve do gràn",
+      "ipa": "/a ˈtʃjaːve du graŋ/",
+      "esecutori": "Matteo Merli",
+      "autori": "",
+      "formato": "album P.O.G. con Franca Lai",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://paolin.altervista.org/canson/merli.html",
+      "note": "Fonte segnala 12 brani, 8 inediti; scaletta non verificata",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": []
+    },
+    {
+      "id": "L03_018",
+      "anno": 9999,
+      "anno_label": "s.d.",
+      "titolo": "Vol. 1",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Silvio e i Grifoni",
+      "autori": "",
+      "formato": "LP City Record C.1051",
+      "etichetta": "",
+      "catalogo": "",
+      "tipo": "album / raccolta (lotto 03)",
+      "lingua_area": "genovese / ligure",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "musica/album"
+      ],
+      "di_genova": true,
+      "stato": "ATTESTATO",
+      "fonte_url": "https://www.discogs.com/it/release/21390529-Silvio-E-I-Grifoni-Vol-1",
+      "note": "Anno di prima uscita non verificato",
+      "grafia_ufficiale": false,
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "tracce": [
+        {
+          "num": "1",
+          "titolo_orig": "I Grifoni",
+          "titolo_grafia": "I Grifoìn",
+          "ipa": "/i grifuˈiŋ/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Buzzelli; Lugaro",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "2",
+          "titolo_orig": "Campanna Do Convento",
+          "titolo_grafia": "Canpànn-a do convénto",
+          "ipa": "/kaŋˈpaŋŋa du kunˈventu/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "E. Bergonzi",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "3",
+          "titolo_orig": "Ti Me Piaxi",
+          "titolo_grafia": "Ti Me Piâxi",
+          "ipa": "/ti me ˈpjaːʒi/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Castelli",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "4",
+          "titolo_orig": "Mondo Inquinato",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Pizzorno; Carè; Ruthuard",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "5",
+          "titolo_orig": "A Margheira",
+          "titolo_grafia": "A Margarîta",
+          "ipa": "/a margaˈriːta/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Benito Merli; Niliomi",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "6",
+          "titolo_orig": "Baxi Che Nu Baxian",
+          "titolo_grafia": "Bâxi che no bàxian",
+          "ipa": "/ˈbaːʒi ke nu ˈbaʒjaŋ/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "E. Bergonzi",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "7",
+          "titolo_orig": "Il Vampiro Gedeone",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Rizzini; Gatti; Friggieri",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "8",
+          "titolo_orig": "Bambina Cara",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "",
+          "lingua": "it",
+          "note": ""
+        },
+        {
+          "num": "9",
+          "titolo_orig": "Ostaie",
+          "titolo_grafia": "Òstàie",
+          "ipa": "/ɔsˈtaje/",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "R. Piccolo; S. Alemanno",
+          "lingua": "zen",
+          "note": ""
+        },
+        {
+          "num": "10",
+          "titolo_orig": "Bello Sarebbe Il Mondo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "interprete": "Silvio e i Grifoni",
+          "autori": "Benito Merli; Merta",
+          "lingua": "it",
+          "note": ""
+        }
       ]
     },
     {
@@ -15853,12 +17871,35 @@
     {
       "anno": 2012,
       "anno_label": "2012",
+      "titolo": "Er munumentu",
+      "titolo_grafia": "O monuménto",
+      "ipa": "/u munyˈmentu/",
+      "autori": "",
+      "esecutori": "I Grandi & Fanti",
+      "localita": "Riomaggiore / La Spezia",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "musica/festival"
+      ],
+      "di_genova": false,
+      "nota": "Miglior testo · Primo premio solisti · Documentato; non equiparare a disco pubblicato",
+      "fonte_url": "https://www.parconazionale5terre.it/dettaglio.php?id=52041",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 2012,
+      "anno_label": "2012",
       "titolo": "Zena, Genova",
       "titolo_grafia": "Zêna, Genova",
       "ipa": "/ˈzeːna dʒeˈnuva/",
-      "autori": "",
+      "autori": "Testo Patrizia Bottaro; musica Marco Lupinacci",
       "esecutori": "La Combriccola",
-      "nota": "documentato; non necessariamente inciso o pubblicato",
+      "nota": "Primo premio gruppi · documentato; non necessariamente inciso o pubblicato",
       "fonte_url": "https://www.sangiorgioalbenga.it/Default.aspx?c=17&l=it",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -15904,7 +17945,7 @@
       "ipa": "/ˈvega vyˈgina/",
       "autori": "",
       "esecutori": "Grandi e Fanti",
-      "nota": "Menzione/partecipazione documentata 2013",
+      "nota": "Menzione speciale · Menzione/partecipazione documentata 2013",
       "fonte_url": "https://lij.wikipedia.org/wiki/Festival_%22San_Giorgio%22_della_Canzone_in_Lingua_Ligure",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -15964,6 +18005,29 @@
       "territori": [
         "Genova"
       ]
+    },
+    {
+      "anno": 2014,
+      "anno_label": "2014",
+      "titolo": "Lüna de lügiu",
+      "titolo_grafia": "Lùnn-a de lùggio",
+      "ipa": "/ˈlyŋŋa de ˈlydʒu/",
+      "autori": "",
+      "esecutori": "I Grandi & Fanti",
+      "localita": "Riomaggiore / La Spezia",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "musica/festival"
+      ],
+      "di_genova": false,
+      "nota": "Terzo posto · Documentato; non equiparare a disco pubblicato",
+      "fonte_url": "https://www.parconazionale5terre.it/dettaglio.php?id=52041",
+      "grafia_ufficiale": false
     },
     {
       "anno": 2014,
@@ -16065,7 +18129,7 @@
       "ipa": "/ˈrysu de ˈseja/",
       "autori": "",
       "esecutori": "Grandi e Fanti",
-      "nota": "documentato; non necessariamente inciso o pubblicato",
+      "nota": "Secondo posto · documentato; non necessariamente inciso o pubblicato",
       "fonte_url": "https://www.sangiorgioalbenga.it/Default.aspx?c=17&l=it",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -16382,6 +18446,29 @@
     {
       "anno": 2017,
       "anno_label": "2017",
+      "titolo": "Aa faudeta recamà",
+      "titolo_grafia": "A faudétta recamâ",
+      "ipa": "/a fayˈdetta rekaˈmaː/",
+      "autori": "",
+      "esecutori": "I Grandi & Fanti",
+      "localita": "Riomaggiore / La Spezia",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "musica/festival"
+      ],
+      "di_genova": false,
+      "nota": "Primo posto · Documentato; non equiparare a disco pubblicato",
+      "fonte_url": "https://www.parconazionale5terre.it/dettaglio.php?id=52041",
+      "grafia_ufficiale": false
+    },
+    {
+      "anno": 2017,
+      "anno_label": "2017",
       "titolo": "T’é speciale",
       "titolo_grafia": "T'ê speciâle",
       "ipa": "/teː spetʃˈjaːle/",
@@ -16502,7 +18589,7 @@
       "ipa": "/ˈʃiːa e ˈvega/",
       "autori": "",
       "esecutori": "Grandi e Fanti",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Secondo posto e Premio Elmo Bazzano · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.sangiorgioalbenga.it/Default.aspx?c=17&l=it",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -16891,9 +18978,9 @@
       "titolo": "Barba Batì",
       "titolo_grafia": "Bàrba Bati",
       "ipa": "/ˈbarba ˈbati/",
-      "autori": "",
+      "autori": "Enrico Bonanini",
       "esecutori": "Enrico Bonanini",
-      "nota": "documentato; non necessariamente inciso o pubblicato",
+      "nota": "Partecipazione solisti · documentato; non necessariamente inciso o pubblicato",
       "fonte_url": "https://www.parconazionale5terre.it/dettaglio.php?id=52041",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -16960,9 +19047,9 @@
       "titolo": "Lüngu er viaeu",
       "titolo_grafia": "Lungo o viæo",
       "ipa": "/ˈlyŋgu u ˈvjɛːu/",
-      "autori": "",
+      "autori": "Testo Davide Bozzo; musica Simone Carrodano",
       "esecutori": "Grandi e Fanti",
-      "nota": "documentato; non necessariamente inciso o pubblicato",
+      "nota": "Primo premio gruppi · documentato; non necessariamente inciso o pubblicato",
       "fonte_url": "https://www.parconazionale5terre.it/dettaglio.php?id=52041",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -17583,7 +19670,7 @@
       "ipa": "/ˈrʃyɲi ˈpyra raˈzaː/",
       "autori": "",
       "esecutori": "Attilio Valeri",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Secondo premio solisti · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Rossiglione (GE)",
@@ -17629,34 +19716,11 @@
       "ipa": "/u testaˈmentu da ˈveːdʒa/",
       "autori": "",
       "esecutori": "I Mandillà",
-      "nota": "Documentato; non equiparare a disco pubblicato",
-      "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
-      "grafia_ufficiale": false,
-      "localita": "Moneglia (GE)",
-      "di_genova": false,
-      "percorsi": [
-        "musica/festival"
-      ],
-      "aree_ling": [
-        "altre_liguri"
-      ],
-      "territori": [
-        "Provincia di Genova"
-      ]
-    },
-    {
-      "anno": 2022,
-      "anno_label": "2022",
-      "titolo": "A saggra",
-      "titolo_grafia": "A sâgra",
-      "ipa": "/a ˈsaːgra/",
-      "autori": "",
-      "esecutori": "I Strafuggi",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Primo premio gruppi · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
-      "di_genova": true,
+      "di_genova": false,
       "percorsi": [
         "musica/festival"
       ],
@@ -17670,12 +19734,35 @@
     {
       "anno": 2022,
       "anno_label": "2022",
+      "titolo": "A saggra",
+      "titolo_grafia": "A sâgra",
+      "ipa": "/a ˈsaːgra/",
+      "autori": "",
+      "esecutori": "I Strafuggi",
+      "nota": "Terzo premio gruppi · Documentato; registrazione/edizione non verificata",
+      "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
+      "grafia_ufficiale": false,
+      "localita": "Recco (GE)",
+      "di_genova": true,
+      "percorsi": [
+        "musica/festival"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ]
+    },
+    {
+      "anno": 2022,
+      "anno_label": "2022",
       "titolo": "Paraxu",
       "titolo_grafia": "Paràxo",
       "ipa": "/paˈraʒu/",
       "autori": "",
       "esecutori": "Renzo Graglia",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Terzo premio solisti · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Molini di Triora (IM)",
@@ -17698,7 +19785,7 @@
       "ipa": "/ˈdimme perˈke/",
       "autori": "",
       "esecutori": "Sensa Tempu",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Secondo premio gruppi · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -17721,7 +19808,7 @@
       "ipa": "/na ˈvɔtta øː iŋ ˈɛrbu/",
       "autori": "",
       "esecutori": "U Carbun",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Primo premio solisti · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -17744,7 +19831,7 @@
       "ipa": "/i ˈbraːvi ˈzuveni/",
       "autori": "",
       "esecutori": "Valter Decia",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Miglior testo · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.104news.it/2022/06/13/albenga-chiuso-il-festival-della-canzone-in-lingua-ligure-tutti-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -17834,9 +19921,9 @@
       "titolo": "Sentu Lune",
       "titolo_grafia": "Sénto Lùnn-e",
       "ipa": "/ˈsentu ˈlyŋŋe/",
-      "autori": "",
+      "autori": "Testo Davide Bozzo; musica Simone Carrodano",
       "esecutori": "Grandi e Fanti",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Primo premio gruppi · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://trucioli.it/2023/06/15/albenga-san-giorgio-tutti-i-premiati-al-festival-della-canzone-ligure-2-fidapa-eccellenza-donna-2023-al-questore-alessandra-simone/",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -17951,7 +20038,7 @@
       "ipa": "/ˈlɔmmu de ˈpanama/",
       "autori": "",
       "esecutori": "Attilio Valeri",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Premio speciale Franco Gallea · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Rossiglione (GE)",
@@ -17974,7 +20061,7 @@
       "ipa": "/trej seˈgundi/",
       "autori": "",
       "esecutori": "Davide Cabona",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Primo premio solisti · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Sestri Levante (GE)",
@@ -17997,7 +20084,7 @@
       "ipa": "",
       "autori": "",
       "esecutori": "Gnacchi e Furbe",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Premio Elmo Bazzano · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -18020,7 +20107,7 @@
       "ipa": "/eŋ ke de vreˈidu/",
       "autori": "",
       "esecutori": "Grandi e Fanti",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Primo premio gruppi · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -18043,7 +20130,7 @@
       "ipa": "/a baˈdante/",
       "autori": "",
       "esecutori": "Guido Perata",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Secondo premio solisti · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -18066,19 +20153,19 @@
       "ipa": "/puˈɛː e ˈfidʒu/",
       "autori": "",
       "esecutori": "I Mandillà",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Terzo premio gruppi · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
-      "localita": "Moneglia (GE)",
+      "localita": "Genova",
       "di_genova": false,
       "percorsi": [
         "musica/festival"
       ],
       "aree_ling": [
-        "altre_liguri"
+        "genova"
       ],
       "territori": [
-        "Provincia di Genova"
+        "Genova"
       ]
     },
     {
@@ -18112,7 +20199,7 @@
       "ipa": "/ke splenˈdida riˈveːa/",
       "autori": "",
       "esecutori": "Olinda Di Dea",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Terzo premio solisti · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Cisano sul Neva (SV)",
@@ -18135,7 +20222,7 @@
       "ipa": "/ˈdagge reˈkattu maˈina/",
       "autori": "",
       "esecutori": "Vico 28",
-      "nota": "Documentato; registrazione/edizione non verificata",
+      "nota": "Secondo premio gruppi · Documentato; registrazione/edizione non verificata",
       "fonte_url": "https://www.imperiatv.it/2024/06/10/albenga-festival-della-canzone-in-lingua-ligure-assegnati-i-premi/",
       "grafia_ufficiale": false,
       "localita": "Villanova d'Albenga (SV)",
@@ -18195,6 +20282,29 @@
       "territori": [
         "Genova"
       ]
+    },
+    {
+      "anno": 2025,
+      "anno_label": "2025",
+      "titolo": "[brano 2025 - titolo da verificare]",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "",
+      "esecutori": "I Canta U",
+      "localita": "Upega (Briga Alta · brigasco)",
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Altre comunità"
+      ],
+      "percorsi": [
+        "musica/festival"
+      ],
+      "di_genova": false,
+      "nota": "Premio Elmo Bazzano · Documentato; non equiparare a disco pubblicato",
+      "fonte_url": "https://mediterranews.org/2025/06/14/ad-albenga-un-successo-per-il-24esimo-festival-della-canzone-ligure/",
+      "grafia_ufficiale": false
     },
     {
       "anno": 2025,
@@ -18319,7 +20429,7 @@
       "ipa": "/kyˈʒiŋ daˈmuː tradisˈjuŋ e ˈstɔːja/",
       "autori": "",
       "esecutori": "Gli Anto",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Premio Consulta Ligure · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.ilsecoloxix.it/liguria/news/a-ca-da-domanda-la-leggenda-di-brugnato-conquista-il-festival-della-canzone-in-lingua-ligure-p2s4d8d2/",
       "grafia_ufficiale": false,
       "localita": "Genova",
@@ -18342,7 +20452,7 @@
       "ipa": "/mynteneˈigru/",
       "autori": "Simone Carrodano (testo e musica)",
       "esecutori": "Grandi e Fanti",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Primo premio gruppi · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.ilsecoloxix.it/liguria/news/a-ca-da-domanda-la-leggenda-di-brugnato-conquista-il-festival-della-canzone-in-lingua-ligure-p2s4d8d2/",
       "grafia_ufficiale": false,
       "localita": "Riomaggiore / La Spezia",
@@ -18365,19 +20475,19 @@
       "ipa": "/a kaː da dumanˈdaː/",
       "autori": "",
       "esecutori": "I Mandillà",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Premio testo · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.ilsecoloxix.it/liguria/news/a-ca-da-domanda-la-leggenda-di-brugnato-conquista-il-festival-della-canzone-in-lingua-ligure-p2s4d8d2/",
       "grafia_ufficiale": false,
-      "localita": "Moneglia (GE)",
+      "localita": "Genova",
       "di_genova": false,
       "percorsi": [
         "musica/festival"
       ],
       "aree_ling": [
-        "altre_liguri"
+        "genova"
       ],
       "territori": [
-        "Provincia di Genova"
+        "Genova"
       ]
     },
     {
@@ -18388,7 +20498,7 @@
       "ipa": "",
       "autori": "Massimiliano Torrigino (testo e musica)",
       "esecutori": "Massimiliano Torrigino",
-      "nota": "Documentato; non equiparare a disco pubblicato",
+      "nota": "Primo premio solisti · Documentato; non equiparare a disco pubblicato",
       "fonte_url": "https://www.ilsecoloxix.it/liguria/news/a-ca-da-domanda-la-leggenda-di-brugnato-conquista-il-festival-della-canzone-in-lingua-ligure-p2s4d8d2/",
       "grafia_ufficiale": false,
       "localita": "Crocefieschi / Valle Scrivia (GE)",
