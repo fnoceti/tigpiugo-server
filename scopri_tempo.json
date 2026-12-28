@@ -1,5 +1,5 @@
 {
-  "versione": 7,
+  "versione": 8,
   "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali.",
   "categorie_cronologiche": [
     {
@@ -24630,7 +24630,7 @@
         "web/archivi_digitali"
       ],
       "fonte_url": "https://lij.wikisource.org",
-      "nota": "Archivio digitale libero di testi storici, poesie, commedie e canti liguri in pubblico dominio."
+      "nota": "Archivio digitale libero di testi storici, poesie, commedie e canti liguri in pubblico dominio (es. Martin Piaggio, Stefano De Franchi, canti popolari e traduzioni storiche)."
     },
     {
       "anno": 2026,
@@ -24649,7 +24649,7 @@
         "web/archivi_digitali"
       ],
       "fonte_url": "https://it.wikisource.org",
-      "nota": "Trascrizioni storiche e opere classiche genovesi (es. Ra Gerusalemme deliverâ, Rime diverse 1588)."
+      "nota": "Trascrizioni storiche e opere classiche genovesi (Ra Gerusalemme deliverâ, Rime diverse 1588) e sezione Categoria:Canti popolari liguri (https://it.wikisource.org/wiki/Categoria:Canti_popolari_liguri)."
     },
     {
       "anno": 2026,
@@ -24670,7 +24670,7 @@
         "web/archivi_digitali"
       ],
       "fonte_url": "https://archive.org",
-      "nota": "Scansioni storiche di Çittara zeneize, Legenda de Sancta Elizabet, vocabolari dell'Ottocento."
+      "nota": "Scansioni storiche di Çittara zeneize, Legenda de Sancta Elizabet, vocabolari dell'Ottocento e recupero copie storiche tramite Wayback Machine (web.archive.org)."
     },
     {
       "anno": 2026,
@@ -24827,10 +24827,11 @@
         "Genova"
       ],
       "percorsi": [
-        "web/siti_portali"
+        "web/siti_portali",
+        "web/social_community"
       ],
       "fonte_url": "https://www.zeneize.net",
-      "nota": "Portale di riferimento per la Grafîa Ofiçiâ del genovese e Mediatêca."
+      "nota": "Portale di riferimento per la Grafîa Ofiçiâ del genovese, corsi, prosa, guida alfabetica, coniugazione verbi e Mediatêca (include zeneize.net/index.asp). Canali: Facebook (https://www.facebook.com/acadbr/?locale=it_IT), YouTube (@zeneize_acadbr)."
     },
     {
       "anno": 2026,
@@ -24851,10 +24852,778 @@
         "Non determinata"
       ],
       "percorsi": [
-        "web/social_community"
+        "web/social_community",
+        "web/archivi_digitali"
       ],
       "fonte_url": "https://zine-music.com",
-      "nota": "Contenuti video e musicali contemporanei e archivi storici condivisi online."
+      "nota": "Contenuti video e musicali genovesi/liguri e archivi storici condivisi online. Canale YouTube Zine Music: https://www.youtube.com/@zinemusic7851 (es. Ma se ghe penso, A figgia do pescou)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "O Feipìn Zêna — Canzone d'autore, satira e cultura genovese",
+      "titolo_grafia": "O Feipìn Zêna",
+      "ipa": "/u feiˈpiŋ ˈzeːna/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.feipinzena.it/",
+      "nota": "Progetto musicale e culturale genovese (include intervista su Genova TV: https://www.youtube.com/watch?v=xY7nB6G-14E). Canali: YouTube (https://www.youtube.com/@feipinzena), Facebook (https://www.facebook.com/feipinzena), Instagram (https://www.instagram.com/o_feipin_zena/). Esempi: Genova non si tocca, O ballo da borsa, Veloce come il vento, A me n'importa ninte (live). Incluso nell'archivio Web su richiesta esplicita dell'utente."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "A Compagna — Associazione culturale genovese",
+      "titolo_grafia": "A Conpàgna",
+      "ipa": "/a kuŋˈpaɲa/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.acompagna.org/",
+      "nota": "Storica associazione culturale genovese fondata nel 1923, con rivista «O Bollettin» (1928–oggi) e iniziative sul genovese. Canali: Facebook (https://www.facebook.com/acompagna.genova/), YouTube (https://www.youtube.com/@A_Compagna)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "A Compagna — Archivio «Poesia in zeneize»",
+      "titolo_grafia": "Pöexîa in zenéize",
+      "ipa": "/pɔːeˈʒiːa iŋ zeˈnejze/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.acompagna.org/poesia-in-zeneize/",
+      "nota": "Sezione digitale di A Compagna dedicata alla raccolta di poesie e testi in genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Dizionario Genovese-Italiano / Italiano-Genovese (Zeneize.net / TIG)",
+      "titolo_grafia": "Diçionâio Zenéize",
+      "ipa": "/disjuˈnaːju zeˈnejze/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "web/siti_portali"
+      ],
+      "fonte_url": "https://www.zeneize.net/dizionario/",
+      "nota": "Dizionario interattivo online Italiano-Genovese e Genovese-Italiano in Grafîa Ofiçiâ (Traduttore Italiano Genovese — TIG), con pronuncia e ricerca lemmi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Cumpagnia d'i Ventemigliusi — Cultura e parlata ventimigliese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Ventimiglia (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/archivi_digitali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.cumpagniadiventemigliusi.it/",
+      "nota": "Storica associazione culturale ventimigliese (include il sito storico ventemigliusi.it, la rivista «Intemelion», testi letterari e materiali lessicali). Canali: Facebook (https://www.facebook.com/cumpagniadiventemigliusi/)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Associazione culturale O Castello — Chiavari",
+      "titolo_grafia": "O Castéllo",
+      "ipa": "/u kasˈtellu/",
+      "localita": "Chiavari (GE)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://ocastello.it/",
+      "nota": "Associazione culturale chiavarese dedicata alla storia e alle tradizioni del Tigullio. Canali: Facebook (https://www.facebook.com/associazioneocastello/)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Cumpagnia da Zena — Storia e cultura genovese",
+      "titolo_grafia": "Conpagnîa da Zêna",
+      "ipa": "/kuŋpaˈɲiːa da ˈzeːna/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/siti_portali"
+      ],
+      "fonte_url": "https://www.cumpagniadazena.it/",
+      "nota": "Sito dedicato alla storia, cultura e tradizione genovese (accessibilità del dominio storico da verificare)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Poesia ligure — Antologia online di poesia in lingua ligure",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "web/siti_portali"
+      ],
+      "fonte_url": "http://www.poesialigure.it/",
+      "nota": "Antologia web di poeti e testi in genovese e varietà liguri."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "A Scaia — Cultura e dialetto sanremasco",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Sanremo (IM)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ],
+      "percorsi": [
+        "web/siti_portali"
+      ],
+      "fonte_url": "https://www.ascaia.it/",
+      "nota": "Sito storico dedicato alla cultura, storia e parlata sanremasca."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "A Campanassa — Associazione storica e dialetto savonese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Savona (SV)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.acampanassa.it/",
+      "nota": "Storica associazione savonese attiva per il patrimonio storico, culturale e dialettale di Savona. Canali: Facebook (https://www.facebook.com/acampanassasavona/)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Zena Forum — ForumFree genovese",
+      "titolo_grafia": "Zêna Forum",
+      "ipa": "/ˈzeːna ˈfurym/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/forum"
+      ],
+      "fonte_url": "https://zena.forumfree.it/",
+      "nota": "Forum storico della community genovese su ForumFree dedicato a cultura, lingua e discussioni su Genova."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Archivio Usenet — Discussioni storiche sul genovese (Google Groups)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/forum",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://groups.google.com/g/it.cultura.linguistica.italiano",
+      "nota": "Archivio storico di discussioni linguistiche Usenet (anni '90–2000) su grafia, fonetica ed etimologia genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "A Compagna — Bacheca e forum storico",
+      "titolo_grafia": "A Conpàgna",
+      "ipa": "/a kuŋˈpaɲa/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/forum"
+      ],
+      "fonte_url": "https://www.acompagna.org/",
+      "nota": "Sezione storica di confronto, rubriche e bacheca dedicata alle discussioni culturali su Genova e lo zeneize."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Reddit r/Genova — Community e discussioni su Genova",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/forum",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.reddit.com/r/Genova/",
+      "nota": "Subreddit di discussione su Genova, con thread occasionali su modi di dire e dialetto genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Spezzino vero — Dialetto, tradizioni e canzoni della Spezia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "La Spezia (SP)",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.spezzinovero.it/",
+      "nota": "Portale dedicato al dialetto spezzino, alle tradizioni locali e ai testi di canzoni popolari (sezione canzoni: https://www.spezzinovero.it/canzoni.htm). Canali: Facebook (https://www.facebook.com/spezzinovero/)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Cultura Genovese / Zena (Facebook)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/culturagenovese/",
+      "nota": "Pagina Facebook dedicata a cultura, curiosità storiche e tradizioni genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Zeneize in sciâ ræ — Corso e divulgazione del genovese online",
+      "titolo_grafia": "Zenéize in sciâ ræ",
+      "ipa": "/zeˈnejze iŋ ʃjaː rɛː/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.youtube.com/@zeneizeinsciarae",
+      "nota": "Progetto divulgativo online sulla lingua genovese con lezioni video (es. lezione «Imparammo o zeneize»: https://www.youtube.com/watch?v=9A47N2x_Q78). Canali: YouTube (@zeneizeinsciarae), Facebook (https://www.facebook.com/zeneizeinsciarae/)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Parliamo genovese — Gruppo Facebook",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/groups/parliamogenovese/",
+      "nota": "Gruppo Facebook di conversazione, scambio di espressioni e domande sul genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Genova in dialetto (Facebook)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/genovaindialetto/",
+      "nota": "Pagina Facebook dedicata a proverbi, modi di dire ed espressioni in dialetto genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Imparammo o zeneize (Instagram)",
+      "titolo_grafia": "Inparémmo o zenéize",
+      "ipa": "/iŋpaˈremmu u zeˈnejze/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.instagram.com/imparammo_o_zeneize/",
+      "nota": "Profilo Instagram divulgativo con schede illustrate su lessico e pronuncia genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Scignoria! — Programma TV e canali social (Telenord)",
+      "titolo_grafia": "Scignorîa",
+      "ipa": "/ʃiɲuˈriːa/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community",
+        "web/siti_portali",
+        "video/televisione"
+      ],
+      "fonte_url": "https://telenord.it/scignoria",
+      "nota": "Trasmissione televisiva di Telenord dedicata alla lingua e alla cultura genovese, con puntate online e rubriche social. Canali: Facebook (https://www.facebook.com/scignoriatelenord/), YouTube (https://www.youtube.com/@telenordgenova)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "O Zeneize / Il Genovese (YouTube)",
+      "titolo_grafia": "O Zenéize",
+      "ipa": "/u zeˈnejze/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.youtube.com/@ozeneize",
+      "nota": "Canale YouTube con contenuti video e registrazioni in lingua genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Storia e tradizioni di Genova (Facebook)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/storiaetradizionidigenova/",
+      "nota": "Pagina Facebook dedicata alla storia di Genova e alle espressioni tradizionali."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Liguria Nostra / Dialetti (Facebook)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/ligurianostra/",
+      "nota": "Pagina Facebook culturale sulle tradizioni e parlate della Liguria."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Dialetto Zeneize (Instagram)",
+      "titolo_grafia": "Dialétto Zenéize",
+      "ipa": "/djaˈlettu zeˈnejze/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.instagram.com/dialettozeneize/",
+      "nota": "Profilo Instagram dedicato a parole ed espressioni tipiche del genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Il genovese, lingua di Genova e della Liguria — Gruppo Facebook",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/groups/ilgenovese/",
+      "nota": "Gruppo Facebook dedicato alla lingua genovese, citato anche nella rassegna di GenovaToday."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Zêna a l'é ûnna sôla — Gruppo Facebook",
+      "titolo_grafia": "Zêna a l'é ûnna sôla",
+      "ipa": "/ˈzeːna a le ˈyːnna ˈsuːla/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.facebook.com/groups/zenaunasola/",
+      "nota": "Gruppo Facebook dedicato a Genova e alle espressioni locali, segnalato anche da GenovaToday."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Modi di dire genovesi (TikTok)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.tiktok.com/@modididiregenovesi",
+      "nota": "Profilo TikTok con brevi video divulgativi sui modi di dire genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Zena - Parole antiche (X)",
+      "titolo_grafia": "Zêna - Paròlle antîghe",
+      "ipa": "/ˈzeːna paˈrɔlle anˈtiːge/",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://x.com/zenaparole",
+      "nota": "Account X dedicato al recupero di parole antiche ed espressioni genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Wikipedia in lengua lìgure (lij.wikipedia.org)",
+      "titolo_grafia": "Wikipedia in léngoa lìgure",
+      "ipa": "/iiˈpedja iŋ ˈleŋgwa ˈligyre/",
+      "localita": "Liguria (enciclopedia multivarietà)",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "web/siti_portali"
+      ],
+      "fonte_url": "https://lij.wikipedia.org/",
+      "nota": "Enciclopedia libera online in genovese e varietà liguri (voci storiche, geografiche e linguistiche; impiega grafie diverse secondo gli autori)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Biblioteca Digitale Ligure (Regione Liguria)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.bibliotecadigitaleligure.it/",
+      "nota": "Portale istituzionale di fondi bibliografici, stampe antiche e documenti liguri digitalizzati."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "ILoveLanguages — The Sound of the Genoese Language (YouTube)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.youtube.com/watch?v=9x5r9N8M2G8",
+      "nota": "Video divulgativo in inglese con audio parlato in genovese, esempi di pronuncia e sottotitoli."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Paolino — Canzoni genovesi (YouTube)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.youtube.com/@paolinomusic6810",
+      "nota": "Canale YouTube con repertorio di canzoni genovesi e liguri (es. Quarto a-o mâ, Canzon do mâ)."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Playlist dialetto genovese — Franco Raggi (YouTube)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community",
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.youtube.com/playlist?list=PLpkRBqDlRzWRmSdUGLMnH6lT6Gr1wb5R_",
+      "nota": "Playlist YouTube dedicata a brani e contributi in dialetto genovese (collegata anche alla segnalazione GenoaMunicipality). Nota: alcuni video della playlist possono non essere pertinenti."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Selezione video canzoni genovesi storiche (YouTube)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.youtube.com/watch?v=W7q_pY_T7bY",
+      "nota": "Video musicale su YouTube rappresentativo del repertorio storico genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "GenovaToday — I gruppi Facebook sul dialetto genovese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/siti_portali",
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.genovatoday.it/social/gruppi-facebook-genovese.html",
+      "nota": "Articolo giornalistico che censisce i principali gruppi Facebook dedicati al dialetto genovese."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "YouTube — Ricerca «canzoni genovesi»",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/social_community"
+      ],
+      "fonte_url": "https://www.youtube.com/results?search_query=canzoni+genovesi",
+      "nota": "Indice di ricerca diretta su YouTube per esplorare esecuzioni e filmati di canzoni genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Wikipedia (IT) — Dialetti della Liguria",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://it.wikipedia.org/wiki/Dialetti_della_Liguria",
+      "nota": "Voce enciclopedica di inquadramento generale su classificazione e geografia dei dialetti liguri."
     }
   ],
   "rami_territoriali": [
