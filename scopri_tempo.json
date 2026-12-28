@@ -1,5 +1,5 @@
 {
-  "versione": 6,
+  "versione": 7,
   "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali.",
   "categorie_cronologiche": [
     {
@@ -20943,7 +20943,6 @@
     {
       "id": "musica",
       "titolo": "Musica",
-      "descrizione": "Album, pubblicazioni e brani musicali.",
       "sottocategorie": [
         {
           "id": "album",
@@ -20966,7 +20965,6 @@
     {
       "id": "scritti",
       "titolo": "Scritti",
-      "descrizione": "Opere, testi e testimonianze scritte.",
       "sottocategorie": [
         {
           "id": "libri_raccolte",
@@ -20991,17 +20989,12 @@
         {
           "id": "manoscritti",
           "titolo": "Manoscritti"
-        },
-        {
-          "id": "storia_lingua",
-          "titolo": "Storia della Lingua"
         }
       ]
     },
     {
       "id": "registrazioni",
       "titolo": "Registrazioni",
-      "descrizione": "Documenti sonori e testimonianze orali.",
       "sottocategorie": [
         {
           "id": "etnografiche",
@@ -21024,7 +21017,6 @@
     {
       "id": "video",
       "titolo": "Video",
-      "descrizione": "Materiali audiovisivi.",
       "sottocategorie": [
         {
           "id": "film",
@@ -21047,7 +21039,6 @@
     {
       "id": "web",
       "titolo": "Web",
-      "descrizione": "Fonti e contenuti digitali.",
       "sottocategorie": [
         {
           "id": "siti_portali",
@@ -21360,5 +21351,30 @@
       "fonte_url": "https://zine-music.com",
       "nota": "Contenuti video e musicali contemporanei e archivi storici condivisi online."
     }
-  ]
+  ],
+  "rami_territoriali": [
+    {
+      "id": "storia_generale",
+      "titolo": "Storia generale (Genova)"
+    },
+    {
+      "id": "genova",
+      "titolo": "Genova"
+    },
+    {
+      "id": "altre_localita",
+      "titolo": "Altre località",
+      "territori": [
+        "Tutte le località",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino",
+        "Tabarchino (Sardegna)",
+        "Altre comunità",
+        "Non determinata"
+      ]
+    }
+  ],
+  "default_ramo": "storia_generale"
 }
