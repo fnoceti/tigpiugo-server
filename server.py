@@ -2147,6 +2147,7 @@ def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
     return mappa
 
 
+@app.get("/cerca_tig")
 def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"):
     lang_norm = (lang or "it").strip().lower()
     query_orig = (q or "").strip()
@@ -2344,6 +2345,184 @@ def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
         })
     storici = _cerca_dizionari_storici(query, verso, out)
     return {"risultati": out, "storici": storici}
+
+
+
+_RIMARIO_CACHE = None
+_RIMARIO_LOCK = threading.Lock() if "threading" in globals() else __import__("threading").Lock()
+
+
+def _chiave_rima_ipa(parola: str) -> tuple[str, str]:
+    p = re.sub(r"[^a-zàèéìòóùâêîôûäöçæ'\-]", "", (parola or "").lower().strip()).strip("-'")
+    if len(p) < 2:
+        return "", ""
+    try:
+        from morfologia import _parola_a_ipa
+        ipa = (_parola_a_ipa(p) or "").strip("/").strip()
+    except Exception:
+        ipa = ""
+    if ipa and "ˈ" in ipa:
+        dopo = ipa.split("ˈ", 1)[1]
+        m_v = re.search(r"[aeɛiíoɔuyøæɑ].*$", dopo)
+        if m_v:
+            coda_stretta = m_v.group(0)
+            coda_larga = re.sub(r"[ː]", "", coda_stretta)
+            coda_larga = coda_larga.replace("ɛ", "e").replace("ɔ", "o").replace("ɑ", "a")
+            return coda_stretta, coda_larga
+    # Fallback ortografico dall'ultima vocale accentata o penultima vocale
+    m_acc = list(re.finditer(r"[àáâèéêìíîòóôùúûöæ]", p))
+    if m_acc:
+        coda = p[m_acc[-1].start():]
+        return coda, re.sub(r"[àáâ]", "a", re.sub(r"[èéê]", "e", re.sub(r"[ìíî]", "i", re.sub(r"[òóô]", "o", re.sub(r"[ùúû]", "u", coda)))))
+    m_voc = list(re.finditer(r"[aeiouæö]", p))
+    if m_voc:
+        idx = m_voc[-2].start() if len(m_voc) >= 2 and p[-1] in "aeiou" else m_voc[-1].start()
+        return p[idx:], p[idx:]
+    return "", ""
+
+
+def _pulisci_forme_zen_rimario(testo_zen: str) -> list[str]:
+    out = []
+    pul = re.sub(r"\([^)]*\)", " ", testo_zen or "")
+    for pezzo in re.split(r"[|,/·;]+", pul):
+        pz = pezzo.strip()
+        if not pz or " " in pz:
+            continue
+        pz = re.sub(r"^(o |a |i |e |l'|un |unn-a )", "", pz, flags=re.I).strip()
+        if len(pz) >= 2:
+            out.append(pz)
+    return out
+
+
+def _get_rimario_idx():
+    global _RIMARIO_CACHE
+    if _RIMARIO_CACHE is not None:
+        return _RIMARIO_CACHE
+    with _RIMARIO_LOCK:
+        if _RIMARIO_CACHE is not None:
+            return _RIMARIO_CACHE
+        stretta_map = {}
+        larga_map = {}
+        visti = set()
+
+        def aggiungi(parola: str, it_desc: str, tipo: str):
+            pw = (parola or "").strip()
+            if not pw or " " in pw or len(pw) < 2 or len(pw) > 32:
+                return
+            k_dup = (pw.lower(), tipo)
+            if k_dup in visti:
+                return
+            cs, cl = _chiave_rima_ipa(pw)
+            if not cs:
+                return
+            visti.add(k_dup)
+            rec = {"zen": pw, "it": it_desc, "tipo": tipo}
+            stretta_map.setdefault(cs, []).append(rec)
+            larga_map.setdefault(cl, []).append(rec)
+
+        for it_k, zen_v in list(TIG_IT_MAP.items()) if "TIG_IT_MAP" in globals() else []:
+            pass
+
+        # Lemmi principali da TIG_ZEN_LISTA (include TIG + mio_glossario)
+        for _zn, _vn, _nw, _nt, _vh, it_k, zen_v in TIG_ZEN_LISTA:
+            it_clean = re.sub(r"/\d+\b", "", str(it_k or "")).strip()
+            forme_base = _pulisci_forme_zen_rimario(str(zen_v or ""))
+            for fb in forme_base:
+                aggiungi(fb, it_clean, "lemma")
+            # Forme flesse da analizza_voce (m.s., f.s., m.pl., f.pl.)
+            try:
+                info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
+                for fm in (info.get("forme") or []):
+                    val = str(fm.get("val") or "").strip()
+                    lbl = str(fm.get("label") or "").strip()
+                    if val and " " not in val and fm.get("gruppo", 0) >= 0:
+                        aggiungi(val, f"{it_clean} ({lbl})" if lbl else it_clean, "flessa")
+            except Exception:
+                pass
+
+        # Tutte le forme coniugate dei verbi completi (Bampi) e verbi_coniugati
+        for v_k, tab in (TABELLE_VERBI or {}).items():
+            raw_inf = tab.get("infinito") or v_k or ""
+            inf = (raw_inf[0] if isinstance(raw_inf, list) and raw_inf else str(raw_inf)).strip()
+            raw_it = tab.get("it")
+            it_v = ", ".join(str(x).strip() for x in raw_it if str(x).strip()) if isinstance(raw_it, list) else str(raw_it or "").strip()
+            desc_base = f"verbo {inf}" + (f" ({it_v})" if it_v else "")
+            for sez in ("indicativo", "congiuntivo", "condizionale"):
+                mod = tab.get(sez)
+                if isinstance(mod, dict):
+                    for tempo_n, forme in mod.items():
+                        if isinstance(forme, list):
+                            for fr in forme:
+                                for tok in re.split(r"[/,;]+", str(fr or "")):
+                                    ult = tok.strip().split()[-1] if tok.strip() else ""
+                                    if ult:
+                                        aggiungi(ult, f"{desc_base} · {tempo_n}", "verbo")
+                        elif isinstance(forme, dict):
+                            for pers, fr in forme.items():
+                                for tok in re.split(r"[/,;]+", str(fr or "")):
+                                    ult = tok.strip().split()[-1] if tok.strip() else ""
+                                    if ult:
+                                        aggiungi(ult, f"{desc_base} · {tempo_n} {pers}", "verbo")
+            for k_s in ("imperativo", "gerundio", "participio"):
+                val = tab.get(k_s)
+                items = val if isinstance(val, list) else (list(val.values()) if isinstance(val, dict) else [val])
+                for fr in items:
+                    for tok in re.split(r"[/,;]+", str(fr or "")):
+                        ult = tok.strip().split()[-1] if tok.strip() else ""
+                        if ult:
+                            aggiungi(ult, f"{desc_base} · {k_s}", "verbo")
+
+        for inf_k, vc in (VERBI_CONIUGATI or {}).items():
+            if isinstance(vc, dict):
+                raw_it = vc.get("it")
+                it_v = ", ".join(str(x).strip() for x in raw_it if str(x).strip()) if isinstance(raw_it, list) else str(raw_it or "").strip()
+                desc_base = f"verbo {inf_k}" + (f" ({it_v})" if it_v else "")
+                for k_f, v_f in vc.items():
+                    if k_f in ("it", "zen", "infinito", "note"):
+                        continue
+                    vals = v_f if isinstance(v_f, list) else (list(v_f.values()) if isinstance(v_f, dict) else [v_f])
+                    for fr in vals:
+                        for tok in re.split(r"[/,;]+", str(fr or "")):
+                            ult = tok.strip().split()[-1] if tok.strip() else ""
+                            if ult:
+                                aggiungi(ult, f"{desc_base} · {k_f}", "verbo")
+
+        _RIMARIO_CACHE = (stretta_map, larga_map)
+        return _RIMARIO_CACHE
+
+
+@app.get("/api/rimario")
+def api_rimario(request: Request, q: str = "", lang: str = "it", limit: int = 120):
+    _controlla_rate_limit(request, "rimario_min", 40, 60)
+    parola = re.sub(r"\s+", " ", (q or "")).strip()
+    if not parola or len(parola) > 40:
+        raise HTTPException(status_code=400, detail="Inserisci una singola parola genovese.")
+    parola_tok = parola.split()[-1]
+    cs, cl = _chiave_rima_ipa(parola_tok)
+    if not cs:
+        return {"parola": parola_tok, "rima_ipa": "", "esatte": [], "assonanti": []}
+    stretta_map, larga_map = _get_rimario_idx()
+    lim = max(20, min(250, limit))
+    p_low = parola_tok.lower()
+    esatte = [r for r in stretta_map.get(cs, []) if r["zen"].lower() != p_low]
+    visti_e = {r["zen"].lower() for r in esatte}
+    assonanti = [r for r in larga_map.get(cl, []) if r["zen"].lower() != p_low and r["zen"].lower() not in visti_e]
+
+    # Ordina: lemmi prima, poi flessa, poi verbo, poi alfabetico
+    ord_t = {"lemma": 0, "flessa": 1, "verbo": 2}
+    esatte.sort(key=lambda r: (ord_t.get(r["tipo"], 3), r["zen"].lower()))
+    assonanti.sort(key=lambda r: (ord_t.get(r["tipo"], 3), r["zen"].lower()))
+    esatte = esatte[:lim]
+    assonanti = assonanti[:60]
+
+    if (lang or "it").strip().lower() == "es":
+        da_tr = list({r["it"] for r in (esatte + assonanti) if r.get("it")})[:30]
+        if da_tr:
+            m_es = _diz_batch_it_a_es(da_tr)
+            esatte = [{**r, "it": m_es.get(r["it"], r["it"])} for r in esatte]
+            assonanti = [{**r, "it": m_es.get(r["it"], r["it"])} for r in assonanti]
+
+    return {"parola": parola_tok, "rima_ipa": f"/{cs}/", "esatte": esatte, "assonanti": assonanti}
 
 
 CATEGORIE_DIZ_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "categorie_dizionario.json")
