@@ -1526,15 +1526,39 @@ def _estrai_prefisso_uscita(testo: str):
     return (_LINGUE_USCITA_MAP.get(cod), corpo) if corpo else (None, testo)
 
 
+def _traduci_fallback_web(testo: str, sl: str, tl: str) -> str:
+    try:
+        import urllib.request, urllib.parse
+        q = urllib.parse.quote(testo)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={sl}&tl={tl}&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            arr = json.loads(r.read().decode("utf-8"))
+        out = "".join(seg[0] for seg in (arr[0] or []) if seg and seg[0]).strip()
+        return out
+    except Exception:
+        return ""
+
+
 def _traduci_uscita_straniera(testo_it: str, lingua_nome: str) -> str:
     if not testo_it or not lingua_nome:
         return testo_it
-    try:
-        prompt = f"Traduci fedelmente in {lingua_nome} naturale il seguente testo italiano. Rispondi SOLO con la traduzione, senza note:\n{testo_it}"
-        txt, _ = _chiama_gemini(prompt, f"Sei un traduttore preciso dall'italiano al {lingua_nome}.")
-        return (txt or "").strip() or testo_it
-    except Exception:
-        return testo_it
+    if os.environ.get("GEMINI_API_KEY"):
+        try:
+            prompt = f"Traduci fedelmente in {lingua_nome} naturale il seguente testo italiano. Rispondi SOLO con la traduzione, senza note:\n{testo_it}"
+            txt, _ = _chiama_gemini(prompt, f"Sei un traduttore preciso dall'italiano al {lingua_nome}.")
+            ris = (txt or "").strip()
+            if ris and ris != testo_it:
+                return ris
+        except Exception:
+            pass
+    cod_map = {"spagnolo": "es", "inglese": "en", "francese": "fr", "tedesco": "de", "portoghese": "pt"}
+    tl = cod_map.get(lingua_nome.lower().strip(), "")
+    if tl:
+        fb = _traduci_fallback_web(testo_it, "it", tl)
+        if fb:
+            return fb
+    return testo_it
 
 
 def _trova_grafie_fisse_per_frase(testo: str):
@@ -2059,6 +2083,68 @@ def _traduci_lista_it_a_es(voci_it: list[str]) -> list[str]:
     if len(_IT_TO_ES_GLOSS_CACHE) > 2000:
         _IT_TO_ES_GLOSS_CACHE.clear()
     return [_IT_TO_ES_GLOSS_CACHE.get(v, v) for v in voci_it]
+
+
+_ES_IT_DIZ_CACHE = {}
+_IT_ES_DIZ_CACHE = {}
+
+
+def _diz_es_a_it(q_es: str) -> str:
+    k = (q_es or "").strip().lower()
+    if not k:
+        return ""
+    if k in _ES_IT_DIZ_CACHE:
+        return _ES_IT_DIZ_CACHE[k]
+    ris = ""
+    if os.environ.get("GEMINI_API_KEY"):
+        try:
+            prompt = f"Traduci in italiano la parola o breve espressione spagnola seguente (restituisci solo 1-2 parole equivalenti separate da virgola, senza note): {q_es}"
+            txt, _ = _chiama_gemini(prompt, "Sei un dizionario bilingue spagnolo-italiano sintetico.")
+            ris = (txt or "").strip().splitlines()[0].strip()
+        except Exception:
+            ris = ""
+    if not ris:
+        ris = _traduci_fallback_web(q_es, "es", "it")
+    ris = re.sub(r"^(il |lo |la |i |gli |le |l'|un |una |uno )", "", (ris or "").strip().lower()).strip()
+    if ris:
+        if len(_ES_IT_DIZ_CACHE) > 2000:
+            _ES_IT_DIZ_CACHE.clear()
+        _ES_IT_DIZ_CACHE[k] = ris
+    return ris
+
+
+def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
+    mappa = {}
+    mancanti = []
+    for t in testi:
+        tc = (t or "").strip()
+        if not tc:
+            continue
+        if tc in _IT_ES_DIZ_CACHE:
+            mappa[tc] = _IT_ES_DIZ_CACHE[tc]
+        elif tc not in mancanti:
+            mancanti.append(tc)
+    if not mancanti:
+        return mappa
+    chunk = mancanti[:30]
+    for i in range(0, len(chunk), 15):
+        sub = chunk[i:i+15]
+        joined = "\n".join(sub)
+        tr_joined = _traduci_uscita_straniera(joined, "spagnolo")
+        parts = [p.strip() for p in tr_joined.splitlines()]
+        if len(parts) == len(sub):
+            for orig_t, es_t in zip(sub, parts):
+                val = es_t or orig_t
+                if len(_IT_ES_DIZ_CACHE) > 4000:
+                    _IT_ES_DIZ_CACHE.clear()
+                _IT_ES_DIZ_CACHE[orig_t] = val
+                mappa[orig_t] = val
+        else:
+            for orig_t in sub:
+                val = _traduci_uscita_straniera(orig_t, "spagnolo")
+                _IT_ES_DIZ_CACHE[orig_t] = val
+                mappa[orig_t] = val
+    return mappa
 
 
 @app.get("/cerca_tig")
@@ -3586,7 +3672,7 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
         g_lij = g.get("lij", "")
         g_it = g.get("it", "")
         g_es = (g.get("es") or "").strip()
-        if not g_es and g_it and os.environ.get("GEMINI_API_KEY"):
+        if not g_es and g_it:
             k_fg = (oggi_obj.isoformat(), g_lij, "es")
             if k_fg in _FRASE_GIORNO_TRAD_CACHE:
                 g_es = _FRASE_GIORNO_TRAD_CACHE[k_fg]
@@ -5068,6 +5154,17 @@ class RichiestaChatSegnala(BaseModel):
     motivo: str = ""
 
 
+class RichiestaChatCreaGruppo(BaseModel):
+    nome: str
+    membri: list[str] = []
+
+
+class RichiestaChatGruppoMembro(BaseModel):
+    gruppo: str
+    codice_peer: str = ""
+    azione: str = "aggiungi"
+
+
 def _chat_secret() -> bytes:
     raw = "|".join([
         os.environ.get("CHAT_SECRET", ""),
@@ -5116,36 +5213,82 @@ def _genera_codice_amico(nickname: str) -> str:
     return f"{pref}-{secrets.token_hex(2).upper()}"
 
 
+def _sembra_genovese_stentato(testo: str) -> bool:
+    t = (testo or "").lower()
+    if any(ch in t for ch in ("æ", "ç", "ê", "ô", "û", "ö", "î")):
+        return True
+    parole = re.findall(r"[a-zàèéìòóùâêîôûäöçæ]+", t)
+    if not parole:
+        return False
+    it_hits = sum(1 for w in parole if w in _IT_SICURE)
+    es_hits = sum(1 for w in parole if w in _STRANIERE_SICURE)
+    zen_markers = {
+        "zena", "zêna", "ancheu", "anchêu", "belin", "figgeu", "figgi", "figgio", "fìggio",
+        "sun", "són", "gh'e", "l'e", "cose", "cöse", "andeto", "andæto", "steto", "stæto",
+        "vegno", "vêgno", "vegni", "dixeiva", "scia", "sciâ", "bacin", "caruggi", "creuza",
+        "crêuza", "fugassa", "mandilli", "ma", "mâ", "tutto", "tùtto", "bello", "bèllo",
+        "ommo", "òmmo", "poeu", "peu", "sciorto", "sciòrto", "parla", "parlâ", "fâ", "dî",
+    }
+    zen_hits = sum(1 for w in parole if w in zen_markers or w in GLOSSARIO_ZEN_IDX)
+    if any(w in ("¿", "¡", "ñ") for w in t) or es_hits >= 2:
+        return False
+    return zen_hits >= max(1, it_hits) and (zen_hits > it_hits or any(w in t for w in ("ancheu", "zêna", "zena", "belin", "figgeu", "andeto", "steto", "dixeiva", "gh'", "l'é", "l'e")))
+
+
 def _traduci_veloce_chat(testo: str, modo: str) -> str:
     t = re.sub(r"\s+", " ", (testo or "")).strip()
     if not t:
         return ""
-    if modo == "correggi_lij":
-        ris = _esegui_controllo_grafia(t)
-        return (ris.get("testo_corretto") or t).strip()
     low = t.lower().strip()
+    k_cache = f"{modo}|{low}"
     with _CHAT_CACHE_LOCK:
-        if low in _CHAT_CACHE_IT_LIJ:
-            return _CHAT_CACHE_IT_LIJ[low]
-    # Controllo veloce su glossario solo per singole parole senza punteggiatura complessa
-    if " " not in low and len(low) <= 25:
-        voci = GLOSSARIO_IDX.get(re.sub(r"[^a-zàèéìòóù]", "", low), [])
-        if voci:
-            prima = re.sub(r"\([^)]*\)", "", str(voci[0][1])).split("|")[0].split(",")[0].strip()
-            if prima and len(prima.split()) <= 3:
-                with _CHAT_CACHE_LOCK:
-                    _CHAT_CACHE_IT_LIJ[low] = prima
-                return prima
-    ris = _esegui_traduzione(t, "it_to_lij", "idiomatica")
-    zen = (ris.get("traduzione") or "").strip()
-    if not zen and ris.get("per_senso"):
-        zen = (ris["per_senso"][0].get("testo") or "").strip()
-    zen = zen or t
-    if len(low) <= 80:
+        if k_cache in _CHAT_CACHE_IT_LIJ:
+            return _CHAT_CACHE_IT_LIJ[k_cache]
+
+    zen = ""
+    is_zen_stent = _sembra_genovese_stentato(t) or (modo == "lij_to_lij")
+    if os.environ.get("GEMINI_API_KEY"):
+        try:
+            if is_zen_stent:
+                ris = _esegui_traduzione(t, "lij_to_it", "letterale")
+                zen = (ris.get("grafia_corretta") or "").strip()
+            if not zen:
+                voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(t)
+                if not voci_g and not is_zen_stent:
+                    t_it = _ponte_straniero_a_italiano(t)
+                    if t_it and t_it.lower() != t.lower():
+                        ris = _esegui_traduzione(t_it, "it_to_lij", "idiomatica")
+                        zen = (ris.get("traduzione") or "").strip()
+                if not zen:
+                    ris = _esegui_traduzione(t, "it_to_lij", "idiomatica")
+                    zen = (ris.get("traduzione") or "").strip()
+                    if not zen and ris.get("per_senso"):
+                        zen = (ris["per_senso"][0].get("testo") or "").strip()
+        except Exception:
+            zen = ""
+
+    if not zen:
+        if is_zen_stent:
+            zen = _post_pulisci_genovese(t) or t
+        else:
+            t_ric = t
+            if any(ch in low for ch in ("¿", "¡", "ñ")) or sum(1 for w in low.split() if w in _STRANIERE_SICURE) >= 1:
+                fb_it = _traduci_fallback_web(t, "es", "it")
+                if fb_it:
+                    t_ric = fb_it
+            if " " not in t_ric.lower() and len(t_ric) <= 25:
+                voci = GLOSSARIO_IDX.get(re.sub(r"[^a-zàèéìòóù]", "", t_ric.lower()), [])
+                if voci:
+                    prima = re.sub(r"\([^)]*\)", "", str(voci[0][1])).split("|")[0].split(",")[0].strip()
+                    if prima and len(prima.split()) <= 3:
+                        zen = prima
+            zen = zen or t
+
+    if len(low) <= 80 and zen != t:
         with _CHAT_CACHE_LOCK:
             if len(_CHAT_CACHE_IT_LIJ) > 1500:
                 _CHAT_CACHE_IT_LIJ.clear()
-            _CHAT_CACHE_IT_LIJ[low] = zen
+            _CHAT_CACHE_IT_LIJ[k_cache] = zen
     return zen
 
 
@@ -5215,6 +5358,102 @@ def api_chat_aggiungi_contatto(request: Request, req: RichiestaChatContatto):
     return {"ok": True, "peer": peer, "alias": nick_p}
 
 
+@app.post("/api/chat/crea_gruppo")
+def api_chat_crea_gruppo(request: Request, req: RichiestaChatCreaGruppo):
+    me = _verifica_chat_token(request)
+    _controlla_rate_limit(request, "chat_grp", 10, 3600)
+    nome = re.sub(r"\s+", " ", (req.nome or "")).strip()
+    if len(nome) < 2 or len(nome) > 30:
+        raise HTTPException(status_code=400, detail="Il nome del gruppo deve avere tra 2 e 30 caratteri.")
+    membri_clean = []
+    for x in (req.membri or []):
+        cx = (x or "").strip().upper()
+        if cx and cx != me and not cx.startswith("GRP-") and cx not in membri_clean:
+            membri_clean.append(cx)
+    if not membri_clean:
+        raise HTTPException(status_code=400, detail="Seleziona almeno un contatto per creare il gruppo.")
+    membri_validi = [me]
+    for cx in membri_clean[:25]:
+        ru = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(cx)}&select=codice_amico,stato&limit=1", tabella="chat_utenti")
+        if ru and (ru[0].get("stato") or "attivo") == "attivo":
+            membri_validi.append(cx)
+    if len(membri_validi) < 2:
+        raise HTTPException(status_code=404, detail="Nessun contatto valido trovato tra i membri selezionati.")
+    base_slug = re.sub(r"[^A-Z0-9]", "", nome.upper())[:4] or "GRUP"
+    grp_cod = ""
+    for _ in range(15):
+        cand = f"GRP-{base_slug}-{random.randint(1000, 9999)}"
+        es = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(cand)}&select=id&limit=1", tabella="chat_utenti")
+        if not es:
+            grp_cod = cand
+            break
+    if not grp_cod:
+        grp_cod = f"GRP-{random.randint(100000, 999999)}"
+    _supa_req(
+        "POST",
+        "",
+        {"codice_amico": grp_cod, "nickname": nome, "pin_hash": f"GROUP:{me}", "stato": "gruppo"},
+        tabella="chat_utenti",
+    )
+    for m_cod in membri_validi:
+        _supa_req(
+            "POST",
+            "",
+            {"owner_codice": m_cod, "peer_codice": grp_cod, "alias": nome, "ultimo_letto_id": 0, "bloccato": False},
+            tabella="chat_contatti",
+        )
+    return {"ok": True, "gruppo": {"peer": grp_cod, "alias": nome, "is_gruppo": True, "membri": membri_validi}}
+
+
+@app.get("/api/chat/gruppo_info")
+def api_chat_gruppo_info(request: Request, gruppo: str = ""):
+    me = _verifica_chat_token(request)
+    grp = (gruppo or "").strip().upper()
+    if not grp.startswith("GRP-"):
+        raise HTTPException(status_code=400, detail="Gruppo non valido.")
+    q_grp = urllib.parse.quote(grp)
+    sono_membro = _supa_req("GET", f"?owner_codice=eq.{urllib.parse.quote(me)}&peer_codice=eq.{q_grp}&limit=1", tabella="chat_contatti")
+    if not sono_membro:
+        raise HTTPException(status_code=403, detail="Non sei membro di questo gruppo.")
+    rows_m = _supa_req("GET", f"?peer_codice=eq.{q_grp}&select=owner_codice", tabella="chat_contatti")
+    codici = [r.get("owner_codice") for r in rows_m if r.get("owner_codice")]
+    nick_map = {}
+    if codici:
+        in_list = ",".join(urllib.parse.quote(c) for c in codici[:40])
+        us = _supa_req("GET", f"?codice_amico=in.({in_list})&select=codice_amico,nickname", tabella="chat_utenti")
+        for u in us:
+            nick_map[u.get("codice_amico", "")] = u.get("nickname", "")
+    membri = [{"codice": c, "nickname": nick_map.get(c, c)} for c in codici]
+    return {"ok": True, "gruppo": grp, "membri": membri}
+
+
+@app.post("/api/chat/gruppo_membro")
+def api_chat_gruppo_membro(request: Request, req: RichiestaChatGruppoMembro):
+    me = _verifica_chat_token(request)
+    grp = (req.gruppo or "").strip().upper()
+    az = (req.azione or "aggiungi").strip().lower()
+    if not grp.startswith("GRP-"):
+        raise HTTPException(status_code=400, detail="Gruppo non valido.")
+    q_me, q_grp = urllib.parse.quote(me), urllib.parse.quote(grp)
+    mio_rec = _supa_req("GET", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_grp}&limit=1", tabella="chat_contatti")
+    if not mio_rec:
+        raise HTTPException(status_code=403, detail="Non fai parte di questo gruppo.")
+    if az == "esci":
+        _supa_req("DELETE", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_grp}", tabella="chat_contatti")
+        return {"ok": True, "uscito": True}
+    peer = (req.codice_peer or "").strip().upper()
+    if not peer or peer.startswith("GRP-"):
+        raise HTTPException(status_code=400, detail="Codice Amico non valido.")
+    ru = _supa_req("GET", f"?codice_amico=eq.{urllib.parse.quote(peer)}&select=codice_amico,stato&limit=1", tabella="chat_utenti")
+    if not ru or (ru[0].get("stato") or "attivo") != "attivo":
+        raise HTTPException(status_code=404, detail="Utente non trovato.")
+    es = _supa_req("GET", f"?owner_codice=eq.{urllib.parse.quote(peer)}&peer_codice=eq.{q_grp}&limit=1", tabella="chat_contatti")
+    if not es:
+        nome_grp = mio_rec[0].get("alias") or grp
+        _supa_req("POST", "", {"owner_codice": peer, "peer_codice": grp, "alias": nome_grp, "ultimo_letto_id": 0, "bloccato": False}, tabella="chat_contatti")
+    return {"ok": True}
+
+
 @app.get("/api/chat/stato")
 def api_chat_stato(request: Request):
     me = _verifica_chat_token(request)
@@ -5226,14 +5465,36 @@ def api_chat_stato(request: Request):
         f"?or=(mittente_codice.eq.{q_me},destinatario_codice.eq.{q_me})&order=id.desc&limit=250",
         tabella="chat_messaggi",
     )
+    grp_peers = []
+    for c in contatti:
+        p = c.get("peer_codice") or ""
+        if p.startswith("GRP-") and p not in grp_peers:
+            grp_peers.append(p)
+    grp_msgs = []
+    if grp_peers:
+        in_grp = ",".join(urllib.parse.quote(g) for g in grp_peers[:30])
+        try:
+            grp_msgs = _supa_req("GET", f"?destinatario_codice=in.({in_grp})&order=id.desc&limit=250", tabella="chat_messaggi")
+        except Exception:
+            grp_msgs = []
+
     by_peer = {}
     for m in msgs:
         mitt, dest = m.get("mittente_codice"), m.get("destinatario_codice")
+        if dest and str(dest).startswith("GRP-"):
+            continue
         peer = dest if mitt == me else mitt
         if peer:
             by_peer.setdefault(peer, []).append(m)
+    for m in grp_msgs:
+        dest = m.get("destinatario_codice")
+        if dest:
+            by_peer.setdefault(dest, []).append(m)
+    for k_p in by_peer:
+        by_peer[k_p].sort(key=lambda x: int(x.get("id") or 0), reverse=True)
 
     chat_list = []
+    contatti_salvati = []
     tot_non_letti = 0
     seen_peers = set()
     for c in contatti:
@@ -5241,15 +5502,21 @@ def api_chat_stato(request: Request):
         if not peer or peer in seen_peers:
             continue
         seen_peers.add(peer)
+        is_grp = peer.startswith("GRP-")
         ult_letto = int(c.get("ultimo_letto_id") or 0)
         bloccato = bool(c.get("bloccato"))
         p_msgs = by_peer.get(peer, [])
-        non_letti = 0 if bloccato else sum(1 for m in p_msgs if m.get("mittente_codice") == peer and int(m.get("id") or 0) > ult_letto)
+        if is_grp:
+            non_letti = 0 if bloccato else sum(1 for m in p_msgs if m.get("mittente_codice") != me and int(m.get("id") or 0) > ult_letto)
+        else:
+            non_letti = 0 if bloccato else sum(1 for m in p_msgs if m.get("mittente_codice") == peer and int(m.get("id") or 0) > ult_letto)
+            contatti_salvati.append({"peer": peer, "alias": c.get("alias") or peer, "bloccato": bloccato})
         tot_non_letti += non_letti
         last_m = p_msgs[0] if p_msgs else None
         chat_list.append({
             "peer": peer,
             "alias": c.get("alias") or peer,
+            "is_gruppo": is_grp,
             "bloccato": bloccato,
             "non_letti": non_letti,
             "ultimo_lij": (last_m.get("testo_lij") or "") if last_m else "",
@@ -5257,7 +5524,7 @@ def api_chat_stato(request: Request):
             "ultimo_id": int(last_m.get("id") or 0) if last_m else 0,
         })
     chat_list.sort(key=lambda x: x["ultimo_id"], reverse=True)
-    return {"ok": True, "codice_amico": me, "totale_non_letti": tot_non_letti, "chats": chat_list}
+    return {"ok": True, "codice_amico": me, "totale_non_letti": tot_non_letti, "chats": chat_list, "contatti": contatti_salvati}
 
 
 @app.get("/api/chat/messaggi")
@@ -5268,12 +5535,32 @@ def api_chat_messaggi(request: Request, peer: str = ""):
     if not peer_c:
         raise HTTPException(status_code=400, detail="Contatto mancante.")
     q_me, q_peer = urllib.parse.quote(me), urllib.parse.quote(peer_c)
-    rows = _supa_req(
-        "GET",
-        f"?or=(and(mittente_codice.eq.{q_me},destinatario_codice.eq.{q_peer}),and(mittente_codice.eq.{q_peer},destinatario_codice.eq.{q_me}))&order=id.desc&limit=80",
-        tabella="chat_messaggi",
-    )
-    rows.reverse()
+    if peer_c.startswith("GRP-"):
+        mem = _supa_req("GET", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_peer}&limit=1", tabella="chat_contatti")
+        if not mem:
+            raise HTTPException(status_code=403, detail="Non fai parte di questo gruppo.")
+        rows = _supa_req("GET", f"?destinatario_codice=eq.{q_peer}&order=id.desc&limit=80", tabella="chat_messaggi")
+        rows.reverse()
+        mittenti = list({r.get("mittente_codice") for r in rows if r.get("mittente_codice")})
+        nick_map = {}
+        if mittenti:
+            in_m = ",".join(urllib.parse.quote(x) for x in mittenti[:40])
+            try:
+                us = _supa_req("GET", f"?codice_amico=in.({in_m})&select=codice_amico,nickname", tabella="chat_utenti")
+                for u in us:
+                    nick_map[u.get("codice_amico", "")] = u.get("nickname", "")
+            except Exception:
+                pass
+        for r in rows:
+            mc = r.get("mittente_codice") or ""
+            r["mittente_nick"] = nick_map.get(mc, mc)
+    else:
+        rows = _supa_req(
+            "GET",
+            f"?or=(and(mittente_codice.eq.{q_me},destinatario_codice.eq.{q_peer}),and(mittente_codice.eq.{q_peer},destinatario_codice.eq.{q_me}))&order=id.desc&limit=80",
+            tabella="chat_messaggi",
+        )
+        rows.reverse()
     if rows:
         max_id = max(int(r.get("id") or 0) for r in rows)
         try:
@@ -5297,17 +5584,24 @@ def api_chat_invia(request: Request, req: RichiestaChatInvia):
     if len(testo) > 500:
         raise HTTPException(status_code=400, detail="Messaggio troppo lungo (massimo 500 caratteri).")
 
-    # Verifica che il destinatario esista e non abbia bloccato il mittente
     q_me, q_dest = urllib.parse.quote(me), urllib.parse.quote(dest)
-    c_dest = _supa_req("GET", f"?owner_codice=eq.{q_dest}&peer_codice=eq.{q_me}&limit=1", tabella="chat_contatti")
-    if c_dest and c_dest[0].get("bloccato"):
-        raise HTTPException(status_code=403, detail="Non puoi inviare messaggi a questo contatto.")
+    is_grp = dest.startswith("GRP-")
+    c_dest = []
+    if is_grp:
+        c_mem = _supa_req("GET", f"?owner_codice=eq.{q_me}&peer_codice=eq.{q_dest}&limit=1", tabella="chat_contatti")
+        if not c_mem:
+            raise HTTPException(status_code=403, detail="Non fai parte di questo gruppo.")
+        if c_mem[0].get("bloccato"):
+            raise HTTPException(status_code=403, detail="Hai silenziato/bloccato questo gruppo.")
+    else:
+        c_dest = _supa_req("GET", f"?owner_codice=eq.{q_dest}&peer_codice=eq.{q_me}&limit=1", tabella="chat_contatti")
+        if c_dest and c_dest[0].get("bloccato"):
+            raise HTTPException(status_code=403, detail="Non puoi inviare messaggi a questo contatto.")
 
     modo = (req.modo or "it_to_lij").strip().lower()
     testo_lij = _traduci_veloce_chat(testo, modo)
 
-    # Assicura che il destinatario abbia il contatto aperto per vedere la chat
-    if not c_dest:
+    if not is_grp and not c_dest:
         u_me = _supa_req("GET", f"?codice_amico=eq.{q_me}&select=nickname&limit=1", tabella="chat_utenti")
         nick_me = u_me[0].get("nickname", me) if u_me else me
         try:
@@ -5357,6 +5651,14 @@ def api_chat_segnala(request: Request, req: RichiestaChatSegnala):
         tabella="chat_segnalazioni",
     )
     return {"ok": True}
+
+
+@app.get("/privacy", response_class=HTMLResponse)
+def get_privacy_policy():
+    p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "privacy_policy.html")
+    if os.path.exists(p):
+        return HTMLResponse(open(p, encoding="utf-8").read())
+    return HTMLResponse("<h1>Privacy Policy tIG+</h1><p>Contatto: tigpiu@outlook.com</p>")
 
 
 _WEB_PROVA_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "web_prova"))

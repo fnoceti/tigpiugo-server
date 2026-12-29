@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — tIG+</title>
+<style>
+  :root { --rosso: #BA0A30; --blu: #0F2942; --testo: #2C2C2C; --sfondo: #F7F5F4; --bordo: #E6E0DE; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 18px 12px 44px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--sfondo); color: var(--testo); line-height: 1.62; }
+  .wrap { max-width: 860px; margin: 0 auto; background: #fff; border: 1px solid var(--bordo); border-radius: 16px; padding: 24px 22px 28px; box-shadow: 0 6px 22px rgba(0,0,0,.05); }
+  .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 2px solid var(--bordo); padding-bottom: 14px; margin-bottom: 18px; }
+  .brand { font-size: 1.4rem; font-weight: 900; }
+  .brand .r { color: var(--rosso); }
+  .langs { display: flex; flex-wrap: wrap; gap: 6px; }
+  .lbtn { border: 1px solid var(--bordo); background: #fff; border-radius: 99px; padding: 6px 12px; font-weight: 700; font-size: 13px; cursor: pointer; }
+  .lbtn.active { background: var(--rosso); color: #fff; border-color: var(--rosso); }
+  h1 { font-size: 1.35rem; color: var(--rosso); margin: 6px 0 4px; }
+  h2 { font-size: 1.06rem; color: var(--blu); margin-top: 18px; margin-bottom: 6px; border-left: 4px solid var(--rosso); padding-left: 9px; }
+  .meta { font-size: 12.5px; color: #666; margin-bottom: 12px; }
+  .box { background: #FFF8F6; border: 1px solid #F3D1D8; border-radius: 10px; padding: 11px 14px; margin: 10px 0; }
+  .sec { display: none; }
+  .sec.active { display: block; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div class="brand"><span class="r">tIG+</span> · Privacy Policy</div>
+    <div class="langs">
+      <button class="lbtn active" onclick="setLang('it', this)">🇮🇹 Italiano</button>
+      <button class="lbtn" onclick="setLang('es', this)">🇪🇸 Español</button>
+      <button class="lbtn" onclick="setLang('en', this)">🇬🇧 English</button>
+      <button class="lbtn" onclick="setLang('fr', this)">🇫🇷 Français</button>
+    </div>
+  </div>
+  <div id="sec-it" class="sec active">
+    <h1>Informativa sulla Privacy — tIG+</h1>
+    <div class="meta">Ultimo aggiornamento: 29 dicembre 2026 · Titolare e contatto: <b>tigpiu@outlook.com</b></div>
+    <p>L'applicazione <b>tIG+</b> rispetta la privacy degli utenti e raccoglie esclusivamente i dati strettamente necessari alle funzionalità scelte dall'utente.</p>
+    <h2>1. Accesso ai Contatti del telefono (Rubrica) — Funzione opzionale</h2>
+    <div class="box"><ul>
+      <li><b>Finalità:</b> se l'utente concede il permesso opzionale alla rubrica (<code>READ_CONTACTS</code>), l'app utilizza i contatti solo per individuare amici già iscritti a tIG+ Chat e facilitare l'avvio di chat 1-a-1 o di gruppo.</li>
+      <li><b>Sicurezza e minimizzazione:</b> i numeri vengono confrontati tramite impronta crittografica (hash) o verifica sicura, <b>senza</b> archiviare in chiaro la rubrica sui server né inviare messaggi non richiesti.</li>
+      <li><b>Nessuna cessione o pubblicità:</b> i contatti non vengono mai venduti né usati per profilazione.</li>
+      <li><b>Controllo:</b> consenso facoltativo e revocabile in qualsiasi momento dalle Impostazioni del dispositivo.</li>
+    </ul></div>
+    <h2>2. Chat 1-a-1 e Chat di Gruppo</h2>
+    <p>La Chat usa nickname, PIN cifrato e Codice Amico. I messaggi (privati e di gruppo), i contatti salvati e gli eventuali blocchi/segnalazioni sono gestiti tramite Supabase al solo fine di recapitare e moderare le conversazioni.</p>
+    <h2>3. Traduttore, File/Immagini (OCR) e Contributi vocali</h2>
+    <p>Testi e file inviati per traduzione o controllo grafia sono elaborati temporaneamente dal backend (Render) e da Google Gemini API. Le registrazioni vocali volontarie (Lettori) documentano la pronuncia reale genovese. Preferenze, lingua, zoom e cronologia restano sul dispositivo. Richieste GDPR: <b>tigpiu@outlook.com</b>.</p>
+  </div>
+  <div id="sec-es" class="sec">
+    <h1>Política de Privacidad — tIG+</h1>
+    <div class="meta">Última actualización: 29 de diciembre de 2026 · Contacto: <b>tigpiu@outlook.com</b></div>
+    <p><b>tIG+</b> respeta tu privacidad y trata únicamente los datos necesarios para las funciones que utilices.</p>
+    <h2>1. Acceso a Contactos del teléfono — Opcional</h2>
+    <div class="box"><ul>
+      <li><b>Finalidad:</b> solo si otorgas el permiso opcional (<code>READ_CONTACTS</code>), se usa para encontrar amigos en tIG+ Chat e iniciar chats 1 a 1 o de grupo.</li>
+      <li><b>Seguridad:</b> comparación criptográfica (hash), sin guardar tu agenda en texto claro ni vender datos ni enviar publicidad. Revocable en Ajustes del teléfono.</li>
+    </ul></div>
+    <h2>2. Chat de grupo, Traductor y Voces</h2>
+    <p>Los mensajes y contactos guardados se alojan en Supabase únicamente para el servicio de chat. Traducciones y OCR se procesan mediante Render y Google Gemini API. Solicitudes de eliminación: <b>tigpiu@outlook.com</b>.</p>
+  </div>
+  <div id="sec-en" class="sec">
+    <h1>Privacy Policy — tIG+</h1>
+    <div class="meta">Last updated: December 29, 2026 · Contact: <b>tigpiu@outlook.com</b></div>
+    <p><b>tIG+</b> respects your privacy and only processes data strictly needed for the features you choose.</p>
+    <h2>1. Phone Contacts Access — Optional</h2>
+    <div class="box"><ul>
+      <li><b>Purpose:</b> if you grant optional contacts permission (<code>READ_CONTACTS</code>), it is used solely to match friends on tIG+ Chat for direct or group chats.</li>
+      <li><b>Security:</b> numbers are matched via cryptographic hashes, never sold, shared for ads, or stored in plain text. Revocable anytime in device settings.</li>
+    </ul></div>
+    <h2>2. Group Chat, Translator & Audio</h2>
+    <p>Messages and saved contacts are stored on Supabase solely for chat delivery and moderation. Text/files submitted for translation use Render and Google Gemini API. Data deletion requests: <b>tigpiu@outlook.com</b>.</p>
+  </div>
+  <div id="sec-fr" class="sec">
+    <h1>Politique de Confidentialité — tIG+</h1>
+    <div class="meta">Mise à jour : 29 décembre 2026 · Contact : <b>tigpiu@outlook.com</b></div>
+    <h2>1. Accès aux Contacts — Optionnel</h2>
+    <div class="box"><ul>
+      <li><b>Finalité :</b> avec votre accord (<code>READ_CONTACTS</code>), sert uniquement à retrouver vos amis sur tIG+ Chat pour des discussions individuelles ou de groupe.</li>
+      <li><b>Sécurité :</b> comparaison par empreinte cryptographique, aucune vente ni publicité, révocable à tout moment.</li>
+    </ul></div>
+    <h2>2. Messagerie de groupe, Traducteur et Audio</h2>
+    <p>Les messages sont hébergés sur Supabase uniquement pour le service de chat. Demande de suppression (RGPD) : <b>tigpiu@outlook.com</b>.</p>
+  </div>
+</div>
+<script>
+function setLang(c,b){document.querySelectorAll('.sec').forEach(e=>e.classList.remove('active'));document.querySelectorAll('.lbtn').forEach(e=>e.classList.remove('active'));const t=document.getElementById('sec-'+c);if(t)t.classList.add('active');if(b)b.classList.add('active');}
+(function(){const n=(navigator.language||'it').toLowerCase().slice(0,2);const m={it:0,es:1,en:2,fr:3};if(n in m){const bs=document.querySelectorAll('.lbtn');if(bs[m[n]])setLang(n,bs[m[n]]);}})();
+</script>
+</body>
+</html>
