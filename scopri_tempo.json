@@ -1,5 +1,5 @@
 {
-  "versione": 8,
+  "versione": 9,
   "premessa_grafia": "Nota sulle grafie: salvo dove indicato con «Grafîa Ofiçiâ ✓», le opere storiche e discografiche elencate usano grafie d'epoca o personali.",
   "categorie_cronologiche": [
     {
@@ -2336,6 +2336,934 @@
       ],
       "territori": [
         "Genova"
+      ]
+    },
+    {
+      "anno": 1935,
+      "anno_label": "1935",
+      "titolo": "Poesie in dialetto genovese (6ª ed. 1935)",
+      "titolo_grafia": "Pöexîe in dialétto zenéize",
+      "ipa": "/pɔːeˈʒiːe iŋ djaˈlettu zeˈnejze/",
+      "autori": "Martin Piaggio (cur. Giulio Gatti)",
+      "editore": "Fratelli Pagano",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": true,
+      "nota": "Sesta edizione curata da Giulio Gatti (1935).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1975,
+      "anno_label": "1975",
+      "titolo": "I dialetti della Liguria orientale odierna. La Val Graveglia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Hugo Plomteux",
+      "editore": "Pàtron",
+      "variante_linguistica": "ligure orientale",
+      "localita": "Val Graveglia (Provincia di Genova)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Studio linguistico in due volumi sulla parlata della Val Graveglia.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ]
+    },
+    {
+      "anno": 1980,
+      "anno_label": "1980",
+      "titolo": "Cultura contadina in Liguria. La Val Graveglia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Hugo Plomteux",
+      "editore": "Sagep",
+      "variante_linguistica": "ligure orientale",
+      "localita": "Val Graveglia (Provincia di Genova)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Raccolta etnografica con lessico e detti della Val Graveglia.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ]
+    },
+    {
+      "anno": 1993,
+      "anno_label": "1993",
+      "titolo": "La musica popolare ligure",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Edward Neill",
+      "editore": "Sedimus",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Canzoniere con 16 trascrizioni e supporto audio.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1998,
+      "anno_label": "1998",
+      "titolo": "40 anni di canti del Coro Monte Bianco",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Coro Monte Bianco",
+      "editore": "Coro Monte Bianco",
+      "variante_linguistica": "varie",
+      "localita": "Genova / Liguria",
+      "fonte_url": "https://www.coromontebianco.it/canzoniere.html",
+      "grafia_ufficiale": false,
+      "nota": "Canzoniere corale con 123 armonizzazioni (selezionare i testi liguri).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1967,
+      "anno_label": "1967",
+      "titolo": "Proverbi genovesi del Signor Regina",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Vito Elio Petrucci",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Raccolta di proverbi genovesi (1967).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973",
+      "titolo": "Altri proverbi genovesi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Vito Elio Petrucci",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Seconda raccolta di proverbi genovesi (1973).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1980,
+      "anno_label": "1980",
+      "titolo": "Oulidin oulidin oulidena. Canti popolari liguri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Aidano Schmuckher",
+      "editore": "Nuova Editrice Genovese",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Raccolta di canti popolari e folklore ligure.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981",
+      "titolo": "Dizionario Genovese pei Bambini",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Aidano Schmuckher",
+      "editore": "Tolozzi",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Dizionario illustrato genovese per ragazzi (1981).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981",
+      "titolo": "Parolle succide zeneixi",
+      "titolo_grafia": "Paròlle sùccide zenéixi",
+      "ipa": "/paˈrɔlle ˈsyktʃide zeˈnejʒi/",
+      "autori": "Aidano Schmuckher",
+      "editore": "Guido Mondani",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": true,
+      "nota": "Repertorio lessicale espressivo genovese (1981).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1969,
+      "anno_label": "1969",
+      "titolo": "La cabala genovese del Chiaravalle di Casamara",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Aidano Schmuckher",
+      "editore": "Antica Tipografia Casamara",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Tradizione popolare e testi genovesi incorporati (1969).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1989,
+      "anno_label": "1989",
+      "titolo": "Folklore di Liguria",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Aidano Schmuckher",
+      "editore": "Cassa di Risparmio Genova Imperia",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Opera in più volumi (1989-1991) su tradizioni e testi liguri.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1932,
+      "anno_label": "1932",
+      "titolo": "A Barma Grande, antulugia intemelia",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "editore": "",
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Antologia seriale intemelia in 13 volumi (1932-1977).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1979,
+      "anno_label": "1979",
+      "titolo": "Imparamu u ventemigliusu",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "editore": "",
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Manuale didattico di dialetto ventimigliese (1979).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1983,
+      "anno_label": "1983",
+      "titolo": "L'aiga d'a scciümàira",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "M. Cavalli",
+      "editore": "",
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Antologia intemelia (1983).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1994,
+      "anno_label": "1994",
+      "titolo": "Audù de Fögurà",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "P. Giauna Piagentini",
+      "editore": "",
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Ricettario e tradizione ventimigliese (1994).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1998,
+      "anno_label": "1998",
+      "titolo": "Glossario Ventimigliese-Italiano/Italiano-Ventimigliese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "E. Malan",
+      "editore": "",
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Glossario lessicale ventimigliese (1998).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 2010,
+      "anno_label": "2010",
+      "titolo": "Dizionario Ventimigliese-Italiano/Italiano-Ventimigliese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "E. Malan",
+      "editore": "",
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Dizionario ventimigliese ampliato (2010).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 2004,
+      "anno_label": "2004",
+      "titolo": "Dizionario etimologico storico tabarchino",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Fiorenzo Toso",
+      "editore": "Le Mani",
+      "variante_linguistica": "tabarchino",
+      "localita": "Carloforte / Calasetta",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Vol. I (A-cüzò), lessicografia storica del tabarchino.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ]
+    },
+    {
+      "anno": 2003,
+      "anno_label": "2003",
+      "titolo": "Vocabolario tabarkino-italiano",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giorgio Ferraro",
+      "editore": "Grafica del Parteolla",
+      "variante_linguistica": "tabarchino",
+      "localita": "Carloforte / Calasetta",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Vocabolario dell'uso tabarchino (2003).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ]
+    },
+    {
+      "anno": 1985,
+      "anno_label": "1985",
+      "titolo": "Vocabolario delle parlate liguri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giulia Petracco Sicardi e coll.",
+      "editore": "Consulta Ligure",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "grafia_ufficiale": false,
+      "nota": "Opera lessicografica in 4 volumi (1985-1992) sulle parlate liguri.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1981,
+      "anno_label": "1981",
+      "titolo": "Dizionario pietrese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Giacomo Accame; Giulia Petracco Sicardi",
+      "editore": "",
+      "variante_linguistica": "pietrese",
+      "localita": "Savonese (SV)",
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "grafia_ufficiale": false,
+      "nota": "Vocabolario della parlata di Pietra Ligure (1981).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 2000,
+      "anno_label": "2000",
+      "titolo": "Dizionario delle parlate finalesi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "L. Alonzo Bixio",
+      "editore": "",
+      "variante_linguistica": "finalese",
+      "localita": "Savonese (SV)",
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "grafia_ufficiale": false,
+      "nota": "Vocabolario delle parlate del Finalese (2000).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1990,
+      "anno_label": "1990",
+      "titolo": "U vucabulâiu",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "A. Arimondo; M. Corso; G. Fedozzi",
+      "editore": "",
+      "variante_linguistica": "imperiese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "grafia_ufficiale": false,
+      "nota": "Vocabolario di varietà locale imperiese (1990).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "Vocabolario ligure storico-bibliografico",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Sergio Aprosio",
+      "editore": "",
+      "variante_linguistica": "ligure",
+      "localita": "Liguria",
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "grafia_ufficiale": false,
+      "nota": "Lessico storico-bibliografico ligure (2001-2003).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1989,
+      "anno_label": "1989",
+      "titolo": "Letteratura genovese e ligure. 1. Il Medio Evo",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Fiorenzo Toso",
+      "editore": "Marietti",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Antologia critica medievale (1989).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 2024,
+      "anno_label": "2024",
+      "titolo": "Lunâio do Bacìccia",
+      "titolo_grafia": "Lunâio do Bacìccia",
+      "ipa": "/lyˈnaːju du baˈtʃiktʃa/",
+      "autori": "Autori vari",
+      "editore": "Erga",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": true,
+      "nota": "Almanacco genovese e italiano (edizione 2024).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1945,
+      "anno_label": "1945",
+      "titolo": "Cuxinëa Zeneize (ed. 1945 Buenos Aires & rist. De Ferrari)",
+      "titolo_grafia": "Cuxìn-a Zenéize",
+      "ipa": "/kyˈʒiŋa zeˈnejze/",
+      "autori": "Catainin Dellacasa (cur. rist. Luca Sessarego)",
+      "editore": "Tipografia Maggiolo / De Ferrari",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://www.deferrarieditore.it/libro/cuxinea-zeneize/",
+      "grafia_ufficiale": true,
+      "nota": "Edizione originale Buenos Aires, La Boca (1945) e ristampa anastatica De Ferrari (ISBN 9788855035156).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 2017,
+      "anno_label": "2017",
+      "titolo": "Il Genovese. Storia di una lingua",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Fiorenzo Toso; Giustina Olgiati",
+      "editore": "Sagep",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Studio storico-linguistico con testi documentari in genovese (2017).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 2015,
+      "anno_label": "2015",
+      "titolo": "Giocannodando",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Marcella De Ferrari",
+      "editore": "Erga",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://www.erga.it/catalogo/giocannodando/",
+      "grafia_ufficiale": false,
+      "nota": "Libro didattico con filastrocche a tema e nozioni grammaticali in genovese.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/libri_raccolte"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1999,
+      "anno_label": "1999",
+      "titolo": "u Berriun",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "editore": "",
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "grafia_ufficiale": false,
+      "nota": "Periodico ventimigliese con contributi dialettali (fascicoli 1999-2012 attestati).",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1932,
+      "anno_label": "1932",
+      "titolo": "Lûnäio zeneize (1932)",
+      "titolo_grafia": "Lunâio zenéize",
+      "ipa": "/lyˈnaːju zeˈnejze/",
+      "autori": "Autori vari (incl. Ore Leo)",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/L%C3%BBn%C3%A4io_zeneize_1932/A-i_nostri_tempi",
+      "grafia_ufficiale": true,
+      "nota": "Almanacco genovese del 1932 (contiene anche la commedia breve A-i nostri tempi).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1928,
+      "anno_label": "1928",
+      "titolo": "A Compagna (rivista / O Bollettin)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Redazione A Compagna",
+      "editore": "A Compagna",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://www.acompagna.org/rivista/",
+      "grafia_ufficiale": false,
+      "nota": "Rivista storica genovese (1928-1933; 1969-2026) con poesie e rubriche in zeneize (es. Vegnî doman di Armando Giorgi, 2020).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1972,
+      "anno_label": "1972",
+      "titolo": "Gazzettino Sampierdarenese (rubriche dialettali)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Redazione (es. Ebe Buono Raffo)",
+      "editore": "SES Editoria",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://www.seseditoria.it/gazzettino/ArchivioGazzettinoSampierdarenese.html",
+      "grafia_ufficiale": false,
+      "nota": "Periodico locale (1972-2026) con rubriche e testi in genovese (es. 'Na vìtta inti ravàtti, 2013).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1973,
+      "anno_label": "1973",
+      "titolo": "A Campanassa (periodico)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Redazione A Campanassa",
+      "editore": "A Campanassa",
+      "variante_linguistica": "savonese",
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://www.acampanassa.it/",
+      "grafia_ufficiale": false,
+      "nota": "Periodico culturale savonese dal 1973 con rubrica dialettale «U Recantu d'i Amixi d'u dialettu».",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1886,
+      "anno_label": "1886",
+      "titolo": "Lunaio Regiña (1886)",
+      "titolo_grafia": "Lunâio Regìnn-a",
+      "ipa": "/lyˈnaːju reˈdʒiŋŋa/",
+      "autori": "Autori vari",
+      "editore": "",
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XIX_sec.",
+      "grafia_ufficiale": true,
+      "nota": "Almanacco genovese del 1886 (contiene In Löde da Barba).",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1900,
+      "anno_label": "1900",
+      "titolo": "Giornale storico e letterario della Liguria",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Redazione SLSP",
+      "editore": "",
+      "variante_linguistica": "varie",
+      "localita": "Liguria",
+      "fonte_url": "https://www.storiapatriagenova.it/BD_presentazione.aspx",
+      "grafia_ufficiale": false,
+      "nota": "Rivista storica (1900-1908; 1925-1943) con edizioni e studi su testi antichi liguri.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/periodici"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
       ]
     }
   ],
@@ -6758,6 +7686,29 @@
       "fonte_url": "https://www.spinola.it/artisti/giovanni-andrea-spinola/",
       "grafia_ufficiale": false,
       "nota": "dramma musicale / libretto · italiano; presenza ligure da verificare · Fonte esplicita, copione da verificare · Repertorio di Spinola, non automaticamente testo in genovese"
+    },
+    {
+      "anno": 1932,
+      "anno_label": "1932",
+      "titolo": "A-i nostri tempi",
+      "titolo_grafia": "A-i nòstri ténpi",
+      "ipa": "/ˈai ˈnɔstri ˈteŋpi/",
+      "autori": "Ore Leo",
+      "esecutori": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "scritti/teatro"
+      ],
+      "di_genova": true,
+      "fonte_url": "https://lij.wikisource.org/wiki/L%C3%BBn%C3%A4io_zeneize_1932/A-i_nostri_tempi",
+      "grafia_ufficiale": true,
+      "nota": "Commedia breve in tre scene incorporata in Lûnäio zeneize (1932)."
     }
   ],
   "film_cinema": [
@@ -7119,6 +8070,205 @@
         "Genova"
       ],
       "localita": "Genova"
+    },
+    {
+      "anno": 1950,
+      "titolo": "A Lanterna (RAI sede Liguria)",
+      "autori": "Adolfo Perani (regia), Natale Romano (dir.)",
+      "esecutori": "Giuseppe Marzari, Mario Cappello, Lorenzo Drava, Daniele Chiapperino, Jole Gardini, Andrea Salvo",
+      "nota": "Contenitore radiofonico RAI Liguria dal dopoguerra (singole puntate non ancora inventariate).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://paolin.altervista.org/canson/marzari.html"
+    },
+    {
+      "anno": 1960,
+      "titolo": "Il Bazar del mugugno / O sciö Ratella (RAI Liguria)",
+      "autori": "Dario G. Martini (attr.), Luigi Anselmi (repertorio)",
+      "esecutori": "Giuseppe Marzari",
+      "nota": "Rubrica radiofonica RAI Liguria; registrazioni originali attestate nell'archivio Lunaria/RAI.",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://lunariateatro.it/giuseppe-marzari-un-uomo-in-frac/"
+    },
+    {
+      "anno": 1996,
+      "titolo": "Govi per noi: cinque commedie recuperate (RAI Radio)",
+      "autori": "Enrico Bassano, Domenico Varagnolo",
+      "esecutori": "Gilberto Govi",
+      "nota": "Ciclo radiofonico RAI (1996) con recuperi audio teatrali goviani: Il porto di casa mia, Tanto per la regola.",
+      "percorsi": [
+        "registrazioni/altre_registrazioni",
+        "scritti/teatro"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://www.teche.rai.it/programmi/govi-per-noi-cinque-commedie-recuperate/"
+    },
+    {
+      "anno": 1978,
+      "titolo": "Il fascino discreto della parola — Segmento Govi (RAI Radio Due)",
+      "autori": "Attilio Margutti, Mario Cappello",
+      "esecutori": "Gilberto Govi",
+      "nota": "Segmento radiofonico RAI Radio Due (1978) con Gilberto Govi che canta Ma se ghe penso.",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://www.teche.rai.it/2016/04/gilberto-govi-canta-ma-se-ghe-penso-1978/"
+    },
+    {
+      "anno": 1977,
+      "titolo": "Trasmissioni radiofoniche curate da A Compagna (RAI Radio Due)",
+      "autori": "A Compagna",
+      "esecutori": "Autori e lettori genovesi",
+      "nota": "Cicli monografici radiofonici in onda dal 4 gennaio 1977 su RAI Radio Due (circa cento trasmissioni).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://www.acompagna.org/wit/chisiamo/iniziative/altro.htm"
+    },
+    {
+      "anno": 1975,
+      "titolo": "Rubriche radiofoniche di Claodin do Giabbe (Savona)",
+      "autori": "Mario Scaglia (Claodin do Giabbe)",
+      "esecutori": "Mario Scaglia",
+      "nota": "Rubriche di poesia e prosa savonese su Radio Savona Sound e Radio Riviera Music (dagli anni '70).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ],
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://claodin.org/Chi.htm"
+    },
+    {
+      "anno": 1976,
+      "titolo": "Rubriche radiofoniche in spezzino (Radio Onda Spezzina & Radio Spezia)",
+      "autori": "Eugenio Giovando, Gianni Vassallo, Anna Dal Padulo",
+      "esecutori": "Autori spezzini",
+      "nota": "Rubriche radiofoniche di cultura e parlata spezzina attive dal 1976 su Radio Onda Spezzina e Radio Spezia / Primaradio.",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ],
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://massimoemanuelli.com/2026/01/08/radio-onda-spezzina/"
+    },
+    {
+      "anno": 2024,
+      "titolo": "GR Tabarchino (Radio San Pietro, Carloforte — 7 puntate 2021–2024)",
+      "autori": "Maria Carla Siciliano (curatrice)",
+      "esecutori": "Redazione Radio San Pietro",
+      "nota": "Notiziario radiofonico in tabarchino. Documentate 7 puntate (14/02/2021, 03/07/2021, 19/12/2021, 03/04/2022 «D'arvi tutta a maccia a va in fiuri», 17/07/2022 «Esse in faxo... de molacotta», 08/10/2023, 25/02/2024).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "localita": "Carloforte (Tabarchino)",
+      "fonte_url": "https://www.facebook.com/radiosanpietro/videos/gr-tabarchino-edizione-del-8-ottobre-2023/997643164833021/"
+    },
+    {
+      "anno": 2015,
+      "titolo": "Boghes e Sonos — Episodio 12 in tabarchino (RAI Sardegna)",
+      "autori": "Giacomo Serreli (conduttore)",
+      "esecutori": "Mario Brai",
+      "nota": "Puntata n. 12 del programma RAI Sardegna con intervista e parlato esplicito in tabarchino (MP3 su Sardegna Digital Library).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "localita": "Carloforte (Tabarchino)",
+      "fonte_url": "https://www.sardegnadigitallibrary.it/index.php?xsl=2436&v=9&c=4462&id=469518"
+    },
+    {
+      "anno": 2018,
+      "titolo": "Tre soldi / Isole d'inverno — Carloforte (RAI Radio 3)",
+      "autori": "Graziano Graziani",
+      "esecutori": "",
+      "nota": "Audiodocumentario RAI Radio 3 su Carloforte del 19/04/2018 (39° parallelo N, 8° meridiano E).",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Tabarchino (Sardegna)"
+      ],
+      "localita": "Carloforte (Tabarchino)",
+      "fonte_url": "https://www.raiplaysound.it/audio/2018/04/TRE-SOLDI---ISOLE-DaposINVERNO---P03-30194c04-f2b0-446b-8c7b-7c117835aa12.html"
+    },
+    {
+      "anno": 2025,
+      "titolo": "Il mix delle 23 — Puntate su Fabrizio De André (RAI Radio 1)",
+      "autori": "Giovanni Minoli",
+      "esecutori": "",
+      "nota": "Puntate biografico-musicali del 23/01/2025 e 18/02/2026 su RAI Radio 1.",
+      "percorsi": [
+        "registrazioni/altre_registrazioni"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "localita": "Genova",
+      "fonte_url": "https://www.raiplaysound.it/audio/2025/01/Il-mix-delle-23-del-23012025-c2e05062-97c3-4604-b229-a1eb1ade1ef0.html"
     }
   ],
   "canzoni": [
@@ -19919,6 +21069,764 @@
       "territori": [
         "Genova"
       ]
+    },
+    {
+      "id": "T106",
+      "anno": 1996,
+      "anno_label": "1996",
+      "titolo": "Canti della montagna e del mare",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Coro Monte Bianco",
+      "autori": "",
+      "formato": "MC; CD",
+      "etichetta": "Coro Monte Bianco",
+      "catalogo": "",
+      "tipo": "Album",
+      "lingua_area": "Liguria / multi-regione (5 tracce liguri su 16)",
+      "stato": "verificato",
+      "fonte_url": "https://www.coromontebianco.it/album2.html",
+      "note": "5 tracce liguri (12-16) e 11 tracce non liguri (1-11 conservate solo per integrità di scaletta ed escluse dal corpus linguistico).",
+      "grafia_ufficiale": false,
+      "nota_grafia": "",
+      "tracce": [
+        {
+          "posizione": "1",
+          "titolo": "Tutte le funtanelle",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Abruzzo)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "2",
+          "titolo": "Cimitero di S. Liberata",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Emilia-Romagna)",
+          "autori": "",
+          "armonizzazione": "M. Fontanesi",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "3",
+          "titolo": "E la biondina di Voghera",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Piemonte)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "4",
+          "titolo": "Montagnes Valdôtaines",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Valle d'Aosta)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "5",
+          "titolo": "El lugherin",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Lombardia)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "6",
+          "titolo": "L'inondazione di Padova",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Veneto)",
+          "autori": "",
+          "armonizzazione": "M. Balma",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "7",
+          "titolo": "Sdrindulaile",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Friuli)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "8",
+          "titolo": "Toitela tì",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Trentino)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "9",
+          "titolo": "No potho reposare",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Sardegna)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "10",
+          "titolo": "Vitti 'na crozza",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Sicilia)",
+          "autori": "",
+          "armonizzazione": "L. Pietropoli",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "11",
+          "titolo": "Comme facette mammeta",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "non ligure (Campania)",
+          "autori": "Capaldo-Gambardella",
+          "armonizzazione": "L. Pietropoli",
+          "stato": "non ligure: integrità scaletta"
+        },
+        {
+          "posizione": "12",
+          "titolo": "Quarto a-o mâ",
+          "titolo_grafia": "Quàrto a-o mâ",
+          "ipa": "/ˈkwartu ˈau maː/",
+          "lingua": "genovese",
+          "autori": "Buzzelli-Lugaro",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "candidato ligure: verificare testo"
+        },
+        {
+          "posizione": "13",
+          "titolo": "Tranvaietti da Döia",
+          "titolo_grafia": "Tranvaiétti da Döia",
+          "ipa": "/tranvaˈjetti da ˈdɔːja/",
+          "lingua": "genovese",
+          "autori": "Carbone-Margutti",
+          "armonizzazione": "M. Balma",
+          "stato": "candidato ligure: verificare testo"
+        },
+        {
+          "posizione": "14",
+          "titolo": "Strazetti d'Arbâ",
+          "titolo_grafia": "Strazétti d'Arbâ",
+          "ipa": "/straˈzetti darˈbaː/",
+          "lingua": "genovese",
+          "autori": "Carbone-Margutti",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "candidato ligure: verificare testo"
+        },
+        {
+          "posizione": "15",
+          "titolo": "Ave Maria zeneise",
+          "titolo_grafia": "Ave Marîa zenéize",
+          "ipa": "/ˈave maˈriːa zeˈnejze/",
+          "lingua": "genovese",
+          "autori": "Bozzo-Dodero",
+          "armonizzazione": "A. Dodero",
+          "stato": "candidato ligure: verificare testo"
+        },
+        {
+          "posizione": "16",
+          "titolo": "Ma se ghe penso",
+          "titolo_grafia": "Ma se ghe pénso",
+          "ipa": "/ma se ge ˈpensu/",
+          "lingua": "genovese",
+          "autori": "Cappello-Margutti",
+          "armonizzazione": "M. Balma",
+          "stato": "candidato ligure: verificare testo"
+        }
+      ],
+      "localita": "Genova / Liguria",
+      "di_genova": true,
+      "percorsi": [
+        "musica/album"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova"
+      ]
+    },
+    {
+      "id": "T107",
+      "anno": 2002,
+      "anno_label": "2002",
+      "titolo": "Canti dei Liguri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Coro Monte Bianco",
+      "autori": "",
+      "formato": "MC; CD",
+      "etichetta": "Coro Monte Bianco",
+      "catalogo": "",
+      "tipo": "Album",
+      "lingua_area": "Liguria / Genovese e Tabarchino",
+      "stato": "verificato",
+      "fonte_url": "https://www.coromontebianco.it/cantiinmp3.html",
+      "note": "Album distinto dall'edizione 1996; scaletta completa da verificare. Attestate 3 tracce online: Ma le o di de S.Antoni (tabarchino), O chitara zeneise, Ave Maria zeneise.",
+      "grafia_ufficiale": false,
+      "nota_grafia": "",
+      "tracce": [
+        {
+          "posizione": "1",
+          "titolo": "Ma le o di de S.Antoni",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "tabarchino (Carloforte)",
+          "autori": "",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "attestato online"
+        },
+        {
+          "posizione": "2",
+          "titolo": "O chitara zeneise",
+          "titolo_grafia": "Ò chitâra zenéize",
+          "ipa": "/ɔ kiˈtaːra zeˈnejze/",
+          "lingua": "genovese",
+          "autori": "Carbone-Bergonzi",
+          "armonizzazione": "L. Cambiaso",
+          "stato": "attestato online"
+        },
+        {
+          "posizione": "3",
+          "titolo": "Ave Maria zeneise",
+          "titolo_grafia": "Ave Marîa zenéize",
+          "ipa": "/ˈave maˈriːa zeˈnejze/",
+          "lingua": "genovese",
+          "autori": "Bozzo-Dodero",
+          "armonizzazione": "A. Dodero",
+          "stato": "attestato online"
+        }
+      ],
+      "localita": "Liguria / Carloforte",
+      "di_genova": true,
+      "percorsi": [
+        "musica/album"
+      ],
+      "aree_ling": [
+        "genova",
+        "fuori_liguria"
+      ],
+      "territori": [
+        "Genova",
+        "Tabarchino (Sardegna)"
+      ]
+    },
+    {
+      "id": "T108",
+      "anno": 1993,
+      "anno_label": "1993",
+      "titolo": "Canti di ieri e di oggi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "esecutori": "Coro Monte Bianco",
+      "autori": "",
+      "formato": "MC; CD",
+      "etichetta": "Coro Monte Bianco",
+      "catalogo": "",
+      "tipo": "Album",
+      "lingua_area": "Multi-regione (contiene brani liguri e di altre regioni)",
+      "stato": "verificato",
+      "fonte_url": "https://www.coromontebianco.it/pubblicazioni.html",
+      "note": "Raccolta non interamente ligure; scaletta da verificare.",
+      "grafia_ufficiale": false,
+      "nota_grafia": "",
+      "tracce": [],
+      "localita": "Genova / Liguria",
+      "di_genova": true,
+      "percorsi": [
+        "musica/album"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "id": "T109",
+      "anno": 2001,
+      "anno_label": "2001",
+      "titolo": "Antologia di Giuseppe Marzari vol. 4",
+      "titolo_grafia": "Antologîa de Gioxéppe Marzâi vol. 4",
+      "ipa": "/antuluˈdʒiːa de dʒuˈʒeppe marˈzaːi vul/",
+      "esecutori": "Giuseppe Marzari",
+      "autori": "",
+      "formato": "CD",
+      "etichetta": "Antologia Canzone Genovese",
+      "catalogo": "",
+      "tipo": "Album",
+      "lingua_area": "Genova (Genovese)",
+      "stato": "verificato",
+      "fonte_url": "https://www.youtube.com/watch?v=sTITP_8c_0Q",
+      "note": "Incisione editoriale pubblicata (origine radiofonica non provata, non contare come puntata radio). 20 scenette/brani.",
+      "grafia_ufficiale": true,
+      "nota_grafia": "Grafîa Ofiçiâ ✓",
+      "tracce": [
+        {
+          "posizione": "1",
+          "titolo": "Teodolindo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "2",
+          "titolo": "O picca e stroscia",
+          "titolo_grafia": "O pìcca e stròscia",
+          "ipa": "/u ˈpikka e ˈstrɔʃa/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "3",
+          "titolo": "Fetent service",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "4",
+          "titolo": "Radiocronaca di una partita di calcio",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "5",
+          "titolo": "Balliam la carioca",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "6",
+          "titolo": "Cercar che giova",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "7",
+          "titolo": "Bezagninn-e de Pre",
+          "titolo_grafia": "Bezagnìnn-e de Prè",
+          "ipa": "/bezaˈɲiŋŋe de prɛ/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "8",
+          "titolo": "A baruffa",
+          "titolo_grafia": "A barùffa",
+          "ipa": "/a baˈryffa/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "9",
+          "titolo": "Diogene, che filosofo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "10",
+          "titolo": "Colombo profeta",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "11",
+          "titolo": "Pesci vivi",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "12",
+          "titolo": "A storia do pesto",
+          "titolo_grafia": "A stöia do pésto",
+          "ipa": "/a ˈstɔːja du ˈpestu/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "13",
+          "titolo": "Cambiali e scialappa",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "14",
+          "titolo": "Sogno e realta / Il derby Genoa-Sampdoria",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "15",
+          "titolo": "O scio Ballaclava",
+          "titolo_grafia": "O sciô Balaclâva",
+          "ipa": "/u ʃuː balaˈklaːva/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "16",
+          "titolo": "La clinica dell'auto",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "17",
+          "titolo": "Duxento all oa",
+          "titolo_grafia": "Duxénto a l'ôa",
+          "ipa": "/dyˈʒentu a ˈluːa/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "18",
+          "titolo": "L'asso del pedale",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "19",
+          "titolo": "I dialoghi di Platone",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "20",
+          "titolo": "Stornellata",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        }
+      ],
+      "localita": "Genova",
+      "di_genova": true,
+      "percorsi": [
+        "musica/album"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "id": "T110",
+      "anno": 2002,
+      "anno_label": "2002",
+      "titolo": "Antologia di Giuseppe Marzari vol. 5",
+      "titolo_grafia": "Antologîa de Gioxéppe Marzâi vol. 5",
+      "ipa": "/antuluˈdʒiːa de dʒuˈʒeppe marˈzaːi vul/",
+      "esecutori": "Giuseppe Marzari",
+      "autori": "",
+      "formato": "CD",
+      "etichetta": "Antologia Canzone Genovese",
+      "catalogo": "",
+      "tipo": "Album",
+      "lingua_area": "Genova (Genovese)",
+      "stato": "verificato",
+      "fonte_url": "https://music.apple.com/us/album/antologia-di-giuseppe-marzari-vol-5-canzone-genovese/463347334",
+      "note": "Incisione editoriale pubblicata (origine radiofonica non provata, non contare come puntata radio). 20 scenette/brani.",
+      "grafia_ufficiale": true,
+      "nota_grafia": "Grafîa Ofiçiâ ✓",
+      "tracce": [
+        {
+          "posizione": "1",
+          "titolo": "Ingratitudine (Riconoscenza)",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "2",
+          "titolo": "Bagagli in arrivo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "3",
+          "titolo": "A quelli tempi",
+          "titolo_grafia": "A quélli ténpi",
+          "ipa": "/a ˈkwelli ˈteŋpi/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "4",
+          "titolo": "De quattro... unn-a",
+          "titolo_grafia": "De quàttro... ûnn-a",
+          "ipa": "/de ˈkwattru ˈyːŋŋa/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "5",
+          "titolo": "L'affare",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "6",
+          "titolo": "O porte d'albergo",
+          "titolo_grafia": "O pòrto d'albèrgo",
+          "ipa": "/u ˈpɔrtu dalˈbɛrgu/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "7",
+          "titolo": "O carretto da maietto",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "8",
+          "titolo": "Capolavori '900",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "9",
+          "titolo": "O came lampo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "10",
+          "titolo": "Primma o battezzo",
+          "titolo_grafia": "Prìmma o batézzo",
+          "ipa": "/ˈprimma u baˈtezzu/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "11",
+          "titolo": "Figgio de casa",
+          "titolo_grafia": "Fìggio de câza",
+          "ipa": "/ˈfidʒu de ˈkaːza/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "12",
+          "titolo": "O nababbo",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "13",
+          "titolo": "Lillo, o bagnin",
+          "titolo_grafia": "Lìllo, o bagnìn",
+          "ipa": "/ˈlillu u baˈɲiŋ/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "14",
+          "titolo": "Tuttofare",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "15",
+          "titolo": "Donne e colori",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "16",
+          "titolo": "Salve, o fugassa",
+          "titolo_grafia": "Sàlve, ò fugàssa",
+          "ipa": "/ˈsalve ɔ fyˈgassa/",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "17",
+          "titolo": "A scappatella",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "18",
+          "titolo": "Toponomastica genovese",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "19",
+          "titolo": "Lode alla patata",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        },
+        {
+          "posizione": "20",
+          "titolo": "Auguri",
+          "titolo_grafia": "",
+          "ipa": "",
+          "lingua": "genovese",
+          "autori": "",
+          "armonizzazione": "",
+          "stato": "incisione editoriale"
+        }
+      ],
+      "localita": "Genova",
+      "di_genova": true,
+      "percorsi": [
+        "musica/album"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
     }
   ],
   "poesia_prosa": [
@@ -20946,6 +22854,911 @@
       "fonte_url": "https://lij.wikisource.org/wiki/Ms._Ricci_176",
       "grafia_ufficiale": false,
       "nota": "manoscritto · Manoscritto miscellaneo; non attribuire tutti i testi a Rosso; carta da verificare",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1902,
+      "titolo": "O trambai eletrico",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Canzonetta carnevalesca in spezzino (1902).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/O_trambai_eletrico",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1902,
+      "titolo": "La donna è mobile",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Serenata in spezzino (1902).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1902,
+      "titolo": "Pippo che gioca al dòmino",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo in spezzino (1902).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1903,
+      "titolo": "A Speza vista d'en Paadiso o sia Batiston che ghe ven l'asilo",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo in spezzino (1903).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1891,
+      "titolo": "Carlevà",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo carnevalesco in spezzino (1891).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1894,
+      "titolo": "A passion do Signoe",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo in spezzino (1894).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1905,
+      "titolo": "Nozze Paganini-Mazzuchetti",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo nuziale in spezzino (1905).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1900,
+      "titolo": "A canson do Sprügooto",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Ubaldo Mazzini",
+      "nota": "Opuscolo in spezzino (data non accertata).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "spezzino",
+      "localita": "La Spezia (SP)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1920,
+      "titolo": "Camuggi",
+      "titolo_grafia": "Camùggi",
+      "ipa": "/kaˈmydʒi/",
+      "autori": "Giacomo Razeto",
+      "nota": "Raccolta poetica (1920).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Camogli (Provincia di Genova)",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Provincia di Genova"
+      ]
+    },
+    {
+      "anno": 1940,
+      "titolo": "Poexie zeneixi",
+      "titolo_grafia": "Pöexîe zenéixi",
+      "ipa": "/pɔːeˈʒiːe zeˈnejʒi/",
+      "autori": "Feliçe Santi",
+      "nota": "Raccolta poetica in genovese (1940).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:XX_sec.",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1847,
+      "titolo": "L'ombra do Balilla a-i Zeneixi",
+      "titolo_grafia": "L'ónbra do Balìlla a-i Zenéixi",
+      "ipa": "/ˈluŋbra du baˈlilla ˈai zeˈnejʒi/",
+      "autori": "F. L.",
+      "nota": "Sonetto patriottico del 1847 (p. 189).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1970,
+      "titolo": "Bansighæ da l'æxia",
+      "titolo_grafia": "Bansighæ da l'æxia",
+      "ipa": "/bansiˈgɛː da ˈlɛːʒja/",
+      "autori": "Vito Elio Petrucci",
+      "nota": "Raccolta poetica in genovese (1970).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1972,
+      "titolo": "Un vento döçe",
+      "titolo_grafia": "Un vénto dôçe",
+      "ipa": "/yŋ ˈventu ˈduːse/",
+      "autori": "Vito Elio Petrucci",
+      "nota": "Raccolta poetica in genovese (1972).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1980,
+      "titolo": "O quadrifeuggio",
+      "titolo_grafia": "O quadriféuggio",
+      "ipa": "/u kwadriˈfeydʒu/",
+      "autori": "Vito Elio Petrucci",
+      "nota": "Raccolta poetica in genovese (1980).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1990,
+      "titolo": "Ciù in là de parolle",
+      "titolo_grafia": "Ciù in là de paròlle",
+      "ipa": "/tʃy iŋ la de paˈrɔlle/",
+      "autori": "Vito Elio Petrucci",
+      "nota": "Raccolta poetica in genovese (1990).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1932,
+      "titolo": "Ina duzena de cansun ventemigliuse, pe' déixe sodi",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Canzoniere intemelio (1932).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1970,
+      "titolo": "Cansun ventemigliuse",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Canzoniere in dialetto ventimigliese (1970).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1980,
+      "titolo": "I Nénari",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Renzo Villa",
+      "nota": "Raccolta poetica in intemelio (1980).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1981,
+      "titolo": "Favole e storie in dialetto ventimigliese",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Emilio Azaretti",
+      "nota": "Raccolta di fiabe e racconti in ventimigliese (1981).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ventimigliese",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1984,
+      "titolo": "E Dùdure",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Renzo Villa",
+      "nota": "Raccolta poetica in intemelio (1984).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "intemelio",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1970,
+      "titolo": "Poesie (Anonimo Genovese, ed. Cocito)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo Genovese (cur. Luciana Cocito)",
+      "nota": "Edizione critica delle rime dell'Anonimo Genovese (1970).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese medievale",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1978,
+      "titolo": "Tutte le poesie (Edoardo Firpo)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Edoardo Firpo",
+      "nota": "Edizione completa in due volumi (1978).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1980,
+      "titolo": "La Regina di denari",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Pippo Figari",
+      "nota": "Narrativa in lingua mista genovese-italiano.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 2016,
+      "titolo": "Sensa pei in scia lengoa",
+      "titolo_grafia": "Sénsa péi in sciâ léngoa",
+      "ipa": "/ˈsensa pej iŋ ʃjaː ˈleŋgwa/",
+      "autori": "Guido Pallotti",
+      "nota": "Volume segnalato nella bibliografia Ligurpress (2016).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 2019,
+      "titolo": "Coae d'aregordà",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Volume segnalato nella bibliografia Ligurpress (2019).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 2023,
+      "titolo": "Stoie di quand'ea picin",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Volume segnalato nella bibliografia Ligurpress (2023).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure",
+      "localita": "Liguria",
+      "fonte_url": "",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 2000,
+      "titolo": "A noxe, l'amàndoa e a nisseua",
+      "titolo_grafia": "A nóxe, l'amàndoa e a nisséua",
+      "ipa": "/a ˈnuʒe laˈmandua e a nisˈseya/",
+      "autori": "Elsa Pastorino Alloisio",
+      "nota": "Fiabe tradizionali in genovese (Recco, Le Mani, 2000).",
+      "grafia_ufficiale": true,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://www.acompagna.org/rivista/2014/3/p24.pdf",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/prosa"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 2015,
+      "titolo": "Concorso «Beppin da Cà» — Poesie premiate (2015 & 2019)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Alfonso Schinca; Vincenzo Bolia; Rosa Fonti; Maddalena Rossi; Angela Giusto",
+      "nota": "Segnalazioni concorsuali: Burrasc-che (2015), Curianduli de l'anima (2015), Prufümmi e savùi (2015), Cumme feuïe (2019), Bunn-a notte (2019), Primmaveja (2019).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "savonese",
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://www.acampanassa.it/beppin-da-ca2015/",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/poesia"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1740,
+      "titolo": "Manoscritto Ricci 178 — Poesie in Lengua Zeneise",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Codice del 1740 in otto libri di poesie in lengua zeneise.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ms._Ricci_178",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1750,
+      "titolo": "Manoscritto Ricci 1080 (parti I e II)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Autori vari",
+      "nota": "Unico codice settecentesco in due sezioni: rime genovesi/villane (Cingaresca, Allegri zoventura, Prescinsuoere accatté) e frottole anteriori.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Ms._Ricci_1080-1",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1450,
+      "titolo": "Manoscritto Berio m.r. II 1.6 (25 laudi e prose religiose)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo",
+      "nota": "Codice quattrocentesco conservato alla Biblioteca Berio.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese antico",
+      "localita": "Genova",
+      "fonte_url": "https://archive.org/details/ge-0036-m.r.-ii.-1.6-poesie-e-versi-in-dialetto-genovese",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1450,
+      "titolo": "Manoscritto Italien 112",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo",
+      "nota": "Manoscritto con testi religiosi in volgare genovese.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese antico",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:Manoscriti",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1480,
+      "titolo": "Manoscritto Traversagno — Sancta Elizabet",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Guglielmo Traversagno (copia/tradizione)",
+      "nota": "Testo religioso antico in volgare ligure.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure antico",
+      "localita": "Liguria",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:Manoscriti",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1450,
+      "titolo": "Manoscritto Ms. E IV 3",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo",
+      "nota": "Codice manoscritto censito nell'indice Wikivivàgna Manoscriti.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure antico",
+      "localita": "Liguria",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:Manoscriti",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ]
+    },
+    {
+      "anno": 1455,
+      "titolo": "Supplica degli Ebrei de Cafà (1455)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Documento coloniale genovese",
+      "nota": "Documento del 1455 da Caffa in volgare d'ambito genovese.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese antico",
+      "localita": "Genova",
+      "fonte_url": "https://lij.wikisource.org/wiki/Categor%C3%AEa:Manoscriti",
+      "di_genova": true,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ]
+    },
+    {
+      "anno": 1425,
+      "titolo": "Lettera di Cristoforo Sacco (ante 1430)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Cristoforo Sacco",
+      "nota": "Testimonianza epistolare in volgare del Ponente ligure (ante 1430).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure ponentino antico",
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://www.storiapatriasavona.it/notizie/testi-medievali-in-volgare-del-ponente-ligure-edizione-e-commento-linguistico-elisa-daddino-storia-patria-4-marzo-2026/",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1425,
+      "titolo": "Foglio di grammatica latino-volgare di Savona (ante 1430)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo savonese",
+      "nota": "Frammento grammaticale latino-volgare del Ponente ligure (ante 1430).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure ponentino antico",
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://www.storiapatriasavona.it/notizie/testi-medievali-in-volgare-del-ponente-ligure-edizione-e-commento-linguistico-elisa-daddino-storia-patria-4-marzo-2026/",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1425,
+      "titolo": "Foglio di preghiere di Savona (ante 1430)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Anonimo savonese",
+      "nota": "Frammento devozionale in volgare del Ponente ligure (ante 1430).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure ponentino antico",
+      "localita": "Savonese (SV)",
+      "fonte_url": "https://www.storiapatriasavona.it/notizie/testi-medievali-in-volgare-del-ponente-ligure-edizione-e-commento-linguistico-elisa-daddino-storia-patria-4-marzo-2026/",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Savonese"
+      ]
+    },
+    {
+      "anno": 1474,
+      "titolo": "Capitolo volgare dello Statuto di Apricale (1474)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Comunità di Apricale",
+      "nota": "Statuto medievale con capitolo in volgare occidentale (1474).",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "ligure occidentale antico",
+      "localita": "Imperiese / Ponente (IM)",
+      "fonte_url": "",
+      "di_genova": false,
+      "percorsi": [
+        "scritti/manoscritti"
+      ],
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese"
+      ]
+    },
+    {
+      "anno": 1380,
+      "titolo": "Trattato dei Genovesi col Chan dei Tartari (1380–1381)",
+      "titolo_grafia": "",
+      "ipa": "",
+      "autori": "Cancelleria genovese di Caffa",
+      "nota": "Due originali membranacei del 1380-1381 in volgare diplomatico genovese.",
+      "grafia_ufficiale": false,
+      "variante_linguistica": "genovese antico",
+      "localita": "Genova",
+      "fonte_url": "https://www.jstor.org/stable/pdf/44460226.pdf",
       "di_genova": true,
       "percorsi": [
         "scritti/manoscritti"
@@ -25624,6 +28437,267 @@
       ],
       "fonte_url": "https://it.wikipedia.org/wiki/Dialetti_della_Liguria",
       "nota": "Voce enciclopedica di inquadramento generale su classificazione e geografia dei dialetti liguri."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Società Ligure di Storia Patria — Manoscritti e Biblioteca Digitale",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Savonese"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.storiapatriagenova.it/Mano.aspx",
+      "nota": "Inventari manoscritti, fondi Ricci e Molfino digitalizzati, periodici storici della Liguria."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Biblioteca Universitaria di Genova — Fondi manoscritti",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.bibliotecauniversitaria.ge.it/collezioni/raccolte/fondi-manoscritti-e-documentari/fondo-manoscritti.html",
+      "nota": "Catalogo e fondi manoscritti storici genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Biblioteca Civica Berio — Sezione di Conservazione",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.bibliotechedigenova.it/contenuto/sezione-di-conservazione",
+      "nota": "Raccolte manoscritte e stampe antiche genovesi."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Manus Online (ICCU) — Catalogo dei manoscritti italiani",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://manus.iccu.sbn.it/",
+      "nota": "Censimento nazionale dei manoscritti conservati nelle biblioteche liguri e italiane."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Archivio di Stato di Genova — Inventario manoscritti",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://archiviodistatogenova.cultura.gov.it/fileadmin/risorse/pdf/62_Salone_Manoscritti.pdf",
+      "nota": "Inventario storico dei fondi manoscritti dell'Archivio di Stato."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Rai Teche — Bibliomediateche e Archivio Folklore Liguria",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "registrazioni/etnografiche"
+      ],
+      "fonte_url": "https://www.teche.rai.it/2014/11/archivio-del-folklore-musicale-italiano-liguria/",
+      "nota": "Archivio audio del folklore musicale ligure (1962, 1965) e fondi radio-televisivi Govi/Marzari."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Centro Dialetti Regione Liguria — Archivio audio",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "registrazioni/etnografiche"
+      ],
+      "fonte_url": "https://www.regione.liguria.it/homepage-cultura/cosa-cerchi/centro-dialetti-tradizioni/centro-dialetti-audio.html",
+      "nota": "Registrazioni audio istituzionali di canti, filastrocche e parlate liguri."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Istituto Ernesto de Martino — La Nastroteca",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali",
+        "registrazioni/etnografiche"
+      ],
+      "fonte_url": "https://www.iedm.it/archivio/la-nastroteca/",
+      "nota": "Registrazioni etnomusicologiche sul campo in Liguria."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Wikimedia Commons — Audio files in Ligurian",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Provincia di Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://commons.wikimedia.org/wiki/Category:Audio_files_in_Ligurian",
+      "nota": "Raccolta libera di file audio e pronunce in genovese e varietà liguri."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Gazzettino Sampierdarenese — Archivio storico digitale",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Genova",
+      "aree_ling": [
+        "genova"
+      ],
+      "territori": [
+        "Genova"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "https://www.seseditoria.it/gazzettino/ArchivioGazzettinoSampierdarenese.html",
+      "nota": "Archivio digitalizzato dei fascicoli dal 1972 al 2026."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Consulta Ligure — Bibliografia lessicale",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Liguria",
+      "aree_ling": [
+        "genova",
+        "altre_liguri"
+      ],
+      "territori": [
+        "Genova",
+        "Savonese",
+        "Imperiese",
+        "Spezzino"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "http://www.cadepuio.it/bibliografia.html",
+      "nota": "Bibliografia di riferimento sui vocabolari e studi delle parlate liguri."
+    },
+    {
+      "anno": 2026,
+      "anno_label": "Web",
+      "titolo": "Centro Studi Ponentini — Riviste e periodici liguri",
+      "titolo_grafia": "",
+      "ipa": "",
+      "localita": "Ponente ligure",
+      "aree_ling": [
+        "altre_liguri"
+      ],
+      "territori": [
+        "Imperiese",
+        "Savonese"
+      ],
+      "percorsi": [
+        "web/archivi_digitali"
+      ],
+      "fonte_url": "http://www.centrostudiponentini.it/bibliografia/riviste_e_periodici.html",
+      "nota": "Repertorio bibliografico delle testate e riviste del Ponente ligure."
     }
   ],
   "rami_territoriali": [
