@@ -1153,6 +1153,17 @@ class RichiestaProponiParola(BaseModel):
     pin: str = ""
 
 
+class RichiestaProponiCorrezione(BaseModel):
+    direzione: str = "it_to_lij"
+    originale: str
+    traduzione_app: str = ""
+    correzione_utente: str
+    voto: int = 0
+    nota: str = ""
+    username: str = ""
+    pin: str = ""
+
+
 class RichiestaAdminPropostaAzione(BaseModel):
     username: str = ""
     pin: str
@@ -2184,6 +2195,61 @@ def api_dizionario_categorie():
 
 
 @app.post("/api/dizionario/proponi")
+def _invia_notifica_email_bg(oggetto: str, corpo: str):
+    def _worker():
+        dest = os.environ.get("CONTATTO_EMAIL", "tigpiu@outlook.com").strip() or "tigpiu@outlook.com"
+        resend_key = os.environ.get("RESEND_API_KEY", "").strip()
+        if resend_key:
+            try:
+                import urllib.request
+                payload = json.dumps({
+                    "from": os.environ.get("RESEND_FROM", "tIG+ <onboarding@resend.dev>").strip(),
+                    "to": [dest],
+                    "subject": oggetto,
+                    "text": corpo,
+                }).encode("utf-8")
+                req_http = urllib.request.Request(
+                    "https://api.resend.com/emails",
+                    data=payload,
+                    headers={"Authorization": f"Bearer {resend_key}", "Content-Type": "application/json"},
+                    method="POST",
+                )
+                with urllib.request.urlopen(req_http, timeout=10):
+                    pass
+                return
+            except Exception as e:
+                print(f"[Avviso Resend email] {e}", flush=True)
+        smtp_host = os.environ.get("SMTP_HOST", "").strip()
+        smtp_user = os.environ.get("SMTP_USER", "").strip()
+        smtp_pass = os.environ.get("SMTP_PASS", "").strip()
+        if smtp_host and smtp_user and smtp_pass:
+            try:
+                import smtplib
+                from email.message import EmailMessage
+                msg = EmailMessage()
+                msg["Subject"] = oggetto
+                msg["From"] = smtp_user
+                msg["To"] = dest
+                msg.set_content(corpo)
+                port = int(os.environ.get("SMTP_PORT", "465"))
+                if port == 465:
+                    with smtplib.SMTP_SSL(smtp_host, port, timeout=10) as s:
+                        s.login(smtp_user, smtp_pass)
+                        s.send_message(msg)
+                else:
+                    with smtplib.SMTP(smtp_host, port, timeout=10) as s:
+                        s.starttls()
+                        s.login(smtp_user, smtp_pass)
+                        s.send_message(msg)
+            except Exception as e:
+                print(f"[Avviso SMTP email] {e}", flush=True)
+    try:
+        import threading
+        threading.Thread(target=_worker, daemon=True).start()
+    except Exception:
+        pass
+
+
 def api_dizionario_proponi(request: Request, req: RichiestaProponiParola):
     _controlla_rate_limit(request, "proponi_min", 3, 60)
     cfg_corrente = carica_app_config() if "carica_app_config" in globals() else {}
@@ -2221,9 +2287,66 @@ def api_dizionario_proponi(request: Request, req: RichiestaProponiParola):
             },
             tabella="proposte_parole",
         )
+        _invia_notifica_email_bg(
+            f"[tIG+] Nuova proposta parola: {parola_it}",
+            f"Parola italiana: {parola_it}\nProposta zenéize: {proposta_lij or '-'}\nNota: {nota or '-'}",
+        )
         return {"ok": True}
     except Exception:
         raise HTTPException(status_code=503, detail="Servizio proposte momentaneamente non disponibile.")
+
+
+@app.post("/api/traduttore/proponi_correzione")
+def api_traduttore_proponi_correzione(request: Request, req: RichiestaProponiCorrezione):
+    _controlla_rate_limit(request, "proponi_corr_min", 6, 60)
+    utente_ok = None
+    if (req.username or "").strip() and (req.pin or "").strip():
+        try:
+            utente_ok = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
+        except HTTPException:
+            utente_ok = None
+    if utente_ok is not None:
+        _controlla_rate_limit(request, f"proponi_corr_u_{utente_ok['username']}", 20, 86400)
+    else:
+        _controlla_rate_limit(request, "proponi_corr_g", 8, 86400)
+    orig = re.sub(r"\s+", " ", (req.originale or "")).strip()
+    corr = re.sub(r"\s+", " ", (req.correzione_utente or "")).strip()
+    trad_app = re.sub(r"\s+", " ", (req.traduzione_app or "")).strip()
+    nota_u = re.sub(r"\s+", " ", (req.nota or "")).strip()
+    if len(orig) < 1 or len(corr) < 1:
+        raise HTTPException(status_code=400, detail="Scrivi la correzione suggerita prima di inviare.")
+    dir_tag = "IT->ZE" if (req.direzione or "").startswith("it") else "ZE->IT"
+    parola_it_val = f"[CORREZIONE {dir_tag}] {orig}"[:240]
+    proposta_lij_val = corr[:240]
+    parti_nota = []
+    if trad_app:
+        parti_nota.append(f"App: {trad_app}")
+    if 1 <= (req.voto or 0) <= 10:
+        parti_nota.append(f"Voto: {req.voto}/10")
+    if utente_ok is not None:
+        parti_nota.append(f"Utente: {utente_ok['username']}")
+    if nota_u:
+        parti_nota.append(nota_u)
+    nota_val = " | ".join(parti_nota)[:240]
+    try:
+        _supa_req(
+            "POST",
+            "",
+            {
+                "parola_it": parola_it_val,
+                "proposta_lij": proposta_lij_val,
+                "nota": nota_val,
+                "stato": "in_attesa",
+            },
+            tabella="proposte_parole",
+        )
+        _invia_notifica_email_bg(
+            f"[tIG+] Segnalazione correzione ({dir_tag})",
+            f"Direzione: {dir_tag}\nOriginale: {orig}\nTraduzione app: {trad_app or '-'}\nCorrezione suggerita: {corr}\nDettagli: {nota_val or '-'}",
+        )
+        return {"ok": True}
+    except Exception:
+        raise HTTPException(status_code=503, detail="Servizio segnalazioni momentaneamente non disponibile.")
 
 
 @app.get("/coniuga")
@@ -2315,6 +2438,10 @@ def segnala_grafia_errata(request: Request, req: RichiestaSegnalaGrafia):
             )
         except Exception as e:
             print(f"[Avviso segnala_grafia Supabase] {e}", flush=True)
+    _invia_notifica_email_bg(
+        "[tIG+] Segnalazione errore grafia",
+        f"Originale: {orig}\nGrafia app: {g_app or '-'}\nSuggerita: {val_lij}",
+    )
     return {"ok": True}
 
 
@@ -2448,10 +2575,11 @@ def admin_proposte_lista(req: RichiestaAdminAuth):
 def admin_proposte_azione(req: RichiestaAdminPropostaAzione):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     az = (req.azione or "").strip().lower()
-    if az not in ("approva", "scarta"):
+    if az not in ("approva", "scarta", "gestita"):
         raise HTTPException(status_code=400, detail="Azione non valida.")
-    if az == "scarta":
-        _supa_req("PATCH", f"?id=eq.{req.id}", {"stato": "scartata"}, tabella="proposte_parole")
+    if az in ("scarta", "gestita"):
+        nuovo_st = "scartata" if az == "scarta" else "gestita"
+        _supa_req("PATCH", f"?id=eq.{req.id}", {"stato": nuovo_st}, tabella="proposte_parole")
         return {"ok": True}
     it_ok = re.sub(r"\s+", " ", (req.parola_it or "")).strip().lower()
     lij_ok = re.sub(r"\s+", " ", (req.proposta_lij or "")).strip()
