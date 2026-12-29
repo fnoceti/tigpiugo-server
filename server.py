@@ -2095,20 +2095,37 @@ def _diz_es_a_it(q_es: str) -> str:
         return ""
     if k in _ES_IT_DIZ_CACHE:
         return _ES_IT_DIZ_CACHE[k]
-    ris = _traduci_fallback_web(q_es, "es", "it")
-    if not ris and os.environ.get("GEMINI_API_KEY"):
-        try:
-            prompt = f"Traduci in italiano la parola spagnola seguente (solo 1-2 parole equivalenti, senza note): {q_es}"
-            txt, _ = _chiama_gemini(prompt, "Sei un dizionario bilingue spagnolo-italiano sintetico.")
-            ris = (txt or "").strip().splitlines()[0].strip()
-        except Exception:
-            ris = ""
-    ris = re.sub(r"^(il |lo |la |i |gli |le |l'|un |una |uno )", "", (ris or "").strip().lower()).strip()
+    cands = []
+    try:
+        import urllib.request, urllib.parse
+        qu = urllib.parse.quote(q_es)
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=es&tl=it&dt=t&dt=bd&q={qu}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=8) as r:
+            arr = json.loads(r.read().decode("utf-8"))
+        # Dizionario sinonimi (dt=bd)
+        if len(arr) > 1 and isinstance(arr[1], list):
+            for grp in arr[1]:
+                if isinstance(grp, list) and len(grp) > 1 and isinstance(grp[1], list):
+                    for w in grp[1][:3]:
+                        ws = re.sub(r"^(il |lo |la |i |gli |le |l'|un |una |uno )", "", str(w).strip().lower()).strip()
+                        if ws and ws not in cands:
+                            cands.append(ws)
+        # Traduzione diretta (dt=t)
+        if arr and isinstance(arr[0], list):
+            t_dir = "".join(seg[0] for seg in arr[0] if seg and seg[0]).strip().lower()
+            t_dir = re.sub(r"^(il |lo |la |i |gli |le |l'|un |una |uno )", "", t_dir).strip()
+            if t_dir and t_dir not in cands:
+                cands.append(t_dir)
+    except Exception:
+        pass
+    ris = ", ".join(cands[:3])
     if ris:
         if len(_ES_IT_DIZ_CACHE) > 2000:
             _ES_IT_DIZ_CACHE.clear()
         _ES_IT_DIZ_CACHE[k] = ris
     return ris
+
 
 
 def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
@@ -2153,39 +2170,53 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"
     query_orig = (q or "").strip()
     if lang_norm != "es" or not query_orig:
         return _cerca_tig_core(request, q=q, verso=verso)
+
     q_cerca = query_orig
+    it_eq = ""
     if verso == "it":
-        k_es = query_orig.lower()
-        q_it = _ES_TO_IT_WORD_CACHE.get(k_es)
-        if q_it is None and os.environ.get("GEMINI_API_KEY"):
-            try:
-                q_it_raw, _ = _chiama_gemini(
-                    f"Traduci in italiano (una sola parola o breve espressione equivalente da dizionario, senza punto nè note) questo termine spagnolo: {query_orig}",
-                    "Sei un dizionario spagnolo-italiano sintetico. Rispondi solo con il lemma italiano.",
-                )
-                q_it = re.sub(r"[\s]+", " ", (q_it_raw or "").strip().strip(".\"'")).strip()
-                if q_it:
-                    if len(_ES_TO_IT_WORD_CACHE) > 1000:
-                        _ES_TO_IT_WORD_CACHE.clear()
-                    _ES_TO_IT_WORD_CACHE[k_es] = q_it
-            except Exception:
-                q_it = ""
-        if q_it:
-            q_cerca = q_it
+        it_eq = _diz_es_a_it(query_orig)
+        if it_eq:
+            q_cerca = it_eq.split(",")[0].strip() or query_orig
+
     res = _cerca_tig_core(request, q=q_cerca, verso=verso)
-    if verso == "it" and q_cerca != query_orig and not res.get("risultati"):
+    if verso == "it" and it_eq and "," in it_eq and len(res.get("risultati") or []) < 4:
+        es_seen = {(x.get("ita"), x.get("zen")) for x in (res.get("risultati") or [])}
+        for alt in [x.strip() for x in it_eq.split(",")[1:3] if x.strip()]:
+            r_alt = _cerca_tig_core(request, q=alt, verso=verso)
+            for x in (r_alt.get("risultati") or []):
+                k_x = (x.get("ita"), x.get("zen"))
+                if k_x not in es_seen:
+                    es_seen.add(k_x)
+                    res.setdefault("risultati", []).append(x)
+    if verso == "it" and q_cerca.lower() != query_orig.lower() and not (res.get("risultati") or []):
         res = _cerca_tig_core(request, q=query_orig, verso=verso)
-    ris_list = res.get("risultati") or []
-    if ris_list:
-        da_trad = [str(r.get("it") or "") for r in ris_list[:15]]
-        tradotte = _traduci_lista_it_a_es(da_trad)
-        nuovi = []
-        for idx, r in enumerate(ris_list):
-            copia = dict(r)
-            if idx < len(tradotte) and tradotte[idx]:
-                copia["it"] = tradotte[idx]
-            nuovi.append(copia)
-        res = {**res, "risultati": nuovi}
+
+    out = res.get("risultati") or []
+    if out:
+        da_trad = []
+        for r in out:
+            ita_pul = re.sub(r"/\d+\b", "", (r.get("ita") or "")).strip()
+            if ita_pul:
+                da_trad.append(ita_pul)
+            if r.get("verbo_it"):
+                da_trad.append(str(r["verbo_it"]).strip())
+        mappa_es = _diz_batch_it_a_es(da_trad)
+        for r in out:
+            ita_pul = re.sub(r"/\d+\b", "", (r.get("ita") or "")).strip()
+            if ita_pul in mappa_es:
+                r["ita_it"] = r.get("ita")
+                r["ita"] = mappa_es[ita_pul]
+            vit = str(r.get("verbo_it") or "").strip()
+            if vit and vit in mappa_es:
+                r["verbo_it"] = mappa_es[vit]
+            for f in (r.get("forme") or []):
+                lbl = (f.get("label") or "")
+                if lbl == "💡 Trovato in Zenéize:":
+                    f["label"] = "💡 Encontrado en Zenéize:"
+                elif lbl == "💡 Trovato in Italiano:":
+                    f["label"] = "💡 Encontrado en Español:"
+                elif lbl == "💡 Forse cercavi:":
+                    f["label"] = "💡 ¿Quizás buscabas?"
     return res
 
 
@@ -2394,10 +2425,20 @@ def _pulisci_forme_zen_rimario(testo_zen: str) -> list[str]:
     return out
 
 
+RIMARIO_CACHE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "rimario_cache.json")
+
+
 def _get_rimario_idx():
     global _RIMARIO_CACHE
     if _RIMARIO_CACHE is not None:
         return _RIMARIO_CACHE
+    if os.path.exists(RIMARIO_CACHE_PATH):
+        try:
+            d_rim = json.load(open(RIMARIO_CACHE_PATH, encoding="utf-8"))
+            _RIMARIO_CACHE = (d_rim.get("stretta", {}), d_rim.get("larga", {}))
+            return _RIMARIO_CACHE
+        except Exception:
+            pass
     with _RIMARIO_LOCK:
         if _RIMARIO_CACHE is not None:
             return _RIMARIO_CACHE
