@@ -2095,16 +2095,14 @@ def _diz_es_a_it(q_es: str) -> str:
         return ""
     if k in _ES_IT_DIZ_CACHE:
         return _ES_IT_DIZ_CACHE[k]
-    ris = ""
-    if os.environ.get("GEMINI_API_KEY"):
+    ris = _traduci_fallback_web(q_es, "es", "it")
+    if not ris and os.environ.get("GEMINI_API_KEY"):
         try:
-            prompt = f"Traduci in italiano la parola o breve espressione spagnola seguente (restituisci solo 1-2 parole equivalenti separate da virgola, senza note): {q_es}"
+            prompt = f"Traduci in italiano la parola spagnola seguente (solo 1-2 parole equivalenti, senza note): {q_es}"
             txt, _ = _chiama_gemini(prompt, "Sei un dizionario bilingue spagnolo-italiano sintetico.")
             ris = (txt or "").strip().splitlines()[0].strip()
         except Exception:
             ris = ""
-    if not ris:
-        ris = _traduci_fallback_web(q_es, "es", "it")
     ris = re.sub(r"^(il |lo |la |i |gli |le |l'|un |una |uno )", "", (ris or "").strip().lower()).strip()
     if ris:
         if len(_ES_IT_DIZ_CACHE) > 2000:
@@ -2130,8 +2128,10 @@ def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
     for i in range(0, len(chunk), 15):
         sub = chunk[i:i+15]
         joined = "\n".join(sub)
-        tr_joined = _traduci_uscita_straniera(joined, "spagnolo")
-        parts = [p.strip() for p in tr_joined.splitlines()]
+        tr_joined = _traduci_fallback_web(joined, "it", "es")
+        if not tr_joined:
+            tr_joined = _traduci_uscita_straniera(joined, "spagnolo")
+        parts = [p.strip() for p in (tr_joined or "").splitlines() if p.strip()]
         if len(parts) == len(sub):
             for orig_t, es_t in zip(sub, parts):
                 val = es_t or orig_t
@@ -2141,13 +2141,12 @@ def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
                 mappa[orig_t] = val
         else:
             for orig_t in sub:
-                val = _traduci_uscita_straniera(orig_t, "spagnolo")
+                val = _traduci_fallback_web(orig_t, "it", "es") or orig_t
                 _IT_ES_DIZ_CACHE[orig_t] = val
                 mappa[orig_t] = val
     return mappa
 
 
-@app.get("/cerca_tig")
 def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"):
     lang_norm = (lang or "it").strip().lower()
     query_orig = (q or "").strip()
