@@ -28,11 +28,11 @@
     "email_corpo_default": "Ciao,\n",
     "logo_url": "",
     "sottotitolo_app": "VERSIONE BETA",
-    "avviso_app": "🆕 [B]Novità in Scopri ⭐:[/B] crea le [R]Cards[/R] con i colori liguri, verifica la [R]Grafîa[/R], ascolta le voci e prova il [R]Quiz[/R]!",
+    "avviso_app": "",
     "tocchi_segreti": 3,
     "mostra_frase_giorno": true,
     "pronuncia_attiva": false,
-    "avviso_tab": "scopri",
+    "avviso_tab": "",
     "link_app": "https://tigpiu.app"
   },
   "tab_etichette": {
@@ -742,7 +742,7 @@
         },
         {
           "id": "spazio",
-          "titolo": "Spazio",
+          "titolo": "Toponimi",
           "sottotitolo": "Genova, Liguria e luoghi",
           "colore": "#F0FFF0",
           "bordo": "#8FBC8F",
@@ -753,7 +753,7 @@
         },
         {
           "id": "tempo",
-          "titolo": "Tempo",
+          "titolo": "Storia",
           "sottotitolo": "Storia, autori e testi",
           "colore": "#F5E6C8",
           "bordo": "#A67C37",
@@ -789,7 +789,7 @@
     },
     "moduli_ui": {
       "spazio": {
-        "titolo": "Spazio — Geografia de Zêna e da Ligùria",
+        "titolo": "Toponimi — Geografia de Zêna e da Ligùria",
         "descrizione": "Toponimi ufficiali in Grafîa Ofiçiâ, quartieri, riviere e parole locali del territorio.",
         "colore_sfondo": "#F0FFF0",
         "colore_bordo": "#8FBC8F",
@@ -808,7 +808,7 @@
         "btn_pronunce": "Nomi locali"
       },
       "tempo": {
-        "titolo": "Tempo — Stöia do Zenéize",
+        "titolo": "Storia — Stöia do Zenéize",
         "descrizione": "Percorso cronologico tra poeti, prosatori, vocabolari storici e protagonisti della lingua.",
         "colore_sfondo": "#F5E6C8",
         "colore_bordo": "#A67C37",
