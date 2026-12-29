@@ -1074,6 +1074,7 @@ class RichiestaTraduzione(BaseModel):
     testo: str
     direzione: str = "it_to_lij"
     stile: str = "entrambe"
+    lang: str = "it"
 
 
 class RichiestaTraduciFile(BaseModel):
@@ -1081,6 +1082,7 @@ class RichiestaTraduciFile(BaseModel):
     contenuto_base64: str
     direzione: str = "it_to_lij"
     stile: str = "entrambe"
+    lang: str = "it"
 
 
 class RispostaItToLijEntrambe(BaseModel):
@@ -1484,10 +1486,16 @@ def _sembra_lingua_straniera(testo: str, voci_g: list) -> bool:
     return str_hits >= 2 and str_hits > (it_hits * 2)
 
 
-def _ponte_straniero_a_italiano(testo: str) -> str:
+_FRASE_GIORNO_TRAD_CACHE = {}
+_ES_TO_IT_WORD_CACHE = {}
+_IT_TO_ES_GLOSS_CACHE = {}
+
+
+def _ponte_straniero_a_italiano(testo: str, lingua_src: str = "") -> str:
     try:
+        da_lingua = f" dallo {lingua_src}" if lingua_src else ""
         prompt = (
-            "Traduci fedelmente il seguente testo in italiano naturale e chiaro, mantenendo esattamente "
+            f"Traduci fedelmente{da_lingua} il seguente testo in italiano naturale e chiaro, mantenendo esattamente "
             "il significato originale. Rispondi SOLO con la traduzione italiana, senza commenti né virgolette:\n"
             f"{testo}"
         )
@@ -1544,7 +1552,7 @@ def _trova_grafie_fisse_per_frase(testo: str):
     return "", suggerimenti[:8]
 
 
-def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
+def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it") -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
     testo = (testo or "").strip()
@@ -1556,10 +1564,13 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
     if stile not in ("idiomatica", "letterale", "entrambe"):
         stile = "entrambe"
 
+    lang_norm = (lang or "it").strip().lower()
     if direzione == "lij_to_it":
         lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
         if lingua_out:
             testo = testo_pulito_out
+        elif lang_norm == "es":
+            lingua_out = "spagnolo"
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
         b_esatte, b_simili = _cerca_bocciate("lij_to_it", testo)
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
@@ -1622,8 +1633,12 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str) -> dict:
         return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="it"), "per_senso": per_senso, "grafia_corretta": graf}
 
     else:
+        if lang_norm == "es":
+            testo_it = _ponte_straniero_a_italiano(testo, lingua_src="spagnolo")
+            if testo_it:
+                testo = testo_it
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
-        if _sembra_lingua_straniera(testo, voci_g):
+        if lang_norm != "es" and _sembra_lingua_straniera(testo, voci_g):
             testo_it = _ponte_straniero_a_italiano(testo)
             if testo_it:
                 testo = testo_it
@@ -1724,7 +1739,7 @@ Frase:
 def traduci(request: Request, req: RichiestaTraduzione):
     _controlla_rate_limit(request, "traduci_min", 20, 60)
     _controlla_rate_limit(request, "traduci_ora", 150, 3600)
-    return _esegui_traduzione(req.testo, req.direzione, req.stile)
+    return _esegui_traduzione(req.testo, req.direzione, req.stile, lang=req.lang)
 
 
 def _prompt_ocr(direzione: str) -> str:
@@ -1819,7 +1834,7 @@ def traduci_file(request: Request, req: RichiestaTraduciFile):
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
     testo_estratto, troncato = _estrai_testo_da_file(req.nome_file, req.contenuto_base64, req.direzione)
-    ris = _esegui_traduzione(testo_estratto, req.direzione, req.stile)
+    ris = _esegui_traduzione(testo_estratto, req.direzione, req.stile, lang=req.lang)
     return {**ris, "testo_riconosciuto": testo_estratto, "troncato": troncato}
 
 
@@ -2020,8 +2035,75 @@ def _unisci_varianti_zen(z1: str, z2: str) -> str:
     return ", ".join(ris)
 
 
+def _traduci_lista_it_a_es(voci_it: list[str]) -> list[str]:
+    mancanti = [v for v in voci_it if v and v not in _IT_TO_ES_GLOSS_CACHE]
+    if mancanti and os.environ.get("GEMINI_API_KEY"):
+        try:
+            blocco = "\n".join(f"{idx+1}. {val}" for idx, val in enumerate(mancanti))
+            prompt = (
+                "Traduci fedelmente in spagnolo naturale ogni voce italiana numerata qui sotto (significati di dizionario). "
+                "Mantieni lo stesso numero di righe e la numerazione `N. traduzione`, senza aggiungere spiegazioni:\n" + blocco
+            )
+            raw, _ = _chiama_gemini(prompt, "Sei un lessicografo italiano-spagnolo preciso e sintetico.")
+            righe = [r.strip() for r in (raw or "").splitlines() if r.strip()]
+            mappa = {}
+            for r in righe:
+                mm = re.match(r"^(\d+)[.)\-:]\s*(.+)$", r)
+                if mm:
+                    mappa[int(mm.group(1)) - 1] = mm.group(2).strip()
+            for idx, val in enumerate(mancanti):
+                if idx in mappa and mappa[idx]:
+                    _IT_TO_ES_GLOSS_CACHE[val] = mappa[idx]
+        except Exception:
+            pass
+    if len(_IT_TO_ES_GLOSS_CACHE) > 2000:
+        _IT_TO_ES_GLOSS_CACHE.clear()
+    return [_IT_TO_ES_GLOSS_CACHE.get(v, v) for v in voci_it]
+
+
 @app.get("/cerca_tig")
-def cerca_tig(request: Request, q: str = "", verso: str = "it"):
+def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"):
+    lang_norm = (lang or "it").strip().lower()
+    query_orig = (q or "").strip()
+    if lang_norm != "es" or not query_orig:
+        return _cerca_tig_core(request, q=q, verso=verso)
+    q_cerca = query_orig
+    if verso == "it":
+        k_es = query_orig.lower()
+        q_it = _ES_TO_IT_WORD_CACHE.get(k_es)
+        if q_it is None and os.environ.get("GEMINI_API_KEY"):
+            try:
+                q_it_raw, _ = _chiama_gemini(
+                    f"Traduci in italiano (una sola parola o breve espressione equivalente da dizionario, senza punto nè note) questo termine spagnolo: {query_orig}",
+                    "Sei un dizionario spagnolo-italiano sintetico. Rispondi solo con il lemma italiano.",
+                )
+                q_it = re.sub(r"[\s]+", " ", (q_it_raw or "").strip().strip(".\"'")).strip()
+                if q_it:
+                    if len(_ES_TO_IT_WORD_CACHE) > 1000:
+                        _ES_TO_IT_WORD_CACHE.clear()
+                    _ES_TO_IT_WORD_CACHE[k_es] = q_it
+            except Exception:
+                q_it = ""
+        if q_it:
+            q_cerca = q_it
+    res = _cerca_tig_core(request, q=q_cerca, verso=verso)
+    if verso == "it" and q_cerca != query_orig and not res.get("risultati"):
+        res = _cerca_tig_core(request, q=query_orig, verso=verso)
+    ris_list = res.get("risultati") or []
+    if ris_list:
+        da_trad = [str(r.get("it") or "") for r in ris_list[:15]]
+        tradotte = _traduci_lista_it_a_es(da_trad)
+        nuovi = []
+        for idx, r in enumerate(ris_list):
+            copia = dict(r)
+            if idx < len(tradotte) and tradotte[idx]:
+                copia["it"] = tradotte[idx]
+            nuovi.append(copia)
+        res = {**res, "risultati": nuovi}
+    return res
+
+
+def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
     _controlla_rate_limit(request, "diz_min", 60, 60)
     _controlla_rate_limit(request, "diz_ora", 500, 3600)
     query = q.strip()
@@ -3498,9 +3580,23 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
     limit = max(1, min(50, limit))
     giorno = None
     if lista:
-        idx_g = datetime.date.today().toordinal() % len(lista)
+        oggi_obj = datetime.date.today()
+        idx_g = oggi_obj.toordinal() % len(lista)
         g = lista[idx_g]
-        giorno = {"lij": g.get("lij", ""), "it": g.get("it", ""), "titolo": g.get("titolo", "")}
+        g_lij = g.get("lij", "")
+        g_it = g.get("it", "")
+        g_es = (g.get("es") or "").strip()
+        if not g_es and g_it and os.environ.get("GEMINI_API_KEY"):
+            k_fg = (oggi_obj.isoformat(), g_lij, "es")
+            if k_fg in _FRASE_GIORNO_TRAD_CACHE:
+                g_es = _FRASE_GIORNO_TRAD_CACHE[k_fg]
+            else:
+                g_es = _traduci_uscita_straniera(g_it, "spagnolo")
+                if g_es and g_es != g_it:
+                    if len(_FRASE_GIORNO_TRAD_CACHE) > 20:
+                        _FRASE_GIORNO_TRAD_CACHE.clear()
+                    _FRASE_GIORNO_TRAD_CACHE[k_fg] = g_es
+        giorno = {"lij": g_lij, "it": g_it, "es": g_es, "titolo": g.get("titolo", "")}
     q_clean = (q or "").strip()
     if q_clean:
         qn_it = normalizza_it(q_clean).strip()
