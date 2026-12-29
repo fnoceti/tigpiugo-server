@@ -2179,11 +2179,11 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"
             q_cerca = it_eq.split(",")[0].strip() or query_orig
 
     res = _cerca_tig_core(request, q=q_cerca, verso=verso)
-    if verso == "it" and it_eq and "," in it_eq and len(res.get("risultati") or []) < 4:
+    if verso == "it" and it_eq and "," in it_eq:
         es_seen = {(x.get("ita"), x.get("zen")) for x in (res.get("risultati") or [])}
         for alt in [x.strip() for x in it_eq.split(",")[1:3] if x.strip()]:
             r_alt = _cerca_tig_core(request, q=alt, verso=verso)
-            for x in (r_alt.get("risultati") or []):
+            for x in (r_alt.get("risultati") or [])[:4]:
                 k_x = (x.get("ita"), x.get("zen"))
                 if k_x not in es_seen:
                     es_seen.add(k_x)
