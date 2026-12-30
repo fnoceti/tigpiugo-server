@@ -1212,6 +1212,10 @@ class RichiestaInviaAudio(BaseModel):
     testo_lij: str
     audio_base64: str
     estensione: str = "m4a"
+    consenso_diritti: bool = True
+    attribuzione: bool = False
+    nome_attrib: str = ""
+    cognome_attrib: str = ""
 
 
 class RichiestaSegnalaFrase(BaseModel):
@@ -3091,6 +3095,8 @@ def admin_utenti_crea(req: RichiestaCreaUtente):
     sesso, ruolo, pwd = req.sesso.strip().lower(), req.ruolo.strip().lower(), req.password_utente.strip()
     if not nome or not cognome or not pwd:
         raise HTTPException(status_code=400, detail="Compila nome, cognome e password.")
+    if sesso == "f": sesso = "xx"
+    elif sesso == "m": sesso = "xy"
     if sesso not in ("xx", "xy") or ruolo not in ("lettore", "admin"):
         raise HTTPException(status_code=400, detail="Sesso o ruolo non validi.")
     uname = f"{_slug_nome(cognome)}.{_slug_nome(nome)}"
@@ -3136,6 +3142,41 @@ def lettori_prossima_frase(req: RichiestaProssimaFrase):
     return {"finito": prossima is None, "frase": prossima, "fatte": len(fatte_ids), "totale": len(FRASI_LETTURA), "prossimo_numerale": max_num + 1}
 
 
+_ALFA_ANON = "0123456789abcdefghijklmnopqrstuvwz"
+
+def _codice_anonimo_lettore(uname: str) -> str:
+    salt = os.environ.get("ANON_READER_SALT", "teiga-anon-reader-salt-2026")
+    val = int.from_bytes(hashlib.sha256(f"{salt}:{uname.strip().lower()}".encode("utf-8")).digest()[:8], "big")
+    out = []
+    for _ in range(6):
+        out.append(_ALFA_ANON[val % len(_ALFA_ANON)]); val //= len(_ALFA_ANON)
+    return "".join(out)
+
+def _salva_associazione_dedicata(cod_pref: str, nome: str, cognome: str, nome_file: str):
+    rec = {
+        "codice": cod_pref,
+        "nome": nome.strip()[:80],
+        "cognome": cognome.strip()[:80],
+        "cessione_diritti": True,
+        "ultimo_file": nome_file,
+        "aggiornato_il": datetime.datetime.utcnow().isoformat() + "Z",
+    }
+    try:
+        fp = os.path.join(os.path.dirname(__file__), "associazioni_nomi_codici.json")
+        db = {}
+        if os.path.exists(fp):
+            with open(fp, "r", encoding="utf-8") as f:
+                db = json.load(f)
+        db[cod_pref] = rec
+        with open(fp, "w", encoding="utf-8") as f:
+            json.dump(db, f, ensure_ascii=False, indent=2)
+    except Exception:
+        pass
+    try:
+        _supa_storage("POST", f"object/audio_tig/_attribuzioni/{cod_pref}.json", body_bytes=json.dumps(rec, ensure_ascii=False, indent=2).encode("utf-8"), content_type="application/json")
+    except Exception:
+        pass
+
 @app.post("/lettori/invia_audio")
 def lettori_invia_audio(req: RichiestaInviaAudio):
     u = _verifica_utente(req.username, req.pin, ruoli_permessi=("lettore", "admin", "god"))
@@ -3150,9 +3191,13 @@ def lettori_invia_audio(req: RichiestaInviaAudio):
     next_num = (rows[0]["numerale"] + 1) if rows else 1
     ext = "webm" if "webm" in req.estensione.lower() else "m4a"
     ctype = "audio/webm" if ext == "webm" else "audio/mp4"
-    nome_file = f"{uname}.{sesso}.{next_num:04d}.{ext}"
+    cod6 = _codice_anonimo_lettore(uname)
+    g_tag = "x" if sesso == "xx" else "y"
+    nome_file = f"{cod6}-{g_tag}-{next_num:04d}.{ext}"
     _supa_storage("POST", f"object/audio_tig/{urllib.parse.quote(nome_file)}", body_bytes=audio_bytes, content_type=ctype)
     _supa_req("POST", "", {"username": uname, "sesso": sesso, "numerale": next_num, "nome_file": nome_file, "id_frase": req.id_frase, "testo_lij": req.testo_lij.strip()[:280], "stato": "valido"}, tabella="audio_raccolti")
+    if getattr(req, "attribuzione", False) and (req.nome_attrib or "").strip() and (req.cognome_attrib or "").strip():
+        _salva_associazione_dedicata(f"{cod6}-{g_tag}", req.nome_attrib, req.cognome_attrib, nome_file)
     return {"ok": True, "nome_file": nome_file, "numerale": next_num}
 
 
