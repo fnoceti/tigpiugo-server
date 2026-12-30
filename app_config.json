@@ -68,9 +68,9 @@
     "font_size_risultato": 20,
     "font_size_senso": 15,
     "stile_default": "entrambe",
-    "etichetta_entrambe": "Entrambe",
-    "etichetta_idiomatica": "Per senso",
-    "etichetta_letterale": "Letterale",
+    "etichetta_entrambe": "Tutte",
+    "etichetta_idiomatica": "A senso",
+    "etichetta_letterale": "Precisa",
     "testo_bottone_traduci": "Traduci in {lingua}",
     "titolo_voto": "Valuta la traduzione",
     "soglia_voto_email": 6,
@@ -107,8 +107,8 @@
     ]
   },
   "dizionario": {
-    "etichetta_it": "Cerca in Italiano",
-    "etichetta_lij": "Cerca in Zenéize",
+    "etichetta_it": "it → ze",
+    "etichetta_lij": "ze → it",
     "verso_default": "it",
     "hint_it": "Parola italiana nel dizionario...",
     "hint_lij": "Paròlla zenéize...",

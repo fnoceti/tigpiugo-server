@@ -3576,8 +3576,8 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
     lij_ok = _cap_first(req.lij)
     it_ok = _cap_first(req.it)
     sc = max(0.75, min(1.65, float(req.scale or 1.0)))
-    fs_lij = int((38 if len(lij_ok) > 95 else (46 if len(lij_ok) > 48 else 54)) * sc * callig_lij)
-    fs_it = int((35 if len(it_ok) > 110 else 43) * sc * callig_it)
+    fs_lij = int((48 if len(lij_ok) > 95 else (58 if len(lij_ok) > 48 else 66)) * sc * callig_lij)
+    fs_it = int((44 if len(it_ok) > 110 else 52) * sc * callig_it)
 
     while True:
         f_lij = _carica_font_card(req.font_nome, fs_lij, italic=("calligraf" in fam_low))
@@ -3605,10 +3605,25 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         y += lh_it
 
     # Footer + QR segnaposto
-    f_f1 = _carica_font_card(req.font_nome, 22)
-    f_f2 = _carica_font_card(req.font_nome, 19)
-    draw.text((68, 982), "tIG+ · Traduttore Italiano ↔ Genovese", font=f_f1, fill=foot_c)
-    draw.text((68, 1014), "Scarica l'app su Android & iOS", font=f_f2, fill=foot_c)
+    foot_txt = "tIG+go - scarica l'app"
+    f_sz = 44
+    while f_sz > 24:
+        f_f1 = _carica_font_card(req.font_nome, f_sz)
+        bb_f = draw.textbbox((0, 0), foot_txt, font=f_f1)
+        if (bb_f[2] - bb_f[0]) <= (W - 270):
+            break
+        f_sz -= 2
+    tw_f, th_f = bb_f[2] - bb_f[0], bb_f[3] - bb_f[1]
+    lum1 = (0.299 * bg1[0] + 0.587 * bg1[1] + 0.114 * bg1[2]) / 255.0
+    lum2 = (0.299 * bg2[0] + 0.587 * bg2[1] + 0.114 * bg2[2]) / 255.0
+    needs_pill = lum1 > 0.42 or lum2 > 0.42 or mode != "grad"
+    if needs_pill:
+        px0, py0 = 60, 980
+        px1, py1 = px0 + tw_f + 44, py0 + max(58, th_f + 26)
+        draw.rounded_rectangle([px0, py0, px1, py1], radius=32, fill=(top_c[0], top_c[1], top_c[2], 235), outline=band_c, width=3)
+        draw.text((px0 + 22, py0 + (py1 - py0 - th_f) // 2 - 4), foot_txt, font=f_f1, fill=head_c)
+    else:
+        draw.text((68, 992), foot_txt, font=f_f1, fill=foot_c)
 
     qx, qy, qs = W - 156, 974, 8
     draw.rounded_rectangle([qx - 6, qy - 6, qx + 11 * qs + 6, qy + 11 * qs + 6], radius=8, fill=(255, 255, 255, 255))
