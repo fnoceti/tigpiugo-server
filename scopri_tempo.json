@@ -254,7 +254,7 @@
       ],
       "titolo": "Dizionario Genovese-Italiano di Giuseppe Olivieri",
       "autore": "Giuseppe Olivieri",
-      "descrizione": "Pioniere della lessicografia genovese moderna con due edizioni fondamentali (1841 e 1851), integralmente consultabili nei Dizionari Storici di tIG+.",
+      "descrizione": "Pioniere della lessicografia genovese moderna con due edizioni fondamentali (1841 e 1851), integralmente consultabili nei Dizionari Storici di teIGa.",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1841,
@@ -278,7 +278,7 @@
       ],
       "titolo": "Casaccia, Paganini, P.F.B. e gli scritti di Luigi Persoglio",
       "autore": "Giovanni Casaccia (1851, 1876), Angelo Paganini (1857), P.F.B. (1873), Luigi Persoglio",
-      "descrizione": "La stagione d'oro dei grandi vocabolari dell'800 (tutti e 6 i volumi = 59.315 voci sono ricercabili nei Dizionari Storici di tIG+), affiancata dalla produzione narrativa e religiosa in genovese di padre Luigi Persoglio (su lij.wikisource.org).",
+      "descrizione": "La stagione d'oro dei grandi vocabolari dell'800 (tutti e 6 i volumi = 59.315 voci sono ricercabili nei Dizionari Storici di teIGa), affiancata dalla produzione narrativa e religiosa in genovese di padre Luigi Persoglio (su lij.wikisource.org).",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1851,
@@ -559,7 +559,7 @@
       ],
       "titolo": "Académia Ligùstica do Brénno (zeneize.net), Grafîa Ofiçiâ & TIG",
       "autore": "Fondatori 1970: Aldo Agosto, Luigi De Martini, Carlo P. Pessino, Vito Elio Petrucci, William Piastra · Lessicografi: Fiorenzo Toso (1998), Carlo Olivari (2006) · Web & TIG 2008: Franco Bampi",
-      "descrizione": "Fondata il 24 giugno 1970, promotrice della Bibliografia dialettale ligure (1980, con A Compagna). Dopo il sito pioniere «Ziàrdua» di Conrad Montpetit (2000), il 23 aprile 2008 nasce zeneize.net con la Grafîa Ofiçiâ (volume S.E.S. 2009) e il TIG di Franco Bampi — lo standard di tIG+.",
+      "descrizione": "Fondata il 24 giugno 1970, promotrice della Bibliografia dialettale ligure (1980, con A Compagna). Dopo il sito pioniere «Ziàrdua» di Conrad Montpetit (2000), il 23 aprile 2008 nasce zeneize.net con la Grafîa Ofiçiâ (volume S.E.S. 2009) e il TIG di Franco Bampi — lo standard di teIGa.",
       "citazione_ze": "",
       "citazione_it": "",
       "ordine_anno": 1970,
@@ -967,7 +967,7 @@
       "autori": "Giuseppe Olivieri",
       "editore": "Genova (Ferrando)",
       "grafia_ufficiale": false,
-      "nota": "Consultabile nei Dizionari Storici di tIG+.",
+      "nota": "Consultabile nei Dizionari Storici di teIGa.",
       "variante_linguistica": "genovese e italiano",
       "localita": "Genova",
       "di_genova": true,
@@ -1084,7 +1084,7 @@
       "autori": "Giovanni Casaccia",
       "editore": "Genova (Pagano / Schenone)",
       "grafia_ufficiale": false,
-      "nota": "Consultabile integralmente nei Dizionari Storici di tIG+.",
+      "nota": "Consultabile integralmente nei Dizionari Storici di teIGa.",
       "ipa": "",
       "variante_linguistica": "genovese e italiano",
       "localita": "Genova",
@@ -1106,7 +1106,7 @@
       "autori": "Angelo Paganini",
       "editore": "Genova (Schenone)",
       "grafia_ufficiale": false,
-      "nota": "Ricchissimo di termini di cucina e mestieri; incluso in tIG+.",
+      "nota": "Ricchissimo di termini di cucina e mestieri; incluso in teIGa.",
       "variante_linguistica": "genovese e italiano",
       "localita": "Genova",
       "di_genova": true,
@@ -1195,7 +1195,7 @@
       "autori": "Padre Francesco B. (P.F.B.)",
       "editore": "Genova",
       "grafia_ufficiale": false,
-      "nota": "14.781 voci ricercabili nei Dizionari Storici di tIG+.",
+      "nota": "14.781 voci ricercabili nei Dizionari Storici di teIGa.",
       "ipa": "",
       "variante_linguistica": "genovese e italiano",
       "localita": "Genova",
@@ -1960,7 +1960,7 @@
       "autori": "Franco Bampi (Académia Ligùstica do Brénno)",
       "editore": "Genova (S.E.S.)",
       "grafia_ufficiale": true,
-      "nota": "Codifica ufficiale di riferimento adottata da tIG+.",
+      "nota": "Codifica ufficiale di riferimento adottata da teIGa.",
       "ipa": "/graˈfiːa ufisˈjaː/",
       "variante_linguistica": "genovese",
       "localita": "Genova",
@@ -8960,7 +8960,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/2437369-Mario-Cappello",
       "note": "singolo · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -9013,7 +9013,7 @@
       "fonte_url": "https://www.discogs.com/release/19206178-Mario-Bertorello-Trio-Universal-Genova-Canta",
       "note": "pubblicazione storica · 4 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -9086,7 +9086,7 @@
       "fonte_url": "https://www.discogs.com/release/35354524-Trio-Universal-Via-De-Pr%C3%A9",
       "note": "EP originale · 4 tracce dichiarate · Matrici: Lato A: 7EMO 187 (1957-12-27); Lato B: 7EMO 188 (1957-12-27)",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -9159,7 +9159,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/2437369-Mario-Cappello",
       "note": "pubblicazione storica",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -9191,7 +9191,7 @@
       "fonte_url": "https://www.discogs.com/release/30153701-I-Canterini-Di-Vecchia-Sturla-Tranvaietti-Da-Doia-Primmaveja",
       "note": "singolo originale · 2 tracce dichiarate · Matrici: Lato A: D 31461; Lato B: D 31463",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -9244,7 +9244,7 @@
       "fonte_url": "https://www.discogs.com/release/10023159-Giuseppe-Marzari-Il-Barbiere-Di-Soziglia",
       "note": "scenette e canto da distinguere · 4 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -9317,7 +9317,7 @@
       "fonte_url": "https://www.discogs.com/release/4258600-Various-Liguria",
       "note": "antologia mista parlato e canto",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A4",
@@ -9370,7 +9370,7 @@
       "fonte_url": "https://www.discogs.com/release/5857140-Various-Canzoni-Dal-Carcere",
       "note": "raccolta mista; 2 brani Ceriana · 4 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A2",
@@ -9423,7 +9423,7 @@
       "fonte_url": "https://www.discogs.com/release/7029720-Natalino-Otto-Maddaenn-A-",
       "note": "singolo originale · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -9476,7 +9476,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/2437369-Mario-Cappello",
       "note": "singolo · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -9529,7 +9529,7 @@
       "fonte_url": "https://www.discogs.com/release/8503137-Natalino-Otto-T%C3%AAxo-Me-Son-Innamo%C3%B4u-De-Ti",
       "note": "singolo originale documentato · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -9582,7 +9582,7 @@
       "fonte_url": "https://www.discogs.com/release/8503288-Piero-Parodi-A-Seisentu",
       "note": "singolo con varianti etichetta · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -9635,7 +9635,7 @@
       "fonte_url": "https://www.discogs.com/master/1337657-Piero-Parodi-Giuanin-Du-Righi-Giuseppe-Marzari-Genova-Canta",
       "note": "edizione documentata · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -9667,7 +9667,7 @@
       "fonte_url": "https://www.discogs.com/release/7939906-Piero-Parodi-Giuseppe-Marzari-Genova-n3",
       "note": "antologia mista canzoni e scenette · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -9800,7 +9800,7 @@
       "fonte_url": "https://www.discogs.com/master/1337657-Piero-Parodi-Giuanin-Du-Righi-Giuseppe-Marzari-Genova-Canta",
       "note": "ristampa/edizione · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -9832,7 +9832,7 @@
       "fonte_url": "https://www.discogs.com/release/14836744-Mina-Ma-Se-Ghe-Penso",
       "note": "singolo misto · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -9875,7 +9875,7 @@
       "fonte_url": "https://www.discogs.com/release/8175815-Gruppo-Folcloristico-Genovese-Canzoni-Genovesi",
       "note": "Storico LP antologico di canti genovesi tradizionali e del repertorio cittadino. · antologia da master Kansas; fonogramma 1971 · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -10048,7 +10048,7 @@
       "fonte_url": "https://www.discogs.com/release/5636502-Various-Italia-Vol-2-La-Canzone-Narrativa-Lo-Spettacolo-Popolare-The-Narrative-Song-Folk-Play",
       "note": "antologia mista; Ceriana presente",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Liguria / Italia",
       "di_genova": false,
@@ -10080,7 +10080,7 @@
       "fonte_url": "https://www.discogs.com/release/17145910-Various-A-Nostra-Zena",
       "note": "antologia · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -10253,7 +10253,7 @@
       "fonte_url": "https://www.discogs.com/release/10519218-Gino-Carlio-Ludovico-Carlio-Andrea-Polo-Il-Trallalero-Genovese-",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -10285,7 +10285,7 @@
       "fonte_url": "https://www.discogs.com/release/18942544-Piero-Parodi-Piero-Parodi-Canta-Zena-Genova-1",
       "note": "Terzo volume della serie discografica. · Primo celebre LP della serie «Canta Zena». · compilation; esiste edizione 1973 · 12 tracce dichiarate · 12 tracce; antologia non significa 12 nuove opere",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -10438,7 +10438,7 @@
       "fonte_url": "https://www.discogs.com/release/39092586-I-Trilli-Canti-De-Casa-Mae",
       "note": "album · 11 tracce dichiarate · Area Record; 11 tracce; possibili diverse grafie per ristampe",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -10581,7 +10581,7 @@
       "fonte_url": "https://www.discogs.com/release/5656239-Various-Folklore-Musicale-Italiano-Vol-1-Registrazioni-Originali-di-Alan-Lomax-E-Diego-Carpitella",
       "note": "ristampa; registrazioni liguri 1954",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -10644,7 +10644,7 @@
       "fonte_url": "https://www.discogs.com/release/11754469-Various-Genova-Vol-6",
       "note": "Raccolta storica con brani di Marzari, Parodi e gruppi cittadini. · antologia mista canzoni e scenette · 12 tracce dichiarate · Tracce con interpreti differenti, non attribuire tutte a Piero Parodi",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -10797,7 +10797,7 @@
       "fonte_url": "https://www.discogs.com/release/6141487-Various-LInno-Del-Genoa",
       "note": "antologia con inni e recitazione · 12 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -10830,7 +10830,7 @@
       "fonte_url": "https://www.discogs.com/release/16136042-Giuseppe-Marzari-Scenette-Comiche-Genovesi-Genova-4",
       "note": "fondo parlato/comicita dialettale; non contare come album di canzoni · 12 tracce dichiarate · Matrici: Lato A: SM - 3442 • A (1973-04-03); Lato B: SM - 3443 - B (1973-04-03) · Scenette recitate: non tutte canzoni; classificare genere e supporto",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -10983,7 +10983,7 @@
       "fonte_url": "https://www.discogs.com/release/5520355-I-Trilli-O-Trillallero",
       "note": "album con inserti parlati dal vivo · 9 tracce dichiarate · Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -11107,7 +11107,7 @@
       "fonte_url": "https://www.discogs.com/release/11688594-Giuseppe-Marzari-Canzoni-Genovesi",
       "note": "album · 12 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -11260,7 +11260,7 @@
       "fonte_url": "https://www.discogs.com/master/795992-Gino-Paoli-Ciao-Salutime-Un-Po-Zena",
       "note": "Album di Gino Paoli dedicato a Genova (tracce principali in genovese). · album originale · 13 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -11363,7 +11363,7 @@
       "fonte_url": "http://discografia.dds.it/scheda_titolo.php?idt=3678",
       "note": "album misto: catalogare solo brani liguri · 12 tracce dichiarate · Album misto: Genova per noi è in italiano; non includere automaticamente ogni traccia",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -11516,7 +11516,7 @@
       "fonte_url": "https://www.discogs.com/release/5796374-Piero-Parodi-Il-Nuovo-Piero-Parodi-Rumenta-Ed-Altro",
       "note": "album · 9 tracce dichiarate · Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -11550,7 +11550,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -11580,7 +11580,7 @@
       "fonte_url": "https://www.discogs.com/de/artist/1869430-Edward-Neill",
       "note": "raccolta etnomusicologica",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Liguria (varie località)",
       "di_genova": false,
@@ -11613,7 +11613,7 @@
       "fonte_url": "https://www.discogs.com/release/10212049-I-Trilli-Vico-Dr%C3%AFto-Pontexello",
       "note": "album · 10 tracce dichiarate · Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -11727,7 +11727,7 @@
       "fonte_url": "https://paolin.altervista.org/canson/triouniversal.html",
       "note": "Solo quattro brani esemplificati dalla fonte; altri da ricostruire",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -11789,7 +11789,7 @@
       "fonte_url": "https://www.discogs.com/release/6330976-Ricchi-E-Poveri-Ma-Se-Ghe-Penso-",
       "note": "singolo · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -11844,7 +11844,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -11876,7 +11876,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -11906,7 +11906,7 @@
       "fonte_url": "https://www.discogs.com/release/6864003-Franca-Lai-A-%C3%87ittae-De-F%C3%B6e",
       "note": "album · 10 tracce dichiarate · Area Record ARLP 14021",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -12050,7 +12050,7 @@
       "fonte_url": "http://discografia.dds.it/scheda_titolo.php?idt=11995",
       "note": "Lato A/B, non nuova composizione originale per la versione di Aznavour",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -12094,7 +12094,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12126,7 +12126,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12158,7 +12158,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12188,7 +12188,7 @@
       "fonte_url": "https://www.discogs.com/release/3136363-Gino-Paoli-Camminando-E-Cercando-Zena",
       "note": "singolo misto: solo Zena da censire · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "2",
@@ -12231,7 +12231,7 @@
       "fonte_url": "https://www.discogs.com/release/6106375-Aura-DAngelo-Periferia",
       "note": "album misto · 4 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -12296,7 +12296,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12328,7 +12328,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12360,7 +12360,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12390,7 +12390,7 @@
       "fonte_url": "https://www.discogs.com/release/10071497-Various-Edward-Neill-Tradizioni-Popolari-DellImperiese",
       "note": "raccolta sul campo",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Imperia / Imperiese",
       "di_genova": false,
@@ -12423,7 +12423,7 @@
       "fonte_url": "https://www.discogs.com/release/3643555-Various-A-Voxe-De-Zena-Canzoni-Genovesi",
       "note": "antologia · 12 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -12587,7 +12587,7 @@
       "fonte_url": "https://rateyourmusic.com/release/album/sentieri/sentieri/",
       "note": "Album misto; lingue dei singoli brani da confermare",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -12720,7 +12720,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/10459861-Silvio-E-I-Grifoni",
       "note": "Edizione LP 1983; piattaforme riportano versione digitale 2009; scaletta LP non verificata integralmente",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -12743,7 +12743,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12773,7 +12773,7 @@
       "fonte_url": "https://www.discogs.com/release/8982749-I-Trilli-Il-Meglio-Dei-Trilli",
       "note": "compilation con nuove incisioni; NON ristampa di master · 10 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -12908,7 +12908,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -12934,11 +12934,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "https://deand.re/musica/album/creuza-de-ma/",
       "note": "Album completo (7 tracce) in genovese con grafia d'autore originale di De André/Pagani affiancata alla Grafîa Ofiçiâ. · Album integralmente in genovese; 7 tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -13041,7 +13041,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/2437369-Mario-Cappello",
       "note": "album collettivo",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -13073,7 +13073,7 @@
       "fonte_url": "https://www.discogs.com/release/17723896-Various-Canti-Popolari-di-Liguria-Vol-2",
       "note": "registrazioni sul campo · 21 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Liguria (varie località)",
       "di_genova": false,
@@ -13106,7 +13106,7 @@
       "fonte_url": "https://www.discogs.com/release/4585602-Gruppo-Folcloristico-I-Zeneixi-Ma-Se-Ghe-Penso",
       "note": "album · 12 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A1",
@@ -13261,7 +13261,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -13293,7 +13293,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -13319,11 +13319,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "https://www.fabriziodeandre.it/portfolio/le-nuvole/",
       "note": "Le due celebri tracce in lingua genovese dall'album «Le nuvole». · Album plurilingue; registrate SOLO le due tracce in genovese",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -13378,7 +13378,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -13404,11 +13404,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "",
       "note": "Repertorio tradizionale tra genovese e italiano/misto.",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -13563,7 +13563,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -13593,7 +13593,7 @@
       "fonte_url": "https://musicbrainz.org/release/75a95c72-92a3-4b37-8006-cbdb340954d7/details",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -13625,7 +13625,7 @@
       "fonte_url": "https://www.discogs.com/artist/4624686-Compagnia-Sacco-Di-Ceriana",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Ceriana (IM)",
       "di_genova": false,
@@ -13657,7 +13657,7 @@
       "fonte_url": "https://www.discogs.com/artist/625761-Sensasciou",
       "note": "pubblicazione · Data diversa in altre fonti",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -13691,7 +13691,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -13721,7 +13721,7 @@
       "fonte_url": "https://www.discogs.com/release/5523805-La-Rionda-Capitan-De-Gran-Valore",
       "note": "album misto: verificare lingua brano · 12 indici di traccia con sottotracce accorpate; alcuni brani strumentali",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -13874,7 +13874,7 @@
       "fonte_url": "https://www.discogs.com/release/30340355-Various-Genova-Canta",
       "note": "antologia mista · 15 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "3",
@@ -14007,7 +14007,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/3714758-Buio-Pesto",
       "note": "album · Edizione regionale; 14 tracce; cover e remix non nuove opere",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -14180,7 +14180,7 @@
       "fonte_url": "https://www.discogs.com/artist/625761-Sensasciou",
       "note": "album · Fonte discografica 1995; altra fonte 1994",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -14424,7 +14424,7 @@
       "fonte_url": "https://paolin.altervista.org/canson/sentieri.html",
       "note": "Fonte documenta pubblicazione ma non ordine integrale della scaletta",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -14456,7 +14456,7 @@
       "fonte_url": "https://music.apple.com/us/album/genova-e-noi-per-voi/520717612",
       "note": "",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -14600,7 +14600,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -14630,7 +14630,7 @@
       "fonte_url": "https://www.discogs.com/release/13708020-Various-Trallalero-Genovese-Volume-1",
       "note": "antologia · 16 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -14662,7 +14662,7 @@
       "fonte_url": "https://www.discogs.com/artist/4624686-Compagnia-Sacco-Di-Ceriana",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Ceriana (IM)",
       "di_genova": false,
@@ -14694,7 +14694,7 @@
       "fonte_url": "https://www.discogs.com/artist/625761-Sensasciou",
       "note": "album · Collaborazione/attribuzione con Senzafiato da verificare",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -14726,7 +14726,7 @@
       "fonte_url": "https://www.discogs.com/release/15559916-Pucci-I-Grandi-Successi-Di-Pucci-Dei-Trilli",
       "note": "compilation: identificare master originali · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -14899,7 +14899,7 @@
       "fonte_url": "https://www.discogs.com/artist/625761-Sensasciou",
       "note": "album · Alcuni titoli in inglese; non classificare tutti come liguri",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -15182,7 +15182,7 @@
       "fonte_url": "https://www.discogs.com/it/artist/3714758-Buio-Pesto",
       "note": "album · Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Bogliasco (GE)",
       "di_genova": false,
@@ -15216,7 +15216,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -15248,7 +15248,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -15278,7 +15278,7 @@
       "fonte_url": "https://www.discogs.com/release/6499266-Various-Italian-TreasuryTrallaleri-Of-Genoa",
       "note": "raccolta registrazioni storiche · 14 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15311,7 +15311,7 @@
       "fonte_url": "https://www.discogs.com/release/17488237-La-Squadra-Compagnia-Del-Trallalero-Italie-Polyphonie-Genoise",
       "note": "album · 18 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15346,7 +15346,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -15376,7 +15376,7 @@
       "fonte_url": "https://music.apple.com/us/album/antologia-di-giuseppe-marzari-vol-1-canzone-genovese/418268545",
       "note": "antologia; comprende anche scenette · 20 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15408,7 +15408,7 @@
       "fonte_url": "https://www.discogs.com/release/8705852-Various-I-Grandi-Successi-Della-Canzone-Genovese",
       "note": "antologia",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15440,7 +15440,7 @@
       "fonte_url": "https://www.discogs.com/artist/4624686-Compagnia-Sacco-Di-Ceriana",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Ceriana (IM)",
       "di_genova": false,
@@ -15472,7 +15472,7 @@
       "fonte_url": "https://www.discogs.com/release/36645637-Mario-Brai-e-Marenostrum-Millenovecentonovantadieci",
       "note": "demo dal vivo · 7 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -15567,7 +15567,7 @@
       "fonte_url": "https://paolin.altervista.org/canson/merli.html",
       "note": "Biografia 2001; Apple Music riporta 2005; ordine e numero totale da verificare",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -15712,7 +15712,7 @@
       "fonte_url": "http://www.gens.info/italia/it/liguria/musica-tradizionale-liguria/la-rionda.html",
       "note": "Scaletta non accertata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -15733,7 +15733,7 @@
       "fonte_url": "https://www.discogs.com/release/8705852-Various-I-Grandi-Successi-Della-Canzone-Genovese",
       "note": "antologia · 20 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15765,7 +15765,7 @@
       "fonte_url": "https://music.apple.com/us/album/antologia-di-giuseppe-marzari-vol-2-canzone-genovese/427569778",
       "note": "antologia; comprende anche scenette · 20 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -15797,7 +15797,7 @@
       "fonte_url": "https://www.discogs.com/release/6051399-Bruno-Lauzi-Omaggio-Alla-Citt%C3%A0-Di-Genova-Le-Canzoni-Le-Poesie-Le-Prose",
       "note": "raccolta mista canto e recitazione · 20 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "2",
@@ -15921,7 +15921,7 @@
       "fonte_url": "https://www.discogs.com/release/15100268-Various-Trilli-Trilli-Trallareri-E-Canzoni-Popolari",
       "note": "antologia; registrazioni sul campo e dal vivo · 14 tracce dichiarate · Sessioni: Tr.3: 1992-12-11 · S.O.S. San Giuseppe, Mignanego; Tr.4: 1990-05-21 · A.S. Multedo Anni 30, Genova; Tr.12: 1991-10-28 · S.O.C. Genova San Biagio; Tr.2: 2000-01-15 · Teatro Carlo Felice, Genova; Tr.6: 2000-01-15 · Teatro Carlo Felice, Genova; Tr.7: 2000-01-15 · Teatro Carlo Felice, Genova; Tr.10: 2000-01-15 · Teatro Carlo Felice, Genova",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -16148,7 +16148,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -16178,7 +16178,7 @@
       "fonte_url": "https://music.apple.com/us/album/piccola-antologia-della-canzone-genovese-vol-1-canson/576617549",
       "note": "raccolta documentata; incisioni originali non datate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "14",
@@ -16231,7 +16231,7 @@
       "fonte_url": "https://www.discogs.com/artist/7462762-Mario-Brai-e-Marenostrum",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Carloforte / Calasetta (SU) · Tabarchino",
       "di_genova": false,
@@ -16274,7 +16274,7 @@
       "fonte_url": "https://ardisc.it/artista/cambri-marco/",
       "note": "",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -16406,7 +16406,7 @@
       "fonte_url": "https://www.discogs.com/artist/625761-Sensasciou",
       "note": "album · CNI",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -16519,7 +16519,7 @@
       "fonte_url": "https://www.discogs.com/release/16125920-Buio-Pesto-Basilico",
       "note": "album · 20 tracce dichiarate · Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -16754,7 +16754,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -16786,7 +16786,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -16818,7 +16818,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -16848,7 +16848,7 @@
       "fonte_url": "https://zero-plastica.blogspot.com/2006/12/nversi-tra-u-marcu-e-lanchizze.html",
       "note": "progetto musicale-poetico documentato; tracklist completa tracce 2-11 da reperire",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -16893,7 +16893,7 @@
       "fonte_url": "https://estatica.it/it/musica/roberta-alloisio/discografia",
       "note": "Scaletta 14 tracce, presenza di testi anche non genovesi",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -17064,7 +17064,7 @@
       "fonte_url": "https://www.discogs.com/release/25843906-La-Squadra-In-Sci%C3%B4-Ton-Trallalero-Polyphonie-De-G%C3%AAnes",
       "note": "album · 16 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -17098,7 +17098,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -17124,11 +17124,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "",
       "note": "Antologia di 28 brani della tradizione genovese.",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -17347,11 +17347,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "https://www.pivioealdodescalzi.com/project/mandilli/",
       "note": "Album in lingua genovese dei fratelli De Scalzi. · 10 tracce in genovese, inclusa intro strumentale da classificare a parte",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -17484,7 +17484,7 @@
       "fonte_url": "https://www.discogs.com/artist/4624686-Compagnia-Sacco-Di-Ceriana",
       "note": "album",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Ceriana (IM)",
       "di_genova": false,
@@ -17528,7 +17528,7 @@
       "fonte_url": "https://www.deezer.com/en/artist/326872",
       "note": "Solo 7 delle 12 tracce disponibili nella fonte consultata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -17622,7 +17622,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -17654,7 +17654,7 @@
       "fonte_url": "https://www.discogs.com/artist/2118797-Piero-Parodi",
       "note": "Verificare originale o antologia e singole tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -17686,7 +17686,7 @@
       "fonte_url": "https://www.estatica.it/it/musica/franca-lai/discografia",
       "note": "Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -17718,7 +17718,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -17759,7 +17759,7 @@
       "fonte_url": "https://music.apple.com/us/album/avevamo-certe-facce-tipo-foto-dopoguerra/419308548",
       "note": "Album misto: verificare lingua per ogni traccia; testi anche di Edoardo Firpo secondo altra fonte",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -17922,7 +17922,7 @@
       "fonte_url": "https://paolin.altervista.org/cantanti.html",
       "note": "9 brani dichiarati: 6 inediti, 3 tradizionali; scaletta non recuperata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -17939,11 +17939,11 @@
       "catalogo": "",
       "tipo": "album storico / discografia",
       "lingua_area": "genovese",
-      "stato": "scheda integrata da archivio storico tIG+",
+      "stato": "scheda integrata da archivio storico teIGa",
       "fonte_url": "https://estatica.it/it/musica/roberta-alloisio/discografia",
       "note": "Vincitore Targa Tenco 2011 miglior album in dialetto (include anche brani in italiano). · Titoli dalla fonte; selezione linguistica necessaria",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali del disco trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18106,7 +18106,7 @@
       "fonte_url": "https://www.discogs.com/release/32074929-Buio-Pesto-Zeneize",
       "note": "album con cover adattate e colonna sonora · Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18309,7 +18309,7 @@
       "fonte_url": "https://music.apple.com/us/album/natalino-otto-canta-genova-canzone-genovese/598890832",
       "note": "raccolta postuma · 10 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18412,7 +18412,7 @@
       "fonte_url": "https://newreleases.discogs.com/release/578238-orchestra-bailam-compagnia-di-canto-trallalero-galata",
       "note": "album misto: verificare lingua · 13 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -18456,7 +18456,7 @@
       "fonte_url": "https://ardisc.it/artista/cambri-marco/",
       "note": "",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18620,7 +18620,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -18652,7 +18652,7 @@
       "fonte_url": "https://estatica.it/it/musica/roberta-alloisio/discografia",
       "note": "Album plurilingue; non tutte le tracce genovesi",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18823,7 +18823,7 @@
       "fonte_url": "https://www.discogs.com/release/20455207-Various-Genova-e-la-canzone-dautore",
       "note": "raccolta live mista; verificare singoli brani · 20 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -18855,7 +18855,7 @@
       "fonte_url": "https://www.discogs.com/release/28775458-Liguriani-Stundai",
       "note": "album misto: brani strumentali separati · 8 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -18910,7 +18910,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -18940,7 +18940,7 @@
       "fonte_url": "https://www.discogs.com/release/29268367-I-Trilli-O-Settebello",
       "note": "album · 10 tracce dichiarate · Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19075,7 +19075,7 @@
       "fonte_url": "https://estatica.it/it/musica/roberta-alloisio/discografia",
       "note": "Omaggio a Luigi Tenco: non assumere lingua ligure per tutte le tracce",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -19116,7 +19116,7 @@
       "fonte_url": "https://ardisc.it/artista/cambri-marco/",
       "note": "",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19269,7 +19269,7 @@
       "fonte_url": "https://music.amazon.co.uk/albums/B079SVYZPJ",
       "note": "Data fonte 16 febbraio 2018",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19393,7 +19393,7 @@
       "fonte_url": "https://www.mandilla.it/la-band.php",
       "note": "Primo album di originali; sito band indica uscita 27 maggio 2018",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -19423,7 +19423,7 @@
       "fonte_url": "https://www.discogs.com/release/28770385-Buio-Pesto-Verde",
       "note": "album con brani misti; verificare lingua · Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19538,7 +19538,7 @@
       "fonte_url": "https://paolin.altervista.org/cantanti.html",
       "note": "14 tracce in ligure secondo fonte, libretto con testi e traduzioni; elenco completo non recuperato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19589,7 +19589,7 @@
       "fonte_url": "https://www.discogs.com/release/14549312-Orchestra-Bailam-e-Canterini-Genovesi-Trallalero-Levant%C3%ACn",
       "note": "album · 11 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -19623,7 +19623,7 @@
       "fonte_url": "https://www.discogs.com/artist/633399-I-Trilli",
       "note": "Scaletta da verificare prima di dichiarare spoglio integrale",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -19653,7 +19653,7 @@
       "fonte_url": "https://www.amazon.it/trallalero-affascinato-nellombra-Registrazioni-Tradizioni/dp/B09LCGHTJQ",
       "note": "raccolta archivistica · 28 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Liguria (varie località)",
       "di_genova": false,
@@ -19688,7 +19688,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -19720,7 +19720,7 @@
       "fonte_url": "https://www.mandilla.it/la-band.php",
       "note": "Secondo album originali, sito band indica luglio 2023",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -19750,7 +19750,7 @@
       "fonte_url": "https://ucarbunanddejanuaicans.bandcamp.com/album/zenayah-verscion",
       "note": "data digitale verificata, data vinile non verificata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19943,7 +19943,7 @@
       "fonte_url": "https://en.wikipedia.org/wiki/Max_Turig%C3%ACn",
       "note": "brano in genovese dedicato ai portatori del Cristo delle processioni liguri",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -19988,7 +19988,7 @@
       "fonte_url": "https://www.discogs.com/artist/3714758-Buio-Pesto",
       "note": "Verificare grafie e natura album/raccolta; per 30 riferimento secondario https://paolin.altervista.org/cantanti.html",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -20018,7 +20018,7 @@
       "fonte_url": "https://www.ritmoinlevare.it/poexia-reggae-in-zeneise-u-carbun-de-januaicans/",
       "note": "anno documentato; data esatta della prima pubblicazione non verificata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -20091,7 +20091,7 @@
       "fonte_url": "https://en.wikipedia.org/wiki/Max_Turig%C3%ACn",
       "note": "pubblicazione 2025 documentata; tracklist dei 9 brani italiani da fonte primaria ancora aperta",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -20134,7 +20134,7 @@
       "fonte_url": "https://zine-music.com/2026/12/12/felice-dena-natale-in-genovese/",
       "note": "versione genovese di Feliz Navidad, dicembre 2026",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -20189,7 +20189,7 @@
       "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
       "note": "Anno non verificato: NON inferire data di pubblicazione",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -20221,7 +20221,7 @@
       "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
       "note": "Anno non verificato: NON inferire data di pubblicazione",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -20253,7 +20253,7 @@
       "fonte_url": "https://www.discogs.com/artist/2284621-Trio-Universal",
       "note": "Anno non verificato: NON inferire data di pubblicazione",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -20285,7 +20285,7 @@
       "fonte_url": "https://paolin.altervista.org/canson/merli.html",
       "note": "Titolo documentato, scaletta non verificata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -20317,7 +20317,7 @@
       "fonte_url": "https://paolin.altervista.org/canson/merli.html",
       "note": "Fonte segnala 12 brani, 8 inediti; scaletta non verificata",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": []
     },
     {
@@ -20349,7 +20349,7 @@
       "fonte_url": "https://www.discogs.com/it/release/21390529-Silvio-E-I-Grifoni-Vol-1",
       "note": "Anno di prima uscita non verificato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "1",
@@ -20473,7 +20473,7 @@
       "fonte_url": "https://www.mandilla.it/la-band.php",
       "note": "Autoproduzione, traduzioni di De André",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -20505,7 +20505,7 @@
       "fonte_url": "https://www.mandilla.it/la-band.php",
       "note": "Autoproduzione, traduzioni di De André",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album"
@@ -20537,7 +20537,7 @@
       "fonte_url": "https://www.mandilla.it/la-band.php",
       "note": "Dal vivo, traduzioni di De André",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dalla fonte trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "percorsi": [
         "musica/album",
@@ -20568,7 +20568,7 @@
       "fonte_url": "https://www.discogs.com/release/14047774-Various-Trallalero-Genovese-Volume-II",
       "note": "antologia · 23 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20600,7 +20600,7 @@
       "fonte_url": "https://www.discogs.com/release/33456074-Franca-Lai-Ricordo-di-Genova",
       "note": "antologia · 10 tracce dichiarate · Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20632,7 +20632,7 @@
       "fonte_url": "https://www.discogs.com/release/4880502-Franca-Lai-Comme-Te-Bella-Zena",
       "note": "album · 10 tracce dichiarate · Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20664,7 +20664,7 @@
       "fonte_url": "https://www.discogs.com/release/11679032-Franca-Lai-Pe-Mi-Pe-Ti-Pe-Zena",
       "note": "album misto: verificare lingua · 10 tracce dichiarate · Date divergenti in altre fonti; verificare etichetta e formato",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20696,7 +20696,7 @@
       "fonte_url": "https://www.discogs.com/release/22032040-Presti-Giardina-Canto-Pe-Na-%C3%87ittae-Ca-N%C3%B5-L%C3%89-M%C3%A2e",
       "note": "album · 10 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20728,7 +20728,7 @@
       "fonte_url": "https://www.discogs.com/release/14479249-Various-Liguria-Popolare-Dialetti-Musiche-E-Canti-Della-Tradizione-Ligure",
       "note": "ricerche 1967-1979; non data pubblicazione",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Liguria (varie località)",
       "di_genova": false,
@@ -20761,7 +20761,7 @@
       "fonte_url": "https://www.discogs.com/release/3717168-Marzari-I-Suoi-Mugugni-e-il-Trio-Universal-Voci-Della-Liguria",
       "note": "canto e comicita da classificare",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -20814,7 +20814,7 @@
       "fonte_url": "https://www.discogs.com/release/12041897-Piero-Parodi-Il-Nuovo-Piero-Parodi",
       "note": "edizione con scaletta differente da LP · 10 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20846,7 +20846,7 @@
       "fonte_url": "https://www.discogs.com/release/34775258-Trio-Universal-1-Canzoni-Caratteristiche-Genovesi",
       "note": "singolo · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",
@@ -20899,7 +20899,7 @@
       "fonte_url": "https://www.discogs.com/release/8352686-Giuseppe-Marzari-A-Sci%C3%A0-Margheritta",
       "note": "fondo misto canzoni e scenette · 4 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [],
       "localita": "Genova",
       "di_genova": true,
@@ -20931,7 +20931,7 @@
       "fonte_url": "https://www.discogs.com/release/14479249-Various-Liguria-Popolare-Dialetti-Musiche-E-Canti-Della-Tradizione-Ligure",
       "note": "documento etnomusicologico misto",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "B2",
@@ -21035,7 +21035,7 @@
       "fonte_url": "https://www.discogs.com/release/34730121-I-Canterini-Vecchia-Sturla-Viva-O-Genoa",
       "note": "singolo · 2 tracce dichiarate",
       "grafia_ufficiale": false,
-      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (tIG+) con IPA.",
+      "nota_grafia": "Titoli originali dal supporto trascritti anche in Grafîa Ofiçiâ (teIGa) con IPA.",
       "tracce": [
         {
           "num": "A",

@@ -27,7 +27,7 @@ from morfologia import analizza_voce, coniuga_verbo
 
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-app = FastAPI(title="tIG+ API", docs_url=None, redoc_url=None, openapi_url=None)
+app = FastAPI(title="teIGa API", docs_url=None, redoc_url=None, openapi_url=None)
 
 app.add_middleware(
     CORSMiddleware,
@@ -1414,7 +1414,7 @@ def ping():
     gen = cfg.get("generale", {}) if isinstance(cfg, dict) else {}
     return {
         "status": "ok",
-        "app": "tIG+",
+        "app": "teIGa",
         "email": os.environ.get("CONTATTO_EMAIL", gen.get("email_contatto", "tigpiu@outlook.com")).strip(),
         "logo_url": os.environ.get("LOGO_URL", gen.get("logo_url", "")).strip(),
         "sottotitolo_app": os.environ.get("SOTTOTITOLO_APP", gen.get("sottotitolo_app", "VERSIONE BETA")).strip(),
@@ -2590,7 +2590,7 @@ def _invia_notifica_email_bg(oggetto: str, corpo: str):
             try:
                 import urllib.request
                 payload = json.dumps({
-                    "from": os.environ.get("RESEND_FROM", "tIG+ <onboarding@resend.dev>").strip(),
+                    "from": os.environ.get("RESEND_FROM", "teIGa <onboarding@resend.dev>").strip(),
                     "to": [dest],
                     "subject": oggetto,
                     "text": corpo,
@@ -2675,7 +2675,7 @@ def api_dizionario_proponi(request: Request, req: RichiestaProponiParola):
             tabella="proposte_parole",
         )
         _invia_notifica_email_bg(
-            f"[tIG+] Nuova proposta parola: {parola_it}",
+            f"[teIGa] Nuova proposta parola: {parola_it}",
             f"Parola italiana: {parola_it}\nProposta zenéize: {proposta_lij or '-'}\nNota: {nota or '-'}",
         )
         return {"ok": True}
@@ -2728,7 +2728,7 @@ def api_traduttore_proponi_correzione(request: Request, req: RichiestaProponiCor
             tabella="proposte_parole",
         )
         _invia_notifica_email_bg(
-            f"[tIG+] Segnalazione correzione ({dir_tag})",
+            f"[teIGa] Segnalazione correzione ({dir_tag})",
             f"Direzione: {dir_tag}\nOriginale: {orig}\nTraduzione app: {trad_app or '-'}\nCorrezione suggerita: {corr}\nDettagli: {nota_val or '-'}",
         )
         return {"ok": True}
@@ -2826,7 +2826,7 @@ def segnala_grafia_errata(request: Request, req: RichiestaSegnalaGrafia):
         except Exception as e:
             print(f"[Avviso segnala_grafia Supabase] {e}", flush=True)
     _invia_notifica_email_bg(
-        "[tIG+] Segnalazione errore grafia",
+        "[teIGa] Segnalazione errore grafia",
         f"Originale: {orig}\nGrafia app: {g_app or '-'}\nSuggerita: {val_lij}",
     )
     return {"ok": True}
@@ -3556,13 +3556,13 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
     f_sub = _carica_font_card(req.font_nome, int(22 * callig_head))
     if req.layout == "pill_top":
         draw.rounded_rectangle([240, 38, 840, 130], radius=46, fill=top_c, outline=band_c, width=4)
-        bb = draw.textbbox((0, 0), "tIG+  ·  ZENÉIZE", font=f_head)
-        draw.text(((W - (bb[2] - bb[0])) // 2, 38 + (92 - (bb[3] - bb[1])) // 2 - 4), "tIG+  ·  ZENÉIZE", font=f_head, fill=head_c)
+        bb = draw.textbbox((0, 0), "teIGa  ·  ZENÉIZE", font=f_head)
+        draw.text(((W - (bb[2] - bb[0])) // 2, 38 + (92 - (bb[3] - bb[1])) // 2 - 4), "teIGa  ·  ZENÉIZE", font=f_head, fill=head_c)
     else:
         draw.rectangle([0, 0, W, 146], fill=top_c)
         draw.rectangle([0, 146, W, 158], fill=band_c)
-        bb = draw.textbbox((0, 0), "tIG+  ·  ZENÉIZE", font=f_head)
-        draw.text(((W - (bb[2] - bb[0])) // 2, 26), "tIG+  ·  ZENÉIZE", font=f_head, fill=head_c)
+        bb = draw.textbbox((0, 0), "teIGa  ·  ZENÉIZE", font=f_head)
+        draw.text(((W - (bb[2] - bb[0])) // 2, 26), "teIGa  ·  ZENÉIZE", font=f_head, fill=head_c)
         bb2 = draw.textbbox((0, 0), "CARD IN GRAFÎA OFIÇIÂ", font=f_sub)
         draw.text(((W - (bb2[2] - bb2[0])) // 2, 96), "CARD IN GRAFÎA OFIÇIÂ", font=f_sub, fill=sub_c)
 
@@ -3605,7 +3605,7 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         y += lh_it
 
     # Footer + QR segnaposto
-    foot_txt = "tIG+go - scarica l'app"
+    foot_txt = "teIGa - scarica l'app"
     f_sz = 44
     while f_sz > 24:
         f_f1 = _carica_font_card(req.font_nome, f_sz)
@@ -4604,7 +4604,7 @@ def pagina_scopri():
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>Scopri Zenéize — tIG+</title>
+<title>Scopri Zenéize — teIGa</title>
 <style>
   :root{--red:#BA0A30;--navy:#0F2942;--bg:#F7F5F4;--card:#FFFFFF;--txt:#333;--muted:#666;--bd:#E6E0DE;--acc:#FCE8EC}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -4720,7 +4720,7 @@ def pagina_scopri():
   <div id="modal-azioni" class="modal-bg" onclick="if(event.target===this)chiudiMenuAzioni()">
     <div class="sheet">
       <div class="sheet-title">
-        <span>Card tIG+</span>
+        <span>Card teIGa</span>
         <button class="btn sec mini" onclick="chiudiMenuAzioni()">✕</button>
       </div>
       <button class="sheet-btn" onclick="chiudiMenuAzioni();condividiSistema()">📤 Condividi immagine (WhatsApp, Facebook, Mail, ecc.)</button>
@@ -5043,7 +5043,7 @@ function disegnaCardCorrente(){
     ctx.strokeStyle = st.band; ctx.lineWidth = 4; ctx.stroke();
     ctx.fillStyle = st.head;
     ctx.font = `800 40px ${fn.family}`;
-    ctx.fillText('tIG+  ·  ZENÉIZE', 540, 98);
+    ctx.fillText('teIGa  ·  ZENÉIZE', 540, 98);
   } else {
     ctx.fillStyle = st.top;
     ctx.fillRect(0, 0, 1080, 146);
@@ -5051,7 +5051,7 @@ function disegnaCardCorrente(){
     ctx.fillRect(0, 146, 1080, 12);
     ctx.fillStyle = st.head;
     ctx.font = `800 50px ${fn.family}`;
-    ctx.fillText('tIG+  ·  ZENÉIZE', 540, 80);
+    ctx.fillText('teIGa  ·  ZENÉIZE', 540, 80);
     ctx.fillStyle = st.sub;
     ctx.font = `600 22px ${fn.family}`;
     ctx.fillText('CARD IN GRAFÎA OFIÇIÂ', 540, 118);
@@ -5112,10 +5112,10 @@ function disegnaCardCorrente(){
   // Footer elegante
   ctx.fillStyle = st.foot;
   ctx.font = `700 23px ${fn.family}`;
-  ctx.fillText('tIG+ · Traduttore Italiano ↔ Genovese', 540, 1028);
+  ctx.fillText('teIGa - scarica l'app', 540, 1028);
 
   cartDataUrl = cv.toDataURL('image/png');
-  cartText = `«${lijClean}» — ${itClean} (tIG+)`;
+  cartText = `«${lijClean}» — ${itClean} (teIGa)`;
   document.getElementById('img-frase').src = cartDataUrl;
   const tit = fraseCorrente.titolo ? ` · ${fraseCorrente.titolo}` : '';
   document.getElementById('frase-meta').textContent = `${st.nome} · ${fn.nome}${tit}`;
@@ -5180,10 +5180,10 @@ async function condividiSistema(){
       const blob = await (await fetch(cartDataUrl)).blob();
       const file = new File([blob], 'card_tigpiu.png', {type: 'image/png'});
       if(navigator.canShare && navigator.canShare({files: [file]})){
-        await navigator.share({files: [file], title: 'tIG+ Zenéize', text: cartText});
+        await navigator.share({files: [file], title: 'teIGa Zenéize', text: cartText});
         return;
       }
-      await navigator.share({title: 'tIG+ Zenéize', text: cartText});
+      await navigator.share({title: 'teIGa Zenéize', text: cartText});
       return;
     }
   }catch(e){}
@@ -5205,7 +5205,7 @@ function apriFacebook(){
   apriUrlEsterno('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://tigpiugo-server.onrender.com/scopri') + '&quote=' + encodeURIComponent(cartText));
 }
 function apriEmail(){
-  apriUrlEsterno('mailto:?subject=' + encodeURIComponent('Frase in Zenéize da tIG+') + '&body=' + encodeURIComponent(cartText));
+  apriUrlEsterno('mailto:?subject=' + encodeURIComponent('Frase in Zenéize da teIGa') + '&body=' + encodeURIComponent(cartText));
 }
 
 function copiaTestoSemplice(txt, btn){
@@ -5328,7 +5328,7 @@ caricaFraseIniziale();
 </html>"""
 
 # ==========================================================
-# tIG+ CHAT INTERNA (FASE 1: CODICE AMICO + TRADUZIONE LIVE)
+# teIGa CHAT INTERNA (FASE 1: CODICE AMICO + TRADUZIONE LIVE)
 # ==========================================================
 _CHAT_CACHE_IT_LIJ = {
     "ciao": "ciâo",
@@ -5892,7 +5892,7 @@ def get_privacy_policy():
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "privacy_policy.html")
     if os.path.exists(p):
         return HTMLResponse(open(p, encoding="utf-8").read())
-    return HTMLResponse("<h1>Privacy Policy tIG+</h1><p>Contatto: tigpiu@outlook.com</p>")
+    return HTMLResponse("<h1>Privacy Policy teIGa</h1><p>Contatto: tigpiu@outlook.com</p>")
 
 
 _WEB_PROVA_DIR = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "web_prova"))

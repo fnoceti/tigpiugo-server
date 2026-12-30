@@ -24,7 +24,7 @@
   },
   "generale": {
     "email_contatto": "tigpiu@outlook.com",
-    "email_oggetto_default": "[tIG+] Messaggio",
+    "email_oggetto_default": "[teIGa] Messaggio",
     "email_corpo_default": "Ciao,\n",
     "logo_url": "",
     "sottotitolo_app": "VERSIONE BETA",
@@ -165,7 +165,7 @@
       "dona": "sito"
     },
     "intestazione_paragrafi": [
-      "[C:rosso][B][S:15]tIG+ — Traduttore IA Italiano ↔ Zenéize[/S][/B][/C]",
+      "[C:rosso][B][S:15]teIGa — Traduttore IA Italiano ↔ Zenéize[/S][/B][/C]",
       "realizzato grazie a:"
     ],
     "sezioni_prima": [],
@@ -673,7 +673,7 @@
       "random_icona": "question_mark"
     },
     "esporta_ui": {
-      "titolo": "Esporta Card tIG+",
+      "titolo": "Esporta Card teIGa",
       "label_img": "🖼️ Immagine",
       "label_txt": "📝 Testo",
       "btn_condividi": "Condividi",
@@ -867,8 +867,8 @@
     }
   },
   "condivisione": {
-    "formato_dizionario": "{orig} → {trad}\n(verificato con traduttore tIG+)",
-    "firma_regole": "\n\n(verificato con traduttore tIG+)"
+    "formato_dizionario": "{orig} → {trad}\n(verificato con traduttore teIGa)",
+    "firma_regole": "\n\n(verificato con traduttore teIGa)"
   },
   "categorie_ui": {
     "aperte_default": false,
@@ -908,7 +908,7 @@
   },
   "chat_ui": {
     "attiva": true,
-    "titolo": "tIG+ Chat",
+    "titolo": "teIGa Chat",
     "sfondo": "#E6ECF2",
     "mio_bg": "#1B3B5C",
     "mio_txt": "#FFFFFF",
