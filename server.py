@@ -448,6 +448,43 @@ def normalizza_it(testo: str) -> str:
     return re.sub(r"[^\w\s]", " ", t)
 
 
+def _chiave_ordine_zen(s: str) -> str:
+    t = (s or "").strip().lower()
+    map_base = {
+        "a": "a", "à": "a", "â": "a", "á": "a", "ä": "a", "å": "a", "ã": "a",
+        "e": "e", "é": "e", "ê": "e", "è": "e", "æ": "e",
+        "i": "i", "ì": "i", "î": "i", "í": "i", "ï": "i",
+        "o": "o", "ò": "o", "ó": "o", "ô": "o", "ö": "o",
+        "u": "u", "ù": "u", "û": "u", "ú": "u", "ü": "u",
+        "c": "c", "ç": "c", "r": "r", "ř": "r", "n": "n", "ñ": "n", "z": "z", "ź": "z",
+    }
+    map_peso = {
+        "à": "1", "â": "2", "á": "3", "ä": "4", "å": "5", "ã": "6",
+        "é": "1", "ê": "2", "è": "3", "æ": "4",
+        "ì": "1", "î": "2", "í": "3", "ï": "4",
+        "ò": "1", "ó": "2", "ô": "3", "ö": "4",
+        "ù": "1", "û": "2", "ú": "3", "ü": "4",
+        "ç": "1", "ř": "1", "ñ": "1", "ź": "1",
+    }
+    p, w = [], []
+    last_sp = True
+    for ch in t:
+        if ch in map_base:
+            p.append(map_base[ch])
+            w.append(map_peso.get(ch, "0"))
+            last_sp = False
+        elif ("a" <= ch <= "z") or ("0" <= ch <= "9"):
+            p.append(ch)
+            w.append("0")
+            last_sp = False
+        elif not last_sp:
+            p.append(" ")
+            w.append("0")
+            last_sp = True
+    ps = "".join(p).strip()
+    ws = "".join(w)[:len(ps)]
+    return ps + "\x01" + ws
+
 def normalizza_zen(testo: str) -> str:
     t = unicodedata.normalize("NFKD", (testo or "").lower().replace("æ", "ae").replace("ç", "c"))
     t = "".join(c for c in t if not unicodedata.combining(c))
@@ -2571,8 +2608,8 @@ def api_rimario(request: Request, q: str = "", lang: str = "it", limit: int = 12
 
     # Ordina: lemmi prima, poi flessa, poi verbo, poi alfabetico
     ord_t = {"lemma": 0, "flessa": 1, "verbo": 2}
-    esatte.sort(key=lambda r: (ord_t.get(r["tipo"], 3), r["zen"].lower()))
-    assonanti.sort(key=lambda r: (ord_t.get(r["tipo"], 3), r["zen"].lower()))
+    esatte.sort(key=lambda r: (ord_t.get(r["tipo"], 3), _chiave_ordine_zen(r["zen"])))
+    assonanti.sort(key=lambda r: (ord_t.get(r["tipo"], 3), _chiave_ordine_zen(r["zen"])))
     esatte = esatte[:lim]
     assonanti = assonanti[:60]
 

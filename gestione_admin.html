@@ -62,7 +62,7 @@
     <h2 style="margin-top:0;color:var(--rosso);">Accesso Admin PC</h2>
     <p class="muted">Usa le stesse credenziali Admin dell'app (es. <code>cognome.nome</code> + password/PIN).</p>
     <label>Nome utente</label>
-    <input id="l-user" placeholder="cognome.nome" autocomplete="username">
+    <input id="l-user" placeholder="cognome.nome (oppure god)" autocomplete="username">
     <label>Password / PIN</label>
     <input id="l-pin" type="password" placeholder="Password o PIN" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()">
     <div id="l-err" style="color:var(--rosso);font-weight:700;font-size:13px;margin-top:8px;"></div>
@@ -179,7 +179,7 @@
 <div id="toast"></div>
 
 <script>
-const API = window.location.origin;
+const API = (window.location.protocol === 'http:' || window.location.protocol === 'https:') ? window.location.origin : 'https://tigpiugo-server.onrender.com';
 const ZEN_KEYS = ['à','â','è','é','ê','æ','ì','î','ò','ó','ô','ö','ù','û','ç','nn-'];
 let auth = null, tabAttiva = 'testo', datiProp = [], datiArch = [];
 
@@ -209,12 +209,22 @@ async function login(){
   const p = document.getElementById('l-pin').value.trim();
   const err = document.getElementById('l-err'); err.textContent = '';
   try{
-    const d = await postJson('/auth/login', {username:u, pin:p});
+    let d;
+    try {
+      d = await postJson('/auth/login', {username:u, pin:p});
+    } catch (e1) {
+      if (String(e1.message||'').includes('fetch')) {
+        err.textContent = 'Risveglio server Render in corso, attendo...';
+        await fetch(API + '/ping').catch(()=>{});
+        d = await postJson('/auth/login', {username:u, pin:p});
+        err.textContent = '';
+      } else { throw e1; }
+    }
     if(d.ruolo !== 'admin' && d.ruolo !== 'god'){ err.textContent = 'Accesso riservato agli Admin.'; return; }
     auth = {username: d.username, pin: p, nome: d.nome || d.username, ruolo: d.ruolo};
     sessionStorage.setItem('teiga_pc_auth', JSON.stringify(auth));
     mostraApp();
-  }catch(e){ err.textContent = e.message; }
+  }catch(e){ err.textContent = String(e.message||'').includes('fetch') ? 'Impossibile contattare Render: controlla internet o attendi 30 secondi.' : e.message; }
 }
 
 function logout(){ sessionStorage.removeItem('teiga_pc_auth'); auth=null; location.reload(); }
