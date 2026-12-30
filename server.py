@@ -5553,7 +5553,7 @@ function apriWhatsApp(){
   apriUrlEsterno('https://wa.me/?text=' + encodeURIComponent(cartText));
 }
 function apriFacebook(){
-  apriUrlEsterno('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://tigpiugo-server.onrender.com/scopri') + '&quote=' + encodeURIComponent(cartText));
+  apriUrlEsterno('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent('https://teiga-srv.duckdns.org/scopri') + '&quote=' + encodeURIComponent(cartText));
 }
 function apriEmail(){
   apriUrlEsterno('mailto:?subject=' + encodeURIComponent('Frase in Zenéize da teIGa') + '&body=' + encodeURIComponent(cartText));

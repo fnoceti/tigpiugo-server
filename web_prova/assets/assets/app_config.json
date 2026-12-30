@@ -177,7 +177,7 @@
       "attivo": true,
       "titolo": "Scopri",
       "icona": "explore",
-      "webview": "https://tigpiugo-server.onrender.com/scopri",
+      "webview": "https://teiga-srv.duckdns.org/scopri",
       "nativo": "scopri"
     }
   ],
@@ -1001,7 +1001,7 @@
       "tabs_extra": [
         {
           "titolo": "descubrir",
-          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "webview": "https://teiga-srv.duckdns.org/scopri",
           "nativo": "descubrir"
         }
       ],
@@ -1668,7 +1668,7 @@
       "tabs_extra": [
         {
           "titolo": "Découvrez",
-          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "webview": "https://teiga-srv.duckdns.org/scopri",
           "nativo": "découvrir"
         }
       ],
@@ -2335,7 +2335,7 @@
       "tabs_extra": [
         {
           "titolo": "Find out",
-          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "webview": "https://teiga-srv.duckdns.org/scopri",
           "nativo": "discover"
         }
       ],
