@@ -4422,6 +4422,7 @@ def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
     import copy
     out = copy.deepcopy(data)
     _applica_trad_modulo_json(key, out, ln)
+    out["_lang"] = ln
     da_tr = [] if key in ("cuciniera", "tempo") else [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
     for k_prem in ("premessa_pronunce", "premessa_grafia"):
         if out.get(k_prem): da_tr.append(str(out[k_prem]))

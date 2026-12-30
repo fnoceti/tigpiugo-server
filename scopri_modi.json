@@ -4,12 +4,18 @@
     {
       "id": "tutti",
       "titolo": "Tutti (5.478)",
-      "keywords": []
+      "keywords": [],
+      "titolo_es": "Todos (5,478)",
+      "titolo_fr": "Tous (5 478)",
+      "titolo_en": "All (5,478)"
     },
     {
       "id": "proverbi",
       "titolo": "Proverbi (Frisoni 1910 · 1.029)",
-      "keywords": []
+      "keywords": [],
+      "titolo_es": "Proverbios (frisones 1910 · 1.029)",
+      "titolo_fr": "Proverbes (Fisons 1910 · 1.029)",
+      "titolo_en": "Proverbs (Frisians 1910 · 1.029)"
     },
     {
       "id": "mare",
@@ -27,7 +33,10 @@
         "ægoa",
         "pioggia",
         "çê"
-      ]
+      ],
+      "titolo_es": "Mâ y Tenpo",
+      "titolo_fr": "Mâ et Ténpo",
+      "titolo_en": "Mâ and Ténpo"
     },
     {
       "id": "cucina",
@@ -47,7 +56,10 @@
         "mangiâ",
         "pentola",
         "pignàtta"
-      ]
+      ],
+      "titolo_es": "Töa y Cuxìnn-a",
+      "titolo_fr": "Töa et Cuxìnn-a",
+      "titolo_en": "Töa and Cuxìnn-a"
     },
     {
       "id": "animali",
@@ -65,7 +77,10 @@
         "öxéllo",
         "mosca",
         "mósca"
-      ]
+      ],
+      "titolo_es": "Bestie y Natûa",
+      "titolo_fr": "Bestie et Natûa",
+      "titolo_en": "Béstie and Natûa"
     },
     {
       "id": "saggezza",
@@ -83,7 +98,10 @@
         "éuggio",
         "mano",
         "màn"
-      ]
+      ],
+      "titolo_es": "Saviéssa y Vìtta",
+      "titolo_fr": "Saviéssa et Vìtta",
+      "titolo_en": "Saviéssa and Vìtta"
     },
     {
       "id": "zena",
@@ -97,7 +115,10 @@
         "pòrto",
         "lanterna",
         "lantèrna"
-      ]
+      ],
+      "titolo_es": "Zena y Ligùria",
+      "titolo_fr": "Zêna et la Ligurie",
+      "titolo_en": "Zêna and Ligùria"
     }
   ]
 }
