@@ -143,7 +143,14 @@ if os.path.exists("frasi_lettura_pronte.json"):
         for idx, item in enumerate(raw_fl, 1):
             lij = (item.get("zen") or item.get("lij") or "").strip()
             if lij:
-                FRASI_LETTURA.append({"id": int(item.get("id", idx)), "lij": lij, "it": (item.get("it") or "").strip()})
+                FRASI_LETTURA.append({
+                        "id": int(item.get("id", idx)),
+                        "lij": lij,
+                        "it": (item.get("it") or "").strip(),
+                        "es": (item.get("es") or "").strip(),
+                        "fr": (item.get("fr") or "").strip(),
+                        "en": (item.get("en") or "").strip(),
+                    })
         print(f">>> Caricate {len(FRASI_LETTURA)} frasi di lettura.", flush=True)
     except Exception as e:
         print(f">>> Avviso frasi_lettura_pronte.json: {e}", flush=True)
@@ -4333,6 +4340,64 @@ _QUIZ_ERRORI_TIPICI = {
 }
 
 
+def _applica_trad_modulo_json(key: str, out: dict, ln: str):
+    if ln not in ("es", "fr", "en") or not isinstance(out, dict):
+        return
+    if key == "cuciniera":
+        for c in (out.get("categorie") or []):
+            if isinstance(c, dict) and c.get(f"titolo_{ln}"):
+                c["titolo"] = c[f"titolo_{ln}"]
+        for c in (out.get("alimenti_categorie") or []):
+            if isinstance(c, dict) and c.get(f"titolo_{ln}"):
+                c["titolo"] = c[f"titolo_{ln}"]
+        for a in (out.get("alimenti") or []):
+            if isinstance(a, dict):
+                if a.get(ln): a["it"] = a[ln]
+                if a.get(f"nota_{ln}"): a["nota"] = a[f"nota_{ln}"]
+        for t in (out.get("timeline_pesto") or []):
+            if isinstance(t, dict):
+                if t.get(f"titolo_{ln}"): t["titolo"] = t[f"titolo_{ln}"]
+                if t.get(f"dettaglio_{ln}"): t["dettaglio"] = t[f"dettaglio_{ln}"]
+        for r in (out.get("ricette") or []):
+            if isinstance(r, dict):
+                for src_k, dst_k in [(f"titolo_{ln}", "titolo_it"), (f"sottosezione_{ln}", "sottosezione"),
+                                     (f"tempo_{ln}", "tempo"), (f"difficolta_{ln}", "difficolta"),
+                                     (f"nota_storica_{ln}", "nota_storica"), (f"preparazione_{ln}", "preparazione_it")]:
+                    if r.get(src_k): r[dst_k] = r[src_k]
+                if r.get(f"ingredienti_{ln}") is not None:
+                    r["ingredienti"] = r[f"ingredienti_{ln}"]
+                elif isinstance(r.get("ingredienti"), list):
+                    for el in r["ingredienti"]:
+                        if isinstance(el, dict):
+                            for k in ("it", "nome", "qta", "nota"):
+                                if el.get(f"{k}_{ln}"): el[k] = el[f"{k}_{ln}"]
+    elif key == "tempo":
+        for catk in ("categorie_cronologiche", "categorie_tematiche", "menu_tematico", "aree_territoriali", "rami_territoriali"):
+            for el in (out.get(catk) or []):
+                if isinstance(el, dict):
+                    if el.get(f"titolo_{ln}"): el["titolo"] = el[f"titolo_{ln}"]
+                    for subk in ("sottocategorie", "territori"):
+                        if isinstance(el.get(subk), list):
+                            for s_el in el[subk]:
+                                if isinstance(s_el, dict):
+                                    if s_el.get(f"titolo_{ln}"): s_el["titolo"] = s_el[f"titolo_{ln}"]
+                                    if s_el.get(f"nome_{ln}"): s_el["nome"] = s_el[f"nome_{ln}"]
+        for t in (out.get("tappe") or []):
+            if isinstance(t, dict):
+                for k in ("titolo", "epoca", "descrizione", "citazione_it"):
+                    if t.get(f"{k}_{ln}"): t[k] = t[f"{k}_{ln}"]
+        for sec in ("pubblicazioni", "opere_teatro", "film_cinema", "gruppi_comici", "canzoni", "album", "poesia_prosa", "festival", "canti_pd", "web_fonti"):
+            for el in (out.get(sec) or []):
+                if isinstance(el, dict):
+                    for k in ("nota", "note", "nota_grafia"):
+                        if el.get(f"{k}_{ln}"): el[k] = el[f"{k}_{ln}"]
+                    if el.get(f"trad_{ln}"): el["trad_it"] = el[f"trad_{ln}"]
+    elif key == "spazio":
+        for v in (out.get("voci") or []):
+            if isinstance(v, dict):
+                for k in ("descrizione", "tipo_breve"):
+                    if v.get(f"{k}_{ln}"): v[k] = v[f"{k}_{ln}"]
+
 @app.get("/api/scopri/modulo/{nome}")
 def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
@@ -4356,13 +4421,15 @@ def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
         return _MODULO_TITOLI_L10N[ck]
     import copy
     out = copy.deepcopy(data)
-    da_tr = [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
+    _applica_trad_modulo_json(key, out, ln)
+    da_tr = [] if key in ("cuciniera", "tempo") else [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
     for k_prem in ("premessa_pronunce", "premessa_grafia"):
         if out.get(k_prem): da_tr.append(str(out[k_prem]))
     if da_tr:
         mp = _diz_batch_it_a_straniera(da_tr, ln)
-        for c in (out.get("categorie") or []):
-            if isinstance(c, dict) and c.get("titolo") in mp: c["titolo"] = mp[c["titolo"]]
+        if key not in ("cuciniera", "tempo"):
+            for c in (out.get("categorie") or []):
+                if isinstance(c, dict) and c.get("titolo") in mp: c["titolo"] = mp[c["titolo"]]
         for k_prem in ("premessa_pronunce", "premessa_grafia"):
             if out.get(k_prem) in mp: out[k_prem] = mp[out[k_prem]]
     _MODULO_TITOLI_L10N[ck] = out
@@ -4805,6 +4872,17 @@ def api_scopri_audio_random(request: Request, escludi: str = "", lang: str = "it
     if not signed:
         raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
     lij_txt, it_txt = _ottieni_testo_audio_bilingue(p)
+    ln_ar = (lang or "it").strip().lower()
+    if ln_ar in ("es", "fr", "en") and lij_txt:
+        _fr_match = next((f for f in FRASI_LETTURA if f.get("lij") == lij_txt and f.get(ln_ar)), None)
+        if _fr_match:
+            return {
+                "path": p,
+                "categoria": scelto["categoria"],
+                "url": f"{url}/storage/v1{signed}",
+                "lij": lij_txt,
+                "it": _fr_match[ln_ar],
+            }
     return _localizza_risposta_scopri({
         "path": p,
         "categoria": scelto["categoria"],
