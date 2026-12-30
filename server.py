@@ -6067,6 +6067,57 @@ def api_chat_segnala(request: Request, req: RichiestaChatSegnala):
     return {"ok": True}
 
 
+
+class RichiestaAdminScopriScheda(BaseModel):
+    username: str = ""
+    pin: str
+    categoria: str
+    titolo: str
+    zen: str = ""
+    dettagli: str = ""
+
+
+@app.post("/admin/scopri/invia_scheda")
+def admin_scopri_invia_scheda(req: RichiestaAdminScopriScheda):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    tit = re.sub(r"\s+", " ", (req.titolo or "")).strip()
+    cat = re.sub(r"\s+", " ", (req.categoria or "")).strip() or "SCOPRI"
+    if len(tit) < 2:
+        raise HTTPException(status_code=400, detail="Inserisci un titolo valido.")
+    nota_chiara = (req.dettagli or "").strip()
+    pref = f"[SCOPRI: {cat}] {tit}"[:240]
+    nota_tot = f"[COMM] {_solo_nome_admin(u)}: caricato da Console PC\n{nota_chiara}".strip()
+    _supa_req("POST", "", {
+        "parola_it": pref,
+        "proposta_lij": (req.zen or "").strip()[:240],
+        "nota": nota_tot[:950],
+        "stato": "ok_admin",
+    }, tabella="proposte_parole")
+    return {"ok": True}
+
+
+@app.get("/gestione-manifest.json")
+def gestione_manifest():
+    return {
+        "name": "teIGa Admin PC",
+        "short_name": "teIGa Admin",
+        "start_url": "/gestione",
+        "display": "standalone",
+        "background_color": "#F4F1EA",
+        "theme_color": "#BA0A30",
+        "icons": [{"src": "/prova/icons/Icon-192.png", "sizes": "192x192", "type": "image/png"}],
+    }
+
+
+@app.get("/gestione", response_class=HTMLResponse)
+def pagina_gestione_pc():
+    p = os.path.join(os.path.dirname(__file__), "gestione_admin.html")
+    if os.path.exists(p):
+        with open(p, "r", encoding="utf-8") as f:
+            return HTMLResponse(f.read())
+    raise HTTPException(status_code=404, detail="Console PC non trovata.")
+
+
 @app.get("/privacy", response_class=HTMLResponse)
 def get_privacy_policy():
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "privacy_policy.html")

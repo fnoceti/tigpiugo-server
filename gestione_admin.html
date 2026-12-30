@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>teIGa Admin — Console PC</title>
+<link rel="manifest" href="/gestione-manifest.json">
+<style>
+  :root { --rosso:#BA0A30; --blu:#0F2942; --verde:#1E6B47; --bg:#F4F1EA; --card:#FFFFFF; --bordo:#DDD3C2; --txt:#1F2937; --sub:#64748B; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,Roboto,sans-serif; background:var(--bg); color:var(--txt); }
+  header { background:var(--rosso); color:#fff; padding:12px 20px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; box-shadow:0 2px 10px rgba(0,0,0,.1); }
+  header h1 { margin:0; font-size:19px; font-weight:800; }
+  .wrap { max-width:1160px; margin:20px auto; padding:0 16px 40px; }
+  .card { background:var(--card); border:1px solid var(--bordo); border-radius:14px; padding:18px; margin-bottom:14px; box-shadow:0 2px 8px rgba(0,0,0,.04); }
+  .card.ok { background:#F3FAF4; border:2px solid #16A34A; }
+  .card.stby { background:#FFFBEB; border:2px solid #D97706; }
+  .login-box { max-width:420px; margin:60px auto; }
+  label { display:block; font-size:12.5px; font-weight:700; color:var(--sub); margin:10px 0 4px; }
+  input, select, textarea { width:100%; padding:10px 12px; border:1px solid #CBD5E1; border-radius:10px; font-size:14px; font-family:inherit; background:#fff; }
+  textarea { resize:vertical; min-height:84px; }
+  .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; }
+  button { border:1px solid transparent; border-radius:10px; padding:9px 14px; font-weight:700; font-size:13.5px; cursor:pointer; background:#E2E8F0; color:#1E293B; }
+  button:hover { opacity:.92; }
+  button:disabled { opacity:.5; cursor:not-allowed; }
+  .btn-r { background:var(--rosso); color:#fff; }
+  .btn-g { background:var(--verde); color:#fff; }
+  .btn-b { background:var(--blu); color:#fff; }
+  .btn-ok { background:#F0FDF4; color:#166534; border-color:#16A34A; }
+  .btn-ok.active { background:#16A34A; color:#fff; }
+  .btn-st { background:#FFFBEB; color:#92400E; border-color:#D97706; }
+  .btn-st.active { background:#D97706; color:#fff; }
+  .btn-no { background:#FFF1F2; color:#BA0A30; border-color:#BA0A30; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+  .tab { padding:10px 15px; border-radius:11px; background:#fff; border:1px solid var(--bordo); font-weight:700; color:var(--txt); }
+  .tab.active { background:var(--rosso); color:#fff; border-color:var(--rosso); }
+  .keys { display:flex; flex-wrap:wrap; gap:5px; margin:8px 0 4px; }
+  .kbtn { padding:5px 10px; border-radius:7px; background:#FFF1F2; color:var(--rosso); border:1px solid #FECDD3; font-weight:800; font-size:14px; }
+  .badge { display:inline-block; padding:2px 9px; border-radius:99px; font-size:11px; font-weight:800; background:#E2E8F0; color:#334155; }
+  .badge.ok { background:#16A34A; color:#fff; }
+  .badge.stby { background:#D97706; color:#fff; }
+  .badge.corr { background:#DBEAFE; color:#1E40AF; }
+  .comm-box { background:#F8FAFC; border:1px solid #E2E8F0; border-radius:9px; padding:8px 11px; margin:8px 0; font-size:13px; }
+  .muted { color:var(--sub); font-size:13px; }
+  .hidden { display:none !important; }
+  #toast { position:fixed; bottom:20px; right:20px; background:#111827; color:#fff; padding:11px 16px; border-radius:10px; font-weight:600; font-size:13.5px; z-index:99; display:none; box-shadow:0 6px 20px rgba(0,0,0,.22); }
+</style>
+</head>
+<body>
+<header>
+  <h1>teIGa Admin · Console PC Condivisa</h1>
+  <div id="hdr-user" class="row hidden">
+    <span id="u-badge" style="font-weight:700;font-size:13.5px;"></span>
+    <button onclick="caricaTutto()" style="background:rgba(255,255,255,.18);color:#fff;">↻ Aggiorna</button>
+    <button onclick="logout()" style="background:rgba(0,0,0,.25);color:#fff;">Esci</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="login-view" class="card login-box">
+    <h2 style="margin-top:0;color:var(--rosso);">Accesso Admin PC</h2>
+    <p class="muted">Usa le stesse credenziali Admin dell'app (es. <code>cognome.nome</code> + password/PIN).</p>
+    <label>Nome utente</label>
+    <input id="l-user" placeholder="cognome.nome" autocomplete="username">
+    <label>Password / PIN</label>
+    <input id="l-pin" type="password" placeholder="Password o PIN" autocomplete="current-password" onkeydown="if(event.key==='Enter')login()">
+    <div id="l-err" style="color:var(--rosso);font-weight:700;font-size:13px;margin-top:8px;"></div>
+    <div style="margin-top:14px;">
+      <button class="btn-r" style="width:100%;padding:12px;" onclick="login()">Accedi alla Console Admin</button>
+    </div>
+  </div>
+
+  <div id="app-view" class="hidden">
+    <div class="tabs">
+      <button class="tab active" onclick="setTab('testo', this)">✍️ Inserisci Testo</button>
+      <button class="tab" onclick="setTab('file', this)">📎 Importa File</button>
+      <button class="tab" onclick="setTab('scopri', this)">🗺️ Materiale Scopri</button>
+      <button class="tab" onclick="setTab('proposte', this)">💡 Proposte (<span id="cnt-prop">0</span>)</button>
+      <button class="tab" onclick="setTab('archivio', this)">📜 Regole &amp; Archivio (<span id="cnt-arch">0</span>)</button>
+      <button class="tab" onclick="setTab('utenti', this)">👥 Utenti &amp; Audio</button>
+    </div>
+
+    <!-- 1. INSERISCI TESTO -->
+    <div id="pane-testo" class="card">
+      <h3 style="margin-top:0;">Inserimento diretto live su Supabase</h3>
+      <div class="grid2">
+        <div>
+          <label>Tipo voce</label>
+          <select id="t-tipo" onchange="toggleTipoTesto()">
+            <option value="regola">Regola di Grafîa Ofiçiâ</option>
+            <option value="lemma">Parola / Lemma (Dizionario)</option>
+            <option value="esempio">Frase / Esempio bilingue</option>
+          </select>
+        </div>
+      </div>
+      <label id="t-lbl-it">Testo della regola (o parola/frase italiana)</label>
+      <textarea id="t-it" placeholder="Scrivi qui..."></textarea>
+      <div id="t-lij-box" class="hidden">
+        <label>Traduzione in Zenéize (Grafîa Ofiçiâ)</label>
+        <textarea id="t-lij" placeholder="Scrîvi in zenéize..."></textarea>
+        <div class="keys" id="keys-testo"></div>
+      </div>
+      <div style="margin-top:12px;">
+        <button class="btn-r" onclick="salvaTesto()">Salva su Supabase</button>
+      </div>
+    </div>
+
+    <!-- 2. IMPORTA FILE -->
+    <div id="pane-file" class="card hidden">
+      <h3 style="margin-top:0;">Importa Foto, PDF, Word (.docx), TXT o CSV</h3>
+      <p class="muted">Il server estrae automaticamente vocaboli e frasi in Grafîa Ofiçiâ e li salva su Supabase (max 10 MB).</p>
+      <input type="file" id="f-input" accept=".jpg,.jpeg,.png,.webp,.pdf,.docx,.txt,.csv">
+      <div style="margin-top:12px;">
+        <button id="f-btn" class="btn-g" onclick="importaFile()">Carica ed elabora file</button>
+      </div>
+      <div id="f-esito" class="comm-box hidden" style="margin-top:12px;"></div>
+    </div>
+
+    <!-- 3. MATERIALE SCOPRI -->
+    <div id="pane-scopri" class="card hidden">
+      <h3 style="margin-top:0;">Invia nuovo materiale per Scopri (Storia / Toponimi / Cuciniera / Proverbi)</h3>
+      <p class="muted">Il materiale viene salvato subito nella coda condivisa (già marcato OK) così tutti gli Admin possono vederlo, commentarlo e integrarlo senza invii per email.</p>
+      <div class="grid2">
+        <div>
+          <label>Sezione Scopri *</label>
+          <select id="sc-cat">
+            <option value="TOPONIMO / NOME LOCALE">Toponimo / Nome locale</option>
+            <option value="CANZONE / ALBUM">Canzone / Album / Festival</option>
+            <option value="LIBRO / SCRITTO">Libro / Scritto / Poesia</option>
+            <option value="TEATRO">Opera Teatro</option>
+            <option value="WEB / RADIO">Fonte Web / Radio</option>
+            <option value="CUCINIERA">Ricetta / Alimento Cuciniera</option>
+            <option value="PROVERBIO / MODO">Proverbio / Modo di dire</option>
+          </select>
+        </div>
+        <div>
+          <label>Titolo / Località / Voce principale (IT o originale) *</label>
+          <input id="sc-tit" placeholder="Es: Voltri / Ricetta pansoti / Titolo opera...">
+        </div>
+      </div>
+      <label>Testo in Zenéize (Grafîa Ofiçiâ) o Nome locale</label>
+      <input id="sc-zen" placeholder="Es: Vôtri / forma locale...">
+      <div class="keys" id="keys-scopri"></div>
+      <label>Dettagli completi (anno, autore, comuni attraversati, fonte, ricetta, note)</label>
+      <textarea id="sc-note" placeholder="Inserisci tutti i dettagli o il link della fonte..."></textarea>
+      <div style="margin-top:12px;">
+        <button class="btn-b" onclick="inviaScopri()">Salva nella coda condivisa Admin</button>
+      </div>
+    </div>
+
+    <!-- 4. PROPOSTE -->
+    <div id="pane-proposte" class="hidden"></div>
+
+    <!-- 5. ARCHIVIO & REGOLE -->
+    <div id="pane-archivio" class="hidden"></div>
+
+    <!-- 6. UTENTI & AUDIO -->
+    <div id="pane-utenti" class="hidden">
+      <div class="card">
+        <h3 style="margin-top:0;">Nuovo Utente (Lettore o Admin)</h3>
+        <div class="grid2">
+          <div><label>Nome *</label><input id="u-nome" placeholder="es. mario"></div>
+          <div><label>Cognome *</label><input id="u-cogn" placeholder="es. rossi"></div>
+          <div><label>Password / PIN *</label><input id="u-pass" placeholder="Password iniziale"></div>
+          <div><label>Sesso</label><select id="u-sesso"><option value="xy">M (Uomo)</option><option value="xx">F (Donna)</option></select></div>
+          <div><label>Ruolo</label><select id="u-ruolo"><option value="lettore">Solo Lettore</option><option value="admin">Admin</option></select></div>
+        </div>
+        <div style="margin-top:12px;"><button class="btn-r" onclick="creaUtente()">Crea utente</button></div>
+      </div>
+      <div class="grid2">
+        <div id="utenti-list" class="card"></div>
+        <div id="audio-list" class="card"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<script>
+const API = window.location.origin;
+const ZEN_KEYS = ['à','â','è','é','ê','æ','ì','î','ò','ó','ô','ö','ù','û','ç','nn-'];
+let auth = null, tabAttiva = 'testo', datiProp = [], datiArch = [];
+
+function esc(s){ return String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function toast(m){ const t=document.getElementById('toast'); t.textContent=m; t.style.display='block'; clearTimeout(t._tm); t._tm=setTimeout(()=>t.style.display='none', 3200); }
+
+function renderKeys(cid, targetId){
+  const el = document.getElementById(cid);
+  el.innerHTML = ZEN_KEYS.map(k => `<button type="button" class="kbtn" onclick="insK('${targetId}','${k}')">${esc(k)}</button>`).join('');
+}
+function insK(id, ch){
+  const el = document.getElementById(id), s = el.selectionStart ?? el.value.length, e = el.selectionEnd ?? el.value.length;
+  el.value = el.value.slice(0,s) + ch + el.value.slice(e);
+  el.focus(); el.setSelectionRange(s+ch.length, s+ch.length);
+}
+renderKeys('keys-testo','t-lij'); renderKeys('keys-scopri','sc-zen');
+
+async function postJson(path, body){
+  const r = await fetch(API + path, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)});
+  const d = await r.json().catch(()=>({}));
+  if(!r.ok) throw new Error(d.detail || ('Errore ' + r.status));
+  return d;
+}
+
+async function login(){
+  const u = document.getElementById('l-user').value.trim().toLowerCase();
+  const p = document.getElementById('l-pin').value.trim();
+  const err = document.getElementById('l-err'); err.textContent = '';
+  try{
+    const d = await postJson('/auth/login', {username:u, pin:p});
+    if(d.ruolo !== 'admin' && d.ruolo !== 'god'){ err.textContent = 'Accesso riservato agli Admin.'; return; }
+    auth = {username: d.username, pin: p, nome: d.nome || d.username, ruolo: d.ruolo};
+    sessionStorage.setItem('teiga_pc_auth', JSON.stringify(auth));
+    mostraApp();
+  }catch(e){ err.textContent = e.message; }
+}
+
+function logout(){ sessionStorage.removeItem('teiga_pc_auth'); auth=null; location.reload(); }
+
+function mostraApp(){
+  document.getElementById('login-view').classList.add('hidden');
+  document.getElementById('app-view').classList.remove('hidden');
+  document.getElementById('hdr-user').classList.remove('hidden');
+  document.getElementById('u-badge').textContent = `Admin: ${auth.username}`;
+  caricaTutto();
+}
+
+function setTab(id, btn){
+  tabAttiva = id;
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  for(const k of ['testo','file','scopri','proposte','archivio','utenti']){
+    document.getElementById('pane-'+k).classList.toggle('hidden', k !== id);
+  }
+}
+
+function toggleTipoTesto(){
+  const tp = document.getElementById('t-tipo').value;
+  document.getElementById('t-lij-box').classList.toggle('hidden', tp === 'regola');
+  document.getElementById('t-lbl-it').textContent = tp === 'regola' ? 'Scrivi la nuova regola di Grafîa Ofiçiâ' : (tp === 'lemma' ? 'Parola in italiano' : 'Frase in italiano');
+}
+
+async function caricaTutto(){
+  await Promise.all([caricaProposte(), caricaArchivio(), caricaUtenti(), caricaAudio()]);
+}
+
+async function salvaTesto(){
+  const tp = document.getElementById('t-tipo').value;
+  const it = document.getElementById('t-it').value.trim();
+  const lij = document.getElementById('t-lij').value.trim();
+  if(!it){ toast('Inserisci il testo.'); return; }
+  if(tp !== 'regola' && !lij){ toast('Inserisci anche la parte in zenéize.'); return; }
+  try{
+    await postJson('/admin/aggiungi', {...auth, tipo:tp, testo_it:it, testo_lij: tp==='regola' ? '' : lij});
+    document.getElementById('t-it').value=''; document.getElementById('t-lij').value='';
+    toast('Salvato su Supabase!'); caricaArchivio();
+  }catch(e){ toast(e.message); }
+}
+
+async function importaFile(){
+  const inp = document.getElementById('f-input'); const f = inp.files[0];
+  if(!f){ toast('Scegli prima un file.'); return; }
+  if(f.size > 10*1024*1024){ toast('File troppo grande (max 10 MB).'); return; }
+  const btn = document.getElementById('f-btn'), es = document.getElementById('f-esito');
+  btn.disabled = true; es.classList.remove('hidden'); es.textContent = `Elaborazione di ${f.name}...`;
+  const reader = new FileReader();
+  reader.onload = async () => {
+    try{
+      const b64 = String(reader.result).split(',')[1] || '';
+      const d = await postJson('/admin/importa_file', {...auth, nome_file:f.name, contenuto_base64:b64});
+      es.textContent = `Fatto! Aggiunti ${d.vocaboli||0} vocaboli e ${d.frasi||0} frasi su Supabase.`;
+      caricaArchivio();
+    }catch(e){ es.textContent = 'Errore: ' + e.message; }
+    finally{ btn.disabled = false; }
+  };
+  reader.readAsDataURL(f);
+}
+
+async function inviaScopri(){
+  const cat = document.getElementById('sc-cat').value;
+  const tit = document.getElementById('sc-tit').value.trim();
+  const zen = document.getElementById('sc-zen').value.trim();
+  const note = document.getElementById('sc-note').value.trim();
+  if(tit.length < 2){ toast('Inserisci titolo o località.'); return; }
+  try{
+    await postJson('/admin/scopri/invia_scheda', {...auth, categoria:cat, titolo:tit, zen:zen, dettagli:note});
+    document.getElementById('sc-tit').value=''; document.getElementById('sc-zen').value=''; document.getElementById('sc-note').value='';
+    toast('Scheda Scopri salvata nella coda condivisa Admin!');
+    caricaProposte();
+  }catch(e){ toast(e.message); }
+}
+
+async function caricaProposte(){
+  try{
+    const d = await postJson('/admin/proposte/lista', auth);
+    datiProp = d.proposte || [];
+    const att = datiProp.filter(p => ['in_attesa','ok_admin','standby'].includes(p.stato || 'in_attesa'));
+    att.sort((a,b)=>({ok_admin:0,in_attesa:1,standby:2}[a.stato||'in_attesa']??1)-({ok_admin:0,in_attesa:1,standby:2}[b.stato||'in_attesa']??1));
+    document.getElementById('cnt-prop').textContent = att.length;
+    const box = document.getElementById('pane-proposte');
+    if(!att.length){ box.innerHTML = '<div class="card">Nessuna proposta in revisione.</div>'; return; }
+    box.innerHTML = att.map(p => {
+      const st = p.stato || 'in_attesa';
+      const cls = st==='ok_admin'?'ok':(st==='standby'?'stby':'');
+      const righe = String(p.nota||'').split('\n').map(x=>x.trim()).filter(Boolean);
+      const dett = righe.filter(x=>!x.startsWith('[COMM]')).join(' · ');
+      const comms = righe.filter(x=>x.startsWith('[COMM]')).map(x=>x.slice(6).trim());
+      return `<div class="card ${cls}">
+        <div class="row" style="margin-bottom:6px;">
+          <span class="badge corr">${esc(String(p.parola_it||'').startsWith('[CORREZIONE')?'CORREZIONE':(String(p.parola_it||'').startsWith('[SCOPRI')?'SCOPRI':'PROPOSTA'))}</span>
+          ${st==='ok_admin'?'<span class="badge ok">OK → PRONTA</span>':''}
+          ${st==='standby'?'<span class="badge stby">VERIFICA / STANDBY</span>':''}
+        </div>
+        <div style="font-weight:800;font-size:15.5px;">${esc(p.parola_it)}</div>
+        ${p.proposta_lij?`<div style="color:var(--rosso);font-weight:700;margin-top:3px;">Zenéize / Proposta: ${esc(p.proposta_lij)}</div>`:''}
+        ${dett?`<div class="muted" style="margin-top:3px;">Dettagli: ${esc(dett)}</div>`:''}
+        ${comms.length?`<div class="comm-box">${comms.map(c=>`<div>💬 ${esc(c)}</div>`).join('')}</div>`:''}
+        <div class="row" style="margin-top:10px;">
+          <button class="btn-ok ${st==='ok_admin'?'active':''}" onclick="azProp(${p.id},'ok')">✓ OK</button>
+          <button class="btn-st ${st==='standby'?'active':''}" onclick="azProp(${p.id},'standby')">⏳ Verifica</button>
+          <button class="btn-no" onclick="azProp(${p.id},'no')">✕ NO</button>
+          <button onclick="commProp(${p.id})">💬 Commenta</button>
+          <button class="btn-g" onclick="approvaProp(${p.id})">Approva &amp; Pubblica</button>
+        </div>
+      </div>`;
+    }).join('');
+  }catch(e){}
+}
+
+async function azProp(id, az){
+  if(az==='no' && !confirm('Cancellare definitivamente questa proposta?')) return;
+  try{ await postJson('/admin/proposte/azione', {...auth, id, azione:az}); toast('Aggiornato!'); caricaProposte(); }catch(e){ toast(e.message); }
+}
+async function commProp(id){
+  const c = prompt('Scrivi un commento (il tuo solo nome verrà aggiunto in automatico):');
+  if(!c || !c.trim()) return;
+  try{ await postJson('/admin/proposte/azione', {...auth, id, azione:'commenta', commento:c.trim()}); toast('Commento salvato!'); caricaProposte(); }catch(e){ toast(e.message); }
+}
+async function approvaProp(id){
+  const p = datiProp.find(x=>x.id===id); if(!p) return;
+  const it = prompt('Conferma testo italiano:', String(p.parola_it||'').replace(/^\[[^\]]+\]\s*/,'')); if(!it) return;
+  const lij = prompt('Conferma Grafîa Ofiçiâ:', String(p.proposta_lij||'')); if(!lij) return;
+  try{ await postJson('/admin/proposte/azione', {...auth, id, azione:'approva', parola_it:it.trim(), proposta_lij:lij.trim()}); toast('Approvata e pubblicata!'); caricaTutto(); }catch(e){ toast(e.message); }
+}
+
+async function caricaArchivio(){
+  try{
+    const d = await postJson('/admin/lista', auth);
+    datiArch = d.voci || [];
+    const vociVis = datiArch.filter(v => v.tipo === 'correzione' || v.approvato === true);
+    document.getElementById('cnt-arch').textContent = vociVis.length;
+    const box = document.getElementById('pane-archivio');
+    if(!vociVis.length){ box.innerHTML = '<div class="card">Nessuna regola o correzione in archivio.</div>'; return; }
+    box.innerHTML = vociVis.slice(0,120).map(v => {
+      const st = v._meta_stato || '';
+      const cls = st==='ok_admin'?'ok':(st==='standby'?'stby':'');
+      const comms = (v._meta_commenti||[]).map(c=>`${c.nome||'Admin'}: ${c.testo||''}`);
+      return `<div class="card ${cls}">
+        <div class="row" style="margin-bottom:4px;">
+          <span class="badge">${esc(String(v.tipo||'').toUpperCase())}</span>
+          ${st==='ok_admin'?'<span class="badge ok">OK → PRONTA</span>':''}
+          ${st==='standby'?'<span class="badge stby">VERIFICA / STANDBY</span>':''}
+        </div>
+        <div style="font-weight:700;">${esc(v.testo_it)}</div>
+        ${v.testo_lij?`<div style="color:var(--rosso);font-weight:600;margin-top:3px;">${esc(v.testo_lij)}</div>`:''}
+        ${comms.length?`<div class="comm-box">${comms.map(c=>`<div>💬 ${esc(c)}</div>`).join('')}</div>`:''}
+        <div class="row" style="margin-top:8px;">
+          <button class="btn-ok ${st==='ok_admin'?'active':''}" onclick="azVoce(${v.id},'ok')">✓ OK</button>
+          <button class="btn-st ${st==='standby'?'active':''}" onclick="azVoce(${v.id},'standby')">⏳ Verifica</button>
+          <button class="btn-no" onclick="azVoce(${v.id},'no')">✕ NO</button>
+          <button onclick="commVoce(${v.id})">💬 Commenta</button>
+          ${v.tipo==='correzione'?`<button class="btn-g" onclick="approvaVoce(${v.id})">Approva &amp; Pubblica</button>`:''}
+        </div>
+      </div>`;
+    }).join('');
+  }catch(e){}
+}
+
+async function azVoce(id, az){
+  if(az==='no' && !confirm('Cancellare definitivamente questa regola/voce?')) return;
+  try{ await postJson('/admin/voce/stato_commento', {...auth, id, azione:az}); toast('Aggiornato!'); caricaArchivio(); }catch(e){ toast(e.message); }
+}
+async function commVoce(id){
+  const c = prompt('Scrivi un commento (solo il tuo nome verrà aggiunto in automatico):');
+  if(!c || !c.trim()) return;
+  try{ await postJson('/admin/voce/stato_commento', {...auth, id, azione:'commenta', commento:c.trim()}); toast('Commento aggiunto!'); caricaArchivio(); }catch(e){ toast(e.message); }
+}
+async function approvaVoce(id){
+  const v = datiArch.find(x=>x.id===id); if(!v) return;
+  const corr = prompt('Conferma testo corretto:', v.testo_lij || ''); if(corr===null) return;
+  try{ await postJson('/admin/approva_correzione', {...auth, id, testo_corretto:corr.trim()}); toast('Voce approvata!'); caricaArchivio(); }catch(e){ toast(e.message); }
+}
+
+async function caricaUtenti(){
+  try{
+    const d = await postJson('/admin/utenti/lista', auth);
+    const us = d.utenti || [];
+    document.getElementById('utenti-list').innerHTML = `<h3 style="margin-top:0;">Utenti (${us.length})</h3>` + us.map(u => {
+      const mf = u.sesso==='xx'?'F':(u.sesso==='xy'?'M':u.sesso);
+      return `<div style="border-bottom:1px solid #eee;padding:7px 0;display:flex;justify-content:space-between;align-items:center;">
+        <div><b>${esc(u.nome)} ${esc(u.cognome)}</b> (${esc(mf)})<br><span class="muted">${esc(u.ruolo)} · ${esc(u.username)}</span></div>
+        <button class="btn-no" onclick="delUtente(${u.id})">Elimina</button>
+      </div>`;
+    }).join('');
+  }catch(e){}
+}
+async function creaUtente(){
+  const nome=document.getElementById('u-nome').value.trim(), cognome=document.getElementById('u-cogn').value.trim(), pass=document.getElementById('u-pass').value.trim();
+  const sesso=document.getElementById('u-sesso').value, ruolo=document.getElementById('u-ruolo').value;
+  if(!nome||!cognome||!pass){ toast('Compila nome, cognome e password.'); return; }
+  try{ await postJson('/admin/utenti/crea', {...auth, nome, cognome, sesso, ruolo, password_utente:pass}); toast('Utente creato!'); document.getElementById('u-nome').value=''; document.getElementById('u-cogn').value=''; document.getElementById('u-pass').value=''; caricaUtenti(); }catch(e){ toast(e.message); }
+}
+async function delUtente(id){
+  if(!confirm('Eliminare utente?')) return;
+  try{ await postJson('/admin/utenti/elimina', {...auth, id}); caricaUtenti(); }catch(e){ toast(e.message); }
+}
+
+async function caricaAudio(){
+  try{
+    const d = await postJson('/admin/audio/lista', {...auth, sesso:''});
+    const list = d.audio || [];
+    document.getElementById('audio-list').innerHTML = `<h3 style="margin-top:0;">Audio raccolti (${d.totale||list.length} · F:${d.xx||0} · M:${d.xy||0})</h3>` + list.slice(0,40).map(a => `
+      <div style="border-bottom:1px solid #eee;padding:7px 0;">
+        <div style="font-weight:700;color:var(--rosso);font-size:13px;">${esc(a.nome_file)}</div>
+        <div class="muted">${esc(a.testo_lij)}</div>
+        <div class="row" style="margin-top:4px;">
+          <button onclick="playAudio(this, ${a.id}, '${esc(a.nome_file)}')">▶ Ascolta</button>
+          <button class="btn-no" onclick="delAudio(${a.id}, '${esc(a.nome_file)}')">Elimina</button>
+        </div>
+      </div>`).join('');
+  }catch(e){}
+}
+async function playAudio(btn, id, nome_file){
+  try{
+    const d = await postJson('/admin/audio/url', {...auth, id, nome_file});
+    const au = document.createElement('audio'); au.controls=true; au.autoplay=true; au.src=d.url; au.style.width='100%'; au.style.marginTop='6px';
+    btn.parentElement.replaceWith(au);
+  }catch(e){ toast(e.message); }
+}
+async function delAudio(id, nome_file){
+  if(!confirm('Eliminare audio?')) return;
+  try{ await postJson('/admin/audio/elimina', {...auth, id, nome_file}); caricaAudio(); }catch(e){ toast(e.message); }
+}
+
+try{
+  const s = sessionStorage.getItem('teiga_pc_auth');
+  if(s){ auth = JSON.parse(s); if(auth && auth.username && auth.pin) mostraApp(); }
+}catch(_){}
+</script>
+</body>
+</html>
