@@ -95,28 +95,28 @@
     },
     {
       "id": "muoversi_gruppo",
-      "titolo": "Muoversi",
+      "titolo": "Trasporti",
       "icona": "directions_car",
       "colore": "#4F46E5",
       "sfondo": "#EEF2FF",
       "sottocategorie": [
         {
           "id": "muoversi_terra",
-          "titolo": "Terra",
+          "titolo": "Terrestri",
           "icona": "directions_car",
           "colore": "#4F46E5",
           "sfondo": "#EEF2FF"
         },
         {
           "id": "muoversi_mare",
-          "titolo": "Mare",
+          "titolo": "Acquatici",
           "icona": "directions_boat",
           "colore": "#0284C7",
           "sfondo": "#E0F2FE"
         },
         {
           "id": "muoversi_aria",
-          "titolo": "Aria",
+          "titolo": "Aerei",
           "icona": "flight",
           "colore": "#0369A1",
           "sfondo": "#E0F2FE"
