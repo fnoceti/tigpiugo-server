@@ -1597,8 +1597,8 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
         lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
         if lingua_out:
             testo = testo_pulito_out
-        elif lang_norm in ("es", "en", "fr"):
-            lingua_out = {"es": "spagnolo", "en": "inglese", "fr": "francese"}[lang_norm]
+        elif lang_norm in ("es", "fr", "en"):
+            lingua_out = {"es": "spagnolo", "fr": "francese", "en": "inglese"}[lang_norm]
         voci_g, verbi_c, ex_w = cerca_aiuti_lij_to_it(testo)
         b_esatte, b_simili = _cerca_bocciate("lij_to_it", testo)
         blocco_b = _formatta_blocco_bocciate(b_esatte, b_simili)
@@ -1661,13 +1661,13 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
         return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="it"), "per_senso": per_senso, "grafia_corretta": graf}
 
     else:
-        if lang_norm in ("es", "en", "fr"):
-            src_nome = {"es": "spagnolo", "en": "inglese", "fr": "francese"}[lang_norm]
+        if lang_norm in ("es", "fr", "en"):
+            src_nome = {"es": "spagnolo", "fr": "francese", "en": "inglese"}[lang_norm]
             testo_it = _ponte_straniero_a_italiano(testo, lingua_src=src_nome) or _traduci_fallback_web(testo, lang_norm, "it")
             if testo_it:
                 testo = testo_it
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
-        if lang_norm not in ("es", "en", "fr") and _sembra_lingua_straniera(testo, voci_g):
+        if lang_norm not in ("es", "fr", "en") and _sembra_lingua_straniera(testo, voci_g):
             testo_it = _ponte_straniero_a_italiano(testo)
             if testo_it:
                 testo = testo_it
@@ -2147,7 +2147,7 @@ def _diz_batch_it_a_straniera(testi: list[str], tl: str = "es") -> dict[str, str
             mancanti.append(tc)
     if not mancanti:
         return mappa
-    lingua_nome = {"es": "spagnolo", "en": "inglese", "fr": "francese"}.get(tl, "spagnolo")
+    lingua_nome = {"es": "spagnolo", "fr": "francese", "en": "inglese"}.get(tl, "spagnolo")
     chunk = mancanti[:30]
     for i in range(0, len(chunk), 15):
         sub = chunk[i:i+15]
@@ -2178,7 +2178,7 @@ def _diz_batch_it_a_es(testi: list[str]) -> dict[str, str]:
 def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"):
     lang_norm = (lang or "it").strip().lower()
     query_orig = (q or "").strip()
-    if lang_norm not in ("es", "en", "fr") or not query_orig:
+    if lang_norm not in ("es", "fr", "en") or not query_orig:
         return _cerca_tig_core(request, q=q, verso=verso)
 
     q_cerca = query_orig
@@ -2213,8 +2213,8 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"
         mappa_tr = _diz_batch_it_a_straniera(da_trad, lang_norm)
         lbl_map = {
             "es": ("💡 Encontrado en Zenéize:", "💡 Encontrado en Español:", "💡 ¿Quizás buscabas?"),
-            "en": ("💡 Found in Zenéize:", "💡 Found in English:", "💡 Did you mean?"),
             "fr": ("💡 Trouvé en Zenéize :", "💡 Trouvé en Français :", "💡 Vouliez-vous dire ?"),
+            "en": ("💡 Found in Zenéize:", "💡 Found in English:", "💡 Did you mean?"),
         }[lang_norm]
         for r in out:
             ita_pul = re.sub(r"/\d+\b", "", (r.get("ita") or "")).strip()
@@ -2569,7 +2569,7 @@ def api_rimario(request: Request, q: str = "", lang: str = "it", limit: int = 12
     assonanti = assonanti[:60]
 
     ln_r = (lang or "it").strip().lower()
-    if ln_r in ("es", "en", "fr"):
+    if ln_r in ("es", "fr", "en"):
         da_tr = list({r["it"] for r in (esatte + assonanti) if r.get("it")})[:30]
         if da_tr:
             m_es = _diz_batch_it_a_straniera(da_tr, ln_r)
@@ -3960,8 +3960,8 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
         g_lij = g.get("lij", "")
         g_it = g.get("it", "")
         g_es = (g.get("es") or "").strip()
-        g_langs = {"es": g_es, "en": str(g.get("en") or "").strip(), "fr": str(g.get("fr") or "").strip()}
-        for lc, lnome in (("es", "spagnolo"), ("en", "inglese"), ("fr", "francese")):
+        g_langs = {"es": g_es, "fr": str(g.get("fr") or "").strip(), "en": str(g.get("en") or "").strip()}
+        for lc, lnome in (("es", "spagnolo"), ("fr", "francese"), ("en", "inglese")):
             if not g_langs[lc] and g_it:
                 k_fg = (oggi_obj.isoformat(), g_lij, lc)
                 if k_fg in _FRASE_GIORNO_TRAD_CACHE:
@@ -3973,7 +3973,7 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
                             _FRASE_GIORNO_TRAD_CACHE.clear()
                         _FRASE_GIORNO_TRAD_CACHE[k_fg] = tr_fg
                         g_langs[lc] = tr_fg
-        giorno = {"lij": g_lij, "it": g_it, "es": g_langs["es"], "en": g_langs["en"], "fr": g_langs["fr"], "titolo": g.get("titolo", "")}
+        giorno = {"lij": g_lij, "it": g_it, "es": g_langs["es"], "fr": g_langs["fr"], "en": g_langs["en"], "titolo": g.get("titolo", "")}
     q_clean = (q or "").strip()
     if q_clean:
         qn_it = normalizza_it(q_clean).strip()
