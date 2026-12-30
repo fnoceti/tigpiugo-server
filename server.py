@@ -2200,7 +2200,7 @@ def _diz_batch_it_a_straniera(testi: list[str], tl: str = "es") -> dict[str, str
     if not mancanti:
         return mappa
     lingua_nome = {"es": "spagnolo", "fr": "francese", "en": "inglese"}.get(tl, "spagnolo")
-    chunk = mancanti[:30]
+    chunk = mancanti[:60]
     for i in range(0, len(chunk), 15):
         sub = chunk[i:i+15]
         joined = "\n".join(sub)
@@ -4060,6 +4060,18 @@ def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16):
 
 _MODULO_TITOLI_L10N = {}
 
+def _lookup_trad_statica(txt: str, ln: str):
+    t = (txt or "").strip()
+    if not t or ln not in ("es", "fr", "en"):
+        return ""
+    for m in (METAFORE if "METAFORE" in globals() and METAFORE else []):
+        if (m.get("it") or "").strip() == t and m.get(ln):
+            return str(m[ln]).strip()
+    for p in (PROVERBI_FRISONI if "PROVERBI_FRISONI" in globals() and PROVERBI_FRISONI else []):
+        if (p.get("it") or "").strip() == t and p.get(ln):
+            return str(p[ln]).strip()
+    return ""
+
 def _localizza_risposta_scopri(res, lang: str = "it"):
     ln = (lang or "it").strip().lower()
     if ln not in ("es", "fr", "en") or not isinstance(res, dict):
@@ -4073,13 +4085,23 @@ def _localizza_risposta_scopri(res, lang: str = "it"):
         if isinstance(d, dict):
             if d.get("domanda"): da_tr.append(str(d["domanda"]))
             if d.get("spiegazione"): da_tr.append(str(d["spiegazione"]))
+            for op in (d.get("opzioni") or []):
+                if isinstance(op, str) and op.strip():
+                    da_tr.append(op.strip())
     for k_top in ("categoria", "it"):
         if res.get(k_top) and isinstance(res[k_top], str):
             da_tr.append(res[k_top])
-    da_tr = list(dict.fromkeys([t for t in da_tr if t.strip()]))[:30]
+    da_tr = list(dict.fromkeys([t for t in da_tr if t.strip()]))[:60]
     if not da_tr:
         return res
-    mp = _diz_batch_it_a_straniera(da_tr, ln)
+    mp = {}
+    da_tr_rem = []
+    for _s in da_tr:
+        _st = _lookup_trad_statica(_s, ln)
+        if _st: mp[_s] = _st
+        else: da_tr_rem.append(_s)
+    if da_tr_rem:
+        mp.update(_diz_batch_it_a_straniera(da_tr_rem, ln))
     for x in (res.get("items") or []):
         if isinstance(x, dict):
             if x.get("it") in mp: x["it"] = mp[x["it"]]
@@ -4088,6 +4110,8 @@ def _localizza_risposta_scopri(res, lang: str = "it"):
         if isinstance(d, dict):
             if d.get("domanda") in mp: d["domanda"] = mp[d["domanda"]]
             if d.get("spiegazione") in mp: d["spiegazione"] = mp[d["spiegazione"]]
+            if isinstance(d.get("opzioni"), list):
+                d["opzioni"] = [mp.get(str(op).strip(), op) for op in d["opzioni"]]
     for k_top in ("categoria", "it"):
         if res.get(k_top) in mp:
             res[k_top] = mp[res[k_top]]
@@ -4382,17 +4406,30 @@ def _applica_trad_modulo_json(key: str, out: dict, ln: str):
                                 if isinstance(s_el, dict):
                                     if s_el.get(f"titolo_{ln}"): s_el["titolo"] = s_el[f"titolo_{ln}"]
                                     if s_el.get(f"nome_{ln}"): s_el["nome"] = s_el[f"nome_{ln}"]
+        if out.get(f"premessa_grafia_{ln}"):
+            out["premessa_grafia"] = out[f"premessa_grafia_{ln}"]
         for t in (out.get("tappe") or []):
             if isinstance(t, dict):
-                for k in ("titolo", "epoca", "descrizione", "citazione_it"):
+                for k in ("titolo", "epoca", "descrizione", "citazione_it", "autore"):
                     if t.get(f"{k}_{ln}"): t[k] = t[f"{k}_{ln}"]
         for sec in ("pubblicazioni", "opere_teatro", "film_cinema", "gruppi_comici", "canzoni", "album", "poesia_prosa", "festival", "canti_pd", "web_fonti"):
             for el in (out.get(sec) or []):
                 if isinstance(el, dict):
-                    for k in ("nota", "note", "nota_grafia"):
+                    for k in ("nota", "note", "nota_grafia", "variante_linguistica", "lingua_area", "formato", "tipo", "stato"):
                         if el.get(f"{k}_{ln}"): el[k] = el[f"{k}_{ln}"]
                     if el.get(f"trad_{ln}"): el["trad_it"] = el[f"trad_{ln}"]
     elif key == "spazio":
+        if out.get(f"premessa_pronunce_{ln}"):
+            out["premessa_pronunce"] = out[f"premessa_pronunce_{ln}"]
+        if out.get(f"sottosezioni_l10n_{ln}"):
+            out["sottosezioni_l10n"] = out[f"sottosezioni_l10n_{ln}"]
+        for c in (out.get("categorie") or []):
+            if isinstance(c, dict) and c.get(f"titolo_{ln}"):
+                c["titolo"] = c[f"titolo_{ln}"]
+        for pr in (out.get("pronunce") or []):
+            if isinstance(pr, dict):
+                for k in ("it", "descrizione", "sottosezione"):
+                    if pr.get(f"{k}_{ln}"): pr[k] = pr[f"{k}_{ln}"]
         for v in (out.get("voci") or []):
             if isinstance(v, dict):
                 for k in ("descrizione", "tipo_breve"):
@@ -4423,12 +4460,12 @@ def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
     out = copy.deepcopy(data)
     _applica_trad_modulo_json(key, out, ln)
     out["_lang"] = ln
-    da_tr = [] if key in ("cuciniera", "tempo") else [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
+    da_tr = [] if key in ("cuciniera", "tempo", "spazio") else [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
     for k_prem in ("premessa_pronunce", "premessa_grafia"):
         if out.get(k_prem): da_tr.append(str(out[k_prem]))
     if da_tr:
         mp = _diz_batch_it_a_straniera(da_tr, ln)
-        if key not in ("cuciniera", "tempo"):
+        if key not in ("cuciniera", "tempo", "spazio"):
             for c in (out.get("categorie") or []):
                 if isinstance(c, dict) and c.get("titolo") in mp: c["titolo"] = mp[c["titolo"]]
         for k_prem in ("premessa_pronunce", "premessa_grafia"):
@@ -4441,7 +4478,12 @@ def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
 def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     cfg_modi = _leggi_json_locale("scopri_modi.json", default={})
-    cats = cfg_modi.get("categorie", []) if isinstance(cfg_modi, dict) else []
+    import copy as _cp_m
+    cats = _cp_m.deepcopy(cfg_modi.get("categorie", [])) if isinstance(cfg_modi, dict) else []
+    if (lang or "it").strip().lower() in ("es", "fr", "en"):
+        _ln_cm = (lang or "it").strip().lower()
+        for _cm in cats:
+            if isinstance(_cm, dict) and _cm.get(f"titolo_{_ln_cm}"): _cm["titolo"] = _cm[f"titolo_{_ln_cm}"]
     kw = []
     cat_clean = (cat or "tutti").strip().lower()
     for c in cats:
@@ -4450,35 +4492,40 @@ def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: i
             break
     pool = []
     src_p = PROVERBI_FRISONI if "PROVERBI_FRISONI" in globals() and PROVERBI_FRISONI else []
+    ln_m = (lang or "it").strip().lower()
     for p in src_p:
         if not isinstance(p, dict):
             continue
         lij = str(p.get("lij") or "").strip()
-        it = str(p.get("it") or "").strip()
+        it_orig = str(p.get("it") or "").strip()
         tema = str(p.get("tema") or "").strip()
-        tit = f"Proverbio · {tema} (Frisoni 1910)" if tema else "Proverbio (Frisoni 1910)"
-        if not lij or not it:
+        tit_orig = f"Proverbio · {tema} (Frisoni 1910)" if tema else "Proverbio (Frisoni 1910)"
+        it_out = str(p.get(ln_m) or it_orig).strip() if ln_m in ("es", "fr", "en") else it_orig
+        tit_out = str(p.get(f"titolo_{ln_m}") or tit_orig).strip() if ln_m in ("es", "fr", "en") else tit_orig
+        if not lij or not it_orig:
             continue
         if cat_clean != "proverbi" and kw:
-            blob = f"{lij} {it} {tema}".lower()
+            blob = f"{lij} {it_orig} {it_out} {tema}".lower()
             if not any(k in blob for k in kw):
                 continue
-        pool.append({"lij": lij, "it": it, "titolo": tit})
+        pool.append({"lij": lij, "it": it_out, "titolo": tit_out})
     if cat_clean != "proverbi":
         src_m = METAFORE if "METAFORE" in globals() and METAFORE else []
         for m in src_m:
             if not isinstance(m, dict):
                 continue
             lij = str(m.get("lij") or "").strip()
-            it = str(m.get("it") or "").strip()
-            tit = str(m.get("titolo") or "").strip()
-            if not lij or not it:
+            it_orig = str(m.get("it") or "").strip()
+            tit_orig = str(m.get("titolo") or "").strip()
+            it_out = str(m.get(ln_m) or it_orig).strip() if ln_m in ("es", "fr", "en") else it_orig
+            tit_out = str(m.get(f"titolo_{ln_m}") or tit_orig).strip() if ln_m in ("es", "fr", "en") else tit_orig
+            if not lij or not it_orig:
                 continue
             if kw:
-                blob = f"{lij} {it} {tit}".lower()
+                blob = f"{lij} {it_orig} {it_out} {tit_orig}".lower()
                 if not any(k in blob for k in kw):
                     continue
-            pool.append({"lij": lij, "it": it, "titolo": tit})
+            pool.append({"lij": lij, "it": it_out, "titolo": tit_out})
 
     q_clean = (q or "").strip()
     if q_clean:
@@ -4506,6 +4553,8 @@ def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: i
         items = random.sample(pool, k)
     else:
         items = pool[offset:offset + limit]
+    if ln_m in ("es", "fr", "en"):
+        return {"totale": totale, "categorie": cats, "items": items}
     return _localizza_risposta_scopri({"totale": totale, "categorie": cats, "items": items}, lang)
 
 
@@ -4723,11 +4772,12 @@ def api_scopri_quiz(request: Request, tipo: str = "misto", lang: str = "it"):
             })
         return _localizza_risposta_scopri({"tipo": t_norm, "domande": domande}, lang)
 
+    ln_qz = (lang or "it").strip().lower()
     pool = []
     if "METAFORE" in globals() and METAFORE:
         for m in METAFORE:
             lij = (m.get("lij") or "").strip()
-            it = (m.get("it") or "").strip()
+            it = ((m.get(ln_qz) if ln_qz in ("es", "fr", "en") else None) or m.get("it") or "").strip()
             if 10 <= len(lij) <= 130 and 10 <= len(it) <= 150:
                 pool.append((lij, it))
     if len(pool) < 20:
@@ -4874,6 +4924,11 @@ def api_scopri_audio_random(request: Request, escludi: str = "", lang: str = "it
         raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
     lij_txt, it_txt = _ottieni_testo_audio_bilingue(p)
     ln_ar = (lang or "it").strip().lower()
+    if ln_ar in ("es", "fr", "en"):
+        _no_t = {"es": "Texto no disponible para este audio.", "fr": "Texte non disponible pour cet audio.", "en": "Text not available for this audio."}
+        _no_tr = {"es": "Traducción no disponible.", "fr": "Traduction non disponible.", "en": "Translation not available."}
+        if lij_txt == "Testo non disponibile per questo audio.": lij_txt = _no_t[ln_ar]
+        if it_txt == "Traduzione non disponibile.": it_txt = _no_tr[ln_ar]
     if ln_ar in ("es", "fr", "en") and lij_txt:
         _fr_match = next((f for f in FRASI_LETTURA if f.get("lij") == lij_txt and f.get(ln_ar)), None)
         if _fr_match:

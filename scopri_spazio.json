@@ -9,7 +9,10 @@
         "Ponente",
         "Levante",
         "Valli cittadine"
-      ]
+      ],
+      "titolo_es": "Génova (Distritos y Barrios)",
+      "titolo_fr": "Gênes (Quartiers et Quartiers)",
+      "titolo_en": "Genoa (Districts and Neighborhoods)"
     },
     {
       "id": "genovesato",
@@ -17,7 +20,10 @@
       "sottosezioni": [
         "Valli genovesi",
         "Oltregiogo"
-      ]
+      ],
+      "titolo_es": "Yo — Genovesato",
+      "titolo_fr": "Je – Genovesato",
+      "titolo_en": "I — Genovesato"
     },
     {
       "id": "levante",
@@ -26,7 +32,10 @@
         "Tigullio",
         "Val di Vara",
         "Spezzino"
-      ]
+      ],
+      "titolo_es": "II — Levante",
+      "titolo_fr": "II-Levant",
+      "titolo_en": "II — Levant"
     },
     {
       "id": "ponente",
@@ -39,7 +48,10 @@
         "Finalese",
         "Savonese",
         "Oltregiogo"
-      ]
+      ],
+      "titolo_es": "III — Oeste",
+      "titolo_fr": "III — Ouest",
+      "titolo_en": "III — West"
     },
     {
       "id": "riviere",
@@ -54,7 +66,10 @@
         "Cinque Terre",
         "Golfo dei Poeti",
         "Val di Magra"
-      ]
+      ],
+      "titolo_es": "IV - Riviere (Oeste → Este)",
+      "titolo_fr": "IV — Rivière (Ouest → Est)",
+      "titolo_en": "IV — Riviere (West → East)"
     },
     {
       "id": "valli_corsi",
@@ -64,7 +79,10 @@
         "Genovesato",
         "Levante",
         "Oltregiogo"
-      ]
+      ],
+      "titolo_es": "V — Valles y vías navegables",
+      "titolo_fr": "V — Vallées et cours d'eau",
+      "titolo_en": "V — Valleys and waterways"
     },
     {
       "id": "termini",
@@ -75,7 +93,10 @@
         "Canpàgna e Mónti",
         "Lessico storico",
         "Territori e città fuori Liguria"
-      ]
+      ],
+      "titolo_es": "Términos geográficos",
+      "titolo_fr": "Termes géographiques",
+      "titolo_en": "Geographical terms"
     },
     {
       "id": "pronunce",
@@ -84,7 +105,10 @@
         "Vocali (å, æ → ai/ê)",
         "Consonanti (ts/ź, ř, š, nn- → n, x → sc)"
       ],
-      "vista": "pronunce"
+      "vista": "pronunce",
+      "titolo_es": "Nombres y sonidos locales",
+      "titolo_fr": "Noms et sons locaux",
+      "titolo_en": "Local Names and Sounds"
     }
   ],
   "voci": [
@@ -12253,7 +12277,16 @@
         "pronunce"
       ],
       "sottosezione": "Vocali (å, æ → ai/ê)",
-      "descrizione": "Fuori Genova la vocale anteriore semiaperta lunga genovese «æ» /ɛː/ spesso non esiste: in diverse aree è conservato l'antico dittongo «ai» /aj/ (o /ai/), mentre in altre si chiude in «ê» lunga /eː/."
+      "descrizione": "Fuori Genova la vocale anteriore semiaperta lunga genovese «æ» /ɛː/ spesso non esiste: in diverse aree è conservato l'antico dittongo «ai» /aj/ (o /ai/), mentre in altre si chiude in «ê» lunga /eː/.",
+      "it_es": "Ausencia del largo abierto «æ» fuera de Génova",
+      "descrizione_es": "Fuera de Génova, la vocal frontal larga semiabierta genovesa «æ» /ɛː/ a menudo no existe: en varias zonas se conserva el antiguo diptongo «ai» /aj/ (o /ai/), mientras que en otras termina en «ê» larga /eː/.",
+      "sottosezione_es": "Vocales (å, æ → ai/ê)",
+      "it_fr": "Absence du long «æ» ouvert à l'extérieur de Gênes",
+      "descrizione_fr": "En dehors de Gênes, la longue voyelle frontale génoise semi-ouverte « æ » /ɛː/ n'existe souvent pas : dans plusieurs régions, l'ancienne diphtongue « ai » /aj/ (ou /ai/) est conservée, tandis que dans d'autres, elle se termine par « ê » long /eː/.",
+      "sottosezione_fr": "Voyelles (å, æ → ai/ê)",
+      "it_en": "Absence of the long open «æ» outside Genoa",
+      "descrizione_en": "Outside Genoa the long Genoese semi-open front vowel «æ» /ɛː/ often does not exist: in several areas the ancient diphthong «ai» /aj/ (or /ai/) is preserved, while in others it ends in «ê» long /eː/.",
+      "sottosezione_en": "Vowels (å, æ → ai/ê)"
     },
     {
       "id": "pron_a_ponente",
@@ -12263,7 +12296,16 @@
         "pronunce"
       ],
       "sottosezione": "Vocali (å, æ → ai/ê)",
-      "descrizione": "In molte località del Ponente la «a» tonica si arrotonda verso una vocale posteriore aperta o semiaperta arrotondata /ɒ/ ~ /ɔ/ (a metà tra /a/ e /ɔ/). Segno proposto per renderla nei toponimi e nelle forme locali: «å»."
+      "descrizione": "In molte località del Ponente la «a» tonica si arrotonda verso una vocale posteriore aperta o semiaperta arrotondata /ɒ/ ~ /ɔ/ (a metà tra /a/ e /ɔ/). Segno proposto per renderla nei toponimi e nelle forme locali: «å».",
+      "it_es": "Un tónico velarizado hacia la O abierta (Oeste)",
+      "descrizione_es": "En muchos lugares de Occidente la tónica «a» se redondea hacia una vocal posterior abierta o semiabierta redondeada /ɒ/ ~ /ɔ/ (a medio camino entre /a/ y /ɔ/). Signo propuesto para traducirlo en topónimos y formas locales: «å».",
+      "sottosezione_es": "Vocales (å, æ → ai/ê)",
+      "it_fr": "Un tonique vélarisé vers le O ouvert (Ouest)",
+      "descrizione_fr": "Dans de nombreux endroits en Occident, la tonique «a» s'arrondit vers une voyelle arrière arrondie ouverte ou semi-ouverte /ɒ/ ~ /ɔ/ (à mi-chemin entre /a/ et /ɔ/). Signe proposé pour le rendre sous forme de toponymes et de formes locales : « å ».",
+      "sottosezione_fr": "Voyelles (å, æ → ai/ê)",
+      "it_en": "A velarized tonic towards open O (West)",
+      "descrizione_en": "In many places in the West the tonic «a» rounds towards a rounded open or semi-open back vowel /ɒ/ ~ /ɔ/ (halfway between /a/ and /ɔ/). Proposed sign to render it in toponyms and local forms: «å».",
+      "sottosezione_en": "Vowels (å, æ → ai/ê)"
     },
     {
       "id": "pron_nn_fuori",
@@ -12273,7 +12315,16 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "La tipica nasale velare intervocalica genovese resa in Grafîa Ofiçiâ con «nn-» /ŋ/ (es. lùnn-a /ˈlyŋa/) è assente in molte parlate fuori Genova, dove rimane una semplice nasale alveolare «n» /n/ (es. /ˈlyna/)."
+      "descrizione": "La tipica nasale velare intervocalica genovese resa in Grafîa Ofiçiâ con «nn-» /ŋ/ (es. lùnn-a /ˈlyŋa/) è assente in molte parlate fuori Genova, dove rimane una semplice nasale alveolare «n» /n/ (es. /ˈlyna/).",
+      "it_es": "Ausencia de la N velar intervocálica fuera de Génova",
+      "descrizione_es": "La típica nasal velar intervocálica genovesa traducida en Grafîa Ofiçiâ con «nn-» /ŋ/ (por ejemplo, lùnn-a /ˈlyŋa/) está ausente en muchos dialectos fuera de Génova, donde permanece una simple nasal alveolar «n» /n/ (por ejemplo, /ˈlyna/).",
+      "sottosezione_es": "Consonantes (ts/ź, ř, nn- → n, x → sc)",
+      "it_fr": "Absence de la vélaire intervocalique N en dehors de Gênes",
+      "descrizione_fr": "Le nasal vélaire intervocalique génois typique rendu dans Grafîa Ofiçiâ avec «nn-» /ŋ/ (par exemple lùnn-a /ˈlyŋa/) est absent dans de nombreux dialectes en dehors de Gênes, où un simple nasal alvéolaire «n» /n/ (par exemple /ˈlyna/) demeure.",
+      "sottosezione_fr": "Consonnes (ts/ź, ř, nn- → n, x → sc)",
+      "it_en": "Absence of the intervocalic velar N outside Genoa",
+      "descrizione_en": "The typical Genoese intervocalic velar nasal rendered in Grafîa Ofiçiâ with «nn-» /ŋ/ (e.g. lùnn-a /ˈlyŋa/) is absent in many dialects outside Genoa, where a simple alveolar nasal «n» /n/ (e.g. /ˈlyna/) remains.",
+      "sottosezione_en": "Consonants (ts/ź, ř, nn- → n, x → sc)"
     },
     {
       "id": "pron_r_ponente",
@@ -12283,7 +12334,16 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "Articolazione approssimante /ɹ/ simile alla «r» inglese di «we are» o alla «r» monovibrante/evanescente albanese, tipica di varie zone del Ponente ligure dove la «r» intervocalica non cade del tutto come a Genova ma assume questo timbro. Segno proposto: «ř»."
+      "descrizione": "Articolazione approssimante /ɹ/ simile alla «r» inglese di «we are» o alla «r» monovibrante/evanescente albanese, tipica di varie zone del Ponente ligure dove la «r» intervocalica non cade del tutto come a Genova ma assume questo timbro. Segno proposto: «ř».",
+      "it_es": "R aproximante/evanescente del Ponente",
+      "descrizione_es": "Articulación que se aproxima a /ɹ/ similar a la «r» inglesa de «we are» o a la «r» monovibrante/evanescente albanesa, típica de varias zonas de Liguria occidental donde la «r» intervocálica no cae completamente como en Génova, sino que adquiere este timbre. Signo propuesto: «ř».",
+      "sottosezione_es": "Consonantes (ts/ź, ř, nn- → n, x → sc)",
+      "it_fr": "R approximant / évanescent du Ponente",
+      "descrizione_fr": "Articulation se rapprochant du /ɹ/ semblable au «r» anglais de «we are» ou au «r» monovibrant/évanescent albanais, typique de diverses régions de la Ligurie occidentale où le «r» intervocalique ne tombe pas complètement comme à Gênes mais prend ce timbre. Panneau proposé : « ř ».",
+      "sottosezione_fr": "Consonnes (ts/ź, ř, nn- → n, x → sc)",
+      "it_en": "R approximant / evanescent of the Ponente",
+      "descrizione_en": "Articulation approximating /ɹ/ similar to the English «r» of «we are» or to the Albanian monovibrating/evanescent «r», typical of various areas of Western Liguria where the intervocalic «r» does not completely fall as in Genoa but takes on this timbre. Proposed sign: «ř».",
+      "sottosezione_en": "Consonants (ts/ź, ř, nn- → n, x → sc)"
     },
     {
       "id": "pron_z_entroterra",
@@ -12293,7 +12353,16 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "In diverse parlate dell'entroterra compare un'affricata dentale/alveolare sonora /dz/ (o sorda /ts/) assente nel genovese cittadino moderno. Proposta sperimentale d'autore per la scrittura locale: «ź» per /dz/ e «ts» per /ts/ (non usate nella Grafîa Ofiçiâ di Genova)."
+      "descrizione": "In diverse parlate dell'entroterra compare un'affricata dentale/alveolare sonora /dz/ (o sorda /ts/) assente nel genovese cittadino moderno. Proposta sperimentale d'autore per la scrittura locale: «ź» per /dz/ e «ts» per /ts/ (non usate nella Grafîa Ofiçiâ di Genova).",
+      "it_es": "Affricata dental del interior (ausente en Génova)",
+      "descrizione_es": "En varios dialectos del interior, aparece una africada dental/alveolar sonora /dz/ (o /ts/ sorda) que está ausente en el genovés urbano moderno. Propuesta experimental del autor para la escritura local: «ź» para /dz/ y «ts» para /ts/ (no utilizado en la Grafîa Ofiçiâ de Génova).",
+      "sottosezione_es": "Consonantes (ts/ź, ř, nn- → n, x → sc)",
+      "it_fr": "Africata dentaire intérieure (absente à Gênes)",
+      "descrizione_fr": "Dans plusieurs dialectes de l'intérieur des terres, une affriquée dentaire/alvéolaire sonore /dz/ (ou sourde /ts/) apparaît qui est absente dans le génois urbain moderne. Proposition d'auteur expérimentale pour l'écriture locale : «ź» pour /dz/ et «ts» pour /ts/ (non utilisé dans la Grafîa Ofiçiâ de Gênes).",
+      "sottosezione_fr": "Consonnes (ts/ź, ř, nn- → n, x → sc)",
+      "it_en": "Inland dental affricata (absent in Genoa)",
+      "descrizione_en": "In several inland dialects, a voiced dental/alveolar affricate /dz/ (or voiceless /ts/) appears which is absent in modern urban Genoese. Experimental authorial proposal for local writing: «ź» for /dz/ and «ts» for /ts/ (not used in the Grafîa Ofiçiâ of Genoa).",
+      "sottosezione_en": "Consonants (ts/ź, ř, nn- → n, x → sc)"
     },
     {
       "id": "pron_x_sc_fuori",
@@ -12303,7 +12372,16 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, nn- → n, x → sc)",
-      "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in francese «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»)."
+      "descrizione": "In alcune località fuori Genova la fricativa postalveolare sonora «x» /ʒ/ (come in francese «jour») diventa sorda e viene resa come «sc» /ʃ/ (come «sc» nell'italiano «pesce»).",
+      "it_es": "Silenciamiento de «x» en «sc» fuera de Génova",
+      "descrizione_es": "En algunos lugares fuera de Génova, la fricativa postalveolar sonora «x» /ʒ/ (como en francés «jour») se vuelve sorda y se traduce como «sc» /ʃ/ (como «sc» en italiano «pesce»).",
+      "sottosezione_es": "Consonantes (ts/ź, ř, nn- → n, x → sc)",
+      "it_fr": "Mutation de «x» dans «sc» en dehors de Gênes",
+      "descrizione_fr": "Dans certains endroits en dehors de Gênes, la fricative postalevéolaire «x» /ʒ/ (comme en français «jour») devient sourde et est rendue par «sc» /ʃ/ (comme «sc» en italien «pesce»).",
+      "sottosezione_fr": "Consonnes (ts/ź, ř, nn- → n, x → sc)",
+      "it_en": "Muting of «x» in «sc» outside Genoa",
+      "descrizione_en": "In some places outside Genoa the voiced postalveolar fricative «x» /ʒ/ (as in French «jour») becomes voiceless and is rendered as «sc» /ʃ/ (as «sc» in Italian «pesce»).",
+      "sottosezione_en": "Consonants (ts/ź, ř, nn- → n, x → sc)"
     },
     {
       "id": "pron_s_impura_entroterra",
@@ -12313,8 +12391,122 @@
         "pronunce"
       ],
       "sottosezione": "Consonanti (ts/ź, ř, š, nn- → n, x → sc)",
-      "descrizione": "Tipica di diverse parlate dell'Entroterra davanti a consonante (es. sp-/st-/sc- realizzati come /ʃp/, /ʃt/, /ʃk/). Proposta sperimentale: «š»; essendo una realizzazione automatica sempre nella stessa posizione davanti a consonante, potrebbe non richiedere un segno grafico distinto."
+      "descrizione": "Tipica di diverse parlate dell'Entroterra davanti a consonante (es. sp-/st-/sc- realizzati come /ʃp/, /ʃt/, /ʃk/). Proposta sperimentale: «š»; essendo una realizzazione automatica sempre nella stessa posizione davanti a consonante, potrebbe non richiedere un segno grafico distinto.",
+      "it_es": "Fricativa postalveolar sorda («sc» de «estúpida») delante de una consonante",
+      "descrizione_es": "Típico de varios discursos del Inland antes de una consonante (por ejemplo, sp-/st-/sc- realizado como /ʃp/, /ʃt/, /ʃk/). Propuesta experimental: «š»; al ser una realización automática siempre en la misma posición antes de una consonante, no podrá requerir un signo gráfico distinto.",
+      "sottosezione_es": "Consonantes (ts/ź, ř, š, nn- → n, x → sc)",
+      "it_fr": "Fricative postvéolaire sourde (« sc » de « stupide ») devant une consonne",
+      "descrizione_fr": "Typique de divers discours de l'Inland avant une consonne (par exemple sp-/st-/sc- réalisé comme /ʃp/, /ʃt/, /ʃk/). Proposition expérimentale : « š » ; étant une réalisation automatique toujours dans la même position devant une consonne, elle peut ne pas nécessiter de signe graphique distinct.",
+      "sottosezione_fr": "Consonnes (ts/ź, ř, š, nn- → n, x → sc)",
+      "it_en": "Voiceless postalveolar fricative («sc» of «stupid») before a consonant",
+      "descrizione_en": "Typical of various Inland speeches before a consonant (e.g. sp-/st-/sc- realized as /ʃp/, /ʃt/, /ʃk/). Experimental proposal: «š»; being an automatic realization always in the same position before a consonant, it may not require a distinct graphic sign.",
+      "sottosezione_en": "Consonants (ts/ź, ř, š, nn- → n, x → sc)"
     }
   ],
-  "premessa_pronunce": "PREMESSA IMPORTANTE: La Grafîa Ofiçiâ dell'Acadêmia Ligùstica do Brénno è codificata per il genovese cittadino. I segni indicati in questa sezione (ts/ź, ř, å, š) NON sono segni convenzionali ufficiali, ma proposte sperimentali dell'autore per segnalare suoni presenti in parlate dell'Entroterra e del Ponente assenti a Genova.\n\nInoltre, in alcuni casi (come «š» davanti a consonante) si tratta di realizzazioni allofoniche prevedibili dello stesso fono sempre nella medesima posizione: in una scrittura fonologica rigorosa non sarebbe quindi neppure necessario usare un simbolo diverso."
+  "premessa_pronunce": "PREMESSA IMPORTANTE: La Grafîa Ofiçiâ dell'Acadêmia Ligùstica do Brénno è codificata per il genovese cittadino. I segni indicati in questa sezione (ts/ź, ř, å, š) NON sono segni convenzionali ufficiali, ma proposte sperimentali dell'autore per segnalare suoni presenti in parlate dell'Entroterra e del Ponente assenti a Genova.\n\nInoltre, in alcuni casi (come «š» davanti a consonante) si tratta di realizzazioni allofoniche prevedibili dello stesso fono sempre nella medesima posizione: in una scrittura fonologica rigorosa non sarebbe quindi neppure necessario usare un simbolo diverso.",
+  "premessa_pronunce_es": "PREMISA IMPORTANTE: La Grafîa Ofiçiâ de la Acadêmia Ligùstica do Brénno está codificada para el dialecto de la ciudad genovesa. Los signos indicados en esta sección (ts/ź, ř, å, š) NO son signos convencionales oficiales, sino propuestas experimentales del autor para indicar sonidos presentes en dialectos del interior y occidentales ausentes en Génova.\n\nAdemás, en algunos casos (como «š» antes de una consonante) se trata de realizaciones alofónicas predecibles del mismo teléfono siempre en la misma posición: en una escritura fonológica rigurosa ni siquiera sería necesario utilizar un símbolo diferente.",
+  "sottosezioni_l10n_es": {
+    "Centro Storico": "Centro Histórico",
+    "Ponente": "Poniente",
+    "Levante": "Levante",
+    "Valli cittadine": "Valles de la ciudad",
+    "Valli genovesi": "Valles genoveses",
+    "Oltregiogo": "Oltregiogo",
+    "Tigullio": "tigullio",
+    "Val di Vara": "Val di Vara",
+    "Spezzino": "La Spezia",
+    "Intemelio": "Intermelio",
+    "Taggiasco": "Taggiasco",
+    "Imperiese": "Imperia",
+    "Albenganese": "albenganeso",
+    "Finalese": "Finales",
+    "Savonese": "savonesa",
+    "Riviera dei Fiori": "Riviera de las Flores",
+    "Riviera delle Palme": "Riviera de las palmeras",
+    "Golfo di Genova": "Golfo de Génova",
+    "Golfo Paradiso": "Paraíso del Golfo",
+    "Golfo del Tigullio": "Golfo de Tigullio",
+    "Riviera di Levante": "Riviera Oriental",
+    "Cinque Terre": "Cinque Terre",
+    "Golfo dei Poeti": "Golfo de los poetas",
+    "Val di Magra": "Valle de Magra",
+    "Genovesato": "Genovesato",
+    "Città e Vie": "Ciudades y calles",
+    "Mâ e Còsta": "Mâ y Costa",
+    "Canpàgna e Mónti": "Canpàgna y Monti",
+    "Lessico storico": "Léxico histórico",
+    "Territori e città fuori Liguria": "Territorios y ciudades fuera de Liguria",
+    "Vocali (å, æ → ai/ê)": "Vocales (å, æ → ai/ê)",
+    "Consonanti (ts/ź, ř, š, nn- → n, x → sc)": "Consonantes (ts/ź, ř, š, nn- → n, x → sc)"
+  },
+  "premessa_pronunce_fr": "PRINCIPE IMPORTANT : La Grafîa Ofiçiâ de l'Acadêmia Ligùstica do Brénno est codifiée pour le dialecte de la ville génoise. Les signes indiqués dans cette section (ts/ź, ř, å, š) ne sont PAS des signes conventionnels officiels, mais des propositions expérimentales de l'auteur pour indiquer les sons présents dans les dialectes de l'intérieur et de l'ouest absents à Gênes.\n\nDe plus, dans certains cas (comme «š» devant une consonne) ce sont des réalisations allophoniques prévisibles du même téléphone toujours dans la même position : dans une écriture phonologique rigoureuse il ne serait donc même pas nécessaire d'utiliser un symbole différent.",
+  "sottosezioni_l10n_fr": {
+    "Centro Storico": "Centre historique",
+    "Ponente": "Ponente",
+    "Levante": "Levant",
+    "Valli cittadine": "Vallées de la ville",
+    "Valli genovesi": "Vallées génoises",
+    "Oltregiogo": "Oltrégiogo",
+    "Tigullio": "Tigullio",
+    "Val di Vara": "Val de Vara",
+    "Spezzino": "La Spezia",
+    "Intemelio": "Intermélio",
+    "Taggiasco": "Taggiaco",
+    "Imperiese": "Impéria",
+    "Albenganese": "Albenganais",
+    "Finalese": "Finaliste",
+    "Savonese": "Savonnais",
+    "Riviera dei Fiori": "Riviera des Fleurs",
+    "Riviera delle Palme": "Palme Riviera",
+    "Golfo di Genova": "Golfe de Gênes",
+    "Golfo Paradiso": "Paradis du Golfe",
+    "Golfo del Tigullio": "Golfe du Tigullio",
+    "Riviera di Levante": "Riviera Est",
+    "Cinque Terre": "Cinque Terre",
+    "Golfo dei Poeti": "Golfe des Poètes",
+    "Val di Magra": "Val de Magra",
+    "Genovesato": "Genovesato",
+    "Città e Vie": "Villes et rues",
+    "Mâ e Còsta": "Mâ et Costa",
+    "Canpàgna e Mónti": "Canpàgna et Monti",
+    "Lessico storico": "Lexique historique",
+    "Territori e città fuori Liguria": "Territoires et villes hors de la Ligurie",
+    "Vocali (å, æ → ai/ê)": "Voyelles (å, æ → ai/ê)",
+    "Consonanti (ts/ź, ř, š, nn- → n, x → sc)": "Consonnes (ts/ź, ř, š, nn- → n, x → sc)"
+  },
+  "premessa_pronunce_en": "IMPORTANT PREMISE: The Grafîa Ofiçiâ of the Acadêmia Ligùstica do Brénno is codified for the Genoese city dialect. The signs indicated in this section (ts/ź, ř, å, š) are NOT official conventional signs, but experimental proposals by the author to indicate sounds present in inland and western dialects absent in Genoa.\n\nFurthermore, in some cases (such as «š» before a consonant) these are predictable allophonic realizations of the same phone always in the same position: in a rigorous phonological writing it would therefore not even be necessary to use a different symbol.",
+  "sottosezioni_l10n_en": {
+    "Centro Storico": "Historic Center",
+    "Ponente": "Ponente",
+    "Levante": "Levant",
+    "Valli cittadine": "City valleys",
+    "Valli genovesi": "Genoese valleys",
+    "Oltregiogo": "Oltregiogo",
+    "Tigullio": "Tigullio",
+    "Val di Vara": "Val di Vara",
+    "Spezzino": "La Spezia",
+    "Intemelio": "Intermelio",
+    "Taggiasco": "Taggiasco",
+    "Imperiese": "Imperia",
+    "Albenganese": "Albenganese",
+    "Finalese": "Finalese",
+    "Savonese": "Savonese",
+    "Riviera dei Fiori": "Riviera of Flowers",
+    "Riviera delle Palme": "Palm Riviera",
+    "Golfo di Genova": "Gulf of Genoa",
+    "Golfo Paradiso": "Gulf Paradise",
+    "Golfo del Tigullio": "Gulf of Tigullio",
+    "Riviera di Levante": "Eastern Riviera",
+    "Cinque Terre": "Cinque Terre",
+    "Golfo dei Poeti": "Gulf of Poets",
+    "Val di Magra": "Val di Magra",
+    "Genovesato": "Genovesato",
+    "Città e Vie": "Cities and Streets",
+    "Mâ e Còsta": "Mâ and Costa",
+    "Canpàgna e Mónti": "Canpàgna and Mónti",
+    "Lessico storico": "Historical lexicon",
+    "Territori e città fuori Liguria": "Territories and cities outside Liguria",
+    "Vocali (å, æ → ai/ê)": "Vowels (å, æ → ai/ê)",
+    "Consonanti (ts/ź, ř, š, nn- → n, x → sc)": "Consonants (ts/ź, ř, š, nn- → n, x → sc)"
+  }
 }

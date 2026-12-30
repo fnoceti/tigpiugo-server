@@ -60,7 +60,16 @@
       "webview": "https://fnoceti.github.io/tigpiu-privacy/",
       "webview_altezza": 480,
       "link": "https://fnoceti.github.io/tigpiu-privacy/",
-      "link_testo": "Apri nel browser"
+      "link_testo": "Apri nel browser",
+      "titolo_es": "Política de privacidad",
+      "sottotitolo_es": "Italiano • Zenéize • Français • Español • English",
+      "link_testo_es": "Abrir en el navegador",
+      "titolo_fr": "Politique de confidentialité",
+      "sottotitolo_fr": "Italiano • Zenéize • Français • Español • Anglais",
+      "link_testo_fr": "Ouvrir dans le navigateur",
+      "titolo_en": "Privacy Policy",
+      "sottotitolo_en": "Italiano • Zenéize • Français • Español • English",
+      "link_testo_en": "Open in browser"
     }
   ]
 }

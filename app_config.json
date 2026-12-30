@@ -920,5 +920,2008 @@
     "badge_bg": "#BA0A30",
     "icona_header": "#454545"
   },
-  "proponi_solo_loggati": false
+  "proponi_solo_loggati": false,
+  "_l10n": {
+    "es": {
+      "header": {},
+      "generale": {
+        "email_oggetto_default": "[teIGa] Mensaje",
+        "email_corpo_default": "Hola,",
+        "sottotitolo_app": "VERSIÓN BETA",
+        "avviso_app": "",
+        "avviso_tab": "",
+        "link_app": "https://tigpiu.app"
+      },
+      "tab_etichette": {
+        "traduci": "Traducir",
+        "dizionario": "Diccionario",
+        "regole": "Reglas",
+        "salvate": "Guardar",
+        "info": "Información",
+        "salvate_bg": "#FBC02D",
+        "salvate_txt": "#111827"
+      },
+      "traduttore": {
+        "nome_it": "italiano",
+        "nome_zen": "Zenéize",
+        "label_it": "escribir en italiano",
+        "label_zen": "Escribir en zenéize (grafîa ofiçiâ)",
+        "hint_it": "Ej: Hoy fui a Génova...",
+        "hint_zen": "Ej: Ancheu fue a Zêna...",
+        "stile_default": "ambos",
+        "etichetta_entrambe": "todos ellos",
+        "etichetta_letterale": "Preciso",
+        "testo_bottone_traduci": "Traducir al {idioma}",
+        "titolo_voto": "Evaluar la traducción",
+        "testo_bottone_email": "Sugerir una corrección",
+        "nota_attenzione": ""
+      },
+      "dizionario": {
+        "etichetta_it": "eso → ze",
+        "etichetta_lij": "ze → eso",
+        "verso_default": "eso",
+        "hint_it": "Palabra italiana en el diccionario...",
+        "hint_lij": "Palabra zeneíza...",
+        "placeholder_vuoto": "Escribe una palabra para buscarla inmediatamente en los diccionarios.",
+        "etichetta_coniugazione": "conjugación"
+      },
+      "regole_ui": {
+        "titolo": "[C:rojo][B][S:22]GRÁFICO[/S][/B][/C]",
+        "sottotitolo": "y otras reglas",
+        "intro_paragrafi": [],
+        "footer_paragrafi": []
+      },
+      "salvate_ui": {
+        "etichetta_cronologia": "Cronología",
+        "etichetta_preferiti": "Favoritos ⭐",
+        "vuoto_cronologia": "No hay traducción en la historia.",
+        "vuoto_preferiti": "No se guardaron favoritos.\nPresiona la estrella ⭐ en una traducción."
+      },
+      "info_ui": {
+        "slot_ordine": [
+          "gorjeo",
+          "x",
+          "tik tok",
+          "yo",
+          "Facebook",
+          "sitio"
+        ],
+        "slot_alias": {
+          "email": "sitio",
+          "dona": "sitio"
+        },
+        "intestazione_paragrafi": [
+          "[C:red][B][S:15]teIGa — Traductor AI italiano ↔ Zenéize[/S][/B][/C]",
+          "logrado gracias a:"
+        ],
+        "sezioni_prima": [],
+        "sezioni_extra": [],
+        "footer_paragrafi": []
+      },
+      "tabs_extra": [
+        {
+          "titolo": "descubrir",
+          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "nativo": "descubrir"
+        }
+      ],
+      "scopri_ui": {
+        "etichette": {
+          "cards": "🃏 Tarjetas",
+          "grafia": "✍️ Grafía",
+          "ascolta": "🎧 Escucha",
+          "quiz": "🎯 Prueba",
+          "spazio": "🗺️ Topónimos",
+          "tempo": "⏳ Historia",
+          "modi": "💬 Proverbios y caminos",
+          "cuciniera": "🍲 Cocina"
+        },
+        "cards_hint": "Toca la imagen para descargarla o compartirla.",
+        "grafia_titolo": "Contralor Grafîa Ofiçiâ",
+        "grafia_descrizione": "Pega un texto, una frase o un poema en genovés (máximo 1500 caracteres): comprobamos acentos, np/nb, -o final, dobleces y léxico oficial.",
+        "ascolta_titolo": "Voces reales en Zenéize",
+        "ascolta_descrizione": "Presione el botón para escuchar una grabación de archivo aleatoria y leer el texto en Grafîa Ofiçiâ con la traducción.",
+        "colori_extra": [],
+        "tab_extra": [],
+        "cards_temi": [
+          {
+            "nome": "zena",
+            "bg1": "#FF0F2942",
+            "bg2": "#FF1B4965",
+            "top": "#FF0A1D30",
+            "band": "#FFBA0A30",
+            "card": "#FFFFFFFF",
+            "border": "#FFBA0A30",
+            "lij": "#FFBA0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFE2E8F0",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "pesto",
+            "bg1": "#FF244C35",
+            "bg2": "#FF3A6B4C",
+            "top": "#FF1A3827",
+            "band": "#FFE9C46A",
+            "card": "#FFF8FBF8",
+            "border": "#FFA7C9B2",
+            "lij": "#FF244C35",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD8EFE0",
+            "foot": "#FFE2EFE7",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Fugassa",
+            "bg1": "#FFF7C948",
+            "bg2": "#FFE88D2A",
+            "top": "#FFB5651D",
+            "band": "#FFD49B27",
+            "card": "#FFFFFDF5",
+            "border": "#FFD49B27",
+            "lij": "#FF9C4A1A",
+            "it": "#FF4A2C11",
+            "head": "#FFFFF8E1",
+            "sub": "#FFFDE68A",
+            "foot": "#FF4A2C11",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "ma",
+            "bg1": "#FF0C2D48",
+            "bg2": "#FF145DA0",
+            "top": "#FF081E30",
+            "band": "#FFF4A261",
+            "card": "#F2FFFFFF",
+            "border": "#FFB1D4E0",
+            "lij": "#FF0C2D48",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFB1D4E0",
+            "foot": "#FFE2E8F0",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Génova",
+            "bg1": "#FFBA0A30",
+            "bg2": "#FF0A2240",
+            "top": "#FF0A2240",
+            "band": "#FFBA0A30",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FFBA0A30",
+            "it": "#FF0A2240",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFCE8EC",
+            "foot": "#FFFFFFFF",
+            "mode": "dividir_v"
+          },
+          {
+            "nome": "Sampdoria",
+            "bg1": "#FF0052A5",
+            "bg2": "#FF0052A5",
+            "top": "#FF003366",
+            "band": "#FFCE1126",
+            "card": "#F5FFFFFF",
+            "border": "#FF0052A5",
+            "lij": "#FF0052A5",
+            "it": "#FF111827",
+            "head": "#FFFFFFFF",
+            "sub": "#FFDBEAFE",
+            "foot": "#FFFFFFFF",
+            "mode": "blucerchiato"
+          },
+          {
+            "nome": "Pizarra",
+            "bg1": "#FF1F262A",
+            "bg2": "#FF2D363B",
+            "top": "#FF14191C",
+            "band": "#FFE2DDD5",
+            "card": "#FF262E33",
+            "border": "#FFE2DDD5",
+            "lij": "#FFF4F1EA",
+            "it": "#FFF1F5F9",
+            "head": "#FFF4F1EA",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFCBD5E1",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Feuggio",
+            "bg1": "#FFF8F0DF",
+            "bg2": "#FFEBDCBE",
+            "top": "#FF6B2D26",
+            "band": "#FFB5894C",
+            "card": "#FFFCF8EE",
+            "border": "#FFC4A46B",
+            "lij": "#FF7A1C24",
+            "it": "#FF3B2F2F",
+            "head": "#FFFFF8EB",
+            "sub": "#FFF2DFC1",
+            "foot": "#FF5C473C",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Bocadâze",
+            "bg1": "#FFFF9A76",
+            "bg2": "#FFBA0A30",
+            "top": "#FF5E1742",
+            "band": "#FFFFD166",
+            "card": "#F0FFFFFF",
+            "border": "#FFFFD166",
+            "lij": "#FF8B0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5D9",
+            "foot": "#FFFFF1EC",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "oro",
+            "bg1": "#FF0D0F14",
+            "bg2": "#FF1A1E29",
+            "top": "#FF11141B",
+            "band": "#FFE5C158",
+            "card": "#FF151922",
+            "border": "#FFE5C158",
+            "lij": "#FFF3D27A",
+            "it": "#FFE2E8F0",
+            "head": "#FFF3D27A",
+            "sub": "#FF94A3B8",
+            "foot": "#FFCBD5E1",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Entel",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF5BC2E7",
+            "top": "#FF0077C8",
+            "band": "#FF5BC2E7",
+            "card": "#F4FFFFFF",
+            "border": "#FF0077C8",
+            "lij": "#FF0077C8",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0F4FF",
+            "foot": "#FF0F2942",
+            "mode": "rayas_v"
+          },
+          {
+            "nome": "Spezza",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF141414",
+            "top": "#FF141414",
+            "band": "#FFFFFFFF",
+            "card": "#F6FFFFFF",
+            "border": "#FF141414",
+            "lij": "#FF141414",
+            "it": "#FF333333",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD1D5DB",
+            "foot": "#FFF3F4F6",
+            "mode": "dividir_v"
+          },
+          {
+            "nome": "sann-a",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FFC8102E",
+            "band": "#FFFFFFFF",
+            "card": "#F4FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFC8102E",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "savona"
+          },
+          {
+            "nome": "Finâ",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFF7C600",
+            "top": "#FF9E0B22",
+            "band": "#FFF7C600",
+            "card": "#F2FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFA80820",
+            "it": "#FF1E293B",
+            "head": "#FFF7C600",
+            "sub": "#FFFFF3C4",
+            "foot": "#FF1E293B",
+            "mode": "dividir_h"
+          },
+          {
+            "nome": "5 tierras",
+            "bg1": "#FF2E6F40",
+            "bg2": "#FF4EA8DE",
+            "top": "#FF722F37",
+            "band": "#FF722F37",
+            "card": "#F4FFFFFF",
+            "border": "#FF722F37",
+            "lij": "#FF2E6F40",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "5 tierras"
+          },
+          {
+            "nome": "Portofino",
+            "bg1": "#FF1B4332",
+            "bg2": "#FF0B3954",
+            "top": "#FF0B3954",
+            "band": "#FFD4AF37",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FF1B4332",
+            "it": "#FF0B3954",
+            "head": "#FFF5D76E",
+            "sub": "#FFD8F3DC",
+            "foot": "#FFF5D76E",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Múnich",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FF8E0B20",
+            "band": "#FFD4AF37",
+            "card": "#F6FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FF9E0B22",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "diamantes"
+          },
+          {
+            "nome": "colìnn-e",
+            "bg1": "#FFA3D977",
+            "bg2": "#FF2D5A27",
+            "top": "#FF2D5A27",
+            "band": "#FFFAF3DD",
+            "card": "#FFFAF3DD",
+            "border": "#FF2D5A27",
+            "lij": "#FF2D5A27",
+            "it": "#FF3E2723",
+            "head": "#FFFAF3DD",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3DD",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Oporto",
+            "bg1": "#FF129490",
+            "bg2": "#FF2B303A",
+            "top": "#FF2B303A",
+            "band": "#FF129490",
+            "card": "#F4FFFFFF",
+            "border": "#FF129490",
+            "lij": "#FF0E7370",
+            "it": "#FF2B303A",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCCFBF1",
+            "foot": "#FFE2E8F0",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "puesta de sol",
+            "bg1": "#FFFF6B35",
+            "bg2": "#FFF7931E",
+            "top": "#FF9A3412",
+            "band": "#FFFDE047",
+            "card": "#FFFFF8F0",
+            "border": "#FFEA580C",
+            "lij": "#FFC2410C",
+            "it": "#FF292524",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFEDD5",
+            "foot": "#FFFFFFFF",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Reuza",
+            "bg1": "#FFF4ACB7",
+            "bg2": "#FFD8839B",
+            "top": "#FF8C2F4D",
+            "band": "#FFFFD6E0",
+            "card": "#FFFFF8FA",
+            "border": "#FFC95D7E",
+            "lij": "#FF8C2F4D",
+            "it": "#FF3D2631",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4EC",
+            "foot": "#FF5C2338",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "San Reummo",
+            "bg1": "#FFC9184A",
+            "bg2": "#FFFF4D6D",
+            "top": "#FF800F2F",
+            "band": "#FFFFCCD5",
+            "card": "#FFFFF5F7",
+            "border": "#FFC9184A",
+            "lij": "#FFA4133C",
+            "it": "#FF2B1B22",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5EC",
+            "foot": "#FFFFFFFF",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "ocre",
+            "bg1": "#FFCC8B14",
+            "bg2": "#FF8C4A1C",
+            "top": "#FF5C2D0C",
+            "band": "#FFE9C46A",
+            "card": "#FFFDF6E3",
+            "border": "#FFB87314",
+            "lij": "#FF7C3E0B",
+            "it": "#FF3B2714",
+            "head": "#FFFDF6E3",
+            "sub": "#FFF5DFA8",
+            "foot": "#FFFDF6E3",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Arba",
+            "bg1": "#FF0077B6",
+            "bg2": "#FFE63946",
+            "top": "#FF023E8A",
+            "band": "#FFF1FAEE",
+            "card": "#F4FFFFFF",
+            "border": "#FFE63946",
+            "lij": "#FF023E8A",
+            "it": "#FF1D3557",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "enfermedad de transmisión sexual"
+          },
+          {
+            "nome": "Arbenga",
+            "bg1": "#FF6A2C70",
+            "bg2": "#FF2D6A4F",
+            "top": "#FF4A1942",
+            "band": "#FFA7C957",
+            "card": "#FFFAF3E0",
+            "border": "#FF6A2C70",
+            "lij": "#FF5E2B7A",
+            "it": "#FF283618",
+            "head": "#FFFAF3E0",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3E0",
+            "mode": "alcachofa"
+          },
+          {
+            "nome": "Camòggi",
+            "bg1": "#FF023E8A",
+            "bg2": "#FFFB8500",
+            "top": "#FF03045E",
+            "band": "#FFFFB703",
+            "card": "#F2FFFFFF",
+            "border": "#FFFFB703",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFB703",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "ondas_bg"
+          },
+          {
+            "nome": "Portovenere",
+            "bg1": "#FF1B1B1E",
+            "bg2": "#FF219EBC",
+            "top": "#FF111113",
+            "band": "#FFE09F3E",
+            "card": "#F6FFFFFF",
+            "border": "#FFE09F3E",
+            "lij": "#FF1B1B1E",
+            "it": "#FF1E293B",
+            "head": "#FFF4C95D",
+            "sub": "#FFB8E4F0",
+            "foot": "#FFF1F5F9",
+            "mode": "diag_split"
+          },
+          {
+            "nome": "Sestri",
+            "bg1": "#FF48CAE4",
+            "bg2": "#FF03045E",
+            "top": "#FF023E8A",
+            "band": "#FFF4E4C1",
+            "card": "#F4FFFFFF",
+            "border": "#FF0096C7",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0FBFC",
+            "foot": "#FFF4E4C1",
+            "mode": "rayas_d"
+          }
+        ],
+        "stile_tab_top": {
+          "allineamento": "izquierda"
+        },
+        "cards_ui": {
+          "btn_frasi_testo": "Frases",
+          "btn_frasi_bg": "#BA0A30",
+          "btn_frasi_txt": "#FFFFFF",
+          "btn_stile_testo": "Estilo",
+          "btn_stile_bg": "#0F2942",
+          "btn_stile_txt": "#FFFFFF",
+          "ricerca_hint": "Buscar una frase (p. ej. gato, belìn, mar...)",
+          "random_bg": "#00E676",
+          "random_fg": "#000000"
+        },
+        "esporta_ui": {
+          "titolo": "Exportar tarjeta teIGa",
+          "label_img": "🖼️ Imagen",
+          "label_txt": "📝 Texto",
+          "btn_copia": "Copiar",
+          "btn_salva_img": "Guardar PNG",
+          "btn_salva_txt": "Guardar texto"
+        },
+        "home_ui": {
+          "titolo": "Descubre Zenéize",
+          "descrizione": "Postales, Grafîa Ofiçiâ, voces reales, cuestionarios, geografía de Liguria, historia, refranes, modismos y recetas tradicionales.",
+          "nav_torna_testo": "Atrás",
+          "nav_altro_testo": "Otro",
+          "riquadri": [
+            {
+              "titolo": "Tarjetas",
+              "sottotitolo": "Frases, lecturas y postales"
+            },
+            {
+              "titolo": "Grafîa",
+              "sottotitolo": "Consultar texto, fotos o archivos"
+            },
+            {
+              "titolo": "Escuchar",
+              "sottotitolo": "Voces reales en Zenéize"
+            },
+            {
+              "titolo": "cuestionarios",
+              "sottotitolo": "Acentos, sonidos y errores"
+            },
+            {
+              "titolo": "Topónimos",
+              "sottotitolo": "Génova, Liguria y lugares"
+            },
+            {
+              "titolo": "Historia",
+              "sottotitolo": "Historia, autores y textos"
+            },
+            {
+              "titolo": "Proverbios y refranes",
+              "sottotitolo": "Proverbios (frisones), refranes y metáforas."
+            },
+            {
+              "titolo": "cocina",
+              "sottotitolo": "Recetas de Liguria en ze / it"
+            }
+          ]
+        },
+        "moduli_ui": {
+          "spazio": {
+            "titolo": "Topónimos — Geografía de Zêna y Ligùria",
+            "descrizione": "Topónimos oficiales en Grafîa Ofiçiâ, barrios, rivieras y palabras locales de la zona.",
+            "hint_ricerca": "Buscar un lugar o un término (por ejemplo, Bocadâze, crêuza, Arbénga...)",
+            "btn_proponi": "Sugerir ubicación o pronunciación local",
+            "titolo_proponi": "Informar ubicación, nombre o pronunciación local",
+            "nota_pronunce": "Nota: Grafîa Ofiçiâ está codificada para ciudadano genovés. Para los sonidos no presentes en Génova, se destacan las propuestas experimentales del autor (ts / ź, ř, å).",
+            "label_categorie": "todos ellos",
+            "btn_tutti": "todos",
+            "btn_cerca": "Buscar",
+            "btn_pronunce": "Nombres locales"
+          },
+          "tempo": {
+            "titolo": "Historia — Stöia do Zenéize",
+            "descrizione": "Viaje cronológico a través de poetas, prosistas, diccionarios históricos y protagonistas de la lengua.",
+            "hint_ricerca": "Busque un autor, obra o año (por ejemplo, Casaccia, Anónimo, 1876...)",
+            "label_categorie": "Sección",
+            "label_orig": "Originales",
+            "label_grafia": "Grafîa Oficina",
+            "label_ipa": "API",
+            "btn_cronologico": "Cronológico",
+            "btn_cerca": "Buscar",
+            "btn_tematico": "Temático"
+          },
+          "modi": {
+            "titolo": "Caminos de Dios y Proverbios",
+            "descrizione": "Explore expresiones y metáforas populares genovesas por tema, o descubra una al azar.",
+            "hint_ricerca": "Busca una palabra o concepto (p. ej. mâ, cat, tenpo, palànch...)",
+            "btn_casuale": "forma aleatoria de decir",
+            "btn_card": "Crear tarjeta",
+            "label_categorie": "Tema"
+          },
+          "cuciniera": {
+            "titolo": "Recetas de Cuxìnn-a y Liguria",
+            "descrizione": "Toca una receta para abrirla: los ingredientes son bilingües y la preparación es en italiano colocando el dedo sobre ella.",
+            "hint_ricerca": "Buscar una receta o un ingrediente (p. ej. pesto, fugàssa, fainâ...)",
+            "label_ingredienti": "Ingredientes",
+            "label_preparazione": "Preparación",
+            "hint_tieni_dito": "Mantenga el dedo sobre el texto para leer en italiano",
+            "badge_it": "ESPAÑOL",
+            "label_categorie": "todos ellos"
+          }
+        }
+      },
+      "condivisione": {
+        "formato_dizionario": "{original} → {tradicional}\n(verificado con el traductor teIGa)",
+        "firma_regole": "(verificado con el traductor teIGa)"
+      },
+      "categorie_ui": {
+        "btn_titolo": "Explorar por categoría",
+        "btn_bg": "#EDF2F8",
+        "btn_testo": "#0F2942",
+        "allineamento_btn": "centro",
+        "voci_allineamento": "izquierda",
+        "voci_bg": "#FFFFFF",
+        "voci_testo": "#1E293B",
+        "proponi_titolo": "¿Palabra no encontrada? proponerlo",
+        "proponi_chip": "proponer una palabra",
+        "proponi_bg": "#FFF8E1",
+        "proponi_testo": "#92400E"
+      },
+      "storici_ui": {
+        "btn_bg": "#F5E6C8",
+        "btn_testo": "#3B2313",
+        "titolo_singolare": "En diccionarios históricos (1 entrada)",
+        "titolo_plurale": "En diccionarios históricos ({n} entradas)",
+        "avviso_bg": "#FFF5F5",
+        "avviso_testo": "#8B0000",
+        "avviso": "Escritura histórica de la época (no Grafîa Ofiçiâ moderna). Los textos proceden de la adquisición digital de ediciones antiguas y pueden contener pequeñas imprecisiones de lectura."
+      },
+      "chat_ui": {
+        "titolo": "Chat de teIGa",
+        "mio_bg": "#1B3B5C",
+        "mio_txt": "#FFFFFF",
+        "mio_sub": "#CBD5E1",
+        "altro_bg": "#FDF8EC",
+        "altro_txt": "#1E293B",
+        "altro_sub": "#64748B",
+        "badge_bg": "#BA0A30"
+      }
+    },
+    "fr": {
+      "header": {},
+      "generale": {
+        "email_oggetto_default": "[teIGa] Message",
+        "email_corpo_default": "Bonjour,",
+        "sottotitolo_app": "VERSION BÊTA",
+        "avviso_app": "",
+        "avviso_tab": "",
+        "link_app": "https://tigpiu.app"
+      },
+      "tab_etichette": {
+        "traduci": "Traduire",
+        "dizionario": "Dictionnaire",
+        "regole": "Règles",
+        "salvate": "Enregistrer",
+        "info": "Informations",
+        "salvate_bg": "#FBC02D",
+        "salvate_txt": "#111827"
+      },
+      "traduttore": {
+        "nome_it": "Italien",
+        "nome_zen": "Zénéize",
+        "label_it": "Écrire en italien",
+        "label_zen": "Écrire en zenéize (grafîa ofiçiâ)",
+        "hint_it": "Ex : Aujourd'hui je suis allé à Gênes...",
+        "hint_zen": "Ex : Ancheu est allé à Zêna...",
+        "stile_default": "les deux",
+        "etichetta_entrambe": "Tous",
+        "etichetta_letterale": "Précis",
+        "testo_bottone_traduci": "Traduire en {langue}",
+        "titolo_voto": "Évaluer la traduction",
+        "testo_bottone_email": "Proposer une correction",
+        "nota_attenzione": ""
+      },
+      "dizionario": {
+        "etichetta_it": "ça → ze",
+        "etichetta_lij": "ze → il",
+        "verso_default": "il",
+        "hint_it": "Mot italien dans le dictionnaire...",
+        "hint_lij": "Mot Zeneize...",
+        "placeholder_vuoto": "Écrivez un mot pour le rechercher immédiatement dans les dictionnaires.",
+        "etichetta_coniugazione": "conjugaison"
+      },
+      "regole_ui": {
+        "titolo": "[C:rouge][B][S:22]GRAPHIQUE[/S][/B][/C]",
+        "sottotitolo": "et d'autres règles",
+        "intro_paragrafi": [],
+        "footer_paragrafi": []
+      },
+      "salvate_ui": {
+        "etichetta_cronologia": "Chronologie",
+        "etichetta_preferiti": "Favoris ⭐",
+        "vuoto_cronologia": "Aucune traduction dans l'histoire.",
+        "vuoto_preferiti": "Aucun favori enregistré.\nAppuyez sur l'étoile ⭐ sur une traduction."
+      },
+      "info_ui": {
+        "slot_ordine": [
+          "Twitter",
+          "x",
+          "tic tac",
+          "ig",
+          "Facebook",
+          "site"
+        ],
+        "slot_alias": {
+          "email": "site",
+          "dona": "site"
+        },
+        "intestazione_paragrafi": [
+          "[C:red][B][S:15]teIGa — Traducteur AI italien ↔ Zenéize[/S][/B][/C]",
+          "réalisé grâce à :"
+        ],
+        "sezioni_prima": [],
+        "sezioni_extra": [],
+        "footer_paragrafi": []
+      },
+      "tabs_extra": [
+        {
+          "titolo": "Découvrez",
+          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "nativo": "découvrir"
+        }
+      ],
+      "scopri_ui": {
+        "etichette": {
+          "cards": "🃏 Cartes",
+          "grafia": "✍️Grafia",
+          "ascolta": "🎧 Écoutez",
+          "quiz": "🎯 Quiz",
+          "spazio": "🗺️ Toponymes",
+          "tempo": "⏳ Histoire",
+          "modi": "💬 Proverbes et voies",
+          "cuciniera": "🍲 Cuisinière"
+        },
+        "cards_hint": "Appuyez sur l'image pour télécharger ou partager",
+        "grafia_titolo": "Contrôleur Grafîa Ofiçiâ",
+        "grafia_descrizione": "Collez un texte, une phrase ou un poème en génois (max 1500 caractères) : on vérifie les accents, np/nb, final -o, doubles et lexique officiel.",
+        "ascolta_titolo": "De vraies voix à Zenéize",
+        "ascolta_descrizione": "Appuyez sur le bouton pour écouter un enregistrement d'archive aléatoire et lire le texte dans Grafîa Ofiçiâ avec la traduction.",
+        "colori_extra": [],
+        "tab_extra": [],
+        "cards_temi": [
+          {
+            "nome": "Zena",
+            "bg1": "#FF0F2942",
+            "bg2": "#FF1B4965",
+            "top": "#FF0A1D30",
+            "band": "#FFBA0A30",
+            "card": "#FFFFFFFF",
+            "border": "#FFBA0A30",
+            "lij": "#FFBA0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFE2E8F0",
+            "mode": "norme"
+          },
+          {
+            "nome": "Pesto",
+            "bg1": "#FF244C35",
+            "bg2": "#FF3A6B4C",
+            "top": "#FF1A3827",
+            "band": "#FFE9C46A",
+            "card": "#FFF8FBF8",
+            "border": "#FFA7C9B2",
+            "lij": "#FF244C35",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD8EFE0",
+            "foot": "#FFE2EFE7",
+            "mode": "norme"
+          },
+          {
+            "nome": "Fugassa",
+            "bg1": "#FFF7C948",
+            "bg2": "#FFE88D2A",
+            "top": "#FFB5651D",
+            "band": "#FFD49B27",
+            "card": "#FFFFFDF5",
+            "border": "#FFD49B27",
+            "lij": "#FF9C4A1A",
+            "it": "#FF4A2C11",
+            "head": "#FFFFF8E1",
+            "sub": "#FFFDE68A",
+            "foot": "#FF4A2C11",
+            "mode": "norme"
+          },
+          {
+            "nome": "Mâ",
+            "bg1": "#FF0C2D48",
+            "bg2": "#FF145DA0",
+            "top": "#FF081E30",
+            "band": "#FFF4A261",
+            "card": "#F2FFFFFF",
+            "border": "#FFB1D4E0",
+            "lij": "#FF0C2D48",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFB1D4E0",
+            "foot": "#FFE2E8F0",
+            "mode": "norme"
+          },
+          {
+            "nome": "Gênes",
+            "bg1": "#FFBA0A30",
+            "bg2": "#FF0A2240",
+            "top": "#FF0A2240",
+            "band": "#FFBA0A30",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FFBA0A30",
+            "it": "#FF0A2240",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFCE8EC",
+            "foot": "#FFFFFFFF",
+            "mode": "split_v"
+          },
+          {
+            "nome": "Sampdoria",
+            "bg1": "#FF0052A5",
+            "bg2": "#FF0052A5",
+            "top": "#FF003366",
+            "band": "#FFCE1126",
+            "card": "#F5FFFFFF",
+            "border": "#FF0052A5",
+            "lij": "#FF0052A5",
+            "it": "#FF111827",
+            "head": "#FFFFFFFF",
+            "sub": "#FFDBEAFE",
+            "foot": "#FFFFFFFF",
+            "mode": "bleucerchiato"
+          },
+          {
+            "nome": "Tableau noir",
+            "bg1": "#FF1F262A",
+            "bg2": "#FF2D363B",
+            "top": "#FF14191C",
+            "band": "#FFE2DDD5",
+            "card": "#FF262E33",
+            "border": "#FFE2DDD5",
+            "lij": "#FFF4F1EA",
+            "it": "#FFF1F5F9",
+            "head": "#FFF4F1EA",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFCBD5E1",
+            "mode": "norme"
+          },
+          {
+            "nome": "Feuggio",
+            "bg1": "#FFF8F0DF",
+            "bg2": "#FFEBDCBE",
+            "top": "#FF6B2D26",
+            "band": "#FFB5894C",
+            "card": "#FFFCF8EE",
+            "border": "#FFC4A46B",
+            "lij": "#FF7A1C24",
+            "it": "#FF3B2F2F",
+            "head": "#FFFFF8EB",
+            "sub": "#FFF2DFC1",
+            "foot": "#FF5C473C",
+            "mode": "norme"
+          },
+          {
+            "nome": "Bocadaze",
+            "bg1": "#FFFF9A76",
+            "bg2": "#FFBA0A30",
+            "top": "#FF5E1742",
+            "band": "#FFFFD166",
+            "card": "#F0FFFFFF",
+            "border": "#FFFFD166",
+            "lij": "#FF8B0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5D9",
+            "foot": "#FFFFF1EC",
+            "mode": "norme"
+          },
+          {
+            "nome": "Or",
+            "bg1": "#FF0D0F14",
+            "bg2": "#FF1A1E29",
+            "top": "#FF11141B",
+            "band": "#FFE5C158",
+            "card": "#FF151922",
+            "border": "#FFE5C158",
+            "lij": "#FFF3D27A",
+            "it": "#FFE2E8F0",
+            "head": "#FFF3D27A",
+            "sub": "#FF94A3B8",
+            "foot": "#FFCBD5E1",
+            "mode": "norme"
+          },
+          {
+            "nome": "Entelle",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF5BC2E7",
+            "top": "#FF0077C8",
+            "band": "#FF5BC2E7",
+            "card": "#F4FFFFFF",
+            "border": "#FF0077C8",
+            "lij": "#FF0077C8",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0F4FF",
+            "foot": "#FF0F2942",
+            "mode": "rayures_v"
+          },
+          {
+            "nome": "Speza",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF141414",
+            "top": "#FF141414",
+            "band": "#FFFFFFFF",
+            "card": "#F6FFFFFF",
+            "border": "#FF141414",
+            "lij": "#FF141414",
+            "it": "#FF333333",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD1D5DB",
+            "foot": "#FFF3F4F6",
+            "mode": "split_v"
+          },
+          {
+            "nome": "Sann-a",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FFC8102E",
+            "band": "#FFFFFFFF",
+            "card": "#F4FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFC8102E",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "savona"
+          },
+          {
+            "nome": "Finâ",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFF7C600",
+            "top": "#FF9E0B22",
+            "band": "#FFF7C600",
+            "card": "#F2FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFA80820",
+            "it": "#FF1E293B",
+            "head": "#FFF7C600",
+            "sub": "#FFFFF3C4",
+            "foot": "#FF1E293B",
+            "mode": "split_h"
+          },
+          {
+            "nome": "5 terres",
+            "bg1": "#FF2E6F40",
+            "bg2": "#FF4EA8DE",
+            "top": "#FF722F37",
+            "band": "#FF722F37",
+            "card": "#F4FFFFFF",
+            "border": "#FF722F37",
+            "lij": "#FF2E6F40",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "5terres"
+          },
+          {
+            "nome": "Portofino",
+            "bg1": "#FF1B4332",
+            "bg2": "#FF0B3954",
+            "top": "#FF0B3954",
+            "band": "#FFD4AF37",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FF1B4332",
+            "it": "#FF0B3954",
+            "head": "#FFF5D76E",
+            "sub": "#FFD8F3DC",
+            "foot": "#FFF5D76E",
+            "mode": "norme"
+          },
+          {
+            "nome": "Munich",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FF8E0B20",
+            "band": "#FFD4AF37",
+            "card": "#F6FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FF9E0B22",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "diamants"
+          },
+          {
+            "nome": "Colìnn-e",
+            "bg1": "#FFA3D977",
+            "bg2": "#FF2D5A27",
+            "top": "#FF2D5A27",
+            "band": "#FFFAF3DD",
+            "card": "#FFFAF3DD",
+            "border": "#FF2D5A27",
+            "lij": "#FF2D5A27",
+            "it": "#FF3E2723",
+            "head": "#FFFAF3DD",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3DD",
+            "mode": "norme"
+          },
+          {
+            "nome": "Porto",
+            "bg1": "#FF129490",
+            "bg2": "#FF2B303A",
+            "top": "#FF2B303A",
+            "band": "#FF129490",
+            "card": "#F4FFFFFF",
+            "border": "#FF129490",
+            "lij": "#FF0E7370",
+            "it": "#FF2B303A",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCCFBF1",
+            "foot": "#FFE2E8F0",
+            "mode": "norme"
+          },
+          {
+            "nome": "Coucher de soleil",
+            "bg1": "#FFFF6B35",
+            "bg2": "#FFF7931E",
+            "top": "#FF9A3412",
+            "band": "#FFFDE047",
+            "card": "#FFFFF8F0",
+            "border": "#FFEA580C",
+            "lij": "#FFC2410C",
+            "it": "#FF292524",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFEDD5",
+            "foot": "#FFFFFFFF",
+            "mode": "norme"
+          },
+          {
+            "nome": "Réuza",
+            "bg1": "#FFF4ACB7",
+            "bg2": "#FFD8839B",
+            "top": "#FF8C2F4D",
+            "band": "#FFFFD6E0",
+            "card": "#FFFFF8FA",
+            "border": "#FFC95D7E",
+            "lij": "#FF8C2F4D",
+            "it": "#FF3D2631",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4EC",
+            "foot": "#FF5C2338",
+            "mode": "norme"
+          },
+          {
+            "nome": "Sanréummo",
+            "bg1": "#FFC9184A",
+            "bg2": "#FFFF4D6D",
+            "top": "#FF800F2F",
+            "band": "#FFFFCCD5",
+            "card": "#FFFFF5F7",
+            "border": "#FFC9184A",
+            "lij": "#FFA4133C",
+            "it": "#FF2B1B22",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5EC",
+            "foot": "#FFFFFFFF",
+            "mode": "norme"
+          },
+          {
+            "nome": "Ocre",
+            "bg1": "#FFCC8B14",
+            "bg2": "#FF8C4A1C",
+            "top": "#FF5C2D0C",
+            "band": "#FFE9C46A",
+            "card": "#FFFDF6E3",
+            "border": "#FFB87314",
+            "lij": "#FF7C3E0B",
+            "it": "#FF3B2714",
+            "head": "#FFFDF6E3",
+            "sub": "#FFF5DFA8",
+            "foot": "#FFFDF6E3",
+            "mode": "norme"
+          },
+          {
+            "nome": "Arba",
+            "bg1": "#FF0077B6",
+            "bg2": "#FFE63946",
+            "top": "#FF023E8A",
+            "band": "#FFF1FAEE",
+            "card": "#F4FFFFFF",
+            "border": "#FFE63946",
+            "lij": "#FF023E8A",
+            "it": "#FF1D3557",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "norme"
+          },
+          {
+            "nome": "Arbenga",
+            "bg1": "#FF6A2C70",
+            "bg2": "#FF2D6A4F",
+            "top": "#FF4A1942",
+            "band": "#FFA7C957",
+            "card": "#FFFAF3E0",
+            "border": "#FF6A2C70",
+            "lij": "#FF5E2B7A",
+            "it": "#FF283618",
+            "head": "#FFFAF3E0",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3E0",
+            "mode": "artichaut"
+          },
+          {
+            "nome": "Camòggi",
+            "bg1": "#FF023E8A",
+            "bg2": "#FFFB8500",
+            "top": "#FF03045E",
+            "band": "#FFFFB703",
+            "card": "#F2FFFFFF",
+            "border": "#FFFFB703",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFB703",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "vagues_bg"
+          },
+          {
+            "nome": "Portovenere",
+            "bg1": "#FF1B1B1E",
+            "bg2": "#FF219EBC",
+            "top": "#FF111113",
+            "band": "#FFE09F3E",
+            "card": "#F6FFFFFF",
+            "border": "#FFE09F3E",
+            "lij": "#FF1B1B1E",
+            "it": "#FF1E293B",
+            "head": "#FFF4C95D",
+            "sub": "#FFB8E4F0",
+            "foot": "#FFF1F5F9",
+            "mode": "diag_split"
+          },
+          {
+            "nome": "Sestri",
+            "bg1": "#FF48CAE4",
+            "bg2": "#FF03045E",
+            "top": "#FF023E8A",
+            "band": "#FFF4E4C1",
+            "card": "#F4FFFFFF",
+            "border": "#FF0096C7",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0FBFC",
+            "foot": "#FFF4E4C1",
+            "mode": "rayures_d"
+          }
+        ],
+        "stile_tab_top": {
+          "allineamento": "à gauche"
+        },
+        "cards_ui": {
+          "btn_frasi_testo": "Phrases",
+          "btn_frasi_bg": "#BA0A30",
+          "btn_frasi_txt": "#FFFFFF",
+          "btn_stile_testo": "Style",
+          "btn_stile_bg": "#0F2942",
+          "btn_stile_txt": "#FFFFFF",
+          "ricerca_hint": "Recherchez une expression (par exemple chat, belìn, mer...)",
+          "random_bg": "#00E676",
+          "random_fg": "#000000"
+        },
+        "esporta_ui": {
+          "titolo": "Exporter la carte teIGa",
+          "label_img": "🖼️Image",
+          "label_txt": "📝 Texte",
+          "btn_copia": "Copier",
+          "btn_salva_img": "Enregistrer PNG",
+          "btn_salva_txt": "Enregistrer le TXT"
+        },
+        "home_ui": {
+          "titolo": "Découvrez Zenéize",
+          "descrizione": "Cartes postales, Grafîa Ofiçiâ, voix réelles, quiz, géographie ligure, histoire, proverbes, idiomes et recettes traditionnelles.",
+          "nav_torna_testo": "Retour",
+          "nav_altro_testo": "Autre",
+          "riquadri": [
+            {
+              "titolo": "Cartes",
+              "sottotitolo": "Phrases, lectures et cartes postales"
+            },
+            {
+              "titolo": "Grafia",
+              "sottotitolo": "Vérifiez le texte, les photos ou les fichiers"
+            },
+            {
+              "titolo": "Ecoute",
+              "sottotitolo": "De vraies voix à Zenéize"
+            },
+            {
+              "titolo": "Quiz",
+              "sottotitolo": "Accents, sons et erreurs"
+            },
+            {
+              "titolo": "Toponymes",
+              "sottotitolo": "Gênes, Ligurie et lieux"
+            },
+            {
+              "titolo": "Histoire",
+              "sottotitolo": "Histoire, auteurs et textes"
+            },
+            {
+              "titolo": "Proverbes et dictons",
+              "sottotitolo": "Proverbes (frison), dictons et métaphores"
+            },
+            {
+              "titolo": "Cuisinière",
+              "sottotitolo": "Recettes ligures en ze/it"
+            }
+          ]
+        },
+        "moduli_ui": {
+          "spazio": {
+            "titolo": "Toponymes — Géographie de Zêna et de la Ligùrie",
+            "descrizione": "Toponymes officiels en Grafîa Ofiçiâ, quartiers, côtes et mots locaux de la région.",
+            "hint_ricerca": "Rechercher un lieu ou un terme (ex. Bocadâze, crêuza, Arbénga...)",
+            "btn_proponi": "Suggérer un emplacement ou une prononciation locale",
+            "titolo_proponi": "Signaler l'emplacement, le nom ou la prononciation locale",
+            "nota_pronunce": "Remarque : Grafîa Ofiçiâ est codée pour citoyen génois. Pour les sons non présents à Gênes, les propositions expérimentales de l'auteur sont mises en avant (ts / ź, ř, å).",
+            "label_categorie": "Tous",
+            "btn_tutti": "Tout le monde",
+            "btn_cerca": "Rechercher",
+            "btn_pronunce": "Noms locaux"
+          },
+          "tempo": {
+            "titolo": "Histoire — Stöia do Zenéize",
+            "descrizione": "Voyage chronologique à travers poètes, prosateurs, dictionnaires historiques et protagonistes de la langue.",
+            "hint_ricerca": "Rechercher un auteur, une œuvre ou une année (ex. Casaccia, Anonyme, 1876...)",
+            "label_categorie": "Section",
+            "label_orig": "Originale",
+            "label_grafia": "Grafîa Oficiçiâ",
+            "label_ipa": "API",
+            "btn_cronologico": "Chronologique",
+            "btn_cerca": "Rechercher",
+            "btn_tematico": "Thématique"
+          },
+          "modi": {
+            "titolo": "Voies de Dieu et Proverbes",
+            "descrizione": "Explorez les expressions et métaphores génoises populaires par thème, ou découvrez-en une au hasard.",
+            "hint_ricerca": "Rechercher un mot ou un concept (ex. mâ, chat, tenpo, palànch...)",
+            "btn_casuale": "Manière aléatoire de dire",
+            "btn_card": "Créer une carte",
+            "label_categorie": "Thème"
+          },
+          "cuciniera": {
+            "titolo": "Recettes Cuxìnn-a et ligures",
+            "descrizione": "Appuyez sur une recette pour l'ouvrir : les ingrédients sont bilingues et la préparation est en italien en passant votre doigt dessus.",
+            "hint_ricerca": "Rechercher une recette ou un ingrédient (ex. pésto, fugàssa, fainâ...)",
+            "label_ingredienti": "Ingrédients",
+            "label_preparazione": "Préparation",
+            "hint_tieni_dito": "Maintenez votre doigt sur le texte pour lire en italien",
+            "badge_it": "FRANÇAIS",
+            "label_categorie": "Tous"
+          }
+        }
+      },
+      "condivisione": {
+        "formato_dizionario": "{orig} → {trad}\n(vérifié avec le traducteur teIGa)",
+        "firma_regole": "(vérifié avec le traducteur teIGa)"
+      },
+      "categorie_ui": {
+        "btn_titolo": "Explorer par catégorie",
+        "btn_bg": "#EDF2F8",
+        "btn_testo": "#0F2942",
+        "allineamento_btn": "centre",
+        "voci_allineamento": "à gauche",
+        "voci_bg": "#FFFFFF",
+        "voci_testo": "#1E293B",
+        "proponi_titolo": "Mot introuvable ? Proposez-le",
+        "proponi_chip": "Proposer un mot",
+        "proponi_bg": "#FFF8E1",
+        "proponi_testo": "#92400E"
+      },
+      "storici_ui": {
+        "btn_bg": "#F5E6C8",
+        "btn_testo": "#3B2313",
+        "titolo_singolare": "Dans les dictionnaires historiques (1 entrée)",
+        "titolo_plurale": "Dans les dictionnaires historiques ({n} entrées)",
+        "avviso_bg": "#FFF5F5",
+        "avviso_testo": "#8B0000",
+        "avviso": "Écriture historique de l'époque (pas de Grafîa Ofiçiâ moderne). Les textes sont issus d'acquisition numérique d'éditions anciennes et peuvent contenir de petites imprécisions de lecture."
+      },
+      "chat_ui": {
+        "titolo": "Bavarder",
+        "mio_bg": "#1B3B5C",
+        "mio_txt": "#FFFFFF",
+        "mio_sub": "#CBD5E1",
+        "altro_bg": "#FDF8EC",
+        "altro_txt": "#1E293B",
+        "altro_sub": "#64748B",
+        "badge_bg": "#BA0A30"
+      }
+    },
+    "en": {
+      "header": {},
+      "generale": {
+        "email_oggetto_default": "[teIGa] Message",
+        "email_corpo_default": "Hello,",
+        "sottotitolo_app": "BETA VERSION",
+        "avviso_app": "",
+        "avviso_tab": "",
+        "link_app": "https://tigpiu.app"
+      },
+      "tab_etichette": {
+        "traduci": "Translate",
+        "dizionario": "Dictionary",
+        "regole": "Rules",
+        "salvate": "Save",
+        "info": "Info",
+        "salvate_bg": "#FBC02D",
+        "salvate_txt": "#111827"
+      },
+      "traduttore": {
+        "nome_it": "Italian",
+        "nome_zen": "Zenéize",
+        "label_it": "Write in Italian",
+        "label_zen": "Write in zenéize (grafîa ofiçiâ)",
+        "hint_it": "Ex: Today I went to Genoa...",
+        "hint_zen": "Ex: Ancheu went to Zêna...",
+        "stile_default": "both",
+        "etichetta_entrambe": "All of them",
+        "etichetta_letterale": "Precise",
+        "testo_bottone_traduci": "Translate to {language}",
+        "titolo_voto": "Evaluate the translation",
+        "testo_bottone_email": "Suggest a correction",
+        "nota_attenzione": ""
+      },
+      "dizionario": {
+        "etichetta_it": "it → ze",
+        "etichetta_lij": "ze → it",
+        "verso_default": "it",
+        "hint_it": "Italian word in the dictionary...",
+        "hint_lij": "Zeneize word...",
+        "placeholder_vuoto": "Write a word to immediately search in dictionaries.",
+        "etichetta_coniugazione": "conjugation"
+      },
+      "regole_ui": {
+        "titolo": "[C:red][B][S:22]GRAPHIC[/S][/B][/C]",
+        "sottotitolo": "and other rules",
+        "intro_paragrafi": [],
+        "footer_paragrafi": []
+      },
+      "salvate_ui": {
+        "etichetta_cronologia": "Chronology",
+        "etichetta_preferiti": "Favorites ⭐",
+        "vuoto_cronologia": "No translation in the history.",
+        "vuoto_preferiti": "No favorites saved.\nPress the star ⭐ on a translation."
+      },
+      "info_ui": {
+        "slot_ordine": [
+          "twitter",
+          "x",
+          "tiktok",
+          "ig",
+          "fb",
+          "site"
+        ],
+        "slot_alias": {
+          "email": "site",
+          "dona": "site"
+        },
+        "intestazione_paragrafi": [
+          "[C:red][B][S:15]teIGa — Translator AI Italian ↔ Zenéize[/S][/B][/C]",
+          "achieved thanks to:"
+        ],
+        "sezioni_prima": [],
+        "sezioni_extra": [],
+        "footer_paragrafi": []
+      },
+      "tabs_extra": [
+        {
+          "titolo": "Find out",
+          "webview": "https://tigpiugo-server.onrender.com/scopri",
+          "nativo": "discover"
+        }
+      ],
+      "scopri_ui": {
+        "etichette": {
+          "cards": "🃏 Cards",
+          "grafia": "✍️ Grafîa",
+          "ascolta": "🎧 Listen",
+          "quiz": "🎯 Quiz",
+          "spazio": "🗺️ Toponyms",
+          "tempo": "⏳ History",
+          "modi": "💬 Proverbs and ways",
+          "cuciniera": "🍲 Cooker"
+        },
+        "cards_hint": "Tap the image to download or share",
+        "grafia_titolo": "Controller Grafîa Ofiçiâ",
+        "grafia_descrizione": "Paste a text, a sentence or a poem in Genoese (max 1500 characters): we check accents, np/nb, final -o, doubles and official lexicon.",
+        "ascolta_titolo": "Real voices in Zenéize",
+        "ascolta_descrizione": "Press the button to listen to a random archive recording and read the text in Grafîa Ofiçiâ with the translation.",
+        "colori_extra": [],
+        "tab_extra": [],
+        "cards_temi": [
+          {
+            "nome": "Zêna",
+            "bg1": "#FF0F2942",
+            "bg2": "#FF1B4965",
+            "top": "#FF0A1D30",
+            "band": "#FFBA0A30",
+            "card": "#FFFFFFFF",
+            "border": "#FFBA0A30",
+            "lij": "#FFBA0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFE2E8F0",
+            "mode": "std"
+          },
+          {
+            "nome": "Pesto",
+            "bg1": "#FF244C35",
+            "bg2": "#FF3A6B4C",
+            "top": "#FF1A3827",
+            "band": "#FFE9C46A",
+            "card": "#FFF8FBF8",
+            "border": "#FFA7C9B2",
+            "lij": "#FF244C35",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD8EFE0",
+            "foot": "#FFE2EFE7",
+            "mode": "std"
+          },
+          {
+            "nome": "Fugassa",
+            "bg1": "#FFF7C948",
+            "bg2": "#FFE88D2A",
+            "top": "#FFB5651D",
+            "band": "#FFD49B27",
+            "card": "#FFFFFDF5",
+            "border": "#FFD49B27",
+            "lij": "#FF9C4A1A",
+            "it": "#FF4A2C11",
+            "head": "#FFFFF8E1",
+            "sub": "#FFFDE68A",
+            "foot": "#FF4A2C11",
+            "mode": "std"
+          },
+          {
+            "nome": "Mâ",
+            "bg1": "#FF0C2D48",
+            "bg2": "#FF145DA0",
+            "top": "#FF081E30",
+            "band": "#FFF4A261",
+            "card": "#F2FFFFFF",
+            "border": "#FFB1D4E0",
+            "lij": "#FF0C2D48",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFB1D4E0",
+            "foot": "#FFE2E8F0",
+            "mode": "std"
+          },
+          {
+            "nome": "Genoa",
+            "bg1": "#FFBA0A30",
+            "bg2": "#FF0A2240",
+            "top": "#FF0A2240",
+            "band": "#FFBA0A30",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FFBA0A30",
+            "it": "#FF0A2240",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFCE8EC",
+            "foot": "#FFFFFFFF",
+            "mode": "split_v"
+          },
+          {
+            "nome": "Sampdoria",
+            "bg1": "#FF0052A5",
+            "bg2": "#FF0052A5",
+            "top": "#FF003366",
+            "band": "#FFCE1126",
+            "card": "#F5FFFFFF",
+            "border": "#FF0052A5",
+            "lij": "#FF0052A5",
+            "it": "#FF111827",
+            "head": "#FFFFFFFF",
+            "sub": "#FFDBEAFE",
+            "foot": "#FFFFFFFF",
+            "mode": "blucerchiato"
+          },
+          {
+            "nome": "Blackboard",
+            "bg1": "#FF1F262A",
+            "bg2": "#FF2D363B",
+            "top": "#FF14191C",
+            "band": "#FFE2DDD5",
+            "card": "#FF262E33",
+            "border": "#FFE2DDD5",
+            "lij": "#FFF4F1EA",
+            "it": "#FFF1F5F9",
+            "head": "#FFF4F1EA",
+            "sub": "#FFCBD5E1",
+            "foot": "#FFCBD5E1",
+            "mode": "std"
+          },
+          {
+            "nome": "Feuggio",
+            "bg1": "#FFF8F0DF",
+            "bg2": "#FFEBDCBE",
+            "top": "#FF6B2D26",
+            "band": "#FFB5894C",
+            "card": "#FFFCF8EE",
+            "border": "#FFC4A46B",
+            "lij": "#FF7A1C24",
+            "it": "#FF3B2F2F",
+            "head": "#FFFFF8EB",
+            "sub": "#FFF2DFC1",
+            "foot": "#FF5C473C",
+            "mode": "std"
+          },
+          {
+            "nome": "Bocadâze",
+            "bg1": "#FFFF9A76",
+            "bg2": "#FFBA0A30",
+            "top": "#FF5E1742",
+            "band": "#FFFFD166",
+            "card": "#F0FFFFFF",
+            "border": "#FFFFD166",
+            "lij": "#FF8B0A30",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5D9",
+            "foot": "#FFFFF1EC",
+            "mode": "std"
+          },
+          {
+            "nome": "Gold",
+            "bg1": "#FF0D0F14",
+            "bg2": "#FF1A1E29",
+            "top": "#FF11141B",
+            "band": "#FFE5C158",
+            "card": "#FF151922",
+            "border": "#FFE5C158",
+            "lij": "#FFF3D27A",
+            "it": "#FFE2E8F0",
+            "head": "#FFF3D27A",
+            "sub": "#FF94A3B8",
+            "foot": "#FFCBD5E1",
+            "mode": "std"
+          },
+          {
+            "nome": "Entella",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF5BC2E7",
+            "top": "#FF0077C8",
+            "band": "#FF5BC2E7",
+            "card": "#F4FFFFFF",
+            "border": "#FF0077C8",
+            "lij": "#FF0077C8",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0F4FF",
+            "foot": "#FF0F2942",
+            "mode": "stripes_v"
+          },
+          {
+            "nome": "Spezza",
+            "bg1": "#FFFFFFFF",
+            "bg2": "#FF141414",
+            "top": "#FF141414",
+            "band": "#FFFFFFFF",
+            "card": "#F6FFFFFF",
+            "border": "#FF141414",
+            "lij": "#FF141414",
+            "it": "#FF333333",
+            "head": "#FFFFFFFF",
+            "sub": "#FFD1D5DB",
+            "foot": "#FFF3F4F6",
+            "mode": "split_v"
+          },
+          {
+            "nome": "Sann-a",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FFC8102E",
+            "band": "#FFFFFFFF",
+            "card": "#F4FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFC8102E",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "savona"
+          },
+          {
+            "nome": "Finâ",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFF7C600",
+            "top": "#FF9E0B22",
+            "band": "#FFF7C600",
+            "card": "#F2FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FFA80820",
+            "it": "#FF1E293B",
+            "head": "#FFF7C600",
+            "sub": "#FFFFF3C4",
+            "foot": "#FF1E293B",
+            "mode": "split_h"
+          },
+          {
+            "nome": "5 Lands",
+            "bg1": "#FF2E6F40",
+            "bg2": "#FF4EA8DE",
+            "top": "#FF722F37",
+            "band": "#FF722F37",
+            "card": "#F4FFFFFF",
+            "border": "#FF722F37",
+            "lij": "#FF2E6F40",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "5lands"
+          },
+          {
+            "nome": "Portofino",
+            "bg1": "#FF1B4332",
+            "bg2": "#FF0B3954",
+            "top": "#FF0B3954",
+            "band": "#FFD4AF37",
+            "card": "#F2FFFFFF",
+            "border": "#FFD4AF37",
+            "lij": "#FF1B4332",
+            "it": "#FF0B3954",
+            "head": "#FFF5D76E",
+            "sub": "#FFD8F3DC",
+            "foot": "#FFF5D76E",
+            "mode": "std"
+          },
+          {
+            "nome": "Munich",
+            "bg1": "#FFC8102E",
+            "bg2": "#FFFFFFFF",
+            "top": "#FF8E0B20",
+            "band": "#FFD4AF37",
+            "card": "#F6FFFFFF",
+            "border": "#FFC8102E",
+            "lij": "#FF9E0B22",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4E6",
+            "foot": "#FFFFFFFF",
+            "mode": "diamonds"
+          },
+          {
+            "nome": "Colìnn-e",
+            "bg1": "#FFA3D977",
+            "bg2": "#FF2D5A27",
+            "top": "#FF2D5A27",
+            "band": "#FFFAF3DD",
+            "card": "#FFFAF3DD",
+            "border": "#FF2D5A27",
+            "lij": "#FF2D5A27",
+            "it": "#FF3E2723",
+            "head": "#FFFAF3DD",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3DD",
+            "mode": "std"
+          },
+          {
+            "nome": "Porto",
+            "bg1": "#FF129490",
+            "bg2": "#FF2B303A",
+            "top": "#FF2B303A",
+            "band": "#FF129490",
+            "card": "#F4FFFFFF",
+            "border": "#FF129490",
+            "lij": "#FF0E7370",
+            "it": "#FF2B303A",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCCFBF1",
+            "foot": "#FFE2E8F0",
+            "mode": "std"
+          },
+          {
+            "nome": "Sunset",
+            "bg1": "#FFFF6B35",
+            "bg2": "#FFF7931E",
+            "top": "#FF9A3412",
+            "band": "#FFFDE047",
+            "card": "#FFFFF8F0",
+            "border": "#FFEA580C",
+            "lij": "#FFC2410C",
+            "it": "#FF292524",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFEDD5",
+            "foot": "#FFFFFFFF",
+            "mode": "std"
+          },
+          {
+            "nome": "Rêuza",
+            "bg1": "#FFF4ACB7",
+            "bg2": "#FFD8839B",
+            "top": "#FF8C2F4D",
+            "band": "#FFFFD6E0",
+            "card": "#FFFFF8FA",
+            "border": "#FFC95D7E",
+            "lij": "#FF8C2F4D",
+            "it": "#FF3D2631",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE4EC",
+            "foot": "#FF5C2338",
+            "mode": "std"
+          },
+          {
+            "nome": "Sanréummo",
+            "bg1": "#FFC9184A",
+            "bg2": "#FFFF4D6D",
+            "top": "#FF800F2F",
+            "band": "#FFFFCCD5",
+            "card": "#FFFFF5F7",
+            "border": "#FFC9184A",
+            "lij": "#FFA4133C",
+            "it": "#FF2B1B22",
+            "head": "#FFFFFFFF",
+            "sub": "#FFFFE5EC",
+            "foot": "#FFFFFFFF",
+            "mode": "std"
+          },
+          {
+            "nome": "Ochre",
+            "bg1": "#FFCC8B14",
+            "bg2": "#FF8C4A1C",
+            "top": "#FF5C2D0C",
+            "band": "#FFE9C46A",
+            "card": "#FFFDF6E3",
+            "border": "#FFB87314",
+            "lij": "#FF7C3E0B",
+            "it": "#FF3B2714",
+            "head": "#FFFDF6E3",
+            "sub": "#FFF5DFA8",
+            "foot": "#FFFDF6E3",
+            "mode": "std"
+          },
+          {
+            "nome": "Arba",
+            "bg1": "#FF0077B6",
+            "bg2": "#FFE63946",
+            "top": "#FF023E8A",
+            "band": "#FFF1FAEE",
+            "card": "#F4FFFFFF",
+            "border": "#FFE63946",
+            "lij": "#FF023E8A",
+            "it": "#FF1D3557",
+            "head": "#FFFFFFFF",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "std"
+          },
+          {
+            "nome": "Arbenga",
+            "bg1": "#FF6A2C70",
+            "bg2": "#FF2D6A4F",
+            "top": "#FF4A1942",
+            "band": "#FFA7C957",
+            "card": "#FFFAF3E0",
+            "border": "#FF6A2C70",
+            "lij": "#FF5E2B7A",
+            "it": "#FF283618",
+            "head": "#FFFAF3E0",
+            "sub": "#FFE9F5DB",
+            "foot": "#FFFAF3E0",
+            "mode": "artichoke"
+          },
+          {
+            "nome": "Camòggi",
+            "bg1": "#FF023E8A",
+            "bg2": "#FFFB8500",
+            "top": "#FF03045E",
+            "band": "#FFFFB703",
+            "card": "#F2FFFFFF",
+            "border": "#FFFFB703",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFB703",
+            "sub": "#FFCAF0F8",
+            "foot": "#FFFFFFFF",
+            "mode": "waves_bg"
+          },
+          {
+            "nome": "Portovenere",
+            "bg1": "#FF1B1B1E",
+            "bg2": "#FF219EBC",
+            "top": "#FF111113",
+            "band": "#FFE09F3E",
+            "card": "#F6FFFFFF",
+            "border": "#FFE09F3E",
+            "lij": "#FF1B1B1E",
+            "it": "#FF1E293B",
+            "head": "#FFF4C95D",
+            "sub": "#FFB8E4F0",
+            "foot": "#FFF1F5F9",
+            "mode": "diag_split"
+          },
+          {
+            "nome": "Sestri",
+            "bg1": "#FF48CAE4",
+            "bg2": "#FF03045E",
+            "top": "#FF023E8A",
+            "band": "#FFF4E4C1",
+            "card": "#F4FFFFFF",
+            "border": "#FF0096C7",
+            "lij": "#FF023E8A",
+            "it": "#FF1E293B",
+            "head": "#FFFFFFFF",
+            "sub": "#FFE0FBFC",
+            "foot": "#FFF4E4C1",
+            "mode": "stripes_d"
+          }
+        ],
+        "stile_tab_top": {
+          "allineamento": "left"
+        },
+        "cards_ui": {
+          "btn_frasi_testo": "Phrases",
+          "btn_frasi_bg": "#BA0A30",
+          "btn_frasi_txt": "#FFFFFF",
+          "btn_stile_testo": "Style",
+          "btn_stile_bg": "#0F2942",
+          "btn_stile_txt": "#FFFFFF",
+          "ricerca_hint": "Search for a phrase (e.g. cat, belìn, sea...)",
+          "random_bg": "#00E676",
+          "random_fg": "#000000"
+        },
+        "esporta_ui": {
+          "titolo": "Export teIGa Card",
+          "label_img": "🖼️ Image",
+          "label_txt": "📝 Text",
+          "btn_copia": "Copy",
+          "btn_salva_img": "Save PNG",
+          "btn_salva_txt": "Save TXT"
+        },
+        "home_ui": {
+          "titolo": "Discover Zenéize",
+          "descrizione": "Postcards, Grafîa Ofiçiâ, real voices, quizzes, Ligurian geography, history, proverbs, idioms and traditional recipes.",
+          "nav_torna_testo": "Back",
+          "nav_altro_testo": "Other",
+          "riquadri": [
+            {
+              "titolo": "Cards",
+              "sottotitolo": "Phrases, readings and postcards"
+            },
+            {
+              "titolo": "Grafîa",
+              "sottotitolo": "Check text, photos or files"
+            },
+            {
+              "titolo": "Listen",
+              "sottotitolo": "Real voices in Zenéize"
+            },
+            {
+              "titolo": "Quizzes",
+              "sottotitolo": "Accents, sounds and errors"
+            },
+            {
+              "titolo": "Toponyms",
+              "sottotitolo": "Genoa, Liguria and places"
+            },
+            {
+              "titolo": "History",
+              "sottotitolo": "History, authors and texts"
+            },
+            {
+              "titolo": "Proverbs and sayings",
+              "sottotitolo": "Proverbs (Frisian), sayings and metaphors"
+            },
+            {
+              "titolo": "Cooker",
+              "sottotitolo": "Ligurian recipes in ze / it"
+            }
+          ]
+        },
+        "moduli_ui": {
+          "spazio": {
+            "titolo": "Toponyms — Geography of Zêna and Ligùria",
+            "descrizione": "Official toponyms in Grafîa Ofiçiâ, neighborhoods, rivieras and local words of the area.",
+            "hint_ricerca": "Search for a place or term (e.g. Bocadâze, crêuza, Arbénga...)",
+            "btn_proponi": "Suggest location or local pronunciation",
+            "titolo_proponi": "Report location, name or local pronunciation",
+            "nota_pronunce": "Note: Grafîa Ofiçiâ is coded for Genoese citizen. For the sounds not present in Genoa, the author's experimental proposals are highlighted (ts / ź, ř, å).",
+            "label_categorie": "All of them",
+            "btn_tutti": "Everyone",
+            "btn_cerca": "Search",
+            "btn_pronunce": "Local names"
+          },
+          "tempo": {
+            "titolo": "History — Stöia do Zenéize",
+            "descrizione": "Chronological journey through poets, prose writers, historical dictionaries and protagonists of the language.",
+            "hint_ricerca": "Search for an author, work or year (e.g. Casaccia, Anonymous, 1876...)",
+            "label_categorie": "Section",
+            "label_orig": "Original",
+            "label_grafia": "Grafîa Oficiçiâ",
+            "label_ipa": "IPA",
+            "btn_cronologico": "Chronological",
+            "btn_cerca": "Search",
+            "btn_tematico": "Thematic"
+          },
+          "modi": {
+            "titolo": "Ways of God and Proverbs",
+            "descrizione": "Explore popular Genoese expressions and metaphors by theme, or discover one at random.",
+            "hint_ricerca": "Search for a word or concept (e.g. mâ, cat, tenpo, palànch...)",
+            "btn_casuale": "Random way of saying",
+            "btn_card": "Create Card",
+            "label_categorie": "Theme"
+          },
+          "cuciniera": {
+            "titolo": "Cuxìnn-a and Ligurian recipes",
+            "descrizione": "Tap a recipe to open it: the ingredients are bilingual and the preparation is in Italian by holding your finger over it.",
+            "hint_ricerca": "Search for a recipe or ingredient (e.g. pésto, fugàssa, fainâ...)",
+            "label_ingredienti": "Ingredients",
+            "label_preparazione": "Preparation",
+            "hint_tieni_dito": "Hold your finger on the text to read in Italian",
+            "badge_it": "ENGLISH",
+            "label_categorie": "All of them"
+          }
+        }
+      },
+      "condivisione": {
+        "formato_dizionario": "{orig} → {trad}\n(verified with teIGa translator)",
+        "firma_regole": "(verified with teIGa translator)"
+      },
+      "categorie_ui": {
+        "btn_titolo": "Explore by category",
+        "btn_bg": "#EDF2F8",
+        "btn_testo": "#0F2942",
+        "allineamento_btn": "center",
+        "voci_allineamento": "left",
+        "voci_bg": "#FFFFFF",
+        "voci_testo": "#1E293B",
+        "proponi_titolo": "Word not found? Propose it",
+        "proponi_chip": "Propose a word",
+        "proponi_bg": "#FFF8E1",
+        "proponi_testo": "#92400E"
+      },
+      "storici_ui": {
+        "btn_bg": "#F5E6C8",
+        "btn_testo": "#3B2313",
+        "titolo_singolare": "In Historical Dictionaries (1 entry)",
+        "titolo_plurale": "In Historical Dictionaries ({n} entries)",
+        "avviso_bg": "#FFF5F5",
+        "avviso_testo": "#8B0000",
+        "avviso": "Historical handwriting of the time (not modern Grafîa Ofiçiâ). The texts come from digital acquisition of ancient editions and may contain small reading inaccuracies."
+      },
+      "chat_ui": {
+        "titolo": "teIGa Chat",
+        "mio_bg": "#1B3B5C",
+        "mio_txt": "#FFFFFF",
+        "mio_sub": "#CBD5E1",
+        "altro_bg": "#FDF8EC",
+        "altro_txt": "#1E293B",
+        "altro_sub": "#64748B",
+        "badge_bg": "#BA0A30"
+      }
+    }
+  }
 }
