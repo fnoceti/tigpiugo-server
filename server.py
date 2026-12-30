@@ -1173,6 +1173,14 @@ class RichiestaAdminPropostaAzione(BaseModel):
     azione: str
     parola_it: str = ""
     proposta_lij: str = ""
+    commento: str = ""
+
+class RichiestaAdminVoceMeta(BaseModel):
+    username: str = ""
+    pin: str
+    id: int
+    azione: str
+    commento: str = ""
 
 
 class RichiestaImportaFile(BaseModel):
@@ -2899,22 +2907,69 @@ def salva_correzione(req: RichiestaCorrezione):
     return {"ok": True}
 
 
+def _solo_nome_admin(u: dict) -> str:
+    if (u.get("username") or "").strip().lower() == "god":
+        return os.environ.get("GOD_NOME", "Filippo").strip() or "Filippo"
+    n = (u.get("nome") or "").strip()
+    if n: return n.split()[0].capitalize()
+    un = (u.get("username") or "").strip()
+    return (un.split(".")[-1] if "." in un else un).capitalize() or "Admin"
+
 @app.post("/admin/lista")
 def admin_lista(req: RichiestaAdminAuth):
     _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     rows = _supa_req("GET", "?select=*&order=id.desc")
-    voti = []
+    meta_map, voci_pulite, voti = {}, [], []
     for r in rows:
+        if r.get("tipo") == "admin_meta":
+            tit = str(r.get("testo_it") or "")
+            if tit.startswith("META:"):
+                try: meta_map[int(tit[5:].strip())] = json.loads(r.get("testo_lij") or "{}")
+                except Exception: pass
+        else:
+            voci_pulite.append(r)
+    for r in voci_pulite:
+        mt = meta_map.get(r.get("id"), {})
+        r["_meta_stato"] = mt.get("stato", "")
+        r["_meta_commenti"] = mt.get("commenti", [])
         if r.get("tipo") == "valutazione":
             m = re.match(r"^\[VOTO:(\d+)\]", r.get("testo_it") or "")
-            if m:
-                v = int(m.group(1))
-                if 1 <= v <= 10:
-                    voti.append(v)
+            if m and 1 <= int(m.group(1)) <= 10: voti.append(int(m.group(1)))
     tot_v = len(voti)
-    media = round(sum(voti) / tot_v, 2) if tot_v else 0.0
-    sotto_6 = sum(1 for v in voti if v < 6)
-    return {"voci": rows, "statistiche": {"totale_voti": tot_v, "media_voti": media, "sotto_6": sotto_6}}
+    return {"voci": voci_pulite, "statistiche": {"totale_voti": tot_v, "media_voti": round(sum(voti)/tot_v, 2) if tot_v else 0.0, "sotto_6": sum(1 for v in voti if v < 6)}}
+
+@app.post("/admin/voce/stato_commento")
+def admin_voce_stato_commento(req: RichiestaAdminVoceMeta):
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    az = (req.azione or "").strip().lower()
+    if az not in ("ok", "standby", "no", "commenta"):
+        raise HTTPException(status_code=400, detail="Azione non valida.")
+    meta_key = f"META:{req.id}"
+    if az == "no":
+        _supa_req("DELETE", f"?id=eq.{req.id}")
+        try: _supa_req("DELETE", f"?tipo=eq.admin_meta&testo_it=eq.{urllib.parse.quote(meta_key)}")
+        except Exception: pass
+        REGOLE_EXTRA[:] = [x for x in REGOLE_EXTRA if x["id"] != req.id]
+        ESEMPI_WIKI[:] = [x for x in ESEMPI_WIKI if x.get("supa_id") != req.id]
+        _rimuovi_bocciata_per_id(req.id)
+        return {"ok": True, "eliminata": True}
+    ex_rows = _supa_req("GET", f"?tipo=eq.admin_meta&testo_it=eq.{urllib.parse.quote(meta_key)}&limit=1")
+    meta, meta_id = {}, (ex_rows[0].get("id") if ex_rows else None)
+    if ex_rows:
+        try: meta = json.loads(ex_rows[0].get("testo_lij") or "{}")
+        except Exception: meta = {}
+    if az in ("ok", "standby"):
+        meta["stato"] = "ok_admin" if az == "ok" else "standby"
+    elif az == "commenta":
+        c_txt = re.sub(r"\s+", " ", (req.commento or "")).strip()
+        if not c_txt: raise HTTPException(status_code=400, detail="Scrivi un commento.")
+        comm = list(meta.get("commenti") or [])
+        comm.append({"nome": _solo_nome_admin(u), "testo": c_txt[:240]})
+        meta["commenti"] = comm[-25:]
+    payload_meta = json.dumps(meta, ensure_ascii=False)
+    if meta_id is not None: _supa_req("PATCH", f"?id=eq.{meta_id}", {"testo_lij": payload_meta})
+    else: _supa_req("POST", "", {"tipo": "admin_meta", "testo_it": meta_key, "testo_lij": payload_meta, "approvato": False})
+    return {"ok": True, "meta": meta}
 
 
 @app.post("/admin/aggiungi")
@@ -2973,13 +3028,25 @@ def admin_proposte_lista(req: RichiestaAdminAuth):
 
 @app.post("/admin/proposte/azione")
 def admin_proposte_azione(req: RichiestaAdminPropostaAzione):
-    _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
+    u = _verifica_utente(req.username, req.pin, ruoli_permessi=("admin", "god"))
     az = (req.azione or "").strip().lower()
-    if az not in ("approva", "scarta", "gestita"):
+    if az not in ("approva", "scarta", "gestita", "ok", "standby", "no", "commenta"):
         raise HTTPException(status_code=400, detail="Azione non valida.")
-    if az in ("scarta", "gestita"):
-        nuovo_st = "scartata" if az == "scarta" else "gestita"
+    if az in ("no", "scarta"):
+        _supa_req("DELETE", f"?id=eq.{req.id}", tabella="proposte_parole")
+        return {"ok": True, "eliminata": True}
+    if az in ("ok", "standby", "gestita"):
+        nuovo_st = "ok_admin" if az == "ok" else ("standby" if az == "standby" else "gestita")
         _supa_req("PATCH", f"?id=eq.{req.id}", {"stato": nuovo_st}, tabella="proposte_parole")
+        return {"ok": True}
+    if az == "commenta":
+        c_txt = re.sub(r"\s+", " ", (req.commento or "")).strip()
+        if not c_txt: raise HTTPException(status_code=400, detail="Scrivi un commento.")
+        rows = _supa_req("GET", f"?id=eq.{req.id}&select=nota", tabella="proposte_parole")
+        if not rows: raise HTTPException(status_code=404, detail="Proposta non trovata.")
+        old_n = (rows[0].get("nota") or "").strip()
+        riga = f"[COMM] {_solo_nome_admin(u)}: {c_txt[:240]}"
+        _supa_req("PATCH", f"?id=eq.{req.id}", {"nota": f"{old_n}\n{riga}" if old_n else riga}, tabella="proposte_parole")
         return {"ok": True}
     it_ok = re.sub(r"\s+", " ", (req.parola_it or "")).strip().lower()
     lij_ok = re.sub(r"\s+", " ", (req.proposta_lij or "")).strip()
@@ -3946,8 +4013,44 @@ def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16):
     return {"items": out}
 
 
+
+_MODULO_TITOLI_L10N = {}
+
+def _localizza_risposta_scopri(res, lang: str = "it"):
+    ln = (lang or "it").strip().lower()
+    if ln not in ("es", "fr", "en") or not isinstance(res, dict):
+        return res
+    da_tr = []
+    for x in (res.get("items") or []):
+        if isinstance(x, dict):
+            if x.get("it"): da_tr.append(str(x["it"]))
+            if x.get("titolo"): da_tr.append(str(x["titolo"]))
+    for d in (res.get("domande") or []):
+        if isinstance(d, dict):
+            if d.get("domanda"): da_tr.append(str(d["domanda"]))
+            if d.get("spiegazione"): da_tr.append(str(d["spiegazione"]))
+    for k_top in ("categoria", "it"):
+        if res.get(k_top) and isinstance(res[k_top], str):
+            da_tr.append(res[k_top])
+    da_tr = list(dict.fromkeys([t for t in da_tr if t.strip()]))[:30]
+    if not da_tr:
+        return res
+    mp = _diz_batch_it_a_straniera(da_tr, ln)
+    for x in (res.get("items") or []):
+        if isinstance(x, dict):
+            if x.get("it") in mp: x["it"] = mp[x["it"]]
+            if x.get("titolo") in mp: x["titolo"] = mp[x["titolo"]]
+    for d in (res.get("domande") or []):
+        if isinstance(d, dict):
+            if d.get("domanda") in mp: d["domanda"] = mp[d["domanda"]]
+            if d.get("spiegazione") in mp: d["spiegazione"] = mp[d["spiegazione"]]
+    for k_top in ("categoria", "it"):
+        if res.get(k_top) in mp:
+            res[k_top] = mp[res[k_top]]
+    return res
+
 @app.get("/api/scopri/metafore")
-def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
+def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     lista = _get_frasi_scopri_pool()
     offset = max(0, offset)
@@ -4000,7 +4103,7 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
         slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "titolo": sc.get("titolo", "")} for sc in scelte]
     else:
         slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
-    return {"totale": tot, "giorno": giorno, "items": slice_m}
+    return _localizza_risposta_scopri({"totale": tot, "giorno": giorno, "items": slice_m}, lang)
 
 
 _QUIZ_ERRORI_TIPICI = {
@@ -4194,7 +4297,7 @@ _QUIZ_ERRORI_TIPICI = {
 
 
 @app.get("/api/scopri/modulo/{nome}")
-def api_scopri_modulo(request: Request, nome: str):
+def api_scopri_modulo(request: Request, nome: str, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     ammessi = {
         "spazio": "scopri_spazio.json",
@@ -4206,11 +4309,31 @@ def api_scopri_modulo(request: Request, nome: str):
     if key not in ammessi:
         raise HTTPException(status_code=404, detail="Modulo Scopri non trovato.")
     data = _leggi_json_locale(ammessi[key], default={})
-    return data if isinstance(data, dict) else {}
+    if not isinstance(data, dict):
+        return {}
+    ln = (lang or "it").strip().lower()
+    if ln not in ("es", "fr", "en"):
+        return data
+    ck = (key, ln)
+    if ck in _MODULO_TITOLI_L10N:
+        return _MODULO_TITOLI_L10N[ck]
+    import copy
+    out = copy.deepcopy(data)
+    da_tr = [str(c["titolo"]) for c in (out.get("categorie") or []) if isinstance(c, dict) and c.get("titolo")]
+    for k_prem in ("premessa_pronunce", "premessa_grafia"):
+        if out.get(k_prem): da_tr.append(str(out[k_prem]))
+    if da_tr:
+        mp = _diz_batch_it_a_straniera(da_tr, ln)
+        for c in (out.get("categorie") or []):
+            if isinstance(c, dict) and c.get("titolo") in mp: c["titolo"] = mp[c["titolo"]]
+        for k_prem in ("premessa_pronunce", "premessa_grafia"):
+            if out.get(k_prem) in mp: out[k_prem] = mp[out[k_prem]]
+    _MODULO_TITOLI_L10N[ck] = out
+    return out
 
 
 @app.get("/api/scopri/modi")
-def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0):
+def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: int = 0, limit: int = 30, rnd: int = 0, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     cfg_modi = _leggi_json_locale("scopri_modi.json", default={})
     cats = cfg_modi.get("categorie", []) if isinstance(cfg_modi, dict) else []
@@ -4278,7 +4401,7 @@ def api_scopri_modi(request: Request, cat: str = "tutti", q: str = "", offset: i
         items = random.sample(pool, k)
     else:
         items = pool[offset:offset + limit]
-    return {"totale": totale, "categorie": cats, "items": items}
+    return _localizza_risposta_scopri({"totale": totale, "categorie": cats, "items": items}, lang)
 
 
 
@@ -4474,11 +4597,11 @@ def _genera_quiz_verbi(n: int = 5) -> list:
 
 
 @app.get("/api/scopri/quiz")
-def api_scopri_quiz(request: Request, tipo: str = "misto"):
+def api_scopri_quiz(request: Request, tipo: str = "misto", lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     t_norm = (tipo or "misto").strip().lower()
     if t_norm == "verbi":
-        return {"tipo": "verbi", "domande": _genera_quiz_verbi(5)}
+        return _localizza_risposta_scopri({"tipo": "verbi", "domande": _genera_quiz_verbi(5)}, lang)
     if t_norm in _QUIZ_ERRORI_TIPICI:
         banca = list(_QUIZ_ERRORI_TIPICI[t_norm])
         scelte = random.sample(banca, min(5, len(banca)))
@@ -4493,7 +4616,7 @@ def api_scopri_quiz(request: Request, tipo: str = "misto"):
                 "corretta": opts.index(ans_txt),
                 "spiegazione": q.get("spiegazione", ""),
             })
-        return {"tipo": t_norm, "domande": domande}
+        return _localizza_risposta_scopri({"tipo": t_norm, "domande": domande}, lang)
 
     pool = []
     if "METAFORE" in globals() and METAFORE:
@@ -4509,7 +4632,7 @@ def api_scopri_quiz(request: Request, tipo: str = "misto"):
             if 3 <= len(it_p) <= 40 and 3 <= len(lij_p) <= 40:
                 pool.append((lij_p, it_p))
     if len(pool) < 10:
-        return {"tipo": "misto", "domande": []}
+        return _localizza_risposta_scopri({"tipo": "misto", "domande": []}, lang)
     scelte = random.sample(pool, min(5, len(pool)))
     domande = []
     for lij_ok, it_ok in scelte:
@@ -4530,7 +4653,7 @@ def api_scopri_quiz(request: Request, tipo: str = "misto"):
             "corretta": opzioni.index(it_ok),
             "spiegazione": "",
         })
-    return {"tipo": "misto", "domande": domande}
+    return _localizza_risposta_scopri({"tipo": "misto", "domande": domande}, lang)
 
 
 _AUDIO_TESTO_CACHE = {}
@@ -4631,7 +4754,7 @@ def _lista_audio_archivio():
 
 
 @app.get("/api/scopri/audio_random")
-def api_scopri_audio_random(request: Request, escludi: str = ""):
+def api_scopri_audio_random(request: Request, escludi: str = "", lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     items = _lista_audio_archivio()
     if not items:
@@ -4645,13 +4768,13 @@ def api_scopri_audio_random(request: Request, escludi: str = ""):
     if not signed:
         raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
     lij_txt, it_txt = _ottieni_testo_audio_bilingue(p)
-    return {
+    return _localizza_risposta_scopri({
         "path": p,
         "categoria": scelto["categoria"],
         "url": f"{url}/storage/v1{signed}",
         "lij": lij_txt,
         "it": it_txt,
-    }
+    }, lang)
 
 
 @app.get("/scopri", response_class=HTMLResponse)
