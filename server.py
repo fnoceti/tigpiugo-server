@@ -3468,7 +3468,7 @@ def _get_frasi_scopri_pool():
     pool = []
     visti = set()
 
-    def _aggiungi(lij, it, titolo):
+    def _aggiungi(lij, it, titolo, es="", fr="", en=""):
         lij_s = (lij or "").strip()
         it_s = (it or "").strip()
         if not lij_s or not it_s:
@@ -3477,16 +3477,27 @@ def _get_frasi_scopri_pool():
         if not k or k in visti:
             return
         visti.add(k)
-        pool.append({"lij": lij_s, "it": it_s, "titolo": (titolo or "").strip()})
+        pool.append({
+            "lij": lij_s,
+            "it": it_s,
+            "es": str(es or "").strip(),
+            "fr": str(fr or "").strip(),
+            "en": str(en or "").strip(),
+            "titolo": (titolo or "").strip(),
+        })
 
     for m in (METAFORE if "METAFORE" in globals() and METAFORE else []):
-        _aggiungi(m.get("lij"), m.get("it"), m.get("titolo") or "Modi e frasi")
+        _aggiungi(m.get("lij"), m.get("it"), m.get("titolo") or "Modi e frasi", m.get("es", ""), m.get("fr", ""), m.get("en", ""))
 
-    for fr in (FRASI_LETTURA if "FRASI_LETTURA" in globals() and FRASI_LETTURA else []):
-        lij_s = (fr.get("lij") or "").strip()
-        it_s = (fr.get("it") or "").strip()
+    for pr in (PROVERBI_FRISONI if "PROVERBI_FRISONI" in globals() and PROVERBI_FRISONI else []):
+        if isinstance(pr, dict):
+            _aggiungi(pr.get("lij") or pr.get("zen"), pr.get("it"), pr.get("titolo") or "Proverbi", pr.get("es", ""), pr.get("fr", ""), pr.get("en", ""))
+
+    for fr_row in (FRASI_LETTURA if "FRASI_LETTURA" in globals() and FRASI_LETTURA else []):
+        lij_s = (fr_row.get("lij") or "").strip()
+        it_s = (fr_row.get("it") or "").strip()
         if 14 <= len(lij_s) <= 135 and 14 <= len(it_s) <= 155 and not lij_s.startswith("("):
-            _aggiungi(lij_s, it_s, fr.get("fonte") or "Letture")
+            _aggiungi(lij_s, it_s, fr_row.get("fonte") or "Letture", fr_row.get("es", ""), fr_row.get("fr", ""), fr_row.get("en", ""))
 
     extra_agg = 0
     for e in (MIEI_ESEMPI if "MIEI_ESEMPI" in globals() and MIEI_ESEMPI else []):
@@ -4153,7 +4164,7 @@ def _get_scopri_suggerimenti_idx():
         if is_not_tig != 0:
             continue
         it_br = _pulisci_gloss_breve(it_key)
-        if not it_br or " " in it_br:
+        if not it_br or len(it_br.split()) > 3:
             continue
         zen_pul = re.sub(r"\([^)]*\)", "", zen_val)
         forme_raw = [p.strip() for p in re.split(r"[|,;/]", zen_pul) if p.strip()]
@@ -4196,28 +4207,39 @@ def _get_scopri_suggerimenti_idx():
 
 
 @app.get("/api/scopri/suggerimenti")
-def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16):
+def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16, lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 120, 60)
     q_clean = (q or "").strip()
     if len(q_clean) < 2:
         return {"items": []}
     limit = max(1, min(24, limit))
+    lang_norm = (lang or "it").strip().lower()
     qn_zen = re.sub(r"\s+", "", normalizza_zen(q_clean))
     qn_tol = _chiave_tollerante_zen(q_clean).replace(" ", "")
-    qn_it = re.sub(r"\s+", " ", normalizza_it(q_clean)).strip()
+    it_queries = []
+    qn_it_orig = re.sub(r"\s+", " ", normalizza_it(q_clean)).strip()
+    if qn_it_orig:
+        it_queries.append(qn_it_orig)
+    if lang_norm in ("es", "fr", "en"):
+        tr_it = _diz_straniera_a_it(q_clean, lang_norm)
+        for p_it in (tr_it or "").split(","):
+            pn = re.sub(r"\s+", " ", normalizza_it(p_it)).strip()
+            if pn and pn not in it_queries:
+                it_queries.append(pn)
     idx = _get_scopri_suggerimenti_idx()
     cand = []
     for item in idx:
         score = None
+        it_parts = [x.strip() for x in item["in"].split(",") if x.strip()]
         if qn_zen and item["zn"] == qn_zen:
             score = 0
-        elif qn_it and item["in"] == qn_it:
+        elif any(qi == p for qi in it_queries for p in it_parts) or any(qi == item["in"] for qi in it_queries):
             score = 1
         elif qn_tol and item["zt"] == qn_tol:
             score = 2
         elif qn_zen and item["zn"].startswith(qn_zen):
             score = 3
-        elif qn_it and (item["in"].startswith(qn_it) or f" {qn_it}" in item["in"]):
+        elif any((p.startswith(qi) or f" {qi}" in p) for qi in it_queries for p in it_parts if len(qi) >= 2):
             score = 4
         elif qn_tol and item["zt"].startswith(qn_tol):
             score = 5
@@ -4229,6 +4251,11 @@ def api_scopri_suggerimenti(request: Request, q: str = "", limit: int = 16):
             cand.append((score, -item["n"], len(item["lij"]), item))
     cand.sort(key=lambda x: (x[0], x[1], x[2]))
     out = [{"lij": c[3]["lij"], "it": c[3]["it"], "n": c[3]["n"]} for c in cand[:limit]]
+    if lang_norm in ("es", "fr", "en") and out:
+        mp_it = _diz_batch_it_a_straniera([o["it"] for o in out if o.get("it")], lang_norm)
+        for o in out:
+            if o.get("it") in mp_it:
+                o["it"] = mp_it[o["it"]]
     return {"items": out}
 
 
@@ -4254,7 +4281,13 @@ def _localizza_risposta_scopri(res, lang: str = "it"):
     da_tr = []
     for x in (res.get("items") or []):
         if isinstance(x, dict):
-            if x.get("it"): da_tr.append(str(x["it"]))
+            pre_tr = str(x.pop(ln, "") or "").strip()
+            for _lc in ("es", "fr", "en"):
+                x.pop(_lc, None)
+            if pre_tr:
+                x["it"] = pre_tr
+            elif x.get("it"):
+                da_tr.append(str(x["it"]))
             if x.get("titolo"): da_tr.append(str(x["titolo"]))
     for d in (res.get("domande") or []):
         if isinstance(d, dict):
@@ -4320,32 +4353,47 @@ def api_scopri_metafore(request: Request, q: str = "", offset: int = 0, limit: i
                         _FRASE_GIORNO_TRAD_CACHE[k_fg] = tr_fg
                         g_langs[lc] = tr_fg
         giorno = {"lij": g_lij, "it": g_it, "es": g_langs["es"], "fr": g_langs["fr"], "en": g_langs["en"], "titolo": g.get("titolo", "")}
+    def _parola_intera_in(testo_n, term_n):
+        if not testo_n or not term_n:
+            return False
+        return re.search(r"(?<!\w)" + re.escape(term_n) + r"(?!\w)", testo_n) is not None
+
     q_clean = (q or "").strip()
+    lang_norm = (lang or "it").strip().lower()
     if q_clean:
         qn_it = normalizza_it(q_clean).strip()
         qn_zen = normalizza_zen(q_clean).strip()
         qn_tol = _chiave_tollerante_zen(q_clean)
-        esatti = []
-        tolleranti = []
+        it_cands = [qn_it] if qn_it else []
+        if lang_norm in ("es", "fr", "en"):
+            tr_it = _diz_straniera_a_it(q_clean, lang_norm)
+            for p_it in (tr_it or "").split(","):
+                pn = normalizza_it(p_it).strip()
+                if pn and pn not in it_cands:
+                    it_cands.append(pn)
+        tier1, tier2, tier3 = [], [], []
         for m in lista:
             m_it = normalizza_it(m.get("it", ""))
             m_zen = normalizza_zen(m.get("lij", ""))
             m_tit = (m.get("titolo", "") or "").lower()
-            if (qn_it and qn_it in m_it) or (qn_zen and qn_zen in m_zen) or (q_clean.lower() in m_tit):
-                esatti.append(m)
+            m_loc = normalizza_it(m.get(lang_norm, "")) if lang_norm in ("es", "fr", "en") else ""
+            if (m_loc and _parola_intera_in(m_loc, qn_it)) or any(_parola_intera_in(m_it, ic) for ic in it_cands) or (qn_zen and _parola_intera_in(m_zen, qn_zen)):
+                tier1.append(m)
+            elif (m_loc and qn_it and qn_it in m_loc) or any(ic in m_it for ic in it_cands if len(ic) >= 2) or (qn_zen and qn_zen in m_zen) or (q_clean.lower() in m_tit):
+                tier2.append(m)
             elif qn_tol and len(qn_tol) >= 2:
                 parole_t = _chiave_tollerante_zen(m.get("lij", "")).split()
                 if any(pw == qn_tol or (len(qn_tol) >= 3 and pw.startswith(qn_tol)) for pw in parole_t):
-                    tolleranti.append(m)
-        filtrati = esatti + tolleranti
+                    tier3.append(m)
+        filtrati = tier1 + tier2 + tier3
     else:
         filtrati = lista
     tot = len(filtrati)
     if rnd == 1 and filtrati:
         scelte = random.sample(filtrati, min(limit, len(filtrati)))
-        slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "titolo": sc.get("titolo", "")} for sc in scelte]
+        slice_m = [{"lij": sc.get("lij", ""), "it": sc.get("it", ""), "es": sc.get("es", ""), "fr": sc.get("fr", ""), "en": sc.get("en", ""), "titolo": sc.get("titolo", "")} for sc in scelte]
     else:
-        slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
+        slice_m = [{"lij": m.get("lij", ""), "it": m.get("it", ""), "es": m.get("es", ""), "fr": m.get("fr", ""), "en": m.get("en", ""), "titolo": m.get("titolo", "")} for m in filtrati[offset:offset + limit]]
     return _localizza_risposta_scopri({"totale": tot, "giorno": giorno, "items": slice_m}, lang)
 
 

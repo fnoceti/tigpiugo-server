@@ -121405,7 +121405,7 @@ var $async$DE=A.q(function(b,c){if(b===1){o.push(c)
 s=p}for(;;)switch(s){case 0:h=++n.as
 p=4
 s=7
-return A.f(A.eU(A.aQ(n.a.c+"/api/scopri/suggerimenti?q="+A.ez(1,a,B.x,!0)+"&limit=16",0,null),null).br(B.So),$async$DE)
+return A.f(A.eU(A.aQ(n.a.c+"/api/scopri/suggerimenti?q="+A.ez(1,a,B.x,!0)+"&lang="+n.a.db+"&limit=16",0,null),null).br(B.So),$async$DE)
 case 7:m=c
 if(n.c==null||!J.c(h,n.as)){s=1
 break}if(m.b===200&&B.c.J(n.x.a.a).length>=2){k=t.g.a(J.aC(B.p.bp(B.x.bb(m.w),null),"items"))
@@ -122123,13 +122123,18 @@ b4=b2.w
 b5=A.U(12)
 b2=A.aU(b2.x,1.2)
 b6=A.a([new A.c1(0,B.al,B.z.aV(0.08),B.dK,8)],t.R)
-b7=A.aq(A.l("Parole in Graf\xeea Ofi\xe7i\xe2 (tocca per cercare)",c9,c9,c9,c9,A.z(c9,c9,c8.a.CW?B.A:B.u,c9,c9,c9,c9,c9,c9,c9,c9,11.5,c9,c9,B.q,c9,c9,!0,c9,c9,c9,c9,c9,c9,c9,c9),c9,c9),1)
-b8=A.U(12)
-b7=A.a([A.aj(A.a([b7,A.bW(!1,b8,!0,new A.Y(B.oa,A.ag(B.fY,c8.a.CW?B.A:B.u,c9,17),c9),c9,!0,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,new A.aPR(c8),c9,c9,c9,c9,c9,c9,c9)],d2),B.m,B.h,B.j,0),B.a2],d2)
-for(b8=t.VO,b9=0;b9<c8.at.length;b9+=2){c0=A.a([],d2)
+b7=c8.a
+b8=b7.db
+if(b8==="es")b8="Palabras en Graf\xeea Ofi\xe7i\xe2 (toca para buscar)"
+else if(b8==="fr")b8="Mots en Graf\xeea Ofi\xe7i\xe2 (touchez pour chercher)"
+else b8=b8==="en"?"Words in Graf\xeea Ofi\xe7i\xe2 (tap to search)":"Parole in Graf\xeea Ofi\xe7i\xe2 (tocca per cercare)"
+b8=A.aq(A.l(b8,c9,c9,c9,c9,A.z(c9,c9,b7.CW?B.A:B.u,c9,c9,c9,c9,c9,c9,c9,c9,11.5,c9,c9,B.q,c9,c9,!0,c9,c9,c9,c9,c9,c9,c9,c9),c9,c9),1)
+b9=A.U(12)
+b7=A.a([A.aj(A.a([b8,A.bW(!1,b9,!0,new A.Y(B.oa,A.ag(B.fY,c8.a.CW?B.A:B.u,c9,17),c9),c9,!0,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,new A.aPR(c8),c9,c9,c9,c9,c9,c9,c9)],d2),B.m,B.h,B.j,0),B.a2],d2)
+for(b8=t.VO,c0=0;c0<c8.at.length;c0+=2){b9=A.a([],d2)
 for(c1=0;c1<2;++c1){c2=A.a([],d2)
 if(c1===1)c2.push(A.ac(c9,c9,B.k,c8.a.x.aV(0.55),c9,c9,c9,c9,c9,c9,c9,c9,1))
-c3=b9+c1
+c3=c0+c1
 c4=c8.at.length
 c5=c8.a
 if(c3<c4){c4=c5.x.aV(0.75)
@@ -122140,9 +122145,9 @@ c7=c8.a.e
 c3=c8.at[c3].h(0,"it")
 c3=J.k(c3==null?"":c3)
 c3=A.a([new A.dL(c6,c9,c9,B.av,c9,c9,c9,c9,c9,c9,new A.w(!0,c7,c9,c9,c9,c9,c9,B.y,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9)),new A.dL(" - "+c3,c9,c9,B.av,c9,c9,c9,c9,c9,c9,c9)],b8)
-c3=A.bW(!1,c9,!0,A.ac(c9,A.H0(new A.dL(c9,c3,c9,B.av,c9,c9,c9,c9,c9,c9,new A.w(!0,c5,c9,c9,c9,c9,12.8,c9,c9,c9,c9,c9,1.25,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9)),2,B.aj,c9,c9),B.k,c9,c9,new A.af(c9,c9,new A.e6(B.v,B.v,new A.ao(c4,0.7,B.w,-1),B.v),c9,c9,c9,B.t),c9,c9,c9,B.TQ,c9,c9,c9),c9,!0,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,new A.aPS(c8,b9,c1),c9,c9,c9,c9,c9,c9,c9)}else c3=A.ac(c9,c9,B.k,c9,c9,new A.af(c9,c9,new A.e6(B.v,B.v,new A.ao(c5.x.aV(0.75),0.7,B.w,-1),B.v),c9,c9,c9,B.t),c9,c9,c9,c9,c9,c9,c9)
+c3=A.bW(!1,c9,!0,A.ac(c9,A.H0(new A.dL(c9,c3,c9,B.av,c9,c9,c9,c9,c9,c9,new A.w(!0,c5,c9,c9,c9,c9,12.8,c9,c9,c9,c9,c9,1.25,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9)),2,B.aj,c9,c9),B.k,c9,c9,new A.af(c9,c9,new A.e6(B.v,B.v,new A.ao(c4,0.7,B.w,-1),B.v),c9,c9,c9,B.t),c9,c9,c9,B.TQ,c9,c9,c9),c9,!0,c9,c9,c9,c9,c9,c9,c9,c9,c9,c9,new A.aPS(c8,c0,c1),c9,c9,c9,c9,c9,c9,c9)}else c3=A.ac(c9,c9,B.k,c9,c9,new A.af(c9,c9,new A.e6(B.v,B.v,new A.ao(c5.x.aV(0.75),0.7,B.w,-1),B.v),c9,c9,c9,B.t),c9,c9,c9,c9,c9,c9,c9)
 c2.push(new A.fx(1,B.cw,c3,c9))
-B.b.C(c0,c2)}b7.push(new A.j0(A.aj(c0,B.E,B.h,B.j,0),c9))}a7.push(A.ac(c9,A.a6(b7,B.E,B.h,B.j),B.k,c9,c9,new A.af(b4,c9,b2,b5,b6,c9,B.t),c9,c9,B.dg,B.o7,c9,c9,c9))}B.b.C(b3,a7)}return A.ck(A.a6(b3,B.E,B.h,B.j),c9,B.I,B.SP,c9,B.K)},
+B.b.C(b9,c2)}b7.push(new A.j0(A.aj(b9,B.E,B.h,B.j,0),c9))}a7.push(A.ac(c9,A.a6(b7,B.E,B.h,B.j),B.k,c9,c9,new A.af(b4,c9,b2,b5,b6,c9,B.t),c9,c9,B.dg,B.o7,c9,c9,c9))}B.b.C(b3,a7)}return A.ck(A.a6(b3,B.E,B.h,B.j),c9,B.I,B.SP,c9,B.K)},
 alh(){var s,r,q,p,o,n,m,l,k,j,i,h,g=this,f=null,e="correzioni",d=g.a.z.h(0,"grafia_titolo"),c=J.k(d==null?"Controllore Graf\xeea Ofi\xe7i\xe2":d)
 d=g.a.z.h(0,"grafia_descrizione")
 s=J.k(d==null?"Incolla un testo in genovese (max 1500 caratteri): controlliamo accenti, np/nb, -o finale, doppie e lessico ufficiale.":d)
