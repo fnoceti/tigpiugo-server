@@ -31,7 +31,7 @@
     "avviso_app": "",
     "tocchi_segreti": 3,
     "mostra_frase_giorno": true,
-    "pronuncia_attiva": false,
+    "pronuncia_attiva": true,
     "avviso_tab": "",
     "link_app": "https://tigpiu.app"
   },

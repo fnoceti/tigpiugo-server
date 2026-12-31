@@ -2451,7 +2451,11 @@ def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
             continue
 
         info = analizza_voce(it_k, zen_v, TABELLE_VERBI, VERBI_CONIUGATI)
-        forme_out = list(info["forme"])
+        ipa_voce = _ipa_voce_zen(zen_v)
+        forme_out = [
+            fm for fm in info["forme"]
+            if not (ipa_voce and str(fm.get("val") or "").strip().startswith("/") and str(fm.get("val") or "").strip().endswith("/"))
+        ]
         if is_cross:
             forme_out.insert(0, {
                 "label": "💡 Trovato in Zenéize:" if verso == "it" else "💡 Trovato in Italiano:",
@@ -2470,7 +2474,7 @@ def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
         out.append({
             "ita": it_k,
             "zen": zen_v,
-            "ipa": _ipa_voce_zen(zen_v),
+            "ipa": ipa_voce,
             "is_verbo": info["is_verbo"],
             "verbo_zen": info["verbo_zen"],
             "verbo_it": info["verbo_it"],
@@ -3507,10 +3511,143 @@ def favicon_empty():
     return Response(status_code=204)
 
 
+_PRONUNCIA_UMANA_CACHE = {"ts": 0.0, "map": {}}
+_PRONUNCIA_WAV_CACHE = {}
+
+
+def _norm_chiave_pronuncia(testo: str) -> str:
+    t = re.sub(r"\([^)]*\)", "", str(testo or "")).strip().lower()
+    t = re.sub(r'[,.;:!?\u201c\u201d"()\[\]]+', " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _cerca_audio_umano_pronuncia(q: str) -> str:
+    chiave = _norm_chiave_pronuncia(q)
+    if not chiave:
+        return ""
+    ora = time.time()
+    if ora - _PRONUNCIA_UMANA_CACHE["ts"] > 120 or not _PRONUNCIA_UMANA_CACHE["map"]:
+        mappa = {}
+        try:
+            rows = _supa_req("GET", "?stato=eq.valido&select=nome_file,testo_lij&limit=1000", tabella="audio_raccolti")
+            if isinstance(rows, list):
+                for r in rows:
+                    nf = (r.get("nome_file") or "").strip()
+                    tl = _norm_chiave_pronuncia(r.get("testo_lij") or "")
+                    if nf and tl and tl not in mappa:
+                        mappa[tl] = nf
+        except Exception:
+            pass
+        _PRONUNCIA_UMANA_CACHE["ts"] = ora
+        _PRONUNCIA_UMANA_CACHE["map"] = mappa
+    nome_file = _PRONUNCIA_UMANA_CACHE["map"].get(chiave, "")
+    if not nome_file:
+        return ""
+    try:
+        url, _ = _supa_config()
+        ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(nome_file)}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
+        signed = ris.get("signedURL") or ""
+        if signed:
+            return f"{url}/storage/v1{signed}"
+    except Exception:
+        pass
+    return ""
+
+
+def _ipa_a_espeak(ipa: str) -> str:
+    p = (ipa or "").strip("/").strip()
+    if not p:
+        return ""
+    out = []
+    i, n = 0, len(p)
+    while i < n:
+        rem = p[i:]
+        if rem.startswith("t\u0283"):
+            out.append("tS"); i += 2; continue
+        if rem.startswith("d\u0292"):
+            out.append("dZ"); i += 2; continue
+        ch = p[i]
+        if ch == "\u02c8": out.append("'")
+        elif ch == "\u02d0": out.append(":")
+        elif ch == "\u0283": out.append("S")
+        elif ch == "\u0292": out.append("Z")
+        elif ch == "\u0272": out.append("n^")
+        elif ch == "\u028e": out.append("l^")
+        elif ch == "\u014b": out.append("N")
+        elif ch == "\u025b": out.append("E")
+        elif ch == "\u0254": out.append("O")
+        elif ch == "y": out.append("(fr)y(it)")
+        elif ch == "\u00f8": out.append("(fr)W(it)")
+        elif ch in "aeioujwbdgfklmnprstvz": out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def _testo_zen_a_espeak(testo: str) -> str:
+    from morfologia import _parola_a_ipa
+    pul = re.sub(r"\([^)]*\)", " ", str(testo or "")).replace("|", ", ")
+    pezzi = re.split(r"([,;:.!?]+)", pul)
+    out_parti = []
+    for pz in pezzi:
+        if not pz or not pz.strip():
+            continue
+        if re.fullmatch(r"[,;:.!?]+", pz.strip()):
+            out_parti.append(pz.strip())
+            continue
+        toks = re.findall(r"[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff\u00c6\u00e6\u0152\u0153\u0158\u0159]+(?:['\u2019\-][A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff\u00c6\u00e6\u0152\u0153\u0158\u0159]+)*", pz)
+        ph_words = []
+        for tk in toks:
+            ipa = _parola_a_ipa(tk)
+            esp = _ipa_a_espeak(ipa)
+            if esp:
+                ph_words.append(f"[[{esp}]]")
+        if ph_words:
+            out_parti.append(" ".join(ph_words))
+    return " ".join(out_parti).strip()
+
+
 @app.get("/api/pronuncia")
 def api_pronuncia(request: Request, q: str = ""):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
-    return {"attiva": False, "url": "", "messaggio": "Pronuncia guidata non ancora attiva."}
+    import shutil
+    q_clean = re.sub(r"\([^)]*\)", "", str(q or "")).split("|")[0].strip()
+    if not q_clean:
+        return {"attiva": False, "url": "", "messaggio": "Nessun testo da pronunciare."}
+    url_umana = _cerca_audio_umano_pronuncia(q_clean)
+    if url_umana:
+        return {"attiva": True, "url": url_umana, "tipo": "umana"}
+    if not shutil.which("espeak-ng"):
+        return {"attiva": False, "url": "", "messaggio": "Pronuncia sintetica non ancora disponibile sul server."}
+    proto = (request.headers.get("x-forwarded-proto") or request.url.scheme or "https").split(",")[0].strip()
+    host = (request.headers.get("x-forwarded-host") or request.headers.get("host") or request.url.netloc).split(",")[0].strip()
+    audio_url = f"{proto}://{host}/api/pronuncia_audio?q={urllib.parse.quote(q_clean[:180])}"
+    return {"attiva": True, "url": audio_url, "tipo": "ipa"}
+
+
+@app.get("/api/pronuncia_audio")
+def api_pronuncia_audio(request: Request, q: str = ""):
+    _controlla_rate_limit(request, "scopri_min", 60, 60)
+    import shutil, subprocess
+    q_clean = (q or "").strip()[:180]
+    if not q_clean or not shutil.which("espeak-ng"):
+        raise HTTPException(status_code=404, detail="Pronuncia non disponibile")
+    if q_clean in _PRONUNCIA_WAV_CACHE:
+        return Response(content=_PRONUNCIA_WAV_CACHE[q_clean], media_type="audio/wav", headers={"Cache-Control": "public, max-age=3600"})
+    phon_txt = _testo_zen_a_espeak(q_clean)
+    if not phon_txt:
+        raise HTTPException(status_code=404, detail="Testo non pronunciabile")
+    proc = subprocess.run(
+        ["espeak-ng", "-v", "it", "-s", "130", "-p", "48", "--stdout", phon_txt],
+        capture_output=True,
+        timeout=10,
+    )
+    if proc.returncode != 0 or not proc.stdout:
+        raise HTTPException(status_code=500, detail="Errore sintesi vocale")
+    wav_bytes = proc.stdout
+    if len(_PRONUNCIA_WAV_CACHE) >= 120:
+        _PRONUNCIA_WAV_CACHE.clear()
+    _PRONUNCIA_WAV_CACHE[q_clean] = wav_bytes
+    return Response(content=wav_bytes, media_type="audio/wav", headers={"Cache-Control": "public, max-age=3600"})
 
 
 
