@@ -6515,6 +6515,19 @@ def servi_web_prova(request: Request, file_path: str = ""):
         if rel in ("", "index.html"):
             return HTMLResponse(_PAGINA_BIANCA_HTML, headers={"X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store"})
         raise HTTPException(status_code=404, detail="Not found")
+    if rel == "flutter_service_worker.js":
+        sw_kill = (
+            "self.addEventListener('install', function(){ self.skipWaiting(); });\n"
+            "self.addEventListener('activate', function(e){\n"
+            "  e.waitUntil(caches.keys().then(function(ks){ return Promise.all(ks.map(function(k){ return caches.delete(k); })); })"
+            ".then(function(){ return self.registration.unregister(); }));\n"
+            "});\n"
+        )
+        return Response(
+            content=sw_kill,
+            media_type="application/javascript; charset=utf-8",
+            headers={"X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0"},
+        )
     if not os.path.isdir(_WEB_PROVA_DIR):
         raise HTTPException(status_code=404, detail="Anteprima non disponibile")
     target = rel or "index.html"
@@ -6529,7 +6542,13 @@ def servi_web_prova(request: Request, file_path: str = ""):
         full = os.path.join(_WEB_PROVA_DIR, "index.html")
     ext = os.path.splitext(full)[1].lower()
     mime = _MIME_WEB_PROVA.get(ext)
-    return FileResponse(full, media_type=mime, headers={"X-Robots-Tag": "noindex, nofollow"})
+    hdrs = {
+        "X-Robots-Tag": "noindex, nofollow",
+        "Cache-Control": "no-store, no-cache, must-revalidate, max-age=0",
+        "Pragma": "no-cache",
+        "Expires": "0",
+    }
+    return FileResponse(full, media_type=mime, headers=hdrs)
 
 
 if __name__ == "__main__":
