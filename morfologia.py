@@ -221,6 +221,28 @@ def _genera_ipa_voce(zen_val: str) -> str:
     return " · ".join(out)
 
 
+def testo_a_ipa(testo_zen: str) -> str:
+    if not testo_zen or not testo_zen.strip():
+        return ""
+    parti = []
+    for tok in testo_zen.strip().split():
+        m = re.match(r'^([^\w]*)(.*?)([^\w]*)$', tok)
+        if not m:
+            continue
+        core, post = m.group(2), m.group(3)
+        if not core:
+            continue
+        if "-" in core and not re.search(r"nn?-", core.lower()):
+            sub = [_parola_a_ipa(x) for x in core.split("-") if _parola_a_ipa(x)]
+            ipa_core = "-".join(sub) if sub else ""
+        else:
+            ipa_core = _parola_a_ipa(core)
+        if ipa_core:
+            post_keep = "".join(ch for ch in post if ch in ",.;:!?")
+            parti.append(f"{ipa_core}{post_keep}")
+    return f"/{' '.join(parti)}/" if parti else ""
+
+
 IRREG_MORFO = {
     "ommo": [("m.s.", "òmmo"), ("m.pl.", "òmmi")],
     "anno": [("m.s.", "ànno"), ("m.pl.", "ànni")],

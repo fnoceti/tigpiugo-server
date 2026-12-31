@@ -4057,11 +4057,13 @@ class RichiestaControlloGrafiaFile(BaseModel):
 
 
 def _esegui_controllo_grafia(testo: str) -> dict:
+    from morfologia import testo_a_ipa
     graf_esatta_adm, graf_parole_adm = _trova_grafie_fisse_per_frase(testo)
     if graf_esatta_adm:
         uguale = (_norm_testo_confronto(graf_esatta_adm) == _norm_testo_confronto(testo) and graf_esatta_adm.strip() == testo.strip())
         return {
             "testo_corretto": graf_esatta_adm,
+            "ipa": testo_a_ipa(graf_esatta_adm),
             "giudizio": "Grafîa Ofiçiâ già verificata e approvata manualmente." if uguale else "Applicata la Grafîa Ofiçiâ verificata dall'amministratore.",
             "correzioni": [] if uguale else [{"errata": testo.strip(), "corretta": graf_esatta_adm, "motivo": "Correzione approvata dall'amministratore su Grafîa Ofiçiâ."}],
         }
@@ -4090,7 +4092,7 @@ def _esegui_controllo_grafia(testo: str) -> dict:
                 if e_s or c_s:
                     correzioni.append({"errata": e_s, "corretta": c_s, "motivo": m_s})
         giudizio = (dati.get("giudizio") or "Controllo completato.").strip()
-        return {"testo_corretto": corretto, "giudizio": giudizio, "correzioni": correzioni}
+        return {"testo_corretto": corretto, "ipa": testo_a_ipa(corretto), "giudizio": giudizio, "correzioni": correzioni}
     except Exception:
         raise HTTPException(status_code=503, detail="Servizio di controllo momentaneamente occupato, riprova tra poco.")
 
