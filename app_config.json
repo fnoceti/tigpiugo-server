@@ -1016,7 +1016,7 @@
           "modi": "💬 Proverbios y caminos",
           "cuciniera": "🍲 Cocina"
         },
-        "cards_hint": "Toca la imagen para descargarla o compartirla.",
+        "cards_hint": "Toca la imagen para descargar o compartir",
         "grafia_titolo": "Contralor Grafîa Ofiçiâ",
         "grafia_descrizione": "Pega un texto, una frase o un poema en genovés (máximo 1500 caracteres): comprobamos acentos, np/nb, -o final, dobleces y léxico oficial.",
         "ascolta_titolo": "Voces reales en Zenéize",
@@ -1457,7 +1457,9 @@
           "btn_stile_txt": "#FFFFFF",
           "ricerca_hint": "Buscar una frase (p. ej. gato, belìn, mar...)",
           "random_bg": "#00E676",
-          "random_fg": "#000000"
+          "random_fg": "#000000",
+          "btn_colore_testo_chiuso": "Colores",
+          "hint_testo": "Toca la imagen para descargar o compartir"
         },
         "esporta_ui": {
           "titolo": "Exportar tarjeta teIGa",
@@ -1683,7 +1685,7 @@
           "modi": "💬 Proverbes et voies",
           "cuciniera": "🍲 Cuisinière"
         },
-        "cards_hint": "Appuyez sur l'image pour télécharger ou partager",
+        "cards_hint": "Touchez l'image pour télécharger ou partager",
         "grafia_titolo": "Contrôleur Grafîa Ofiçiâ",
         "grafia_descrizione": "Collez un texte, une phrase ou un poème en génois (max 1500 caractères) : on vérifie les accents, np/nb, final -o, doubles et lexique officiel.",
         "ascolta_titolo": "De vraies voix à Zenéize",
@@ -2124,7 +2126,9 @@
           "btn_stile_txt": "#FFFFFF",
           "ricerca_hint": "Recherchez une expression (par exemple chat, belìn, mer...)",
           "random_bg": "#00E676",
-          "random_fg": "#000000"
+          "random_fg": "#000000",
+          "btn_colore_testo_chiuso": "Couleurs",
+          "hint_testo": "Touchez l'image pour télécharger ou partager"
         },
         "esporta_ui": {
           "titolo": "Exporter la carte teIGa",
@@ -2791,7 +2795,9 @@
           "btn_stile_txt": "#FFFFFF",
           "ricerca_hint": "Search for a phrase (e.g. cat, belìn, sea...)",
           "random_bg": "#00E676",
-          "random_fg": "#000000"
+          "random_fg": "#000000",
+          "btn_colore_testo_chiuso": "Colors",
+          "hint_testo": "Tap the image to download or share"
         },
         "esporta_ui": {
           "titolo": "Export teIGa Card",

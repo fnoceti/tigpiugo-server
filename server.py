@@ -3671,6 +3671,7 @@ class RichiestaRenderCard(BaseModel):
     layout: str = "box_round"
     deco: str = "none"
     scale: float = 1.0
+    lang: str = "it"
 
 
 def _hex_rgba(val, fallback=(15, 41, 66, 255)):
@@ -3956,7 +3957,8 @@ def _genera_png_card_pillow(req: RichiestaRenderCard) -> bytes:
         y += lh_it
 
     # Footer + QR segnaposto
-    foot_txt = "teIGa - scarica l'app"
+    _ln_rc = (getattr(req, "lang", "it") or "it").strip().lower()
+    foot_txt = {"es": "teIGa - descarga la app", "fr": "teIGa - téléchargez l'app", "en": "teIGa - download the app"}.get(_ln_rc, "teIGa - scarica l'app")
     f_sz = 44
     while f_sz > 24:
         f_f1 = _carica_font_card(req.font_nome, f_sz)
@@ -4291,11 +4293,12 @@ def _localizza_risposta_scopri(res, lang: str = "it"):
             if x.get("titolo"): da_tr.append(str(x["titolo"]))
     for d in (res.get("domande") or []):
         if isinstance(d, dict):
-            if d.get("domanda"): da_tr.append(str(d["domanda"]))
-            if d.get("spiegazione"): da_tr.append(str(d["spiegazione"]))
-            for op in (d.get("opzioni") or []):
-                if isinstance(op, str) and op.strip():
-                    da_tr.append(op.strip())
+            if d.get("domanda") and not d.get("_domanda_ok"): da_tr.append(str(d["domanda"]))
+            if d.get("spiegazione") and not d.get("_spieg_ok"): da_tr.append(str(d["spiegazione"]))
+            if d.get("tradurre_opzioni") is True:
+                for op in (d.get("opzioni") or []):
+                    if isinstance(op, str) and op.strip():
+                        da_tr.append(op.strip())
     for k_top in ("categoria", "it"):
         if res.get(k_top) and isinstance(res[k_top], str):
             da_tr.append(res[k_top])
@@ -4316,9 +4319,12 @@ def _localizza_risposta_scopri(res, lang: str = "it"):
             if x.get("titolo") in mp: x["titolo"] = mp[x["titolo"]]
     for d in (res.get("domande") or []):
         if isinstance(d, dict):
-            if d.get("domanda") in mp: d["domanda"] = mp[d["domanda"]]
-            if d.get("spiegazione") in mp: d["spiegazione"] = mp[d["spiegazione"]]
-            if isinstance(d.get("opzioni"), list):
+            if not d.pop("_domanda_ok", False) and d.get("domanda") in mp:
+                d["domanda"] = mp[d["domanda"]]
+            if not d.pop("_spieg_ok", False) and d.get("spiegazione") in mp:
+                d["spiegazione"] = mp[d["spiegazione"]]
+            tr_ops = d.pop("tradurre_opzioni", False)
+            if tr_ops is True and isinstance(d.get("opzioni"), list):
                 d["opzioni"] = [mp.get(str(op).strip(), op) for op in d["opzioni"]]
     for k_top in ("categoria", "it"):
         if res.get(k_top) in mp:
@@ -4655,7 +4661,7 @@ def _applica_trad_modulo_json(key: str, out: dict, ln: str):
                     if pr.get(f"{k}_{ln}"): pr[k] = pr[f"{k}_{ln}"]
         for v in (out.get("voci") or []):
             if isinstance(v, dict):
-                for k in ("descrizione", "tipo_breve"):
+                for k in ("descrizione", "tipo_breve", "it"):
                     if v.get(f"{k}_{ln}"): v[k] = v[f"{k}_{ln}"]
 
 @app.get("/api/scopri/modulo/{nome}")
@@ -4816,7 +4822,7 @@ def _estrai_persone_verbo(testo_tempo: str, is_cong: bool = False) -> list:
     return out
 
 
-def _genera_quiz_verbi(n: int = 5) -> list:
+def _genera_quiz_verbi(n: int = 5, lang: str = "it") -> list:
     if not TABELLE_VERBI:
         return []
     verbi_ok = [v for v in TABELLE_VERBI.values() if isinstance(v, dict) and v.get("zen") and v.get("it")]
@@ -4839,7 +4845,11 @@ def _genera_quiz_verbi(n: int = 5) -> list:
         v = random.choice(verbi_ok)
         zen = v["zen"].strip()
         it_list = v["it"] if isinstance(v["it"], list) else [str(v["it"])]
-        it_main = it_list[0].strip()
+        it_main_orig = it_list[0].strip()
+        it_main = it_main_orig
+        if lang in ("es", "fr", "en"):
+            _mp_v = _diz_batch_it_a_straniera([it_main_orig], lang)
+            it_main = _mp_v.get(it_main_orig, it_main_orig)
         tipo_q = random.choice(["coniug", "coniug", "riconosci", "infinito", "participio"])
 
         if tipo_q in ("coniug", "riconosci"):
@@ -4910,6 +4920,7 @@ def _genera_quiz_verbi(n: int = 5) -> list:
                     "opzioni": opzioni,
                     "corretta": opzioni.index(risp_ok),
                     "spiegazione": f"«{pron} {forma_ok}» è {risp_ok} di «{zen}» ({it_main}).",
+                    "tradurre_opzioni": True,
                 })
                 usate.add(q_key)
 
@@ -4977,14 +4988,19 @@ def _genera_quiz_verbi(n: int = 5) -> list:
 def api_scopri_quiz(request: Request, tipo: str = "misto", lang: str = "it"):
     _controlla_rate_limit(request, "scopri_min", 60, 60)
     t_norm = (tipo or "misto").strip().lower()
+    ln_q = (lang or "it").strip().lower()
     if t_norm == "verbi":
-        return _localizza_risposta_scopri({"tipo": "verbi", "domande": _genera_quiz_verbi(5)}, lang)
+        return _localizza_risposta_scopri({"tipo": "verbi", "domande": _genera_quiz_verbi(5, lang=ln_q)}, lang)
     if t_norm in _QUIZ_ERRORI_TIPICI:
         banca = list(_QUIZ_ERRORI_TIPICI[t_norm])
         scelte = random.sample(banca, min(5, len(banca)))
         domande = []
         for q in scelte:
-            opts = list(q["opzioni"])
+            _op_map = {
+                "(nessuno)": {"es": "(ninguno)", "fr": "(aucun)", "en": "(none)"},
+                "piâto (stoviglia) / ciàtto (agg.)": {"es": "piâto (plato) / ciàtto (adj.)", "fr": "piâto (assiette) / ciàtto (adj.)", "en": "piâto (dish) / ciàtto (adj.)"},
+            }
+            opts = [(_op_map[o][ln_q] if (ln_q in ("es", "fr", "en") and o in _op_map) else o) for o in q["opzioni"]]
             ans_txt = opts[q["corretta"]]
             random.shuffle(opts)
             domande.append({
@@ -4992,6 +5008,7 @@ def api_scopri_quiz(request: Request, tipo: str = "misto", lang: str = "it"):
                 "opzioni": opts,
                 "corretta": opts.index(ans_txt),
                 "spiegazione": q.get("spiegazione", ""),
+                "tradurre_opzioni": False,
             })
         return _localizza_risposta_scopri({"tipo": t_norm, "domande": domande}, lang)
 
@@ -5027,14 +5044,17 @@ def api_scopri_quiz(request: Request, tipo: str = "misto", lang: str = "it"):
         random.shuffle(opzioni)
         domande.append({
             "domanda": lij_ok,
+            "_domanda_ok": True,
             "opzioni": opzioni,
             "corretta": opzioni.index(it_ok),
             "spiegazione": "",
+            "tradurre_opzioni": False,
         })
     return _localizza_risposta_scopri({"tipo": "misto", "domande": domande}, lang)
 
 
 _AUDIO_TESTO_CACHE = {}
+_AUDIO_SIGN_CACHE = {}
 
 
 def _scarica_testo_storage(path_txt: str) -> str:
@@ -5141,10 +5161,19 @@ def api_scopri_audio_random(request: Request, escludi: str = "", lang: str = "it
     scelto = random.choice(scelta_pool)
     p = scelto["path"]
     url, _ = _supa_config()
-    ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(p, safe='/')}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
-    signed = ris.get("signedURL") or ""
-    if not signed:
-        raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
+    _now_s = time.time()
+    _c_ent = _AUDIO_SIGN_CACHE.get(p)
+    if _c_ent and (_now_s - _c_ent[0]) < 2400:
+        signed_full = _c_ent[1]
+    else:
+        ris = _supa_storage("POST", f"object/sign/audio_tig/{urllib.parse.quote(p, safe='/')}", body_bytes=json.dumps({"expiresIn": 3600}).encode("utf-8"))
+        signed = ris.get("signedURL") or ""
+        if not signed:
+            raise HTTPException(status_code=500, detail="Impossibile generare link audio.")
+        signed_full = f"{url}/storage/v1{signed}"
+        if len(_AUDIO_SIGN_CACHE) > 300:
+            _AUDIO_SIGN_CACHE.clear()
+        _AUDIO_SIGN_CACHE[p] = (_now_s, signed_full)
     lij_txt, it_txt = _ottieni_testo_audio_bilingue(p)
     ln_ar = (lang or "it").strip().lower()
     if ln_ar in ("es", "fr", "en"):
@@ -5158,14 +5187,14 @@ def api_scopri_audio_random(request: Request, escludi: str = "", lang: str = "it
             return {
                 "path": p,
                 "categoria": scelto["categoria"],
-                "url": f"{url}/storage/v1{signed}",
+                "url": signed_full,
                 "lij": lij_txt,
                 "it": _fr_match[ln_ar],
             }
     return _localizza_risposta_scopri({
         "path": p,
         "categoria": scelto["categoria"],
-        "url": f"{url}/storage/v1{signed}",
+        "url": signed_full,
         "lij": lij_txt,
         "it": it_txt,
     }, lang)

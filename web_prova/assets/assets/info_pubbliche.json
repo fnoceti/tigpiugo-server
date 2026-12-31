@@ -25,7 +25,10 @@
       "nome": "Wikipedia Ligure",
       "descrizione": "",
       "logo": "assets/logo_wiki.png",
-      "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2"
+      "sito": "https://lij.wikipedia.org/wiki/Pagina_prin%C3%A7ip%C3%A2",
+      "nome_es": "Wikipedia en ligur",
+      "nome_fr": "Wikipédia en ligure",
+      "nome_en": "Ligurian Wikipedia"
     },
     {
       "nome": "O Feipìn Zêna",
@@ -37,18 +40,27 @@
       "nome": "Sostieni teIGa",
       "descrizione": "",
       "logo": "assets/logo_dona.png",
-      "dona": "https://ko-fi.com/tigpiu"
+      "dona": "https://ko-fi.com/tigpiu",
+      "nome_es": "Apoya a teIGa",
+      "nome_fr": "Soutenir teIGa",
+      "nome_en": "Support teIGa"
     },
     {
       "nome": "Contattaci",
       "descrizione": "",
       "logo": "assets/logo_posta.png",
-      "email": "auto"
+      "email": "auto",
+      "nome_es": "Contáctanos",
+      "nome_fr": "Contactez-nous",
+      "nome_en": "Contact us"
     },
     {
       "nome": "Ringraziamenti",
       "descrizione": "Franco Bampi\nEnrico Carlini\nLorenzo Lentini\nFilippo Noceti\nGiorgio Oddone",
-      "segreto": true
+      "segreto": true,
+      "nome_es": "Agradecimientos",
+      "nome_fr": "Remerciements",
+      "nome_en": "Acknowledgements"
     }
   ],
   "sezioni": [
