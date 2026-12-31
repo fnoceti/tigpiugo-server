@@ -1078,11 +1078,12 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 def _chiama_gemini(contents, sys_instr, schema=None):
     think_h = os.environ.get("GEMINI_THINKING", "low").strip().lower()
-    if think_h not in ("low", "medium", "high", "xhigh"):
+    if think_h not in ("minimal", "low", "medium", "high", "xhigh"):
         think_h = "low"
+    think_prim = "minimal" if think_h == "minimal" else "low"
     modelli = [
-        ("gemini-4-helium", "low"),
-        ("gemini-4-hydrogen", think_h),
+        ("gemini-helium", think_prim),
+        ("gemini-4-hydrogen", "low" if think_h == "minimal" else think_h),
         ("gemini-3.5-flash-lite", "minimal"),
     ]
     ora = time.time()
@@ -2284,6 +2285,41 @@ def cerca_tig(request: Request, q: str = "", verso: str = "it", lang: str = "it"
     return res
 
 
+def _ipa_voce_zen(zen_v: str) -> str:
+    if not zen_v:
+        return ""
+    try:
+        from morfologia import _parola_a_ipa
+    except Exception:
+        return ""
+    try:
+        parti = _split_varianti_zen_preservando_paren(zen_v)
+    except Exception:
+        parti = [zen_v]
+    if not parti:
+        parti = [zen_v]
+    ris = []
+    visti = set()
+    for p in parti[:3]:
+        pul = re.sub(r"\([^)]*\)", "", p).strip()
+        if not pul:
+            continue
+        tokens = re.findall(r"[A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff\u00c6\u00e6\u0152\u0153\u0158\u0159]+(?:['\-][A-Za-z\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u00ff\u00c6\u00e6\u0152\u0153\u0158\u0159]+)*", pul)
+        if not tokens:
+            continue
+        ipa_toks = []
+        for tk in tokens:
+            ip = (_parola_a_ipa(tk) or "").strip("/").strip()
+            if ip:
+                ipa_toks.append(ip)
+        if ipa_toks:
+            s_ipa = "/" + " ".join(ipa_toks) + "/"
+            if s_ipa not in visti:
+                visti.add(s_ipa)
+                ris.append(s_ipa)
+    return ", ".join(ris)
+
+
 def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
     _controlla_rate_limit(request, "diz_min", 60, 60)
     _controlla_rate_limit(request, "diz_ora", 500, 3600)
@@ -2398,6 +2434,7 @@ def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
                     merged_zen = _unisci_varianti_zen(existing["zen"], zen_v)
                     if merged_zen != existing["zen"]:
                         existing["zen"] = merged_zen
+                        existing["ipa"] = _ipa_voce_zen(merged_zen)
                         info_m = analizza_voce(existing["ita"], merged_zen, TABELLE_VERBI, VERBI_CONIUGATI)
                         existing["is_verbo"] = info_m["is_verbo"]
                         existing["verbo_zen"] = info_m["verbo_zen"]
@@ -2433,6 +2470,7 @@ def _cerca_tig_core(request: Request, q: str = "", verso: str = "it"):
         out.append({
             "ita": it_k,
             "zen": zen_v,
+            "ipa": _ipa_voce_zen(zen_v),
             "is_verbo": info["is_verbo"],
             "verbo_zen": info["verbo_zen"],
             "verbo_it": info["verbo_it"],
