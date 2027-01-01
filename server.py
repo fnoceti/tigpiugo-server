@@ -198,6 +198,14 @@ GRAFIE_CORRETTE_FISSATE = {}
 FRASI_SEGNALATE_IDS = set()
 PRIORITA_FONTE = {"SezioneSegreta": 0, "TIG": 1, "Extra": 2}
 _COOLDOWN_MODELLI = {}
+_TRAD_CACHE = {}
+_TRAD_CACHE_LOCK = threading.Lock()
+_PONTE_IT_CACHE = {}
+
+
+def _svuota_trad_cache():
+    with _TRAD_CACHE_LOCK:
+        _TRAD_CACHE.clear()
 
 STOPWORDS_IT = {
     "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "di", "a", "da", "in", "con", "su",
@@ -338,6 +346,12 @@ IRREGOLARI_IT = {
     "preoccupo": ["preoccuparsi"], "preoccupa": ["preoccuparsi"], "preoccupato": ["preoccuparsi"], "preoccupata": ["preoccuparsi"],
     "fido": ["fidarsi"], "fida": ["fidarsi"], "fidato": ["fidarsi"],
     "costato": ["costare"], "costata": ["costare"], "costati": ["costare"], "costate": ["costare"],
+    "facendo": ["fare"], "dicendo": ["dire"], "bevendo": ["bere"], "venendo": ["venire"],
+    "traendo": ["trarre"], "ponendo": ["porre"], "traducendo": ["tradurre"], "producendo": ["produrre"],
+    "conducendo": ["condurre"], "sedendo": ["sedersi"], "stando": ["stare"], "dando": ["dare"], "andando": ["andare"],
+    "zie": ["zia"], "zii": ["zio"], "dei": ["dio"], "rei": ["reo"],
+    "miei": ["mio"], "mie": ["mio"], "tuoi": ["tuo"], "tue": ["tuo"], "suoi": ["suo"], "sue": ["suo"],
+    "buoi": ["bue"], "uomini": ["uomo"], "mogli": ["moglie"], "cani": ["cane"], "mani": ["mano"], "ali": ["ala"], "uova": ["uovo"],
 }
 
 
@@ -407,6 +421,11 @@ def _post_pulisci_genovese(t: str) -> str:
     s = re.sub(r"\b(ti\s+)(t)['’][èé]\b", r"\1\2'ê", s, flags=re.IGNORECASE)
     s = re.sub(r"\b(t)['’]è\b", r"\1'é", s, flags=re.IGNORECASE)
     s = re.sub(r"\b(ch['’][oa]|ti\s+ti|lê\s+[oa])\s+mi\b", r"\1 me", s, flags=re.IGNORECASE)
+    s = re.sub(r"\b(ghe)\s+la\b", lambda m: f"{m.group(1)} a", s, flags=re.IGNORECASE)
+    s = re.sub(r"\b(me|te|se)\s+la\b", lambda m: f"{m.group(1)}-a", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bfasso\b", lambda m: ("F" if m.group(0)[0].isupper() else "f") + "àsso", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bcomme\b", lambda m: ("C" if m.group(0)[0].isupper() else "c") + "ómme", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bh(ò|æ|à|àn)\b", lambda m: m.group(1).upper() if m.group(0)[0].isupper() else m.group(1), s, flags=re.IGNORECASE)
     s = re.sub(r"(?<!\w)['’]nà\b", "'na", s)
     s = re.sub(r"\bchiónque\b", "chi se sæ", s, flags=re.IGNORECASE)
     return s.strip()
@@ -423,7 +442,7 @@ def _ordina_e_marca_senso(lista_frasi: list, principale_letterale: str = ""):
         if low in viste or (lett_norm and low == lett_norm):
             continue
         viste.add(low)
-        if contiene_parola_gatto(s, lingua="it"):
+        if contiene_parola_gatto(s, lingua="lij"):
             colorite.append({"testo": s, "attenzione": True})
         else:
             pulite.append({"testo": s, "attenzione": False})
@@ -442,7 +461,7 @@ def _ordina_e_marca_senso_it(lista_frasi: list, principale_letterale: str = "", 
         if low in viste or (lett_norm and low == lett_norm) or _e_bocciata(s, esatte_bocciate):
             continue
         viste.add(low)
-        if contiene_parola_gatto(s):
+        if contiene_parola_gatto(s, lingua="it"):
             colorite.append({"testo": s, "attenzione": True})
         else:
             pulite.append({"testo": s, "attenzione": False})
@@ -530,10 +549,12 @@ def _registra_traduzione_bocciata(rid, dir_raw: str, orig_txt: str, trad_txt: st
         "voto": voto,
         "parole_orig": set(orig_norm.split()) - stop,
     })
+    _svuota_trad_cache()
 
 
 def _rimuovi_bocciata_per_id(rid: int):
     TRADUZIONI_BOCCIATE[:] = [b for b in TRADUZIONI_BOCCIATE if b.get("id") != rid]
+    _svuota_trad_cache()
 
 
 def _cerca_bocciate(dir_base: str, testo_input: str):
@@ -619,13 +640,16 @@ _CLITICI_IT = (
 )
 
 
-def _espandi_singolo_it(tok: str):
+def _espandi_singolo_it(tok: str, includi_verbi_spec: bool = False):
     cands = [tok]
     if tok in IRREGOLARI_IT:
         cands.extend(IRREGOLARI_IT[tok])
-    if len(tok) >= 4:
-        if tok.endswith(("a", "e", "i")):
+    if len(tok) >= 3 and tok not in STOPWORDS_IT:
+        if tok.endswith("i"):
+            cands.extend([tok + "o", tok[:-1] + "o", tok[:-1] + "e", tok[:-1] + "a"])
+        elif tok.endswith(("a", "e")):
             cands.extend([tok[:-1] + "o", tok[:-1] + "a", tok[:-1] + "e"])
+    if len(tok) >= 4:
         for suf_pl, rep_pl in [("chi", "co"), ("che", "ca"), ("ghi", "go"), ("ghe", "ga")]:
             if tok.endswith(suf_pl):
                 cands.append(tok[:-3] + rep_pl)
@@ -660,7 +684,7 @@ def _espandi_singolo_it(tok: str):
                 cands.extend(rad + r for r in rep)
                 if suf.startswith(("er", "i")) and rad.endswith(("ch", "gh")):
                     cands.extend(rad[:-1] + r for r in ("are", "arsi"))
-        if tok.endswith(("o", "i", "a", "e")):
+        if includi_verbi_spec and tok.endswith(("o", "i", "a", "e")) and tok not in STOPWORDS_IT and tok not in IRREGOLARI_IT:
             rad = tok[:-1]
             cands.extend([rad + s for s in ("are", "ere", "ire", "arsi", "ersi", "irsi")])
             if tok.endswith(("i", "e")) and rad.endswith(("ch", "gh")):
@@ -668,8 +692,8 @@ def _espandi_singolo_it(tok: str):
     return cands
 
 
-def espandi_candidati(tok: str):
-    cands = _espandi_singolo_it(tok)
+def espandi_candidati(tok: str, includi_verbi_spec: bool = False):
+    cands = _espandi_singolo_it(tok, includi_verbi_spec=includi_verbi_spec)
     if len(tok) >= 5:
         for cl in _CLITICI_IT:
             if tok.endswith(cl) and len(tok) > len(cl) + 2:
@@ -679,7 +703,7 @@ def espandi_candidati(tok: str):
                     if len(base) >= 4 and base.endswith(("ar", "er", "ir")):
                         cands.append(base[:-1] + "rsi")
                 elif base.endswith(("ando", "endo", "a", "i", "e", "o")):
-                    cands.extend(_espandi_singolo_it(base))
+                    cands.extend(_espandi_singolo_it(base, includi_verbi_spec=includi_verbi_spec))
                 break
     return list(dict.fromkeys(cands))
 
@@ -705,7 +729,13 @@ def _espandi_zen_ricerca(q_norm: str):
 
 def _parole_pulite_zen(zen_val: str) -> int:
     prima = re.split(r"[|/;]", zen_val)[0]
-    prima = re.split(r",", prima)[0]
+    prima_c = re.split(r",", prima)[0]
+    prima_c = re.sub(r"\([^)]*\)", "", prima_c).strip()
+    return len(prima_c.split()) if prima_c else 99
+
+
+def _parole_totali_prima_zen(zen_val: str) -> int:
+    prima = re.split(r"[|/;]", zen_val)[0]
     prima = re.sub(r"\([^)]*\)", "", prima).strip()
     return len(prima.split()) if prima else 99
 
@@ -757,6 +787,30 @@ def _indicizza_dizionario(dizionario: dict, fonte: str):
 
 _indicizza_dizionario(GLOSSARIO_TIG, "TIG")
 _indicizza_dizionario(GLOSSARIO_EXTRA, "Extra")
+
+_IT_BUCKET_LEN = {}
+for _k_it in GLOSSARIO_IDX.keys():
+    if " " not in _k_it and 4 <= len(_k_it) <= 22 and _k_it.isalpha():
+        _IT_BUCKET_LEN.setdefault((len(_k_it), _k_it[0]), []).append(_k_it)
+
+
+def _cerca_lemma_it_refuso(tok: str) -> str:
+    if len(tok) < 5 or not tok.isalpha():
+        return ""
+    cands = []
+    for dl in (-1, 0, 1):
+        cands.extend(_IT_BUCKET_LEN.get((len(tok) + dl, tok[0]), ()))
+    if not cands:
+        return ""
+    best_k, best_r = "", 0.81
+    for ck in cands:
+        sm = difflib.SequenceMatcher(None, tok, ck)
+        if sm.quick_ratio() >= best_r:
+            r = sm.ratio()
+            if r > best_r:
+                best_r = r
+                best_k = ck
+    return best_k
 
 # Ordina TIG_ZEN_SINGOLI mettendo per primi i lemmi singoli esatti e brevi
 for _wk, _lst in TIG_ZEN_SINGOLI.items():
@@ -897,6 +951,7 @@ def _supa_storage(method: str, path_part: str, body_bytes=None, content_type: st
 
 
 def _applica_record_in_memoria(r: dict):
+    _svuota_trad_cache()
     tipo, it_t, lij_t, rid = r.get("tipo", ""), (r.get("testo_it") or "").strip(), (r.get("testo_lij") or "").strip(), r.get("id")
     if tipo == "frase_segnalata":
         m = re.search(r"\[ID:(\d+)\]", it_t)
@@ -997,6 +1052,9 @@ REGOLE RIGOROSE DI GRAFÎA E GRAMMATICA DELL'ACADÉMIA:
    - SOGGETTO POSPOSTO: SOLO quando il verbo al passato con "êse" alla 3ª plurale PRECEDE un soggetto esplicito dopo il verbo, resta al maschile singolare SENZA pronome ("Sono arrivati i ragazzi" -> "L'é arivòu i figeu"); altrimenti concorda normalmente al plurale ("I figeu són arivæ", "Són arivæ fîto").
    - "andâ" al passato usa êse NON riflessivo ("a l'é andæta"). Imperativo negativo: "no stâ a + inf.". "scibén che" vuole l'indicativo.
    - "abitare"->"stâ/vîve"; "salire"->"montâ"; "bussare"->"picâ a-a pòrta"; "sto + ger."->"són aprêuvo a + inf."; "adesso"->"òua"; "qui"->"chì"; "al contrario"->"a-a revèrsa".
+   - "fâ": 1ª sing. "mi fàsso" (con accento grave à, MAI "fasso" senza accento!); "come" = "cómme" (MAI "comme").
+   - "gliela" = "ghe a"; "ce la faccio / non ce la faccio" = "ghe a fàsso / no ghe a fàsso" (MAI "ghe la"! In genovese "la" come pronome o articolo non esiste, usa "a"!).
+   - Se una parola concreta è nei "Lemmi TIG" (es. fragola -> meréllo, zia -> làlla), usa SEMPRE il termine TIG e MAI italianismi inventati (es. MAI "fràgoe"!).
 """
 
 SYSTEM_INSTRUCTION_LIJ_TO_IT = """Sei un traduttore esperto dal genovese (Grafîa Ofiçiâ dell'Académia Ligùstica do Brénno e TIG) all'italiano.
@@ -1039,7 +1097,7 @@ _GENAI_CLIENT = None
 def get_client():
     global _GENAI_CLIENT
     if _GENAI_CLIENT is None:
-        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=28000))
+        _GENAI_CLIENT = genai.Client(http_options=types.HttpOptions(timeout=18000))
     return _GENAI_CLIENT
 
 
@@ -1076,10 +1134,11 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
     return u
 
 
-def _chiama_gemini(contents, sys_instr, schema=None):
-    think_h = os.environ.get("GEMINI_THINKING", "low").strip().lower()
+def _chiama_gemini(contents, sys_instr, schema=None, think_override=None):
+    think_env = os.environ.get("GEMINI_THINKING", "").strip().lower()
+    think_h = (think_override or think_env or "minimal").strip().lower()
     if think_h not in ("minimal", "low", "medium", "high", "xhigh"):
-        think_h = "low"
+        think_h = "minimal"
     think_prim = "minimal" if think_h == "minimal" else "low"
     modelli = [
         ("gemini-helium", think_prim),
@@ -1102,15 +1161,15 @@ def _chiama_gemini(contents, sys_instr, schema=None):
                 cfg["response_mime_type"] = "application/json"
                 cfg["response_schema"] = schema
             risp = client.models.generate_content(model=mod, contents=contents, config=types.GenerateContentConfig(**cfg))
-            print(f"[Modello] {mod} | {round(time.time() - t_mod, 2)}s", flush=True)
+            print(f"[Modello] {mod} ({think}) | {round(time.time() - t_mod, 2)}s", flush=True)
             return (risp.text or "").strip(), mod
         except Exception as e:
             ultimo_err = e
             err_s = str(e)
-            if "429" in err_s or "RESOURCE_EXHAUSTED" in err_s or "404" in err_s or "NOT_FOUND" in err_s:
-                _COOLDOWN_MODELLI[mod] = time.time() + 600
-            elif "timeout" in err_s.lower() or "timed out" in err_s.lower():
-                _COOLDOWN_MODELLI[mod] = time.time() + 180
+            if any(k in err_s for k in ("429", "RESOURCE_EXHAUSTED", "404", "NOT_FOUND", "402", "503", "UNAVAILABLE")):
+                _COOLDOWN_MODELLI[mod] = time.time() + 300
+            elif "timeout" in err_s.lower() or "timed out" in err_s.lower() or "DEADLINE_EXCEEDED" in err_s:
+                _COOLDOWN_MODELLI[mod] = time.time() + 120
             print(f"[Fallback {mod}] {type(e).__name__}", flush=True)
     raise RuntimeError(f"Errore Gemini: {ultimo_err}")
 
@@ -1321,7 +1380,20 @@ def _taglia_esempio(txt: str, max_len: int = 280) -> str:
     return (taglio or s[:max_len]) + "..."
 
 
-_ART_PREP_IT = {"il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "al", "dal", "del", "nel", "sul", "col", "ai", "dai", "dei", "nei", "sui", "all", "dall", "dell", "nell", "sull"}
+_ART_PREP_IT = {
+    "il", "lo", "la", "i", "gli", "le", "un", "uno", "una", "al", "dal", "del", "nel", "sul", "col",
+    "ai", "dai", "dei", "nei", "sui", "all", "dall", "dell", "nell", "sull",
+    "mio", "mia", "miei", "mie", "tuo", "tua", "tuoi", "tue", "suo", "sua", "suoi", "sue",
+    "nostro", "nostra", "nostri", "nostre", "vostro", "vostra", "vostri", "vostre",
+    "questo", "questa", "questi", "queste", "quello", "quella", "quelli", "quelle",
+    "ogni", "alcun", "alcuno", "alcuna", "alcuni", "alcune", "molto", "molta", "molti", "molte",
+    "tanto", "tanta", "tanti", "tante", "poco", "poca", "pochi", "poche", "due", "tre", "quattro", "cinque",
+}
+_STOP_AVV_PRIORITARIE = {
+    "come", "anche", "sempre", "adesso", "molto", "poco", "troppo", "più", "meno",
+    "quando", "perché", "dove", "prima", "dopo", "tutto", "tutti", "niente",
+    "ancora", "subito", "già", "qui", "lì", "così", "non", "ma", "che",
+}
 
 def _rank_senso_it(orig: str, cand: str) -> tuple:
     base = re.sub(r"/\d+\b", "", orig).strip().lower()
@@ -1329,11 +1401,25 @@ def _rank_senso_it(orig: str, cand: str) -> tuple:
     num = int(m_num.group(1)) if m_num else 0
     return (0 if base == cand else 1, num)
 
+def _compatta_verbo(tab: str) -> str:
+    if len(tab) <= 460:
+        return tab
+    # Mantiene fino a Participio/Gerundio senza troncare a meta frase
+    parti = [p.strip() for p in tab.split("|")]
+    out = []
+    tot = 0
+    for p in parti:
+        if tot + len(p) + 3 > 460 and len(out) >= 3:
+            break
+        out.append(p)
+        tot += len(p) + 3
+    return " | ".join(out)
+
 def cerca_aiuti_it_to_lij(frase_it: str):
     tokens = re.sub(r"\s+", " ", normalizza_it(frase_it)).strip().split()
     voci_trovate, viste, verbi_trovati, verbi_visti = [], set(), [], set()
     if re.search(r"(?:^|[\s'’])è(?:$|[\s.,;!?])", frase_it.lower()) and "essere" in VERBI_CONIUGATI:
-        verbi_trovati.append(f"- ESSERE: {VERBI_CONIUGATI['essere']}")
+        verbi_trovati.append(f"- ESSERE: {_compatta_verbo(VERBI_CONIUGATI['essere'])}")
         verbi_visti.add("essere")
 
     for n in (4, 3, 2):
@@ -1344,7 +1430,7 @@ def cerca_aiuti_it_to_lij(frase_it: str):
                 ha_tig_sub = any(x[2] == "TIG" for x in ord_sub)
                 prese_sub = 0
                 for orig, trad, fonte in ord_sub:
-                    if fonte == "Extra" and ((ha_tig_sub and _parole_pulite_zen(trad) > 3) or _parole_pulite_zen(trad) > 4 or "|" in trad or "..." in trad):
+                    if fonte == "Extra" and ((ha_tig_sub and _parole_totali_prima_zen(trad) > 3) or _parole_totali_prima_zen(trad) > 4 or "|" in trad or "..." in trad):
                         continue
                     chiave = f"{orig}->{trad}"
                     if chiave not in viste:
@@ -1358,33 +1444,65 @@ def cerca_aiuti_it_to_lij(frase_it: str):
     for idx_t, t in enumerate(tokens):
         pos_map.setdefault(t, []).append(idx_t)
 
-    for tok in [t for t in tokens if t not in STOPWORDS_IT] + [t for t in tokens if t in STOPWORDS_IT]:
-        cands = espandi_candidati(tok)
-        dopo_art = any(idx_t > 0 and tokens[idx_t - 1] in _ART_PREP_IT for idx_t in pos_map.get(tok, []))
-        evita_verbo = dopo_art and (tok in GLOSSARIO_IDX) and not tok.endswith(("are", "ere", "ire"))
-        if not evita_verbo:
-            for cand in cands:
-                if cand in VERBI_CONIUGATI and cand not in verbi_visti:
-                    verbi_trovati.append(f"- {cand.upper()}: {VERBI_CONIUGATI[cand]}")
-                    verbi_visti.add(cand)
-        for cand in cands:
-            if cand in GLOSSARIO_IDX:
-                ord_g = sorted(
-                    GLOSSARIO_IDX[cand],
-                    key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _rank_senso_it(x[0], cand), _parole_pulite_zen(x[1]), len(x[1])),
-                )
-                ha_tig = any(x[2] == "TIG" for x in ord_g)
-                prese = 0
-                for orig, trad, fonte in ord_g:
-                    if ha_tig and fonte == "Extra" and (_parole_pulite_zen(trad) > 2 or "|" in trad or "..." in trad):
-                        continue
-                    chiave = f"{orig}->{trad}"
-                    if chiave not in viste:
-                        voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
-                        viste.add(chiave)
-                    prese += 1
-                    if prese >= 2:
+    # Prima i contenuti, poi le parole funzionali importanti (es. come/molto/adesso), infine le altre stopwords
+    tok_cont = [t for t in tokens if t not in STOPWORDS_IT]
+    tok_funz = [t for t in tokens if t in _STOP_AVV_PRIORITARIE]
+    tok_rest = [t for t in tokens if t in STOPWORDS_IT and t not in _STOP_AVV_PRIORITARIE]
+    voci_funz = []
+
+    for gruppo_idx, lista_tok in enumerate((tok_cont, tok_funz, tok_rest)):
+        for tok in lista_tok:
+            cands_nome = espandi_candidati(tok, includi_verbi_spec=False)
+            dopo_art = any(idx_t > 0 and tokens[idx_t - 1] in _ART_PREP_IT for idx_t in pos_map.get(tok, []))
+            evita_verbo = dopo_art and (tok in GLOSSARIO_IDX) and not tok.endswith(("are", "ere", "ire"))
+            if not evita_verbo:
+                cands_verbo = cands_nome if (tok in GLOSSARIO_IDX or tok in STOPWORDS_IT or tok in IRREGOLARI_IT) else espandi_candidati(tok, includi_verbi_spec=True)
+                for cand in cands_verbo:
+                    if cand in VERBI_CONIUGATI and cand not in verbi_visti:
+                        verbi_trovati.append(f"- {cand.upper()}: {_compatta_verbo(VERBI_CONIUGATI[cand])}")
+                        verbi_visti.add(cand)
+            trovato_lemma = False
+            for cand in cands_nome:
+                if cand in GLOSSARIO_IDX:
+                    trovato_lemma = True
+                    ord_g = sorted(
+                        GLOSSARIO_IDX[cand],
+                        key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _rank_senso_it(x[0], cand), _parole_pulite_zen(x[1]), len(x[1])),
+                    )
+                    ha_tig = any(x[2] == "TIG" for x in ord_g)
+                    prese = 0
+                    for orig, trad, fonte in ord_g:
+                        if fonte == "Extra" and ((ha_tig and (_parole_totali_prima_zen(trad) > 2 or "|" in trad or "..." in trad)) or _parole_totali_prima_zen(trad) > 4):
+                            continue
+                        chiave = f"{orig}->{trad}"
+                        if chiave not in viste:
+                            riga = f"- {orig} -> {trad} [{fonte}]"
+                            if gruppo_idx == 1:
+                                voci_funz.append(riga)
+                            else:
+                                voci_trovate.append(riga)
+                            viste.add(chiave)
+                        prese += 1
+                        if prese >= (1 if gruppo_idx > 0 else 2):
+                            break
+                    if gruppo_idx == 0 and cand == tok and ha_tig:
                         break
+            if not trovato_lemma and gruppo_idx == 0 and not any(c in VERBI_CONIUGATI for c in cands_nome):
+                ref = _cerca_lemma_it_refuso(tok)
+                if ref and ref in GLOSSARIO_IDX:
+                    ord_r = sorted(GLOSSARIO_IDX[ref], key=lambda x: (PRIORITA_FONTE.get(x[2], 9), _rank_senso_it(x[0], ref), _parole_pulite_zen(x[1]), len(x[1])))
+                    for orig, trad, fonte in ord_r[:1]:
+                        chiave = f"{orig}->{trad}"
+                        if chiave not in viste:
+                            voci_trovate.append(f"- {orig} -> {trad} [{fonte}]")
+                            viste.add(chiave)
+
+    # Garantisce spazio alle parole funzionali essenziali (come -> comme, piu -> ciu, ecc.)
+    voci_out = voci_trovate[:22] + voci_funz[:6]
+    if len(voci_out) < 28:
+        extra_v = [v for v in voci_trovate[22:] if v not in voci_out]
+        voci_out.extend(extra_v[:28 - len(voci_out)])
+
     parole_chiave = (set(tokens) - STOPWORDS_IT) or set(tokens)
     input_volgare = contiene_parola_gatto(frase_it, lingua="it")
     punteggi = []
@@ -1394,14 +1512,24 @@ def cerca_aiuti_it_to_lij(frase_it: str):
         comuni = parole_chiave & ex["parole_it_norm"]
         if not comuni or _esempio_e_bocciato("it_to_lij", ex):
             continue
-        score = (sum(len(w) for w in comuni) * ex.get("peso", 1)) / (1.0 + len(ex["parole_it_norm"]) / 14.0)
-        if len(ex["it"]) > 280 or len(ex["lij"]) > 280:
+        bonus_multi = 2.6 if len(comuni) >= 2 else (0.45 if len(parole_chiave) >= 3 and len(ex["it"]) > 140 else 1.0)
+        score = (sum(len(w) for w in comuni) * ex.get("peso", 1) * bonus_multi) / (1.0 + len(ex["parole_it_norm"]) / 14.0)
+        if len(ex["it"]) > 260 or len(ex["lij"]) > 260:
             score *= 0.55
         if not input_volgare and contiene_parola_gatto(ex.get("lij") or "", lingua="lij"):
             score *= 0.15
         punteggi.append((score, ex))
     punteggi.sort(key=lambda x: x[0], reverse=True)
-    return voci_trovate[:28], verbi_trovati[:6], [x[1] for x in punteggi[:5]]
+    esempi_out, es_visti = [], set()
+    for _, ex in punteggi:
+        k_ex = _norm_testo_confronto(ex.get("lij") or "")
+        if k_ex in es_visti:
+            continue
+        es_visti.add(k_ex)
+        esempi_out.append(ex)
+        if len(esempi_out) >= 4:
+            break
+    return voci_out[:28], verbi_trovati[:4], esempi_out
 
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
@@ -1548,7 +1676,18 @@ _ES_TO_IT_WORD_CACHE = {}
 _IT_TO_ES_GLOSS_CACHE = {}
 
 
-def _ponte_straniero_a_italiano(testo: str, lingua_src: str = "") -> str:
+def _ponte_straniero_a_italiano(testo: str, lingua_src: str = "", cod_src: str = "") -> str:
+    k_p = (cod_src or lingua_src, testo)
+    if k_p in _PONTE_IT_CACHE:
+        return _PONTE_IT_CACHE[k_p]
+    if len(testo) <= 450:
+        sl = cod_src if cod_src in ("es", "fr", "en", "de", "pt") else "auto"
+        fb = _traduci_fallback_web(testo, sl, "it")
+        if fb and fb.lower() != testo.lower():
+            if len(_PONTE_IT_CACHE) > 500:
+                _PONTE_IT_CACHE.clear()
+            _PONTE_IT_CACHE[k_p] = fb
+            return fb
     try:
         da_lingua = f" dallo {lingua_src}" if lingua_src else ""
         prompt = (
@@ -1559,8 +1698,14 @@ def _ponte_straniero_a_italiano(testo: str, lingua_src: str = "") -> str:
         txt, _ = _chiama_gemini(
             prompt,
             "Sei un traduttore fedele verso l'italiano. Restituisci esclusivamente la traduzione italiana.",
+            think_override="minimal",
         )
-        return (txt or "").strip()
+        ris = (txt or "").strip()
+        if ris:
+            if len(_PONTE_IT_CACHE) > 500:
+                _PONTE_IT_CACHE.clear()
+            _PONTE_IT_CACHE[k_p] = ris
+        return ris
     except Exception:
         return ""
 
@@ -1600,17 +1745,21 @@ def _traduci_fallback_web(testo: str, sl: str, tl: str) -> str:
 def _traduci_uscita_straniera(testo_it: str, lingua_nome: str) -> str:
     if not testo_it or not lingua_nome:
         return testo_it
+    cod_map = {"spagnolo": "es", "inglese": "en", "francese": "fr", "tedesco": "de", "portoghese": "pt"}
+    tl = cod_map.get(lingua_nome.lower().strip(), "")
+    if tl and len(testo_it) <= 450:
+        fb = _traduci_fallback_web(testo_it, "it", tl)
+        if fb and fb != testo_it:
+            return fb
     if os.environ.get("GEMINI_API_KEY"):
         try:
             prompt = f"Traduci fedelmente in {lingua_nome} naturale il seguente testo italiano. Rispondi SOLO con la traduzione, senza note:\n{testo_it}"
-            txt, _ = _chiama_gemini(prompt, f"Sei un traduttore preciso dall'italiano al {lingua_nome}.")
+            txt, _ = _chiama_gemini(prompt, f"Sei un traduttore preciso dall'italiano al {lingua_nome}.", think_override="minimal")
             ris = (txt or "").strip()
             if ris and ris != testo_it:
                 return ris
         except Exception:
             pass
-    cod_map = {"spagnolo": "es", "inglese": "en", "francese": "fr", "tedesco": "de", "portoghese": "pt"}
-    tl = cod_map.get(lingua_nome.lower().strip(), "")
     if tl:
         fb = _traduci_fallback_web(testo_it, "it", tl)
         if fb:
@@ -1633,6 +1782,30 @@ def _trova_grafie_fisse_per_frase(testo: str):
     return "", suggerimenti[:8]
 
 
+def _trad_cache_get(direzione: str, stile: str, lang_norm: str, testo_norm: str):
+    with _TRAD_CACHE_LOCK:
+        hit = _TRAD_CACHE.get((direzione, stile, lang_norm, testo_norm))
+        if hit is not None:
+            return json.loads(json.dumps(hit))
+        if stile in ("letterale", "idiomatica"):
+            ent = _TRAD_CACHE.get((direzione, "entrambe", lang_norm, testo_norm))
+            if ent is not None:
+                if stile == "letterale":
+                    return {"traduzione": ent["traduzione"], "attenzione": ent["attenzione"], "per_senso": [], "grafia_corretta": ent.get("grafia_corretta", "")}
+                ps = ent.get("per_senso") or []
+                if ps:
+                    return {"traduzione": ps[0]["testo"], "attenzione": bool(ps[0].get("attenzione")), "per_senso": json.loads(json.dumps(ps[1:])), "grafia_corretta": ent.get("grafia_corretta", "")}
+                return {"traduzione": ent["traduzione"], "attenzione": ent["attenzione"], "per_senso": [], "grafia_corretta": ent.get("grafia_corretta", "")}
+    return None
+
+
+def _trad_cache_put(direzione: str, stile: str, lang_norm: str, testo_norm: str, res: dict):
+    with _TRAD_CACHE_LOCK:
+        if len(_TRAD_CACHE) >= 1500:
+            _TRAD_CACHE.clear()
+        _TRAD_CACHE[(direzione, stile, lang_norm, testo_norm)] = json.loads(json.dumps(res))
+
+
 def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it") -> dict:
     if not os.environ.get("GEMINI_API_KEY"):
         raise HTTPException(status_code=500, detail="Manca la chiave GEMINI_API_KEY")
@@ -1646,6 +1819,11 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
         stile = "entrambe"
 
     lang_norm = (lang or "it").strip().lower()
+    testo_key = _norm_testo_confronto(testo)
+    cached_res = _trad_cache_get(direzione, stile, lang_norm, testo_key)
+    if cached_res is not None:
+        return cached_res
+    think_trad = "low" if len(testo) > 160 else "minimal"
     if direzione == "lij_to_it":
         lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
         if lingua_out:
@@ -1668,7 +1846,7 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
         blocco_gf = ("\nGrafîe Ofiçiæ verificate dall\'Admin (OBBLIGATORIE in grafia_corretta): " + "; ".join(graf_parole_adm)) if graf_parole_adm else ""
         prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi:\n{blocco_e}{blocco_b}{blocco_gf}\n\n{nota}\nFrase genovese:\n---\n{testo}\n---"
         try:
-            raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt)
+            raw_txt, _ = _chiama_gemini(prompt, SYSTEM_INSTRUCTION_LIJ_TO_IT, schema=RispostaLijToIt, think_override=think_trad)
             dati = json.loads(raw_txt)
             lett = (dati.get("letterale_it") or "").strip()
             graf = _post_pulisci_genovese(dati.get("grafia_corretta") or "")
@@ -1711,12 +1889,14 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
                     ps["testo"] = _traduci_uscita_straniera(ps["testo"], lingua_out)
         if graf_esatta_adm:
             graf = graf_esatta_adm
-        return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="it"), "per_senso": per_senso, "grafia_corretta": graf}
+        _res_out = {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="it"), "per_senso": per_senso, "grafia_corretta": graf}
+        _trad_cache_put(direzione, stile, lang_norm, testo_key, _res_out)
+        return _res_out
 
     else:
         if lang_norm in ("es", "fr", "en"):
             src_nome = {"es": "spagnolo", "fr": "francese", "en": "inglese"}[lang_norm]
-            testo_it = _ponte_straniero_a_italiano(testo, lingua_src=src_nome) or _traduci_fallback_web(testo, lang_norm, "it")
+            testo_it = _ponte_straniero_a_italiano(testo, lingua_src=src_nome, cod_src=lang_norm)
             if testo_it:
                 testo = testo_it
         voci_g, verbi_c, ex_w = cerca_aiuti_it_to_lij(testo)
@@ -1734,7 +1914,7 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
         if stile == "letterale":
             prompt = f"Lemmi TIG:\n{blocco_g}{blocco_v}\n\nEsempi Grafîa Ofiçiâ:\n{blocco_e}{blocco_b}\n\nTraduci dall'italiano al genovese (Grafîa Ofiçiâ) in modo FEDELE E LETTERALE, mantenendo rigorosamente genere, numero e accordi in tutta la frase. Rispondi SOLO con la traduzione:\n---\n{testo}\n---"
             try:
-                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij())
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), think_override=think_trad)
                 trad_princ = _post_pulisci_genovese(raw_txt)
                 if _e_bocciata(trad_princ, b_esatte):
                     prompt_retry = prompt + f"\n\nDIVIETO ASSOLUTO: NON restituire \"{trad_princ}\" perché è stata bocciata dagli utenti. Riformula da zero una traduzione diversa e corretta in Grafîa Ofiçiâ."
@@ -1744,7 +1924,9 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
                         trad_princ = cand_2
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            return {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ), "per_senso": [], "grafia_corretta": ""}
+            _res_out = {"traduzione": trad_princ, "attenzione": contiene_parola_gatto(trad_princ, lingua="lij"), "per_senso": [], "grafia_corretta": ""}
+            _trad_cache_put(direzione, stile, lang_norm, testo_key, _res_out)
+            return _res_out
 
         elif stile == "idiomatica":
             prompt = f"""Lemmi TIG:
@@ -1759,7 +1941,7 @@ Frase:
 {testo}
 ---"""
             try:
-                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso)
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijSenso, think_override=think_trad)
                 dati = json.loads(raw_txt)
                 raw_vars = dati.get("varianti_senso") or []
                 filtrate = [v for v in raw_vars if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
@@ -1781,7 +1963,9 @@ Frase:
                 altre = ordinate[1:]
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            return {"traduzione": trad_princ, "attenzione": att_princ, "per_senso": altre, "grafia_corretta": ""}
+            _res_out = {"traduzione": trad_princ, "attenzione": att_princ, "per_senso": altre, "grafia_corretta": ""}
+            _trad_cache_put(direzione, stile, lang_norm, testo_key, _res_out)
+            return _res_out
 
         else:
             prompt = f"""Lemmi TIG:
@@ -1798,7 +1982,7 @@ Frase:
 {testo}
 ---"""
             try:
-                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe)
+                raw_txt, _ = _chiama_gemini(prompt, build_sys_it_to_lij(), schema=RispostaItToLijEntrambe, think_override=think_trad)
                 dati = json.loads(raw_txt)
                 trad_lett = _post_pulisci_genovese(dati.get("letterale") or "")
                 vars_raw = [v for v in (dati.get("varianti_senso") or []) if not _e_bocciata(_post_pulisci_genovese(str(v)), b_esatte)]
@@ -1814,7 +1998,9 @@ Frase:
                 per_senso = _ordina_e_marca_senso(vars_raw, principale_letterale=trad_lett)
             except Exception as e:
                 raise HTTPException(status_code=500, detail=str(e))
-            return {"traduzione": trad_lett, "attenzione": contiene_parola_gatto(trad_lett), "per_senso": per_senso, "grafia_corretta": ""}
+            _res_out = {"traduzione": trad_lett, "attenzione": contiene_parola_gatto(trad_lett, lingua="lij"), "per_senso": per_senso, "grafia_corretta": ""}
+            _trad_cache_put(direzione, stile, lang_norm, testo_key, _res_out)
+            return _res_out
 
 
 @app.post("/traduci")
