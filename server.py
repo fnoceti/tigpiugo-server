@@ -797,19 +797,23 @@ for _k_it in GLOSSARIO_IDX.keys():
 def _cerca_lemma_it_refuso(tok: str) -> str:
     if len(tok) < 5 or not tok.isalpha():
         return ""
+    forme = [tok]
+    if tok.endswith(("e", "i")):
+        forme.extend([tok[:-1] + "a", tok[:-1] + "o"])
     cands = []
     for dl in (-1, 0, 1):
         cands.extend(_IT_BUCKET_LEN.get((len(tok) + dl, tok[0]), ()))
     if not cands:
         return ""
-    best_k, best_r = "", 0.81
+    best_k, best_r = "", 0.80
     for ck in cands:
-        sm = difflib.SequenceMatcher(None, tok, ck)
-        if sm.quick_ratio() >= best_r:
-            r = sm.ratio()
-            if r > best_r:
-                best_r = r
-                best_k = ck
+        for fm in forme:
+            sm = difflib.SequenceMatcher(None, fm, ck)
+            if sm.quick_ratio() >= best_r:
+                r = sm.ratio()
+                if r > best_r:
+                    best_r = r
+                    best_k = ck
     return best_k
 
 # Ordina TIG_ZEN_SINGOLI mettendo per primi i lemmi singoli esatti e brevi
@@ -1081,7 +1085,7 @@ def build_sys_it_to_lij():
             f"\nNOTA RIGOROSA SULLE VARIANTI 'PER SENSO': quando ti vengono chieste varianti 'per senso'/idiomatiche, "
             f"inserisci SOLO modi di dire genovesi REALMENTE ESISTENTI e di cui sei sicuro al 100% (mai inventare parole inesistenti, "
             f"né usare termini fuori significato come 'zazùn' = digiuno o 'inçervelâse' = scervellarsi). "
-            f"NON riempire per forza 3 caselle: meglio 0 o 1 sola variante autentica che inventarne 3 forzate! "
+            f"Proponi 1 o 2 varianti autentiche, colloquiali o idiomatiche ogniqualvolta esista un modo più spontaneo rispetto alla letterale; non forzare 3 caselle se non servono. "
             f"Se la frase ammette espressioni popolari autentiche con parole colorite ({elenco_g}) e ne proponi una, "
             f"metti prima almeno 1 alternativa pulita autentica (se esiste davvero); altrimenti lascia lista vuota [].\n"
         )
@@ -1136,7 +1140,7 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 def _chiama_gemini(contents, sys_instr, schema=None, think_override=None):
     think_env = os.environ.get("GEMINI_THINKING", "").strip().lower()
-    think_h = (think_override or think_env or "low").strip().lower()
+    think_h = (think_env or think_override or "minimal").strip().lower()
     if think_h not in ("minimal", "low", "medium", "high", "xhigh"):
         think_h = "low"
     think_prim = "minimal" if think_h == "minimal" else "low"
@@ -1372,7 +1376,7 @@ class ConiugazioneGemini(BaseModel):
     gerundio: str
 
 
-def _taglia_esempio(txt: str, max_len: int = 280) -> str:
+def _taglia_esempio(txt: str, max_len: int = 160) -> str:
     s = re.sub(r"\s+", " ", (txt or "")).strip()
     if len(s) <= max_len:
         return s
@@ -1402,14 +1406,14 @@ def _rank_senso_it(orig: str, cand: str) -> tuple:
     return (0 if base == cand else 1, num)
 
 def _compatta_verbo(tab: str) -> str:
-    if len(tab) <= 460:
+    if len(tab) <= 340:
         return tab
     # Mantiene fino a Participio/Gerundio senza troncare a meta frase
     parti = [p.strip() for p in tab.split("|")]
     out = []
     tot = 0
     for p in parti:
-        if tot + len(p) + 3 > 460 and len(out) >= 3:
+        if tot + len(p) + 3 > 340 and len(out) >= 2:
             break
         out.append(p)
         tot += len(p) + 3
@@ -1527,9 +1531,9 @@ def cerca_aiuti_it_to_lij(frase_it: str):
             continue
         es_visti.add(k_ex)
         esempi_out.append(ex)
-        if len(esempi_out) >= 4:
+        if len(esempi_out) >= 3:
             break
-    return voci_out[:28], verbi_trovati[:4], esempi_out
+    return voci_out[:22], verbi_trovati[:3], esempi_out
 
 
 def cerca_aiuti_lij_to_it(frase_lij: str):
@@ -1823,7 +1827,7 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
     cached_res = _trad_cache_get(direzione, stile, lang_norm, testo_key)
     if cached_res is not None:
         return cached_res
-    think_trad = "low"
+    think_trad = "low" if len(testo) > 180 else "minimal"
     if direzione == "lij_to_it":
         lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
         if lingua_out:
@@ -1976,7 +1980,7 @@ Esempi Grafîa Ofiçiâ:
 
 Restituisci in JSON:
 - 'letterale': la traduzione principale FEDELE e LETTERALE in Grafîa Ofiçiâ (rispettando genere, numero e accordi in tutta la frase).
-- 'varianti_senso': lista (da 0 a 3 elementi) di traduzioni 'per senso' / idiomatiche / metaforiche REALMENTE USATE dai genovesi. NON inventare parole né forzare 3 opzioni: se conosci solo 1 modo di dire vero, mettine solo 1; se non sei sicuro al 100% o la frase non ha un vero modo di dire diverso dalla letterale, lascia lista vuota []. Se ci sono varianti volgari autentiche, metti prima almeno 1 alternativa pulita autentica.
+- 'varianti_senso': lista (da 0 a 3 elementi) di traduzioni 'per senso' / idiomatiche / metaforiche REALMENTE USATE dai genovesi. Proponi 1-2 alternative genovesi naturali, colloquiali o idiomatiche diverse dalla letterale ogniqualvolta esista una resa spontanea o un modo di dire autentico (senza mai inventare parole); lascia [] solo se non esiste alcuna alternativa naturale. Se ci sono varianti volgari autentiche, metti prima almeno 1 alternativa pulita autentica.
 Frase:
 ---
 {testo}
