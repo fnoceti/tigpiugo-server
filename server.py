@@ -1136,9 +1136,9 @@ def _verifica_utente(username: str, pin: str, ruoli_permessi=("admin", "god")):
 
 def _chiama_gemini(contents, sys_instr, schema=None, think_override=None):
     think_env = os.environ.get("GEMINI_THINKING", "").strip().lower()
-    think_h = (think_override or think_env or "minimal").strip().lower()
+    think_h = (think_override or think_env or "low").strip().lower()
     if think_h not in ("minimal", "low", "medium", "high", "xhigh"):
-        think_h = "minimal"
+        think_h = "low"
     think_prim = "minimal" if think_h == "minimal" else "low"
     modelli = [
         ("gemini-helium", think_prim),
@@ -1823,7 +1823,7 @@ def _esegui_traduzione(testo: str, direzione: str, stile: str, lang: str = "it")
     cached_res = _trad_cache_get(direzione, stile, lang_norm, testo_key)
     if cached_res is not None:
         return cached_res
-    think_trad = "low" if len(testo) > 160 else "minimal"
+    think_trad = "low"
     if direzione == "lij_to_it":
         lingua_out, testo_pulito_out = _estrai_prefisso_uscita(testo)
         if lingua_out:
